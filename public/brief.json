@@ -1,13 +1,210 @@
 {
-  "reviewed_at": "2026-12-02T13:32:57.909532+00:00",
-  "headline": "Chip revenue and cloud access advance; purchase commitments still differ from paid usage",
+  "reviewed_at": "2026-12-09T13:58:05.550104+00:00",
+  "headline": "AI infrastructure financing advances, but pricing is not cash or operating capacity",
   "bullets": [
-    "Marvell reports growing data-center revenue and company-wide cash generation; its next-quarter acceleration remains guidance.",
-    "Supplier commitments differ from discretionary Google purchase milestones, leaving conversion and inventory risk.",
-    "NVIDIA announces Rubin availability on AWS; regional access, utilization and collections remain unverified."
+    "CoreWeave’s December 7 funding plan mixes received proceeds, priced securities and expected cash.",
+    "Applied Digital priced secured notes for one 150 MW building. The planned closing and power delivery remain distinct milestones.",
+    "Amazon reported its convertible closing Dec. 4; its broad corporate proceeds are not earmarked AWS spending."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "apld-delta-forge-1-note-pricing-20261208",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
+      "source_id": "apld-delta-forge-pricing-20261208",
+      "source_name": "Applied Digital · Delta Forge 1 note pricing",
+      "source_role": "primary",
+      "published_at": "2026-12-08",
+      "event_date": "2026-12-08",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-09T13:58:05.452724+00:00",
+      "relevance": "material",
+      "title": "Applied Digital prices $1.49bn for one 150 MW Delta Forge building",
+      "rank": 70,
+      "lens": "funding",
+      "entities": [
+        "Applied Digital",
+        "Meta"
+      ],
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The developer priced $1.49bn of secured notes on Dec. 8, at an 8.5% coupon and 95.607% of face value; it expects a conditional Dec. 11 closing.",
+      "summary": "Debt proceeds are earmarked for a 150 MW critical IT load building, possible bridge repayment, reserves and fees. The SEC filing names a Meta subsidiary as the campus lessee.",
+      "implication": "Pricing advances financing, not operation. A lease helps underwrite the build, but only successful delivery and rent commencement turn it into operating cash flow.",
+      "beneficiaries": "Applied Digital if it delivers the building and receives rent; the Meta subsidiary if it gets contract-ready capacity.",
+      "risks": "A below-par issue costs more than the coupon suggests. The parent completion backstop can require additional funding, and a delayed building can delay rent.",
+      "counterevidence": "Part of proceeds can refinance earlier bridge debt or fund reserves and costs. Neither $1.49bn face value nor 150 MW implies cash available for construction, utility energization or occupancy today.",
+      "confirms": "Offering close and disclosed net proceeds; construction and utility milestones; tenant acceptance, commenced rent and collections.",
+      "refutes": "Delayed or failed close, construction or power delay, unexpected cash support, or slower tenant acceptance and collections.",
+      "uncertainty": "No close, date of site energization, rent start, lease economics or utilization was verified.",
+      "claim_type": "Issuer financing terms and SEC-filed development scope; conditional dates and uses are not completed outcomes.",
+      "report_period": "Dec. 7 proposed offering and Dec. 8 pricing update.",
+      "source_date_note": "Dec. 8 pricing supersedes Dec. 7 proposal; Dec. 11 is a target, not a completed close.",
+      "access_note": "Reviewed SEC filing and Dec. 8 issuer announcement; not the executed financing or lease agreement.",
+      "publication_note": "One building, not the entire site. Direct funding, delivery and collections are distinct checkpoints.",
+      "highlights": [
+        {
+          "title": "Terms priced, cash not yet confirmed",
+          "observation": "At 95.607% of par, gross issue proceeds are about $1.425bn before fees if the deal closes.",
+          "implication": "Do not treat the face amount as net construction funding.",
+          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
+          "source_date": "2026-12-08",
+          "claim_type": "Issuer figures with multiplication."
+        },
+        {
+          "title": "Lease is not operating revenue",
+          "observation": "The SEC filing identifies a Meta subsidiary as lessee and 150 MW as the building’s critical IT load.",
+          "implication": "Neither phrase verifies delivery, power made available or paid use.",
+          "source_url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-055548/form8-k.htm",
+          "source_date": "2026-12-07",
+          "claim_type": "SEC filed project scope."
+        },
+        {
+          "title": "Who covers a construction shortfall",
+          "observation": "The issuer says Applied Digital will provide a completion guarantee.",
+          "implication": "Project-level collateral does not eliminate all construction risk for the parent.",
+          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
+          "source_date": "2026-12-08",
+          "claim_type": "Issuer summarized guarantee."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Pricing advances financing, not operation. A lease helps underwrite the build, but only successful delivery and rent commencement turn it into operating cash flow.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read the underlying milestones to distinguish confirmed terms from future execution.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-09T13:58:05.452724+00:00",
+        "content_hash": "f52eaf86051d841195b2f06d7332f9fbafd38c9cf6e7df773d7084be2a22ba4c"
+      }
+    },
+    {
+      "id": "crwv-2027-backlog-financing-20261207",
+      "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+      "source_id": "crwv-financing-strategy-20261207",
+      "source_name": "CoreWeave · financing strategy",
+      "source_role": "primary",
+      "published_at": "2026-12-07",
+      "event_date": "2026-12-07",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-09T13:58:05.453095+00:00",
+      "relevance": "material",
+      "title": "CoreWeave prices equity and debt, but backlog funding is not profit",
+      "rank": 72,
+      "lens": "funding",
+      "entities": [
+        "CoreWeave",
+        "Jane Street"
+      ],
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "CoreWeave reported receiving about $650m from its ATM program and announced a $3bn priced equity package, an expected $1.5bn-plus customer prepayment and a recently priced $4.3bn loan facility.",
+      "summary": "The company expects the transactions to cover remaining parent-level capital needed for its existing backlog through 2027. These are different funding stages and sources.",
+      "implication": "The disclosure weakens an immediate funding-shortfall thesis if the transactions settle and cash can be deployed. It does not establish customer profitability, utilization or shareholder returns.",
+      "beneficiaries": "CoreWeave if it can finance delivery and convert contracted work into billings and collections.",
+      "risks": "Dilution, floating borrowing cost and escrow limits; project installation delays can postpone billings. A prepayment creates a delivery obligation.",
+      "counterevidence": "Only the roughly $650m ATM proceeds were explicitly reported received among these amounts. The final prospectus says the equipment facility still required definitive documentation and distinguishes closing proceeds from escrow.",
+      "confirms": "Verified equity settlement, executed financing and actual unrestricted cash, customer prepayment received, then installed capacity converting to billings and collected cash.",
+      "refutes": "Financing terms worsen, receipts or equipment delivery slip, escrow delays accessible cash or expected workloads fail to convert to collectible revenue.",
+      "uncertainty": "No post-pricing settlement of the equity, cash receipt of the projected customer prepayment, facility funding or workload utilization independently confirmed. The 2027 funding view is management’s estimate for existing backlog.",
+      "claim_type": "Issuer announced terms and prospectus details. Future closing, cash access and forecasts are not observed performance.",
+      "report_period": "Dec. 7 announcement; stated funding horizon covers existing backlog through 2027.",
+      "source_date_note": "The issuer targeted Dec. 9 equity closing subject to conditions; a scheduled date is not proof of settlement.",
+      "access_note": "Read public release and SEC prospectus terms; no loan draw statement, bank receipt or data-center utilization report verified.",
+      "publication_note": "Not a recommendation or a live market quote. Financing categories are not added as cash already received.",
+      "highlights": [
+        {
+          "title": "About $2.96bn estimated net equity proceeds",
+          "observation": "The $3bn priced package mixes common stock and pre-funded warrants and includes additional $95 detachable warrants. The prospectus estimates $2.9604bn net excluding future warrant exercises.",
+          "implication": "Closing conditions and dilution matter; detachable warrant exercise is not present financing.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+          "source_date": "2026-12-07",
+          "claim_type": "Prospectus funding terms and status."
+        },
+        {
+          "title": "Loan pricing does not eliminate loan restrictions",
+          "observation": "Management announced SOFR plus 300 basis points on the planned $4.3bn facility; the prospectus describes part of the anticipated funding going to escrow.",
+          "implication": "Asset financing is not all unrestricted liquidity or evidence of paid usage.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+          "source_date": "2026-12-07",
+          "claim_type": "Loan description in prospectus and issuer release."
+        },
+        {
+          "title": "Deposits are not sales",
+          "observation": "The company expects more than $1.5bn from a new customer on top of previously announced amounts.",
+          "implication": "Verify cash collection, then delivery and recognized revenue separately.",
+          "source_url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+          "source_date": "2026-12-07",
+          "claim_type": "Management expectation."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The disclosure weakens an immediate funding-shortfall thesis if the transactions settle and cash can be deployed. It does not establish customer profitability, utilization or shareholder returns.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read the underlying milestones to distinguish confirmed terms from future execution.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-09T13:58:05.453095+00:00",
+        "content_hash": "7481e42a23b40073edf4d3294e59f99757b1e1f89564d4cbf17ea16281215588"
+      }
+    },
+    {
+      "id": "amzn-convert-actual-close-20261204",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "source_id": "amzn-convert-close-8k-20261204",
+      "source_name": "Amazon · convertible issuance closing 8-K",
+      "source_role": "primary",
+      "published_at": "2026-12-04",
+      "event_date": "2026-12-04",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-09T13:58:05.549792+00:00",
+      "relevance": "material",
+      "title": "Amazon reports closing $13bn convertible; proceeds are not earmarked for AI",
+      "rank": 65,
+      "lens": "funding",
+      "entities": [
+        "Amazon"
+      ],
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "Amazon reported completion on Dec. 4 of a $13bn 0.75% convertible note issuance due 2030. It estimated $12.96bn net after purchaser discounts but before its own offering expenses.",
+      "summary": "The filed pricing release contemplates capped-call costs and broad corporate uses for the remainder. It does not allocate proceeds to a specific AWS, chip, or power project.",
+      "implication": "Unlike a priced offering that has yet to close, this adds real financing flexibility. The low coupon still comes with conversion exposure and does not prove incremental AI spending or returns.",
+      "beneficiaries": "Amazon gains flexibility to fund eligible corporate uses; no specific AWS supplier award follows from the financing.",
+      "risks": "The convert trades a lower coupon for equity-linked exposure; capped-call cost reduces remaining funds. Actual deployment can differ from the stated broad uses.",
+      "counterevidence": "The filing establishes closing, not proceeds earmarked for AWS, booked AI revenue, actual spending or utilization.",
+      "confirms": "Separate disclosed AI allocation, accepted capacity, and paid workload growth would establish an AI-specific link.",
+      "refutes": "Allocation to debt repayment or unrelated corporate uses, or utilization lag, would undermine any claim of immediate AI acceleration.",
+      "uncertainty": "No allocation or exercise of the extra option was verified; the filing’s net figure is an estimate before issuer expenses.",
+      "claim_type": "Issuer’s SEC-filed closing and estimated proceeds; implications are analysis.",
+      "report_period": "Dec. 1 pricing, Dec. 4 closing.",
+      "source_date_note": "Closed Dec. 4 as filed; not a Dec. 9 financing or fresh operational metric.",
+      "access_note": "Read public SEC filing (Item 8.01) and the filed pricing exhibit; no bank records or program-level spending reviewed.",
+      "publication_note": "Corporate convert, not a project loan, GPU commitment, or investment recommendation.",
+      "highlights": [
+        {
+          "title": "Closing versus use of funds",
+          "observation": "Amazon reported the completed $13bn issue, rather than a target date or pricing alone.",
+          "implication": "Do not assume corporate funding equals cash spent on AI or AI revenue.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+          "source_date": "2026-12-04",
+          "claim_type": "Issuer filed completed financing and estimated net proceeds."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Unlike a priced offering that has yet to close, this adds real financing flexibility. The low coupon still comes with conversion exposure and does not prove incremental AI spending or returns.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read the underlying milestones to distinguish confirmed terms from future execution.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-09T13:58:05.549792+00:00",
+        "content_hash": "077526e71a1a6facdfc86854f5121129790c73d8028db7f4fdbd56a076af3ecb"
+      }
+    },
     {
       "id": "marvell-q3-fy27-20261201",
       "title": "Marvell’s data-center sales accelerate; future orders still carry risk",
@@ -506,118 +703,6 @@
           "source_date": "2026-10-15"
         }
       ]
-    },
-    {
-      "id": "nvidia-q3-fy27-20261117",
-      "title": "NVIDIA generates cash; a reported accounting inquiry adds disclosure risk",
-      "event_date": "2026-11-17",
-      "reviewed_at": "2026-11-22T13:56:36.922239+00:00",
-      "lens": "earnings",
-      "entities": [
-        "NVIDIA"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "energy"
-      ],
-      "observation": "FY27 Q3 revenue was $115.844bn and company-defined free cash flow $43.777bn. Maximum gross guarantees are $118bn, including a newly disclosed $9.5bn power-and-systems category; NVIDIA reports no guarantee payments to date.",
-      "implication": "Chip sales are generating cash, while NVIDIA takes more customer credit risk. Hardware revenue does not establish customers’ utilization or returns.",
-      "summary": "Results announced November 17 for the quarter ended October 25; reviewed November 18. Release, slides and CFO commentary reviewed, not the full call. Reuters reported an accounting focus on November 20; that separate report was reviewed November 22.",
-      "beneficiaries": "NVIDIA and suppliers benefit from recognized equipment demand; qualifying developers may gain financing support. End-user returns remain unestablished.",
-      "risks": "Extended payment terms and contingent guarantees link NVIDIA more closely to customer funding and delivery. Power delays or weak collections can transmit stress upstream. The reported inquiry adds uncertainty about disclosures; it establishes no misstatement or link to a specific financing arrangement.",
-      "counterevidence": "Quarterly $43.777bn free cash flow is evidence of cash generation, not merely commitments. No guarantee payments are reported; conditional neocloud obligations may be reduced or eliminated if prerequisites fail.",
-      "confirms": "Timely customer collections, financed and accepted deployments, and stable margins would support continued cash conversion. Published guarantee payments or rising overdue receivables would establish credit stress.",
-      "refutes": "Funding failures, delayed acceptance, weaker collections or guarantee calls would undermine a smooth-buildout thesis; disclosed profitable customer usage would weaken the concern that equipment sales outpace downstream returns.",
-      "uncertainty": "The sources do not establish fleet-wide utilization, AI application returns, a live default probability, or named counterparties for the new $9.5bn guarantee category. No full earnings-call transcript or Q3 10-Q was reviewed. Reuters could not identify the inquiry start date or specific practices. No regulator conclusion or restatement is established by this review.",
-      "highlights": [
-        {
-          "title": "November 20: Reuters reports accounting as an inquiry focus",
-          "observation": "Reuters, citing two unnamed people briefed on the matter, reports an SEC accounting inquiry. The SEC declined comment; NVIDIA had not responded. Reuters could not identify its start date or specific practices.",
-          "implication": "Disclosure uncertainty strengthens the case for checking collections and financing terms. This report does not prove misstatement, fictitious demand or a circular-financing violation.",
-          "source_url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460",
-          "source_date": "2026-11-20",
-          "claim_type": "Attributed Reuters report; no regulator finding. Implication is analysis."
-        },
-        {
-          "title": "Sales beat prior company guidance, not a sourced consensus",
-          "observation": "Q3 revenue of $115.844bn was about 7.3% above the $108bn midpoint guided August 26 (calculated). Data Center revenue was $107.6bn; its $47.5bn ACIE category includes AI clouds, industrial and enterprise customers.",
-          "implication": "Realized supplier sales are stronger evidence than orders; ACIE cannot be read as neocloud-only revenue.",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-          "source_date": "2026-11-17",
-          "claim_type": "reported financial disclosure; implication is analysis"
-        },
-        {
-          "title": "Cash is real; collection terms still matter",
-          "observation": "Q3 operating cash flow was $48.253bn. Subtracting $4.422bn of PP&E/intangible purchases and $0.054bn of related principal payments gives $43.777bn company-defined non-GAAP FCF. Receivables reached $81bn and DSO 64 versus 60 in Q2; management cites shipment timing and extended terms for some investment-grade customers.",
-          "implication": "Watch collections alongside sales. Sequential cash-flow growth also reflects federal tax-payment timing, so it is not all operating improvement.",
-          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf",
-          "source_date": "2026-11-17",
-          "claim_type": "reported financial disclosure; implication is analysis"
-        },
-        {
-          "title": "A new guarantee category increases contingent exposure",
-          "observation": "Maximum gross guarantees total $118bn: $3.5bn neocloud land/power/shell, the unchanged $105bn SB Energy cap, and $9.5bn power/systems support. The prior August commentary disclosed $108.5bn including SB Energy. No guarantee payments are reported.",
-          "implication": "This is maximum contingent exposure, not cash spent or expected loss. The $9.5bn category has no named counterparties here; it is not assigned to a company in the map.",
-          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf",
-          "source_date": "2026-11-17",
-          "claim_type": "reported financial disclosure; implication is analysis"
-        },
-        {
-          "title": "Neocloud commitments require funding and accepted capacity",
-          "observation": "A separate $32bn maximum commitment schedule takes effect only after neocloud financing, deployment, operation and NVIDIA acceptance. NVIDIA describes upfront infrastructure revenue and conditional participation in customers’ later third-party revenue.",
-          "implication": "These are neither guarantees nor payments already made. Funding and acceptance remain gates; do not add this aggregate to named contracts or treat it as end-customer demand.",
-          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf",
-          "source_date": "2026-11-17",
-          "claim_type": "reported financial disclosure; implication is analysis"
-        },
-        {
-          "title": "Rubin and utilization remain attributed claims",
-          "observation": "The slides say Rubin added nearly $20bn of revenue quarter on quarter and NVIDIA compute remains fully utilized. The release names partners running Rubin racks; it does not provide independent fleet utilization or customer unit-profit data.",
-          "implication": "The nearly $20bn is a sequential contribution, not a disclosed total Rubin revenue figure. Delivery evidence advances the chips layer; customer profitability remains a separate test.",
-          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/NVDA-F3Q27-Quarterly-Presentation.pdf",
-          "source_date": "2026-11-17",
-          "claim_type": "management product and utilization claims; implication is analysis"
-        },
-        {
-          "title": "Q4 outlook includes an extra week and lower margins",
-          "observation": "Management guides Q4 revenue to $130bn plus or minus 3%, with an additional week, and GAAP/non-GAAP gross margin of 71–72% versus Q3 74.8%/74.9%. The outlook assumes no China Data Center compute revenue.",
-          "implication": "The headline sequential growth is not a like-length demand comparison. Higher forecast revenue does not guarantee unchanged profitability.",
-          "source_url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf",
-          "source_date": "2026-11-17",
-          "claim_type": "management guidance; implication is analysis"
-        },
-        {
-          "title": "Export oversight is an action, not proven control effectiveness",
-          "observation": "On November 17 NVIDIA established a standing National Security and Export Control Oversight Committee chaired by Suzanne Nora Johnson, with compliance teams reporting to it and interim CEO Colette Kress.",
-          "implication": "A defined oversight channel may improve accountability; the announcement establishes no customer reinstatement, quantified sales effect or verified control outcome.",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
-          "source_date": "2026-11-17",
-          "claim_type": "issuer governance disclosure; consequences are inference"
-        }
-      ],
-      "source_date_note": "Announcement and 8-K November 17, 2026; Q3 financial period ended October 25. Prior guidance and guarantee comparison were published August 26. Reviewed November 18; no market quote used. Reuters report published and updated November 20; its date-only syndicated version was reviewed November 22. Original earnings publication and event dates are unchanged.",
-      "access_note": "Original issuer release, all 17 investor slides and all nine CFO-commentary pages reviewed. 8-K PDF mirror corroborates financial periods and cash-flow reconciliation. Prior August materials reviewed for comparison only. Full call and Q3 10-Q not reviewed; CFO commentary says the 10-Q is planned in coming weeks. Governance announcement was reviewed November 17; that original review date is retained in the source record. November 22: targeted Q2/Q3 SEC CFO passages were rechecked through a public web reader; complete Reuters reporting was read on Investing.com. Direct Reuters access was unavailable.",
-      "claim_type": "reported financial disclosures; separately attributed management claims and guidance; implications are analysis; November 20 inquiry report is explicitly attributed secondary reporting, not a regulatory finding",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-      "published_at": "2026-11-17",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "source_id": "nvda-q3fy27-release-20261117",
-      "source_name": "NVIDIA · FY27 Q3 results and CFO commentary",
-      "source_role": "primary",
-      "relevance": "material",
-      "rank": 2,
-      "report_period": "FY27 Q3: three months ended October 25, 2026",
-      "publication_note": "November 17 results reviewed November 18. Earlier August comparisons and November 17 governance evidence retain their own dates. Same-ID November 22 review adds the dated November 20 Reuters report; no new earnings event or fresh guarantee commitment is implied.",
-      "reading_review": {
-        "key_takeaway": "NVIDIA has reported cash generation and contingent customer support; the newly reviewed inquiry report adds disclosure uncertainty without proving misconduct.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Separates reported inquiry risk from verified financial disclosures and avoids converting an allegation into a finding.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-22T13:56:36.922239+00:00",
-        "content_hash": "fcd1ea228f152c6df1713373432e2415797da0d4101df25e2e347284eb80a87b"
-      }
     },
     {
       "id": "nvidia-gtc-berlin-20261021",
@@ -3554,22 +3639,6 @@
       "access_note": "All nine PDF pages reviewed, including conditional commitments, guarantees, receivables and guidance."
     },
     {
-      "id": "nvda-q3fy27-slides-20261117",
-      "name": "NVIDIA FY27 Q3 investor presentation",
-      "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/NVDA-F3Q27-Quarterly-Presentation.pdf",
-      "source_date": "2026-11-17",
-      "reviewed_at": "2026-11-18T13:18:27.109357+00:00",
-      "role": "primary",
-      "kind": "company_release",
-      "topics": [
-        "earnings",
-        "funding",
-        "capacity"
-      ],
-      "quality_note": "Issuer financial disclosure or management claims; not an independent utilization audit. Prior-quarter sources are historical comparisons only.",
-      "access_note": "All 17 PDF pages reviewed; product and utilization statements remain management claims."
-    },
-    {
       "id": "nvda-q3fy27-8k-mirror-20261117",
       "name": "NVIDIA November 17 8-K with exhibits",
       "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/46a9c98c-87ae-40f5-acac-7d9264b18eb4.pdf",
@@ -3631,21 +3700,6 @@
       ],
       "quality_note": "Dated original-source review retained from November 17; not reverified as a November 18 event. Issuer announcement; underlying commercial contracts or control effectiveness not independently audited.",
       "access_note": "Full original article text read from the publicly delivered HTML's __NEXT_DATA__ page data, including the full plaintext article and exact publication/update metadata. No private API, login, contract or site-inspection access used."
-    },
-    {
-      "id": "nvda-export-oversight-20261117",
-      "name": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
-      "source_date": "2026-11-17",
-      "reviewed_at": "2026-11-17T13:16:42.048978+00:00",
-      "role": "primary",
-      "kind": "company_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Dated original-source review retained from November 17; not reverified as a November 18 event. Issuer announcement; underlying commercial contracts or control effectiveness not independently audited.",
-      "access_note": "Full original NVIDIA committee release HTML read. Separate official earnings-calendar release fully read; no earnings release, call or new financial figures claimed reviewed."
     },
     {
       "id": "anthropic-final-20261119",
@@ -3809,21 +3863,6 @@
       ],
       "quality_note": "Financing-party announcement of pricing, not settlement or confirmed customer utilization. Notes and historical expected lease principal are distinct measures.",
       "access_note": "Complete original public HTML read; HTTP200 receipt and response/text hashes preserved privately."
-    },
-    {
-      "id": "reuters-nvidia-accounting-20261120",
-      "name": "Reuters via Investing.com · reported NVIDIA accounting inquiry",
-      "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460",
-      "source_date": "2026-11-20",
-      "reviewed_at": "2026-11-22T13:56:36.922239+00:00",
-      "role": "secondary",
-      "kind": "news_report",
-      "topics": [
-        "earnings",
-        "funding"
-      ],
-      "quality_note": "Reuters attributes the accounting focus to two unnamed people briefed on the matter. No regulator finding or identified misstatement is established.",
-      "access_note": "Complete syndicated Reuters article read on Investing.com. The direct Reuters page was unavailable; no original-page access or regulator confirmation is claimed."
     },
     {
       "id": "oracle-funding-statement-20261120",
@@ -4318,6 +4357,82 @@
       ],
       "quality_note": "Historical two-million-GPU plan for 2027–28; not new December delivery or funded end demand.",
       "access_note": "Full public release through forward-looking statements read in public web reader; historical expansion plan."
+    },
+    {
+      "id": "crwv-financing-strategy-20261207",
+      "name": "CoreWeave · financing strategy",
+      "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+      "source_date": "2026-12-07",
+      "reviewed_at": "2026-12-09T13:58:04.663387+00:00",
+      "role": "primary",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "quality_note": "Issuer disclosure, not independent verification of execution.",
+      "access_note": "Read financing amounts, status and FY2026 guidance. No post-announcement close or receipt was established."
+    },
+    {
+      "id": "crwv-offering-prospectus-20261207",
+      "name": "CoreWeave · final offering prospectus",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+      "source_date": "2026-12-07",
+      "reviewed_at": "2026-12-09T13:58:05.035906+00:00",
+      "role": "primary",
+      "kind": "sec_filing",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "quality_note": "Issuer disclosure, not independent verification of execution.",
+      "access_note": "Read offering table, settlement, loan documentation and escrow sections in the SEC-hosted prospectus."
+    },
+    {
+      "id": "apld-delta-forge-pricing-20261208",
+      "name": "Applied Digital · Delta Forge 1 note pricing",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
+      "source_date": "2026-12-08",
+      "reviewed_at": "2026-12-09T13:58:05.227187+00:00",
+      "role": "primary",
+      "kind": "issuer_release",
+      "topics": [
+        "power",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Issuer disclosure, not independent verification of execution.",
+      "access_note": "Read terms, intended uses, conditional expected closing, collateral and parent completion guarantee."
+    },
+    {
+      "id": "apld-delta-forge-8k-20261207",
+      "name": "Applied Digital · Delta Forge 1 offering 8-K",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-055548/form8-k.htm",
+      "source_date": "2026-12-07",
+      "reviewed_at": "2026-12-09T13:58:05.452685+00:00",
+      "role": "primary",
+      "kind": "sec_filing",
+      "topics": [
+        "power",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Issuer disclosure, not independent verification of execution.",
+      "access_note": "Read Item 8.01 scope and Meta-subsidiary lease reference; no amounts or commencement inferred."
+    },
+    {
+      "id": "amzn-convert-close-8k-20261204",
+      "name": "Amazon · convertible issuance closing 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "source_date": "2026-12-04",
+      "reviewed_at": "2026-12-09T13:58:05.549779+00:00",
+      "role": "primary",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "quality_note": "Issuer disclosure, not independent verification of execution.",
+      "access_note": "Read Item 8.01 and reviewed its filed pricing exhibit for intended proceeds uses."
     }
   ],
   "ledger": [
@@ -7555,5 +7670,25 @@
       "as_of": "2026-11-17",
       "note": "Midpoint, plus or minus 3%. Management forecast, assumes no China Data Center compute revenue; not reported revenue or like-length sequential growth."
     }
-  ]
+  ],
+  "decision_brief": {
+    "reviewed_at": "2026-12-09T13:58:05.550104+00:00",
+    "status": "selected",
+    "picks": [
+      {
+        "article_id": "crwv-2027-backlog-financing-20261207",
+        "what_changed": "CoreWeave priced a $3B equity package and a $4.3B loan. It says it received $650M through a separate stock-sale program.",
+        "why_it_matters": "Near-term funding risk eases if the deals close. Pricing alone does not show the backlog will turn into collectible cash or profit.",
+        "watch_next": "Confirm settlement and receipt of the expected $1.5B-plus customer prepayment. Then watch deliveries, billing and collections.",
+        "evidence_hash": "7481e42a23b40073edf4d3294e59f99757b1e1f89564d4cbf17ea16281215588"
+      },
+      {
+        "article_id": "apld-delta-forge-1-note-pricing-20261208",
+        "what_changed": "Applied Digital priced $1.49B of secured notes at an 8.5% coupon for one 150 MW data-center building.",
+        "why_it_matters": "The lease helps attract funding, but construction and power still have to be delivered before the tenant starts paying rent.",
+        "watch_next": "Check whether the notes close as expected on Dec. 11, then watch utility milestones, tenant acceptance and rent collection.",
+        "evidence_hash": "f52eaf86051d841195b2f06d7332f9fbafd38c9cf6e7df773d7084be2a22ba4c"
+      }
+    ]
+  }
 }

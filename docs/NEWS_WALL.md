@@ -107,3 +107,21 @@ The collector reads at most 24 entries per feed/page before source selection. Pu
 A layout or identity mismatch records a source error and retains the last good rows. Relative YouTube dates are not converted into invented timestamps; exact dates require separate public watch-page evidence. No transcript or actual viewing is implied by a video title or description.
 
 The public metadata window retains at most 16 unreviewed feed entries per source, plus reviewed items and selected video/Instagram links. The local store retains older items. This is an explicit bounded selection, not all-source coverage. Source metadata is dated separately from existing market research. No engagement or popularity numbers are invented. Each collected item keeps a response provenance hash and a separate stable metadata hash; unrelated feed changes do not make an unchanged card appear revised, while changed titles or context require a new review.
+
+### Front-page decision brief (optional)
+
+After staged public retention and editorial review, author a short separate JSON file with the exact
+`reviewed_at` value from the retained `brief.json`, `status: "selected"`, and ordered `picks`. Each pick
+contains `article_id`, `what_changed`, `why_it_matters`, and `watch_next`. Rank at most three genuinely
+material changes by what changes the thesis, not by publication time, legacy article rank, or engagement.
+Group closely related milestones if they do not change the decision independently. Every short line
+(up to 200 characters) must remain faithful to the reviewed observation, implications and evidence tests;
+distinguish pricing, signed commitments, expected funding, and cash already received.
+
+Run `python3 scripts/write_decision_brief.py --brief STAGED/brief.json --editorial EDITORIAL.json --output STAGED/brief.json`.
+The writer validates retained, distinct material article IDs, binds the decisions to the reviewed content
+hashes, and only replaces the staged brief after validation. The Pages builder revalidates the bindings
+after normal retention; it never automatically picks top stories. Use `status: "quiet", picks: []` only
+after reviewing the scope and finding no material change. Omit the field if no selection was written;
+the home page labels that separately. Old selections stay explicitly dated and are never moved forward by
+a code-only release. Browse discovery remains the fuller chronological feed; it is not the decision brief.

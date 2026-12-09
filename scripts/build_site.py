@@ -95,9 +95,49 @@ def validate_reading_review(value, source_reviewed_at, item):
         raise ValueError('Reading review timestamp must follow the source review and cannot be future or undated')
 
 
-def validate_content(raw):
+def validate_brief_shape(raw):
+    if not isinstance(raw, dict) or not TOP_FIELDS <= raw.keys() or raw.keys() - TOP_FIELDS - {'decision_brief'}:
+        raise ValueError('Public brief must use the explicit reviewed schema')
+
+
+def validate_decision_brief(raw):
+    if 'decision_brief' not in raw:
+        return
+    brief = raw['decision_brief']
+    if not isinstance(brief, dict) or set(brief) != {'reviewed_at', 'status', 'picks'}:
+        raise ValueError('Decision brief requires reviewed_at, status and picks')
+    if brief['reviewed_at'] != raw['reviewed_at']:
+        raise ValueError('Decision brief must match the current editorial review timestamp')
+    picks = brief['picks']
+    if not isinstance(picks, list) or brief['status'] not in ('quiet', 'selected'):
+        raise ValueError('Decision brief needs an explicit editorial status')
+    if (brief['status'] == 'quiet' and picks) or (brief['status'] == 'selected' and not 1 <= len(picks) <= 3):
+        raise ValueError('Select one to three material changes, or use reviewed quiet with no picks')
+    retained = {row['id']: row for row in raw['articles']}
+    seen = set()
+    prose = {'what_changed', 'why_it_matters', 'watch_next'}
+    for pick in picks:
+        if not isinstance(pick, dict) or set(pick) != prose | {'article_id', 'evidence_hash'}:
+            raise ValueError('Decision pick must identify the reviewed source article and three concise lines')
+        if any(not isinstance(pick[key], str) or not pick[key].strip() or len(pick[key]) > 200
+               or any(ord(c) < 32 or c in '<>' for c in pick[key]) for key in prose):
+            raise ValueError('Decision lines must be plain text, nonempty and at most 200 characters')
+        ident = pick['article_id']
+        if not isinstance(ident, str) or ident not in retained or ident in seen:
+            raise ValueError('Decision pick must reference a unique article retained in this edition')
+        seen.add(ident)
+        article = retained[ident]
+        if article.get('relevance') != 'material' or not article.get('confirms') or not article.get('refutes'):
+            raise ValueError('Decision pick requires a reviewed material change and supporting and disconfirming tests')
+        review = article.get('reading_review') or {}
+        digest = pick['evidence_hash']
+        if not wall.valid_hash(digest) or digest != review.get('content_hash') or digest != reading_content_hash(article):
+            raise ValueError('Decision brief text must bind to the current source-reviewed article')
+
+
+def validate_content(raw, *, check_decision=True):
     """Validate all candidate evidence before public-view rotation can remove rows."""
-    if not isinstance(raw, dict) or set(raw) != TOP_FIELDS: raise ValueError('Public brief must use the explicit reviewed schema')
+    validate_brief_shape(raw)
     safe_text(raw)
     reviewed = iso(raw['reviewed_at'])
     if reviewed > datetime.now(timezone.utc): raise ValueError('Review date cannot be in the future')
@@ -140,6 +180,8 @@ def validate_content(raw):
                 if highlight['source_url'] not in {source['url'] for source in raw['sources']} or iso(highlight['source_date']) > reviewed:
                     raise ValueError('Highlight source must be reviewed and not future dated')
         article_ids.add(item['id'])
+    if check_decision:
+        validate_decision_brief(raw)
     # Validation functions inspect input only and do not create a database.
     import sys
     if str(ROOT) not in sys.path: sys.path.insert(0, str(ROOT))
@@ -163,18 +205,18 @@ def validate_content(raw):
 def validate_public(raw):
     # This public boundary keeps the existing finite limits. Oversized catalogs
     # are accepted only by the separate preparation path, never by this validator.
-    if not isinstance(raw, dict) or set(raw) != TOP_FIELDS:
-        raise ValueError('Public brief must use the explicit reviewed schema')
+    validate_brief_shape(raw)
     if not 1 <= len(raw['articles']) <= MAX_ARTICLES or not 1 <= len(raw['sources']) <= MAX_SOURCES:
         raise ValueError('Public snapshot must be small and populated')
     return validate_content(raw)
 
 
 def prepare_snapshot(raw):
-    validate_content(raw)
+    validate_content(raw, check_decision=False)
     missing = sum('reading_review' not in item for item in raw['articles'])
     if missing:
         raise ValueError('Curated research publication blocked: '+str(missing)+' article(s) lack a structured reading review. Add a key takeaway and worth-reading assessment before building.')
+    validate_decision_brief(raw)
     selected, report = rotate_snapshot(raw)
     validate_public(selected)
     return selected, report
@@ -198,6 +240,7 @@ def dashboard(raw, accounts, commit):
                         'note':'Reviewed sources are included for this topic; no live ingestion or complete coverage is implied.' if mapped else 'No reviewed item for this topic in the current public snapshot.'})
     safe_text(accounts)
     return {'as_of':stamp,'publication':{'mode':'static','reviewed_at':stamp,'notice':raw['notice'],'repository_url':'https://github.com/johnson-lee-v0/ai-news','commit':commit,'draft':commit=='uncommitted'},
+            'decision_brief':deepcopy(raw.get('decision_brief')),
             'articles':articles,'stories':deepcopy(articles),'sources':sources,'refreshes':[], 'leads':[], 'notes':[], 'reviews':{},
             'ledger':raw['ledger'],'earnings':raw['earnings'],'accounts':accounts,'layer_tracking':layer_tracking(articles,sources,static=True),
             'x_access':{'status':'not_connected','automatic':False,'can_capture':False,'detail':'This public snapshot does not collect X posts, trends or engagement. Profile links are a reading list; saved leads remain a local-app feature.'},

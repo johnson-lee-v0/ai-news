@@ -87,3 +87,42 @@
   .markets-nav{margin-top:0}.markets-nav a{padding-block:4px}
 }
 .pulse-verdict>summary{cursor:pointer;width:fit-content}.pulse-verdict>summary u{color:var(--teal);text-underline-offset:2px;font-size:.85em}
+
+/* Market decision brief: lead first, ranked reading separate from discovery. */
+.decision-desk{padding:22px 0 18px;border-bottom:1px solid var(--line)}
+.decision-header{display:flex;align-items:baseline;gap:12px;justify-content:space-between;margin:0 0 12px}
+.decision-header h1{font-size:clamp(34px,4.6vw,58px);line-height:1.05;letter-spacing:-.04em}
+.decision-status{color:#52635c;font-size:12px;font-variant-numeric:tabular-nums;text-align:right;margin:0}
+.decision-status:empty{display:none}.decision-desk[data-state="stale"] .decision-status{color:#774b13}
+.decision-list{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.decision-lead{padding:16px 19px 12px;min-width:0;border:1px solid #b9d2c5;border-left:3px solid #246c5a;background:#f9fcf8;border-radius:5px}
+.decision-rank{font:700 11px/1.4 var(--sans);color:#205b50;letter-spacing:.085em;text-transform:uppercase;margin:0 0 4px}
+.decision-rank span{letter-spacing:.035em;margin-left:6px}
+.decision-lead h2{font-size:clamp(23px,2.8vw,36px);font-weight:500;line-height:1.13;max-width:32ch;margin:0 0 10px}
+.decision-questions{margin:0;display:grid;gap:7px;max-width:83ch}.decision-questions>div{min-width:0;display:grid;grid-template-columns:minmax(90px,125px) 1fr;gap:10px}
+.decision-questions dt{font-size:11px;color:#21594c;font-weight:750;line-height:1.4}
+.decision-questions dd{font-size:15px;line-height:1.42;margin:0;overflow-wrap:anywhere}
+.decision-provenance{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:11px;color:#53665d;margin:9px 0 2px}
+.decision-provenance a{font-weight:650;color:#235c4f}
+.decision-evidence,.decision-method{font-size:12px;color:#545f57}.decision-evidence summary,.decision-method summary,.decision-next summary{cursor:pointer;min-height:28px;width:fit-content}
+.decision-evidence p,.decision-method p{max-width:72ch;margin:4px 0 6px;line-height:1.5}
+.decision-next{border:1px solid var(--line);border-radius:5px;background:var(--panel)}
+.decision-next>summary{padding:9px 12px;width:auto;line-height:1.35;font-size:15px}
+.decision-next .decision-rank{display:inline-block;margin-right:11px}.decision-next>article{padding:2px 14px 11px}
+.decision-empty{background:var(--panel);border-left:2px solid var(--line);padding:11px 13px}
+.decision-empty h2{font-family:var(--sans);font-size:16px;margin:0 0 3px;font-weight:700}
+.decision-empty p{font-size:13px;margin:0;max-width:65ch;line-height:1.4}
+.decision-nav{display:flex;flex-wrap:wrap;align-items:center;gap:9px 17px;margin:10px 0 3px}
+.decision-nav button,.decision-nav a{color:#205b50;font-weight:650;font-size:12px;min-height:32px;display:inline-flex;align-items:center;gap:5px}
+.decision-nav .markets-nav{margin:0;padding:0;border:0;overflow:visible}.decision-nav .markets-nav a{padding:0;text-decoration:underline}
+.decision-nav button{background:var(--panel);border:1px solid #b9d2c5;padding:2px 9px}
+.decision-method{margin-top:2px}#market-discovery-heading{scroll-margin-top:12px;margin-bottom:0}#market-discovery-heading:focus-visible{outline:2px solid var(--teal);outline-offset:5px}
+@media(max-width:650px){
+  .decision-desk{padding:14px 0 11px}.decision-header{align-items:baseline;gap:5px;margin-bottom:9px}
+  .decision-header h1{font-size:35px}.decision-status{font-size:10px;line-height:1.25;max-width:45%}
+  .decision-lead{padding:10px 11px 7px}.decision-lead h2{font-size:25px;margin-bottom:8px}
+  .decision-questions{gap:7px}.decision-questions>div{display:block}
+  .decision-questions dt{margin-bottom:1px}.decision-questions dd{font-size:14px}
+  .decision-next .decision-rank{margin:0 6px 0 0}.decision-next>summary{font-size:14px;padding:8px 9px}
+  .decision-provenance{margin-top:7px}
+}

@@ -82,10 +82,10 @@
       if(!response.ok)throw new Error();
       const manifest=await response.json(),hash=manifest?.files?.['data/dashboard.json'];
       if(!/^[a-f0-9]{64}$/.test(hash))throw new Error();
-      if(hash===snapshotHash){pendingEdition=null;$('edition-change').hidden=true;renderPublication();return;}
+      if(hash===snapshotHash){pendingEdition=null;$('edition-change').hidden=true;renderPublication();renderDecisionBrief();return;}
       if(hash!==pendingEdition?.hash)pendingEdition=await readEdition(hash);
       if(pendingEdition.identity===editionIdentity){
-        snapshotHash=hash;pendingEdition=null;$('edition-change').hidden=true;renderPublication();return;
+        snapshotHash=hash;pendingEdition=null;$('edition-change').hidden=true;renderPublication();renderDecisionBrief();return;
       }
       // Don't change the order under a reader or discard focused/open work.
       if(window.scrollY<24 && (document.activeElement===document.body || !document.activeElement)
@@ -150,7 +150,8 @@
     const hash = location.hash.slice(1).split('?')[0].split('/')[0];
     state.page = sections.has(hash) ? hash : (window.PulseWall?.defaultTab() || 'brief');
     if (['sports','brief'].includes(state.page)) {window.PulseWall?.rememberTab(state.page);window.PulseWall?.activate(state.page==='sports'?'sports':'markets');}
-    if ($('market-tools')) $('market-tools').hidden=state.page==='sports';
+    const tools=$('market-tools'),dock=$(state.page==='brief'?'decision-tools-dock':'research-tools-dock');
+    if(tools&&dock){if(tools.parentElement!==dock)dock.append(tools);tools.hidden=state.page==='sports';}
     document.querySelectorAll('[data-panel]').forEach((panel) => { panel.hidden = panel.dataset.panel !== state.page; });
     document.querySelectorAll('[data-nav]').forEach((item) => {
       const active = item.dataset.nav === state.page || (item.closest('.primary-nav') && item.dataset.nav==='brief' && state.page!=='sports') || (item.dataset.nav==='explore' && !['sports','brief','explore'].includes(state.page));
@@ -245,8 +246,52 @@
     state.visit=visitTracker.compare(items);
     const saved=visitTracker.commit([...list(state.data.articles),...stories(),...items]);if(!saved.storageAvailable)state.visit.storageAvailable=false;state.visitReady=true;
   }
+  function renderDecisionBrief() {
+    const brief=state.data?.decision_brief, reviewedAt=brief?.reviewed_at||state.data?.publication?.reviewed_at;
+    const since=timestamp(reviewedAt), age=since?Date.now()-since:null;
+    const stale=age!==null&&age>=48*3600000;
+    const articles=new Map(list(state.data?.articles).map(a=>[a.id,a]));
+    const retained=list(brief?.picks).map(pick=>({pick,article:articles.get(pick.article_id)}))
+      .filter(({pick,article})=>article && pick.evidence_hash===article.reading_review?.content_hash);
+    const visible=retained.filter(({article})=>window.PulseWall?.visible(article)!==false);
+    const signature=JSON.stringify([brief,stale,since,visible.map(({article})=>article.id)]);
+    if(signature===state.decisionSignature)return;
+    state.decisionSignature=signature;
+    const stack=$('decision-stack');
+    const date=since?`<time datetime="${esc(reviewedAt)}">${esc(dateLabel(reviewedAt))}</time>`:'Review date unavailable';
+    $('decision-status').innerHTML=since?(stale?'Last reviewed · ':'Reviewed · ')+date:'';
+    $('decision-brief').dataset.state=stale?'stale':'current';
+    if(!brief||brief.status==='selected'&&!retained.length){
+      stack.innerHTML='<div class="decision-empty"><h2>No ranked briefing for this edition</h2><p>Browse reviewed stories below. Newer does not necessarily mean more important.</p></div>';return;
+    }
+    if(brief.status==='quiet'){
+      stack.innerHTML='<div class="decision-empty"><h2>No material change found in this review</h2><p>Within the sources checked. This does not rule out changes elsewhere or after the review.</p></div>';return;
+    }
+    if(!visible.length){
+      stack.innerHTML='<div class="decision-empty"><h2>Selected stories are hidden</h2><p>Your saved feed preferences still apply. Use Manage feed in Market discovery to restore them.</p></div>';return;
+    }
+    const body=({pick,article})=>{
+      const source=article.source_name||list(state.data.sources).find(row=>row.id===article.source_id)?.name||'Review source';
+      const sourceDate=timestamp(article.published_at)?`<time datetime="${esc(article.published_at)}">${esc(dateLabel(article.published_at))}</time>`:'Source date unavailable';
+      return `<dl class="decision-questions"><div><dt>What changed</dt><dd>${esc(pick.what_changed)}</dd></div>
+        <div><dt>Why it matters</dt><dd>${esc(pick.why_it_matters)}</dd></div>
+        <div><dt>Watch next</dt><dd>${esc(pick.watch_next)}</dd></div></dl>
+        <div class="decision-provenance">${link(article.url,esc(source)+' <span aria-hidden="true">↗︎</span>')} <span aria-hidden="true">·</span> ${sourceDate}</div>
+        <details class="decision-evidence"><summary>Evidence &amp; what could overturn it</summary>
+          <p><strong>Reported evidence:</strong> ${esc(text(article.observation))}</p>
+          <p><strong>Would weaken this read:</strong> ${esc(text(article.refutes))}</p>
+          <p><strong>Important uncertainty:</strong> ${esc(text(article.uncertainty))}</p></details>`;
+    };
+    stack.innerHTML=`<ol class="decision-list" aria-label="Material changes in reviewed order">${visible.map((row,index)=>{
+      const title=esc(row.article.title);
+      return index===0?`<li class="decision-lead"><article data-decision-id="${esc(row.article.id)}">
+           <p class="decision-rank">01 <span>${stale?'Lead from last review':'Lead change'}</span></p><h2>${title}</h2>${body(row)}</article></li>`
+        :`<li><details class="decision-next" data-decision-id="${esc(row.article.id)}"><summary><span class="decision-rank">0${index+1} <span>Also matters</span></span><strong>${title}</strong></summary><article>${body(row)}</article></details></li>`;
+    }).join('')}</ol>`;
+  }
   function renderNews() {
     window.PulseWall?.registerCurated(newsItems());
+    renderDecisionBrief();
     window.PulseWall?.renderControls('markets');
     window.PulseWall?.renderFormats('markets');
     let items=[...newsItems(),...(window.PulseWall?.items('markets') || [])].filter(item => window.PulseWall?.visible(item) !== false);

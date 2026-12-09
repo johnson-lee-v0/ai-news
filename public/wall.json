@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:22:35Z",
+  "updated_at": "2026-12-09T13:53:16Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 10
     },
     {
@@ -30,8 +30,8 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 10
     },
     {
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
-      "item_count": 7
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
+      "item_count": 9
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 8
     },
     {
@@ -131,9 +131,9 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
-      "item_count": 5
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
+      "item_count": 4
     },
     {
       "id": "knicks-highlights",
@@ -149,9 +149,9 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
-      "item_count": 5
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
+      "item_count": 3
     },
     {
       "id": "ben-felix",
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 3
     },
     {
@@ -183,8 +183,8 @@
       ],
       "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 3
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-02T13:22:35Z",
-      "last_success_at": "2026-12-02T13:22:35Z",
+      "last_attempt_at": "2026-12-09T13:53:16Z",
+      "last_success_at": "2026-12-09T13:53:16Z",
       "item_count": 0
     },
     {
@@ -355,6 +355,576 @@
     }
   ],
   "items": [
+    {
+      "id": "wall-33ad3c21ff61c18657daab54",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Freedom Holding insider Sergey Lukyanov buys $1.65M of stock after SEC lawsuit plunge",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/freedom-holding-insider-sergey-lukyanov-buys-stock-after-sec-lawsuit-plunge-2026-12-09/",
+      "published_at": "2026-12-09T13:05:59Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "An insider bought roughly $1.65 million of Freedom Holding stock after its Dec. 4 selloff. The trade does not resolve the SEC's allegations.",
+        "text": "Unusual Whales reports that the Dec. 9 Form 4 disclosed 12,000 shares bought on Dec. 7. It also reports that Freedom Holding disputes the civil complaint. A purchase and a rebound are separate from whether the regulator can prove its case.",
+        "basis": "Read the full Unusual Whales report on the purchase and civil case; the Form 4, complaint and prices were not checked separately.",
+        "rationale": "The Form 4 and complaint are worth reading separately; the insider trade cannot settle a legal or accounting question.",
+        "worth_reading": "dig_deeper",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "da77c6a1c8379dd311d37fc58c29313be77986631da4eaf998aded2adbdbe2a1",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/freedom-holding-insider-sergey-lukyanov-buys-stock-after-sec-lawsuit-plunge-2026-12-09/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/freedom-holding-insider-sergey-lukyanov-buys-stock-after-sec-lawsuit-plunge-2026-12-09/",
+            "published_at": "2026-12-09T13:05:59Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "139548a6fe15a9fd96c591dd73cc62851015dc7cf576b361de529b42714693ed",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "da77c6a1c8379dd311d37fc58c29313be77986631da4eaf998aded2adbdbe2a1"
+    },
+    {
+      "id": "wall-9fb2d988c3b45d6572519fad",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Stocks slip before the bell; Synopsys rises 3.3% after record quarter",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-synopsys-caseys-2026-12-09/",
+      "published_at": "2026-12-09T12:47:27Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Synopsys rose 3.3% in Unusual Whales' Dec. 9 premarket snapshot, below the 7.7% move its options had implied.",
+        "text": "The brief reports record backlog near $14 billion and higher year-over-year quarterly sales. It also says Casey's raised its full-year profit-growth outlook, a separate update from the broader decline in index funds before the open.",
+        "basis": "Read the full 7:45 a.m. ET brief; the price and options estimate are the publisher's historical snapshot, not current quotes or independent calculations.",
+        "rationale": "Skim for the difference between the earnings result and what traders expected, not for live prices.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "c482a66a8e6d97fd84a3665de2a2e262d45ef2874db338a979cc5f65b7fc3dc6",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-synopsys-caseys-2026-12-09/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-synopsys-caseys-2026-12-09/",
+            "published_at": "2026-12-09T12:47:27Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "f2a3f036cd962ef720b335e8b535c37eddba6c73bb39f842747756a8efd61151",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "c482a66a8e6d97fd84a3665de2a2e262d45ef2874db338a979cc5f65b7fc3dc6"
+    },
+    {
+      "id": "wall-19aa9f5b9e4f3e1b095c6cf5",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Microsoft's Brad Smith Says AI Agents Are Communicating in a Language Humans Don't Understand, Called Neuralese",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/microsoft-brad-smith-ai-agents-neuralese/",
+      "published_at": "2026-12-09T01:00:18Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Microsoft's president called for tougher AI oversight; the article does not establish that opaque agent-to-agent communication is widespread.",
+        "text": "Unusual Whales says Brad Smith proposed mandatory government testing. The report names no specific deployed system exhibiting the claimed behavior and does not quantify how common it is.",
+        "basis": "Read the full Unusual Whales report; Microsoft's white paper, experiments and the alleged prevalence of the behavior were not independently checked.",
+        "rationale": "The policy proposal is concrete; the underlying evidence is the part to look for in the original Microsoft material.",
+        "worth_reading": "dig_deeper",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "d7487aa275b8e3f70e67b36dc6336c1973cad60f0b7c76674359ed87e1d9cb8d",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/microsoft-brad-smith-ai-agents-neuralese/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/microsoft-brad-smith-ai-agents-neuralese/",
+            "published_at": "2026-12-09T01:00:18Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "83b9a8eba4adfebf59a9e3521ae53b66782c797d819ef6f3f293d48450ddce16",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "d7487aa275b8e3f70e67b36dc6336c1973cad60f0b7c76674359ed87e1d9cb8d"
+    },
+    {
+      "id": "wall-ebc02339ec3df4056264427a",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Trump Administration Finalizes Rule to Get Private Equity, Private Credit and Crypto Into 401(k)s, per WSJ",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-administration-401k-private-equity-crypto-rule-wsj/",
+      "published_at": "2026-12-09T00:58:19Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales, citing WSJ, reports a U.S. 401(k) rule tied to how employers evaluate private and other alternative assets, not a requirement to offer them.",
+        "text": "The article describes a process-based protection centered on factors such as fees, valuation and liquidity. Even if the rule operates as described, the size of the retirement market does not tell us how much will move into those products.",
+        "basis": "Read the full report summarizing WSJ coverage. The official rule text, publication and effective date were not independently checked.",
+        "rationale": "Read the official rule and watch for actual plan adoption before treating eligibility as inflows.",
+        "worth_reading": "dig_deeper",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "c17bb7ed244a78e64af97104d75de24de05ed67dd8a6d9dd5162a477c9e094e4",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/trump-administration-401k-private-equity-crypto-rule-wsj/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-administration-401k-private-equity-crypto-rule-wsj/",
+            "published_at": "2026-12-09T00:58:19Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "f6a0fedc54576d4d484f6d5021f101a296b58556aea2bd9a4ed419ff65cefb08",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "c17bb7ed244a78e64af97104d75de24de05ed67dd8a6d9dd5162a477c9e094e4"
+    },
+    {
+      "id": "wall-9e1f58577449007a502bcf63",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Anthropic, $ANT, to Ban Claude From Work on Breaking Cryptography",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-ban-claude-breaking-cryptography/",
+      "published_at": "2026-12-09T00:55:02Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports that Anthropic tightened limits on creating cryptographic attacks while still allowing ordinary defensive work and education.",
+        "text": "The policy account makes a narrower distinction than the headline suggests: understanding, applying and fixing cryptography can remain permitted. The article also says safeguards can catch some legitimate requests.",
+        "basis": "Read the full publisher report; no model was tested, and the policy text and rollout were not independently verified.",
+        "rationale": "Worth a skim for which kinds of legitimate work the article says are still permitted.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "037edd94614ff809dc2d2a75442f5ca574231f0de5590e86303f2ce02e777fd6",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-ban-claude-breaking-cryptography/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-ban-claude-breaking-cryptography/",
+            "published_at": "2026-12-09T00:55:02Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "4a809f7d3f7a587c0804a721936cf99296fc77e0e0495b083e4ccf06ca004bd0",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "037edd94614ff809dc2d2a75442f5ca574231f0de5590e86303f2ce02e777fd6"
+    },
+    {
+      "id": "wall-f185cfb90e80b4c5a1ee393b",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "House Republicans Make a Last-Ditch Push to Ban Stock Trading by Congress, the President and the Supreme Court, per CNBC",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/house-republicans-stock-trading-ban-congress-supreme-court-cnbc/",
+      "published_at": "2026-12-09T00:53:12Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "The House stock-trading proposals described by Unusual Whales differ on what officials could sell and whether they could keep existing holdings.",
+        "text": "Citing CNBC, the publisher describes two House Republican options without mandatory divestment and a competing proposal that would require it. A possible fast-track vote and its higher passage threshold are procedural hurdles, not evidence of enactment.",
+        "basis": "Read the full comparison of House proposals. The bill texts and subsequent votes were not independently verified.",
+        "rationale": "The distinction between restricting trades and requiring divestment is worth retaining; check a roll call for the outcome.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "67bc10e0115f7033f327e734c3600568f32a2ea14d6f7f93a05796833930a9b3",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/house-republicans-stock-trading-ban-congress-supreme-court-cnbc/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/house-republicans-stock-trading-ban-congress-supreme-court-cnbc/",
+            "published_at": "2026-12-09T00:53:12Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "393345da893d3340cd1c6d9fcb43edb1ae33b93b68acd4ef22571ff78fc038f6",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "67bc10e0115f7033f327e734c3600568f32a2ea14d6f7f93a05796833930a9b3"
+    },
+    {
+      "id": "wall-1ab41b559b5e089ef10f4786",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Sen. Josh Hawley Says He Will Force a Senate Vote This Week on His Stock Trading Ban, per CNBC",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/hawley-force-senate-vote-stock-trading-ban-cnbc/",
+      "published_at": "2026-12-09T00:52:02Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Josh Hawley told CNBC he intended to seek a Senate vote on a proposal that would require covered officials to divest individual stocks.",
+        "text": "Unusual Whales says the proposal would still allow diversified funds and Treasury bonds. The divestment requirement distinguishes it from the parallel House options described by the publisher.",
+        "basis": "Read the full Unusual Whales account of CNBC's reporting. The bill text, scheduling and result of any vote were not independently checked.",
+        "rationale": "The divestment provision is the key difference; an announced plan to pursue a vote is not a vote or a law.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "e2932579a93f8403422679e91d552a200b0c082bac0fae03cba5c4cd8c237bd4",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/hawley-force-senate-vote-stock-trading-ban-cnbc/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/hawley-force-senate-vote-stock-trading-ban-cnbc/",
+            "published_at": "2026-12-09T00:52:02Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "38c6edc4cd8615c1ed6a2fc39b2e6a6eff8596ab3dc710935ad9b4c7a4daa74d",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "e2932579a93f8403422679e91d552a200b0c082bac0fae03cba5c4cd8c237bd4"
+    },
+    {
+      "id": "wall-9e77134c512ded81a2301fd9",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Morgan Stanley's Mike Wilson Says the Correction Is Over and the Fed Will Fuel a Year-End Rally",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/morgan-stanley-mike-wilson-correction-over-fed-year-end-rally/",
+      "published_at": "2026-12-09T00:50:21Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Morgan Stanley's Mike Wilson saw a year-end rally case in a lighter-volume retest and stronger expected 2027 earnings. That's a strategist's forecast.",
+        "text": "Unusual Whales says Wilson interpreted the November retest as easing selling pressure. The forward case also rests on roughly 14% earnings growth and a less restrictive Fed message than he thought markets feared.",
+        "basis": "Read the full Unusual Whales write-up; the bank note and inputs were not independently reviewed. Its policy and earnings outlooks are forecasts.",
+        "rationale": "The assumptions are more useful than the targets: check actual earnings revisions and credit spreads for confirmation.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "045bddb26fdc414178e435636516e5ffbbce9340eca0013f02ebf199ea5c68e8",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/morgan-stanley-mike-wilson-correction-over-fed-year-end-rally/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/morgan-stanley-mike-wilson-correction-over-fed-year-end-rally/",
+            "published_at": "2026-12-09T00:50:21Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "4865ab984328b581ced91817d71055f45900cccb3d61a2dc5cc3370f7b26f844",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "045bddb26fdc414178e435636516e5ffbbce9340eca0013f02ebf199ea5c68e8"
+    },
+    {
+      "id": "wall-4c3dfcdf6db90468f91616a3",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "SPY closes at $724.36, a hair above its $724.29 gamma flip, before the Fed decision",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/spy-qqq-gamma-flip-levels-before-fed-decision-2026-12-08/",
+      "published_at": "2026-12-08T22:35:43Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales put SPY's Dec. 8 close just above one modeled gamma crossover, but listed several nearby crossovers.",
+        "text": "The publisher estimated negative options exposure for SPY and QQQ using open interest. That may affect how moves are amplified in its model; it gives no reliable direction and no single decisive level.",
+        "basis": "Read the full Dec. 8 close and methods breakdown; levels are the publisher's historical estimates, not independently reconstructed positioning.",
+        "rationale": "Skim for the caveat about multiple crossovers rather than treating a dated number as a trading rule.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "06614ffcb927d19501570f9aa5560e4ca8249f68c9ebc096177f54554fe4301e",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/spy-qqq-gamma-flip-levels-before-fed-decision-2026-12-08/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/spy-qqq-gamma-flip-levels-before-fed-decision-2026-12-08/",
+            "published_at": "2026-12-08T22:35:43Z",
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "15ccb117e9647a4b229e228ed5f4b2859f289eb0b94f8cf7c7b3192eacf51c63",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
+      "content_hash": "06614ffcb927d19501570f9aa5560e4ca8249f68c9ebc096177f54554fe4301e"
+    },
+    {
+      "id": "wall-05cd91abb81480355ce3d73f",
+      "section": "markets",
+      "source_id": "polymarket-news",
+      "title": "Polymarket traders on the cryptography apocalypse",
+      "url": "https://news.polymarket.com/p/prime-suspects",
+      "published_at": "2026-12-04T17:39:25Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Prediction markets"
+      ],
+      "summary": "Polymarket newsletter: PRIME SUSPECTS. Publisher commentary; forecasts are attributed claims, not verified probabilities.",
+      "analysis": {
+        "key_takeaway": "Polymarket's public preview links the push for quantum-safe encryption to reported security concerns, but does not show what its featured markets priced.",
+        "text": "The preview describes an industry statement backing migration to quantum-safe encryption and says the newsletter follows related prediction markets. The market detail starts after a subscription prompt.",
+        "basis": "Read only the unrestricted excerpt on the original Polymarket newsletter; the specific market notes and quotes were inaccessible and neither odds nor technical claims were verified.",
+        "rationale": "Skim the context if useful; the open excerpt does not establish an affected system or independently verify a market forecast.",
+        "worth_reading": "skim",
+        "scope": "excerpt",
+        "confidence": "low",
+        "content_hash": "1c4c217e7d0b14de625fe76e07f3841281fb28732271d80666e96eb1ac7dd0c8",
+        "source_urls": [
+          "https://news.polymarket.com/p/prime-suspects"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://news.polymarket.com/p/prime-suspects",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T13:54:03Z",
+            "content_hash": "d61ad37acd7f76a17460b6e44e4e9fbbcb519c575e5cec0cf2a7e01242ff2794",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "e9f39d37517d85b1cc07a42c6b6c92df40218eab16223dfc5a7ea614f90d0fde",
+      "content_hash": "1c4c217e7d0b14de625fe76e07f3841281fb28732271d80666e96eb1ac7dd0c8"
+    },
+    {
+      "id": "wall-5f45e504f9ee23b4cb436675",
+      "section": "sports",
+      "source_id": "nba-communications",
+      "title": "Raptors’ Darko Rajaković fined",
+      "url": "https://pr.nba.com/darko-rajakovic-fined-12-2-26/",
+      "published_at": "2026-12-03T00:59:36Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "NBA"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "NBA Communications said Toronto head coach Darko Rajaković received a $25,000 fine for publicly criticizing officiating.",
+        "text": "The league said the remarks followed Toronto's 119–114 loss to Houston on Dec. 1. The notice announces discipline, not a review of the disputed calls.",
+        "basis": "Read the complete official NBA release dated Dec. 2.",
+        "rationale": "The official notice gives the sanction and reason in two short paragraphs.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "eb7839efb88360b528fae3c7499285eccedd77d648925a158f9800eedd5ef006",
+        "source_urls": [
+          "https://pr.nba.com/darko-rajakovic-fined-12-2-26/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://pr.nba.com/darko-rajakovic-fined-12-2-26/",
+            "published_at": "2026-12-03T00:59:36Z",
+            "retrieved_at": "2026-12-09T13:54:04Z",
+            "content_hash": "6e4bdf570160b899a643b2e4eb8a20bc091ab74c3850864a3bbd403824d6c85e",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "90c2e9d57f28c463ccd6a80e08f8f8f908847335db963fde3eaa6424b8de0501",
+      "content_hash": "eb7839efb88360b528fae3c7499285eccedd77d648925a158f9800eedd5ef006"
+    },
+    {
+      "id": "wall-7a460161636684b812572984",
+      "section": "sports",
+      "source_id": "nba-communications",
+      "title": "Grizzlies’ Cam Spencer fined",
+      "url": "https://pr.nba.com/cam-spencer-fined-12-2-26/",
+      "published_at": "2026-12-03T00:50:54Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "NBA"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "The NBA fined Memphis guard Cam Spencer $25,000 over a bottle kicked into the stands after the Dec. 1 loss to Philadelphia.",
+        "text": "The official notice ties the discipline to postgame conduct following Philadelphia's 103–97 win. It does not announce a suspension.",
+        "basis": "Read the complete Dec. 2 NBA release; the linked video was not needed to verify what the league announced.",
+        "rationale": "The notice is the primary source for the disciplinary action; there is no additional game analysis.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "c88c1a81bae908f82f0c8665f57283102e5c44129ac164e5349990205ef514ed",
+        "source_urls": [
+          "https://pr.nba.com/cam-spencer-fined-12-2-26/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://pr.nba.com/cam-spencer-fined-12-2-26/",
+            "published_at": "2026-12-03T00:50:54Z",
+            "retrieved_at": "2026-12-09T13:54:04Z",
+            "content_hash": "65af69f3e3299f5bb088869a76cded9f0f2efc4d4698d9b285343978201580c6",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "90c2e9d57f28c463ccd6a80e08f8f8f908847335db963fde3eaa6424b8de0501",
+      "content_hash": "c88c1a81bae908f82f0c8665f57283102e5c44129ac164e5349990205ef514ed"
+    },
+    {
+      "id": "wall-3862b083150becbaaf6e1d49",
+      "section": "markets",
+      "source_id": "wall-street-skinny",
+      "title": "Nvidia vs. Anthropic: Your Ultimate Guide to Open vs. Closed-Weight AI",
+      "url": "https://thewallstreetskinny.com/podcast/",
+      "published_at": "2026-12-03",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "podcast",
+      "topics": [
+        "Markets",
+        "Finance education"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "The episode description sets hardware and infrastructure economics alongside per-token pricing for closed APIs. It asks whether agent workloads raise the cost of using proprietary models; it does not provide a checked cost comparison or establish that one model strategy wins.",
+        "basis": "Matched the 2026-12-03 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
+        "source_urls": [
+          "https://podcasts.apple.com/us/podcast/nvidia-vs-anthropic-your-ultimate-guide-to-open-vs/id1680425507?i=1000805473570",
+          "https://feeds.megaphone.fm/TTNSE2412391117"
+        ],
+        "key_takeaway": "Open model weights and a profitable business are separate questions: the notes frame the contest around who earns money when a model runs.",
+        "worth_reading": "skim",
+        "rationale": "Skim for a framework connecting openness, inference costs and where vendors get paid; verify actual pricing and workloads elsewhere.",
+        "scope": "metadata",
+        "confidence": "low",
+        "content_hash": "d205e172c3c1688b6ebab4115356cad513613884f75eff288c71abd0a8509ab0",
+        "evidence": [
+          {
+            "url": "https://podcasts.apple.com/us/podcast/nvidia-vs-anthropic-your-ultimate-guide-to-open-vs/id1680425507?i=1000805473570",
+            "published_at": "2026-12-03",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "02d19a8ff4bc5ef75eb84d41f3a37a34a39739c4721d19b5877146607a72c546",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://feeds.megaphone.fm/TTNSE2412391117",
+            "published_at": "2026-12-03",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "8afd27a17e1c5147481f216d129706a450f845dde6ef1af76670d3f15df349a1",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "2593",
+      "content_hash": "d205e172c3c1688b6ebab4115356cad513613884f75eff288c71abd0a8509ab0"
+    },
+    {
+      "id": "wall-c2755e4a5d8a255099b52be8",
+      "section": "markets",
+      "source_id": "polymarket-news",
+      "title": "Could Democrats use their newfound power to reshape the U.S. political system? A conversation with political scientist David Faris",
+      "url": "https://news.polymarket.com/p/fight-dirty",
+      "published_at": "2026-12-02T14:57:16Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "Prediction markets"
+      ],
+      "summary": "Polymarket newsletter: FIGHT DIRTY. Publisher commentary; forecasts are attributed claims, not verified probabilities.",
+      "analysis": {
+        "key_takeaway": "The open portion of Polymarket's interview outlines David Faris's case for institutional reforms; it does not show which proposals he thinks can pass.",
+        "text": "Faris frames Senate representation and election rules as structural disadvantages for Democrats and discusses changes he would pursue through ordinary legislation. These are his views, not an announced party agenda.",
+        "basis": "Read the unrestricted opening of the original interview. The answer about what is viable after the midterms starts before the subscription prompt but is cut off.",
+        "rationale": "The preview is enough to identify the guest's argument, but not to assess the political feasibility of his proposals.",
+        "worth_reading": "skim",
+        "scope": "excerpt",
+        "confidence": "low",
+        "content_hash": "c932f316e6f05d7b130ebca860c9d4213c904d06366e9acfa093b76aaf22a9f3",
+        "source_urls": [
+          "https://news.polymarket.com/p/fight-dirty"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://news.polymarket.com/p/fight-dirty",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T13:54:04Z",
+            "content_hash": "fdaf416d8a0b3a5173d1bdb9c851af51ca6aa4743ebe474a562115dee277c8ae",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "e9f39d37517d85b1cc07a42c6b6c92df40218eab16223dfc5a7ea614f90d0fde",
+      "content_hash": "c932f316e6f05d7b130ebca860c9d4213c904d06366e9acfa093b76aaf22a9f3"
+    },
     {
       "id": "wall-fe97021cf60123e4d8d10b14",
       "section": "markets",
@@ -915,86 +1485,6 @@
       "content_hash": "469668dde7024d10575255cd51daf5e442dc2b61c98b3ae21ca4a6db30c9d01e"
     },
     {
-      "id": "wall-8d5aaf77e163ef71a7617357",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Tempus closes Personalis deal; Trump and Pelosi filings list 3 trades in the stock",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/tempus-personalis-deal-trump-pelosi-stock-trades-2026-12-01/",
-      "published_at": "2026-12-01T13:48:40Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The article describes a roughly $1.5 billion enterprise value, cash-and-stock consideration and a credit agreement funding part of the cash payment. It also warns that trade disclosures give value ranges and not motives. Acquisition closing does not by itself prove product integration, AI demand or cash returns.",
-        "basis": "Full public secondary article visually read from headline through the trade-disclosure limitations and subscription footer. Underlying acquisition, credit and politician filings were not independently retrieved. No private account or holdings data accessed.",
-        "reviewed_at": "2026-12-02T13:27:28.234932Z",
-        "source_urls": [
-          "https://unusualwhales.com/news/tempus-personalis-deal-trump-pelosi-stock-trades-2026-12-01"
-        ],
-        "key_takeaway": "Unusual Whales reports that Tempus completed the Personalis acquisition on December 1. Its list of older politician trades does not explain the deal or establish an investment signal.",
-        "worth_reading": "skim",
-        "rationale": "Skim the completed-deal and financing context, then verify issuer filings for economics. Ignore historical politician positions as a substitute for company evidence; the December 1 premarket price is not current.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "9a246c6f5249290600fa8996dc77d55110a2668c453aa06b2e45af4aa22f97d3",
-        "evidence": [
-          {
-            "url": "https://unusualwhales.com/news/tempus-personalis-deal-trump-pelosi-stock-trades-2026-12-01",
-            "published_at": "2026-12-01T08:48:40-05:00",
-            "retrieved_at": "2026-12-02T13:24:16.562Z",
-            "content_hash": "a4fd88c656d79d614d9dd1027d6a52506574575deacafa5cd2b559abb69efc87",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "9a246c6f5249290600fa8996dc77d55110a2668c453aa06b2e45af4aa22f97d3"
-    },
-    {
-      "id": "wall-a55fdf8a9ee031d701d210bf",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Stock funds rise before the bell as Rubrik falls 16.6% after results",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-rubrik-vaxcyte-copart-2026-12-01/",
-      "published_at": "2026-12-01T12:47:08Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The roundup mixes reported earnings, preliminary prices, options-implied moves and that day's calendar. These measures have different meanings; subscription ARR is not quarterly revenue or cash. No issuer filing, live quote or causal explanation was independently verified in this review.",
-        "basis": "Full normally visible article read from headline through the final December 1 calendar and subscription footer. A second ordinary page visit completed the lower sections; the visible-body hash was unchanged. No market API, options feed or issuer earnings source was opened.",
-        "reviewed_at": "2026-12-02T13:27:28.234932Z",
-        "source_urls": [
-          "https://unusualwhales.com/news/premarket-brief-stocks-rubrik-vaxcyte-copart-2026-12-01"
-        ],
-        "key_takeaway": "The December 1 premarket brief is historical. It reports Rubrik growth and a higher outlook alongside a share-price fall, but that does not establish why the stock repriced.",
-        "worth_reading": "skip",
-        "rationale": "Skip for today's market state. Use current issuer results for business analysis and preserve the December 1 timestamp on every quoted move or calendar entry.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "2b4af62b2ae31681d03ec4361f9a1eb9a6196276f1c4fff5b91bd5ad2197dbd6",
-        "evidence": [
-          {
-            "url": "https://unusualwhales.com/news/premarket-brief-stocks-rubrik-vaxcyte-copart-2026-12-01",
-            "published_at": "2026-12-01T07:47:08-05:00",
-            "retrieved_at": "2026-12-02T13:24:16.561Z",
-            "content_hash": "05a79df83325c24a89308df7dfd55379d82a84b583664454f7724541e0666aa2",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "2b4af62b2ae31681d03ec4361f9a1eb9a6196276f1c4fff5b91bd5ad2197dbd6"
-    },
-    {
       "id": "wall-172643e97fc7b85f2f67f512",
       "section": "sports",
       "source_id": "formula1-video",
@@ -1043,286 +1533,6 @@
       "provenance_hash": "58f3e3ff79ac150b6c2ebab4d0e3f1fb4ad8fac4ea248a1b8610f6a4ba79c021",
       "duration": "8:06",
       "content_hash": "adecb0c8b622c86fbcc2f217b2f5713aa80725d0544f984d998abbfb9d76b2d8"
-    },
-    {
-      "id": "wall-dbbb5d57d92da2c5eb6a3ad8",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Traders cut Polymarket odds of a Bitcoin dip to the market's level this year to 43%",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-bitcoin-dip-odds-fall-2026-12-01/",
-      "published_at": "2026-12-01T09:13:22Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "On Dec. 1, the article put the year-end $55,000 Bitcoin contract at 43%, down 12 percentage points in a day but up 30 over a month.",
-        "text": "The threshold applies to the one-minute low on Binance’s BTC/USDT pair, according to the report. A print on another exchange would not establish the result. The contract price was a dated market quote, not an independently verified probability or current odds.",
-        "basis": "Read the Dec. 1 Unusual Whales report, including its contract description and disclosure of a Polymarket marketing partnership. No live order book or original rules were checked.",
-        "rationale": "The resolution rule and opposite daily and monthly moves explain more than the headline probability.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-bitcoin-dip-odds-fall-2026-12-01/"
-        ],
-        "content_hash": "17c54c720c55a493108a6f07303d4e690cca09daecee0618f6abe19c155c0ec8",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-bitcoin-dip-odds-fall-2026-12-01/",
-            "scope": "full_text",
-            "published_at": "2026-12-01T09:13:22Z",
-            "retrieved_at": "2026-12-09T07:40:47Z",
-            "content_hash": "4672bcfc3bcb5654fa7af967cbbec92fdd251abc10ac083b7bf39171cbe595d0"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "17c54c720c55a493108a6f07303d4e690cca09daecee0618f6abe19c155c0ec8"
-    },
-    {
-      "id": "wall-c837d2be92c7733dff5cc766",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "CrowdStrike revenue rises 28% to $1.58 billion as it raises its net new ARR outlook",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/crowdstrike-crwd-earnings-2026-12-01/",
-      "published_at": "2026-12-01T05:02:54Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reports $1.58B in quarterly revenue, up 28%, and $419.2M in net new annual recurring revenue.",
-        "text": "The article puts full-year growth guidance for net new recurring revenue at 45% at the midpoint. That is a forecast, not 45% growth in total revenue. It also describes an all-stock Zscaler agreement still subject to approvals, not a completed purchase.",
-        "basis": "Read the Dec. 1 Unusual Whales fiscal Q3 earnings article. The earnings release, merger filing and deal status were not independently checked.",
-        "rationale": "The company release and deal documents are worth reading separately: one tests operating momentum, the other describes a proposed transaction.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "dig_deeper",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/crowdstrike-crwd-earnings-2026-12-01/"
-        ],
-        "content_hash": "712f9a9d8ba3beb00c00f75e92e631f64d731b35283abc091e7c9905ce4d0473",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/crowdstrike-crwd-earnings-2026-12-01/",
-            "scope": "full_text",
-            "published_at": "2026-12-01T05:02:54Z",
-            "retrieved_at": "2026-12-09T07:40:47Z",
-            "content_hash": "5aabdc5ebc5bffdab2c1df41e2acc5b9ab60fb34b4f6e68f3a20863103ac9033"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "712f9a9d8ba3beb00c00f75e92e631f64d731b35283abc091e7c9905ce4d0473"
-    },
-    {
-      "id": "wall-9375cf3b2074d5a2f6e87b1d",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Rumors Swirl That AI Models Have Already Cracked Math Secrets Too Dangerous to Publish: Axios",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/ai-labs-secret-math-breakthrough-rumors-axios/",
-      "published_at": "2026-12-01T00:17:40Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "Unusual Whales relays Axios reporting, researcher opinions and technical speculation while repeatedly separating proofs from usable attacks. The piece does not establish revenue, paid use or an exploitable system weakness; named stock reactions are hypothetical commentary.",
-        "basis": "Full signed-out article visually read through its conclusion and tags. Axios, the cited papers and researcher statements were not independently reviewed, and no technical claim is certified here. The visible November 30 date corresponds to the supplied December 1 UTC publication timestamp.",
-        "reviewed_at": "2026-12-02T13:27:28.234932Z",
-        "source_urls": [
-          "https://unusualwhales.com/news/ai-labs-secret-math-breakthrough-rumors-axios"
-        ],
-        "key_takeaway": "This article explicitly treats claims of dangerous undisclosed AI discoveries as rumors. It supplies no independently verified practical encryption attack.",
-        "worth_reading": "skip",
-        "rationale": "Skip as a fresh investment catalyst. A published result, expert validation and demonstrated practical impact would be needed to upgrade the rumor into usable evidence.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "8964133efb7f5824ffaa92a00cd18c00ac98b73b58e77a026192203eb9761f99",
-        "evidence": [
-          {
-            "url": "https://unusualwhales.com/news/ai-labs-secret-math-breakthrough-rumors-axios",
-            "published_at": "2026-12-01T00:17:40.000+00:00",
-            "retrieved_at": "2026-12-02T13:24:16.566Z",
-            "content_hash": "8672036f1e0392f2a137aa2dcab5bb2fcb8def5c045183620dd39dfb06fd88d2",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "8964133efb7f5824ffaa92a00cd18c00ac98b73b58e77a026192203eb9761f99"
-    },
-    {
-      "id": "wall-a6939481fd0fb4f3d751adf0",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "\"Big Short\" Investor Steve Eisman to Young Americans: \"Don't Buy That House\"",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/eisman-dont-buy-house-rent-invest-index-funds/",
-      "published_at": "2026-12-01T00:11:50Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Steve Eisman’s rent-versus-buy argument depends on the actual monthly saving being invested, not simply on renting costing less.",
-        "text": "The article cites a U.S. October example for single-family homes with a 20% down payment. It is a national illustration, not a local comparison; a household’s financing, time horizon and need for stability can change the result.",
-        "basis": "Read the Dec. 1 Unusual Whales recap, not the original interview or the underlying Zillow methodology. Eisman’s view on future home prices is an opinion.",
-        "rationale": "Useful for framing a local comparison; the interview recap alone cannot establish which option is cheaper for a particular household.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/eisman-dont-buy-house-rent-invest-index-funds/"
-        ],
-        "content_hash": "b7182d4c6f81d175cadbd9a904db4b73f9d26e0efef1596bcbc87dae462fc393",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/eisman-dont-buy-house-rent-invest-index-funds/",
-            "scope": "full_text",
-            "published_at": "2026-12-01T00:11:50Z",
-            "retrieved_at": "2026-12-09T07:40:47Z",
-            "content_hash": "f276aca1f2f24a1a43b9aef50bd42f1d444fd4a851b2147c03f264ec7c1cef13"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "b7182d4c6f81d175cadbd9a904db4b73f9d26e0efef1596bcbc87dae462fc393"
-    },
-    {
-      "id": "wall-31a0746cb8b6551bb5932324",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "UK Prime Minister Says Cyber Attack That Took Pensions and Benefits Services Offline Was AI-Enabled",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/uk-dwp-cyberattack-ai-enabled-burnham/",
-      "published_at": "2026-12-01T00:08:45Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The report says regular payments continued while new claims were disrupted and officials had found no evidence of stolen personal data at that time. It describes security reviews but supplies no contracts, budgets or vendor revenue. Attribution and the investigation remain claims reported by this secondary source.",
-        "basis": "Full normally visible Unusual Whales article visually read through its conclusion and tags, including the publisher’s market commentary. No government statement or forensic report independently verified here. The page displays November 30; machine-readable publication time is December 1 at 00:08:45 UTC, preserved as supplied.",
-        "reviewed_at": "2026-12-01T14:01:23.912274Z",
-        "source_urls": [
-          "https://unusualwhales.com/news/uk-dwp-cyberattack-ai-enabled-burnham"
-        ],
-        "key_takeaway": "Unusual Whales attributes the UK benefits-system outage to an AI-enabled attack, citing the prime minister. Its suggestion that cybersecurity vendors benefit is an inference, not awarded spending.",
-        "worth_reading": "skim",
-        "rationale": "Skim for operational risk and verify an official incident update. Procurement awards or disclosed costs would be needed to turn the security concern into an investment implication.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "6710fb11b91cd771ff8a34e0b58edb5075303488752c227a14b40dac725de5ea",
-        "evidence": [
-          {
-            "url": "https://unusualwhales.com/news/uk-dwp-cyberattack-ai-enabled-burnham",
-            "published_at": "2026-12-01T00:08:45.000+00:00",
-            "retrieved_at": "2026-12-01T13:55:56.228Z",
-            "content_hash": "2be818e82a74d740fe8b1b3b5f3509cdb93cbff020ad4fbf8d790c00926ae480",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "6710fb11b91cd771ff8a34e0b58edb5075303488752c227a14b40dac725de5ea"
-    },
-    {
-      "id": "wall-f82e647ab875f39255da2183",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Trump Helped Bring Jensen Huang Back, and His Family Is All Over Nvidia: NYT",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-family-nvidia-ties-nyt/",
-      "published_at": "2026-12-01T00:05:37Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "The article summarizes reporting on financial ties to Nvidia; disclosure ranges and overlapping investments do not establish who made a given decision.",
-        "text": "Unusual Whales relays the Times’s review of reported securities purchases. The cited dollar figure is an upper bound on transaction ranges, not an exact holding. The article also records the White House’s denial of portfolio control.",
-        "basis": "Read the Dec. 1 Unusual Whales recap. The Times investigation, original ethics filings and responses were not independently inspected.",
-        "rationale": "Read the original disclosures to separate transaction ranges and indirect interests from claims of influence or wrongdoing.",
-        "scope": "full_text",
-        "confidence": "low",
-        "worth_reading": "dig_deeper",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/trump-family-nvidia-ties-nyt/"
-        ],
-        "content_hash": "659c180770343f57374b7aee53e6d160dc02c67bddfda3e8e3ca0e26f41ac2e9",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-family-nvidia-ties-nyt/",
-            "scope": "full_text",
-            "published_at": "2026-12-01T00:05:37Z",
-            "retrieved_at": "2026-12-09T07:40:47Z",
-            "content_hash": "2cb15411917b7cdb1c553a276cab130703f7570bbd70cbe50eb80447c306fda2"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "659c180770343f57374b7aee53e6d160dc02c67bddfda3e8e3ca0e26f41ac2e9"
-    },
-    {
-      "id": "wall-7ff7efb4e860cc9406855c2a",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Anthropic Is Preparing an Announcement About the Security of Post-Quantum Encryption: Reuters",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-post-quantum-encryption-announcement-reuters/",
-      "published_at": "2026-12-01T00:02:36Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The article distinguishes its reported future quantum-computing risk from the separate RSA rumors and says practical significance remains uncertain. Its suggested stock beneficiaries are commentary; no procurement, revenue or customer impact is established.",
-        "basis": "Full signed-out secondary article visually read through its conclusion and tags. Reuters, the research paper and an Anthropic announcement were not independently opened. The page displays November 30; its supplied publication timestamp is December 1 at 00:02:36 UTC. Announcement status was not independently rechecked.",
-        "reviewed_at": "2026-12-02T13:27:28.234932Z",
-        "source_urls": [
-          "https://unusualwhales.com/news/anthropic-post-quantum-encryption-announcement-reuters"
-        ],
-        "key_takeaway": "Unusual Whales attributes a planned Anthropic announcement to Reuters and describes a theoretical post-quantum finding. This dated report does not establish a practical break of deployed encryption.",
-        "worth_reading": "skim",
-        "rationale": "Skim for the distinction between theoretical research and practical exposure. Check the original paper and official disclosure before drawing security or investment conclusions.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "381768f5d428a2d42aad67bdcd9f1ecc83034faed56925895a16f604aae72efe",
-        "evidence": [
-          {
-            "url": "https://unusualwhales.com/news/anthropic-post-quantum-encryption-announcement-reuters",
-            "published_at": "2026-12-01T00:02:36.000+00:00",
-            "retrieved_at": "2026-12-02T13:24:16.566Z",
-            "content_hash": "4d3f224cb099deb953767edd6e096e18ef33f2f65aadb9e9250cce11d0ce6016",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "7bde68af648af6bdfdc08ca1efa380ad4aa0082f9a6dc6451991bb09fea1ee35",
-      "content_hash": "381768f5d428a2d42aad67bdcd9f1ecc83034faed56925895a16f604aae72efe"
     },
     {
       "id": "wall-7c408925a46a05a901c0acab",
@@ -1627,6 +1837,46 @@
       "provenance_hash": "f0eae4eb869e3fd49cf2a571a647affa6789cf703a184bf0a1d2c526c31252de",
       "duration": "9:23",
       "content_hash": "c2a9d241e51fd1b525295473c4db6b82118cff417db67f02cd94f7e3dfa1171c"
+    },
+    {
+      "id": "wall-646dedac4517cc7bbe12b708",
+      "section": "sports",
+      "source_id": "nba-communications",
+      "title": "Capital City’s Felix Okpara suspended",
+      "url": "https://pr.nba.com/felix-okpara-suspension/",
+      "published_at": "2026-11-29T01:01:45Z",
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "article",
+      "topics": [
+        "NBA"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "The NBA G League announced a five-game suspension for Capital City center Felix Okpara.",
+        "text": "The league said Okpara was ejected from the Nov. 27 game against Westchester and was scheduled to begin serving the suspension Nov. 29.",
+        "basis": "Read the complete official G League disciplinary release dated Nov. 28; no subsequent status was checked.",
+        "rationale": "The release answers the roster question directly with the duration and announced start.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "7d127603eec0394fc8976f47f4f5cf7fe27508deaa4161074a0c4adcfd521804",
+        "source_urls": [
+          "https://pr.nba.com/felix-okpara-suspension/"
+        ],
+        "reviewed_at": "2026-12-09T13:54:51Z",
+        "evidence": [
+          {
+            "url": "https://pr.nba.com/felix-okpara-suspension/",
+            "published_at": "2026-11-29T01:01:45Z",
+            "retrieved_at": "2026-12-09T13:54:04Z",
+            "content_hash": "724aff07fcc965e2e4c02c92762bbadaf6eef7731d7d2269802bb2652e528c0a",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "90c2e9d57f28c463ccd6a80e08f8f8f908847335db963fde3eaa6424b8de0501",
+      "content_hash": "7d127603eec0394fc8976f47f4f5cf7fe27508deaa4161074a0c4adcfd521804"
     },
     {
       "id": "wall-aad4146795275eb0caf5d41b",
@@ -2163,7 +2413,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-26",
       "first_seen_at": "2026-11-26T13:19:33Z",
-      "updated_at": "2026-12-01T13:54:19Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -2171,39 +2421,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 26 publisher introduction announces the show’s Dear Media deal and advertises podcast-business lessons through the Call Her Daddy breakup. Only episode metadata and the introductory excerpt were read.",
-        "basis": "On December 2, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-02T13:25:06.674076+00:00",
+        "text": "The distributor and feed notes point to deal mechanics, ownership and how cofounders can protect their stakes. This is a case-study framing, not a review of the underlying contracts, deal values or personal accounts.",
+        "basis": "Matched the 2026-11-26 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/call-her-daddy-our-hot-take-on-the-money-behind-alex/id1680425507?i=1000804187323",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "A distribution announcement and promised business lessons do not establish the underlying contract economics or validate the hosts’ conclusions.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge the episode without its actual reasoning and deal evidence. The introductory announcement is retained as attributed publisher context.",
+        "key_takeaway": "The hosts use the Call Her Daddy split to frame a business question: who controlled the intellectual property and equity when the founders’ interests diverged?",
+        "worth_reading": "skim",
+        "rationale": "Skim if you care about creator ownership and cofounder agreements; the notes are not sufficient to reconstruct the deal.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "2279f5f24c1a1cf36fea760d0f64d96577aad218331f0fd9272cd2f43679ebcc",
+        "content_hash": "7e0dda042b4800763af4887af2a83a570ce0ad6eb227d747c97d825e89c17ec5",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-02T13:24:41.280Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/call-her-daddy-our-hot-take-on-the-money-behind-alex/id1680425507?i=1000804187323",
+            "published_at": "2026-11-26",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "a228a15fa57e04585f5ed9a96f3cf8f7c874f2cffb6a231d8c961686911e48a9",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-26T12:00:00Z",
-            "retrieved_at": "2026-12-02T13:24:19.622965+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-26",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "b6caa64dde94a50e21be04c551d0a86fc9483e36a31927f21fa7c99207d84ef7",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
-      "duration": "4430",
-      "content_hash": "2279f5f24c1a1cf36fea760d0f64d96577aad218331f0fd9272cd2f43679ebcc"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "4445",
+      "content_hash": "7e0dda042b4800763af4887af2a83a570ce0ad6eb227d747c97d825e89c17ec5"
     },
     {
       "id": "wall-15983acaddb9fe187e457598",
@@ -2271,153 +2521,6 @@
       "content_hash": "7cd018ff175662c0b94c5f603e6cb4a649c9c6c52b12301c75ee04b8bbe5bb66"
     },
     {
-      "id": "wall-d9f434ba92ac89001ea2f305",
-      "section": "sports",
-      "source_id": "nba-communications",
-      "title": "NBA announces plans for €10 billion initiative supported by leading global investors to develop arenas and entertainment districts across Europe",
-      "url": "https://pr.nba.com/nba-global-investors-arenas-europe/",
-      "published_at": "2026-11-25T13:00:46Z",
-      "first_seen_at": "2026-11-25T13:08:10Z",
-      "updated_at": "2026-11-25T13:08:10Z",
-      "format": "article",
-      "topics": [
-        "NBA"
-      ],
-      "summary": "",
-      "analysis": {
-        "scope": "full_text",
-        "worth_reading": "skim",
-        "confidence": "high",
-        "text": "The NBA announced an initiative targeting at least €10bn for European arenas and surrounding districts, intended to support its planned 2027 ecosystem with FIBA. Investor discussions and finalization are still underway.",
-        "key_takeaway": "European expansion depends on building venues and securing capital. The €10bn is a funding target, not money already raised or arenas delivered.",
-        "rationale": "A useful quick read on the infrastructure behind the NBA’s Europe plans; it does not establish final clubs, venues, financing closes or economic returns.",
-        "basis": "Read the complete public NBA Communications release on November 25. Today is the announcement date; 2027 is the intended league-ecosystem launch. The release’s economic-impact projections are attributed estimates, not realized results or independently audited forecasts.",
-        "reviewed_at": "2026-11-25T13:11:14.010539+00:00",
-        "source_urls": [
-          "https://pr.nba.com/nba-global-investors-arenas-europe/"
-        ],
-        "content_hash": "a6796ca7f0053b3ac710e348a46f0f91222a28c93cf30bd83dabbb43d4201990",
-        "evidence": [
-          {
-            "url": "https://pr.nba.com/nba-global-investors-arenas-europe/",
-            "published_at": "2026-11-25T13:00:46+00:00",
-            "retrieved_at": "2026-11-25T13:09:50.844044+00:00",
-            "content_hash": "55b06038ed83fd0e78b45cd5626f1b84f7148d3d23362a8a7eb90fe500ba642c",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "a895ad873b6034e7ea3267684fa51af89a7988093ab1645f55fd1d4925b2f313",
-      "content_hash": "a6796ca7f0053b3ac710e348a46f0f91222a28c93cf30bd83dabbb43d4201990"
-    },
-    {
-      "id": "wall-0cbbbbd45455e0fb4c96b563",
-      "section": "sports",
-      "source_id": "formula1-video",
-      "title": "How Max Won An Incredibly Complicated Race & More In Las Vegas | Jolyon Palmer's F1 TV Analysis",
-      "url": "https://www.youtube.com/watch?v=llLO5hoShFs",
-      "published_at": "2026-11-24T18:03:52Z",
-      "first_seen_at": "2026-11-25T13:08:10Z",
-      "updated_at": "2026-11-25T13:08:10Z",
-      "format": "video",
-      "topics": [
-        "F1",
-        "Highlights",
-        "Race analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "Jolyon Palmer separates the Las Vegas lead exchanges into energy deployment and racecraft. He attributes Verstappen’s repeated recoveries against Russell to tighter corner exits, and Antonelli’s late loss of momentum to overriding a deployment strategy constrained by a recharge limit.",
-        "key_takeaway": "Palmer’s useful lesson is that taking the lead is not the same as keeping it: corner-exit position and when battery energy can be recovered determine the next attack.",
-        "worth_reading": "dig_deeper",
-        "rationale": "A focused explanation of why similar overtakes had different outcomes. The timestamped sections make the deployment and driving-line arguments easy to follow; they remain Palmer’s interpretation, not an independent telemetry analysis.",
-        "basis": "Full available English auto-caption transcript read through the exact original YouTube transcript control: 108 segments, 0:00–14:14 of 14:27. Published November 24 at 18:03:52 UTC; this is analysis of the completed Las Vegas race. Captions contain name and transcription errors. No footage reviewed or telemetry independently analyzed. Driver intentions, energy-system explanations and counterfactuals are attributed to Palmer; no current Qatar forecast or FIA-rule verification is claimed. Existing source-level external-watch policy preserved.",
-        "video_citations": [
-          {
-            "start_seconds": 14,
-            "end_seconds": 114,
-            "note": "Palmer explains how different harvesting and deployment points produced repeated changes of lead rather than a lasting pass."
-          },
-          {
-            "start_seconds": 267,
-            "end_seconds": 321,
-            "note": "He attributes Verstappen’s recovery to a tighter exit from Turns 1–2 and the resulting run toward Turn 3."
-          },
-          {
-            "start_seconds": 694,
-            "end_seconds": 775,
-            "note": "Palmer argues Antonelli’s late lift and re-acceleration used energy that a lap recharge limit prevented him from recovering."
-          }
-        ],
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-25T13:12:16.182941+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=llLO5hoShFs"
-        ],
-        "content_hash": "237540004f8edccc75abc4995cb26874dcc624cc5e400872f12dfe0e4e71d946",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=llLO5hoShFs",
-            "published_at": "2026-11-24T18:03:52Z",
-            "retrieved_at": "2026-11-25T13:10:18.562Z",
-            "content_hash": "ad98de684227df9320f9820cf956b33b18369327122ffa23cf6ff7905f43374f",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=llLO5hoShFs",
-            "published_at": "2026-11-24T18:03:52Z",
-            "retrieved_at": "2026-11-25T13:10:14.305Z",
-            "content_hash": "a2956abe4ca78fefc368d2bd00a46e5bcd7949dfc0f38115b1a2110fc80d7b7c",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "cd2cd2ecb7df1bebe24bd2ca79a3328d619474abbf46b11c60e9697d82dd7416",
-      "duration": "14:27",
-      "content_hash": "237540004f8edccc75abc4995cb26874dcc624cc5e400872f12dfe0e4e71d946"
-    },
-    {
-      "id": "wall-549cf3383859e4411b0ebc97",
-      "section": "sports",
-      "source_id": "nba-communications",
-      "title": "NBA to celebrate Oscar Robertson’s lasting impact on basketball during Emirates NBA Cup 2026",
-      "url": "https://pr.nba.com/emirates-nba-cup-2026-community-events-indianapolis/",
-      "published_at": "2026-11-24T17:34:07Z",
-      "first_seen_at": "2026-11-25T13:08:10Z",
-      "updated_at": "2026-11-25T13:08:10Z",
-      "format": "article",
-      "topics": [
-        "NBA"
-      ],
-      "summary": "",
-      "analysis": {
-        "scope": "full_text",
-        "worth_reading": "skip",
-        "confidence": "high",
-        "text": "The NBA’s November 24 release outlines December 10 community events in Indianapolis: an Oscar Robertson statue unveiling, a high-school game and a health fair, ahead of the December 11 NBA Cup championship.",
-        "key_takeaway": "Useful for Indianapolis event planning and basketball history, but this announcement does not change Cup qualification, team availability or the competitive outlook.",
-        "rationale": "Low priority for a quick NBA results and roster catch-up unless attending the surrounding events.",
-        "basis": "Read the complete public NBA Communications release on November 25. November 24 is publication; December 10 community events and the December 11 championship are scheduled future events. No ticket purchase or event participation occurred.",
-        "reviewed_at": "2026-11-25T13:11:14.010539+00:00",
-        "source_urls": [
-          "https://pr.nba.com/emirates-nba-cup-2026-community-events-indianapolis/"
-        ],
-        "content_hash": "2ce360738dbd60fb1b61d303adc713f58cbe52cac0a52aedfe7eff43c18e07c1",
-        "evidence": [
-          {
-            "url": "https://pr.nba.com/emirates-nba-cup-2026-community-events-indianapolis/",
-            "published_at": "2026-11-24T17:34:07+00:00",
-            "retrieved_at": "2026-11-25T13:09:50.844535+00:00",
-            "content_hash": "a087f240a99652aa810ca9b53bb071b6f4b6066e01822cef1633f39bab010c1c",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "a895ad873b6034e7ea3267684fa51af89a7988093ab1645f55fd1d4925b2f313",
-      "content_hash": "2ce360738dbd60fb1b61d303adc713f58cbe52cac0a52aedfe7eff43c18e07c1"
-    },
-    {
       "id": "wall-aa6f4a4a9fe4367e55c2c730",
       "section": "markets",
       "source_id": "unusual-whales-podcast",
@@ -2466,56 +2569,6 @@
       "provenance_hash": "01ab8426a7225bd18a5becac5197ee194bfbdff0efba546da6d5ffd8d9876625",
       "duration": "3560",
       "content_hash": "fd9e2c5df0f18f56d3f94137bb31414fe73c5b6f45ef2ec48c0fc2af4736da0e"
-    },
-    {
-      "id": "wall-5624e4bd392d05b8e49c1795",
-      "section": "sports",
-      "source_id": "formula1-video",
-      "title": "Top 10 Onboards | 2026 Las Vegas Grand Prix | Qatar Airways",
-      "url": "https://www.youtube.com/watch?v=AEPr1TWEKhw",
-      "published_at": "2026-11-24T13:00:08Z",
-      "first_seen_at": "2026-11-24T13:12:23Z",
-      "updated_at": "2026-11-24T13:12:23Z",
-      "format": "video",
-      "topics": [
-        "F1",
-        "Highlights",
-        "Race analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The official Las Vegas onboard compilation retains verified original metadata, but its normal signed-out page exposes no caption tracks or transcript. Footage and audio remain unreviewed.",
-        "key_takeaway": "This dated Las Vegas compilation remains available as an original link; metadata alone cannot identify useful racing moments or support a driver-performance conclusion.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to assess the racing content without actual captions or footage review. No invented timestamp notes or title-derived recommendation.",
-        "basis": "Exact original public watch-page metadata and ordinary transcript controls checked December 2 in a fresh signed-out context. Video ID, official Formula 1 channel and original publication timestamp verified. No transcript button, caption tracks or segments exposed. No footage, audio or third-party transcript reviewed. Hash identifies the metadata extract, not video content; no raw page body was retained.",
-        "scope": "metadata",
-        "confidence": "low",
-        "reviewed_at": "2026-12-02T13:29:05.316993+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=AEPr1TWEKhw"
-        ],
-        "content_hash": "4afc7c311c5beb6fdde8e1e88ccf167d19b5ab0be08c410f7aa07f27abe10be5",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=AEPr1TWEKhw",
-            "published_at": "2026-11-24T13:00:08Z",
-            "retrieved_at": "2026-12-02T13:25:38.037Z",
-            "content_hash": "05d2957eafb353270ae0c174c28f7dfbda8baa67e3b871beaa8062d7c191b290",
-            "scope": "metadata"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=AEPr1TWEKhw",
-            "published_at": "2026-11-24T13:00:08Z",
-            "retrieved_at": "2026-12-02T13:25:46.472Z",
-            "content_hash": null,
-            "scope": "unavailable"
-          }
-        ]
-      },
-      "provenance_hash": "b6db5af7d6972447edcd21103c283ab7d8f971bdc3429c0e2b346ab5860909dd",
-      "duration": "8:25",
-      "content_hash": "4afc7c311c5beb6fdde8e1e88ccf167d19b5ab0be08c410f7aa07f27abe10be5"
     },
     {
       "id": "wall-bbe59604dea410a78e096338",
@@ -2633,46 +2686,6 @@
       "content_hash": "76da0feaa16fd33fed3fc9dd2c596b9917860eb7aaa48771e9ab325d67582583"
     },
     {
-      "id": "wall-1fce8760db115453c2db5f61",
-      "section": "sports",
-      "source_id": "nba-communications",
-      "title": "Grizzlies’ GG Jackson II named NBA Cares Bob Lanier Community Assist Award October winner",
-      "url": "https://pr.nba.com/gg-jackson-ii-nba-cares-bob-lanier-community-assist-award-october-winner/",
-      "published_at": "2026-11-23T15:08:06Z",
-      "first_seen_at": "2026-11-24T13:12:23Z",
-      "updated_at": "2026-11-24T13:12:23Z",
-      "format": "article",
-      "topics": [
-        "NBA"
-      ],
-      "summary": "",
-      "analysis": {
-        "scope": "full_text",
-        "worth_reading": "skip",
-        "confidence": "high",
-        "text": "The NBA and NBPA announced GG Jackson II as October’s community-assist award recipient on November 23. The release describes survivor support, youth and civic-engagement work and an associated $20,000 donation to St. Jude.",
-        "key_takeaway": "This is an official off-court recognition, with a charitable donation attached. It does not change the Grizzlies’ roster, availability or competitive outlook.",
-        "rationale": "Low priority for a quick NBA results and roster catch-up; read if community initiatives are an interest.",
-        "basis": "Read the complete public NBA Communications release on November 24. October is the award period; November 23 is the announcement date. The reading judgment concerns this official release, not an independent audit of the initiatives.",
-        "reviewed_at": "2026-11-24T13:14:49.309698+00:00",
-        "source_urls": [
-          "https://pr.nba.com/gg-jackson-ii-nba-cares-bob-lanier-community-assist-award-october-winner/"
-        ],
-        "content_hash": "5efdc13c83909377c8659732b7c8fd7e529c2ecd3d16a0eac653d6026e791ee2",
-        "evidence": [
-          {
-            "url": "https://pr.nba.com/gg-jackson-ii-nba-cares-bob-lanier-community-assist-award-october-winner/",
-            "published_at": "2026-11-23T15:08:06+00:00",
-            "retrieved_at": "2026-11-24T13:13:45.736879+00:00",
-            "content_hash": "6f8f393efa9985932ee2e7e9fa5139e591b03725604e3f786baea04232c8a5c4",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "4cd1c9d16f2074e51290325a6e10aa3f8ab1fba6f89828e671b5bffd0be87153",
-      "content_hash": "5efdc13c83909377c8659732b7c8fd7e529c2ecd3d16a0eac653d6026e791ee2"
-    },
-    {
       "id": "wall-af756c01de1ae46957141182",
       "section": "markets",
       "source_id": "wall-street-skinny",
@@ -2680,7 +2693,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-23",
       "first_seen_at": "2026-11-23T13:26:44Z",
-      "updated_at": "2026-11-23T13:26:44Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -2688,172 +2701,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 23 description promotes a course sale before introducing a discussion of an AI-stock selloff and NVIDIA questions. Only a brief metadata excerpt was read, not the episode’s explanations or evidence.",
-        "basis": "On December 2, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-02T13:25:06.674074+00:00",
+        "text": "They frame the dot-com bust and 2008 as different comparisons and list positioning and bond-market conditions among the things to examine. The notes do not establish that funds were net sellers, verify offering details or explain the selloff causally.",
+        "basis": "Matched the 2026-11-23 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/market-turmoil-nvidia-sec-investigation-anthropic-ipo/id1680425507?i=1000803576794",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "This is dated market commentary; a title about an investigation and positioning cannot establish a finding, current fund holdings or a causal explanation for today’s prices.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge the discussion from its promotional introduction. The audio, sources and analytical treatment of the named investigation and IPO were not reviewed.",
+        "key_takeaway": "The notes distinguish AI-sector news from possible forces amplifying a broad selloff, such as hedge-fund leverage, margin debt and systematic trading.",
+        "worth_reading": "skim",
+        "rationale": "Skim for questions to ask of flow and leverage data, not a current assessment of prices or positioning.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "e0bbd674b597dd255b0e109427f9d41fd0404f93ea66b4530c3496d35c287574",
+        "content_hash": "79e2b09b830514d5c67926bf3d6ad6d8fe5487324bec1feed683f66fdd09f793",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-02T13:24:41.280Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/market-turmoil-nvidia-sec-investigation-anthropic-ipo/id1680425507?i=1000803576794",
+            "published_at": "2026-11-23",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "eefed5fd6c1edd71fbd6022d2a53c63b1e5791ea78c8409718d392ea919719be",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-23T13:09:00Z",
-            "retrieved_at": "2026-12-02T13:24:19.622965+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-23",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "d49919c630b489e8c53ab0565c3f29f2b6b07aea4b28d5fa7c09b71f91180470",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "75d567f59bbafff8fb898538820ff1ed61627a6e0b01a1f468f7832381bbfaee",
-      "duration": "2206",
-      "content_hash": "e0bbd674b597dd255b0e109427f9d41fd0404f93ea66b4530c3496d35c287574"
-    },
-    {
-      "id": "wall-883f0c69d6b28b32fabe991d",
-      "section": "sports",
-      "source_id": "formula1-video",
-      "title": "Race Highlights | 2026 Las Vegas Grand Prix",
-      "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
-      "published_at": "2026-11-22T07:03:23Z",
-      "first_seen_at": "2026-11-22T13:52:59Z",
-      "updated_at": "2026-11-22T13:52:59Z",
-      "format": "video",
-      "topics": [
-        "F1",
-        "Highlights",
-        "Race analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The race commentary describes repeated lead changes, a safety-car pit-stop scramble and late trouble for both Mercedes drivers. It ends with Verstappen ahead of Norris and Piastri; this is the broadcast recap, not a review of final steward documents.",
-        "key_takeaway": "Track position kept changing: overtaking a leader did not secure the place, and late errors reshaped the podium. This recap is useful for the turning points, without treating highlights as a full race-pace analysis.",
-        "worth_reading": "skim",
-        "rationale": "A compact account of the lead battles and late reversals. The transcript does not independently establish final classification, exact margins or why every incident occurred.",
-        "basis": "Full available English auto-caption transcript read through the original YouTube control: 62 segments, 0:00–7:53 of 8:13. Several driver names are mistranscribed. No footage reviewed or final FIA decisions checked within this video judgment; commentary is attributed rather than independent adjudication.",
-        "video_citations": [
-          {
-            "start_seconds": 188,
-            "end_seconds": 230,
-            "note": "The commentary connects Perez’s crash with a busy pit lane and the safety-car period, a key change in race circumstances."
-          },
-          {
-            "start_seconds": 310,
-            "end_seconds": 333,
-            "note": "Norris is described moving to second while Verstappen and Russell fight for the lead; an attempted pass can cost a position."
-          },
-          {
-            "start_seconds": 403,
-            "end_seconds": 463,
-            "note": "Late Russell trouble and Antonelli falling back precede the broadcast’s Verstappen–Norris–Piastri finish."
-          }
-        ],
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-22T13:55:30.285485+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=Vyk_6bNm7lo"
-        ],
-        "content_hash": "e8cf9dec564c260e388a06d0bbced33017b2619234338eb0baeb09a6db92ddb1",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
-            "published_at": "2026-11-22T07:03:23Z",
-            "retrieved_at": "2026-11-22T13:54:01.903Z",
-            "content_hash": "38dd27ce06690ef9a4ab7f4c8f75afc8b39b7099c3f7e2c11413b06f32cf97b3",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
-            "published_at": "2026-11-22T07:03:23Z",
-            "retrieved_at": "2026-11-22T13:53:58.082Z",
-            "content_hash": "e9afc7c6328bec01429e08127d4cd98a8b343f0f775bae2d1384760aad050d66",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "9428ed89c0dc1003df4046f30c276652ff3735cce840ca4e917eae2a6f9e3d88",
-      "duration": "8:14",
-      "content_hash": "e8cf9dec564c260e388a06d0bbced33017b2619234338eb0baeb09a6db92ddb1"
-    },
-    {
-      "id": "wall-eef8d9ddd49f71a6cd649320",
-      "section": "sports",
-      "source_id": "sixers-highlights",
-      "title": "Game Highlights: Sixers Hold Off the Bucks at Home",
-      "url": "https://www.youtube.com/watch?v=sPwEBq08K5U",
-      "published_at": "2026-11-21T21:09:11Z",
-      "first_seen_at": "2026-11-22T13:52:59Z",
-      "updated_at": "2026-11-22T13:52:59Z",
-      "format": "video",
-      "topics": [
-        "NBA",
-        "Sixers",
-        "Highlights"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The Sixers commentary emphasizes cuts against double teams, transition passing and a burst of Simons shooting. The later selections focus on James and Embiid creating baskets. These are selected possessions, not a complete assessment of either team’s defense.",
-        "key_takeaway": "Off-ball movement and quick passing create the useful openings in this recap. Watch the cuts and kick-outs alongside the scoring; a team-selected highlight reel cannot show how consistently they worked.",
-        "worth_reading": "skim",
-        "rationale": "Useful examples of how the Sixers generated shots, with specific moments to revisit. No final score, full-game statistics or claim about sustained efficiency is inferred from the edited highlights.",
-        "basis": "Full available English auto-caption transcript read through the original YouTube control: 76 segments, 0:04–8:41 of 8:46. Player names and some score fragments are mistranscribed. No footage or independent box score reviewed for this judgment. Sponsor mentions were not recommended or acted on.",
-        "video_citations": [
-          {
-            "start_seconds": 102,
-            "end_seconds": 118,
-            "note": "The commentary describes Embiid reading a double team and finding Walker cutting to the rim."
-          },
-          {
-            "start_seconds": 318,
-            "end_seconds": 369,
-            "note": "The broadcast links one-shot defensive possessions with transition opportunities and a sequence of Simons threes."
-          },
-          {
-            "start_seconds": 475,
-            "end_seconds": 521,
-            "note": "The closing selections feature James and Embiid creating shots; these excerpts do not establish the final game result."
-          }
-        ],
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-22T13:55:30.285485+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=sPwEBq08K5U"
-        ],
-        "content_hash": "b3c3cc10101338f7f630cf141690f64c26f2a1cd3e478e440ae433c9a3f10fe0",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=sPwEBq08K5U",
-            "published_at": "2026-11-21T21:09:11Z",
-            "retrieved_at": "2026-11-22T13:54:05.998Z",
-            "content_hash": "e1e970f595b023e550b079165f2381f7b6c151d1cc480df2daa0ceebdc2c9696",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=sPwEBq08K5U",
-            "published_at": "2026-11-21T21:09:11Z",
-            "retrieved_at": "2026-11-22T13:54:02.043Z",
-            "content_hash": "998b4a082e0de19980bbad6e2f3c10b8493d05c54a2ea20ea29dc13e3a69cba6",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "4c7cb47de9796335ed672b37230eaf46f98ff9145209372281aacf4868d87950",
-      "content_hash": "b3c3cc10101338f7f630cf141690f64c26f2a1cd3e478e440ae433c9a3f10fe0"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "2221",
+      "content_hash": "79e2b09b830514d5c67926bf3d6ad6d8fe5487324bec1feed683f66fdd09f793"
     },
     {
       "id": "wall-71700e6e355e7d435e0c6f3f",
@@ -2919,73 +2799,6 @@
       },
       "provenance_hash": "66f67896fd2dfc8c7eab562e4a63673151b41eca9ed511fdd3714333c1bf2ac6",
       "content_hash": "5333ba0ac6942f115030987b394d53f76763ceac1cd5cf10eff630c96e5244aa"
-    },
-    {
-      "id": "wall-c6cdcb22ecd6ac448b58ebb9",
-      "section": "sports",
-      "source_id": "formula1-video",
-      "title": "Qualifying Highlights | 2026 Las Vegas Grand Prix",
-      "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
-      "published_at": "2026-11-20T21:51:41-08:00",
-      "first_seen_at": "2026-11-21T13:11:50Z",
-      "updated_at": "2026-11-21T13:11:50Z",
-      "format": "video",
-      "topics": [
-        "F1",
-        "Highlights",
-        "Race analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The commentary follows Ferrari’s Q2 exits, slipstream effects and Antonelli’s final fastest lap. It explicitly notes his five-place penalty, so qualifying order and the starting grid must be kept separate.",
-        "key_takeaway": "A quick qualifying recap: late improvements changed the order, while a penalty changes where the fastest driver starts. Check the current official grid before treating the commentary as the final lineup.",
-        "worth_reading": "skim",
-        "rationale": "Useful for the session’s turning points and the qualifying-versus-grid distinction; a highlight transcript cannot establish full-session pace or superseding steward decisions.",
-        "basis": "Full available English auto-caption transcript read through the original YouTube control: 65 segments, 0:03–7:44 of 8:00. Driver names contain transcription errors. No footage reviewed, and no final FIA grid independently checked for this viewing judgment.",
-        "video_citations": [
-          {
-            "start_seconds": 172,
-            "end_seconds": 206,
-            "note": "Commentary describes both Ferraris falling in Q2 after late improvements by rivals."
-          },
-          {
-            "start_seconds": 254,
-            "end_seconds": 284,
-            "note": "The broadcast discusses slipstreams during the first Q3 runs; one fast lap does not establish race pace."
-          },
-          {
-            "start_seconds": 366,
-            "end_seconds": 393,
-            "note": "Antonelli is described as fastest in qualifying but subject to a five-place grid drop; the orders differ."
-          }
-        ],
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-21T13:15:48.654208+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=jiBlTDJ-mFw"
-        ],
-        "content_hash": "4be14ee86cf641eae256b74a488dda4c9abe78e7719930cbd8dc6d286bea6421",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
-            "published_at": "2026-11-20T21:51:41-08:00",
-            "retrieved_at": "2026-11-21T13:13:55.200Z",
-            "content_hash": "b5aef7f46f701a26ae476494f737fbf6b954d0b63c9fa3f67425e408a2d771d7",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
-            "published_at": "2026-11-20T21:51:41-08:00",
-            "retrieved_at": "2026-11-21T13:13:51.116Z",
-            "content_hash": "a28e79e29447fc04229a09e45e5a300b55f74051e373651d801e6d667b553f8d",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "90215085323051cee6c7617db484e0618cb8af7df189dc35e1b5c0acc2cf2d2e",
-      "duration": "8:01",
-      "content_hash": "4be14ee86cf641eae256b74a488dda4c9abe78e7719930cbd8dc6d286bea6421"
     },
     {
       "id": "wall-da76b95022d273edce9466c1",
@@ -3061,7 +2874,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-20",
       "first_seen_at": "2026-11-20T13:58:14Z",
-      "updated_at": "2026-11-20T13:58:14Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3069,39 +2882,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 20 metadata promotes the hosts and the programme’s finance coverage. This is a show-distribution introduction rather than a reviewed company disclosure or investment analysis.",
-        "basis": "On December 1, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-01T13:57:36.818440+00:00",
+        "text": "The publisher describes a recurring investing, technology and business show. The trailer’s description does not contain company analysis or new market developments.",
+        "basis": "Matched the 2026-11-20 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/now-on-dear-media-the-wall-street-skinny/id1680425507?i=1000803111312",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "A programme announcement and hosts’ credentials do not establish deal economics or validate financial conclusions. The actual episode remains unreviewed.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge the episode without audio or a transcript. Retain the original date and public link; the promotional introduction alone supports no investing takeaway.",
+        "key_takeaway": "This 89-second entry is a trailer announcing the show’s move to Dear Media, not a market briefing.",
+        "worth_reading": "skip",
+        "rationale": "Skip for investment research; the useful update is the distribution announcement.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "3be8825fae9bcd0b3f5a338ba3af664501858d9f040a846bab15bf41ec053aae",
+        "content_hash": "e4d039b60bc2008ddc1df2fe50658d062455a772f7862eca9af2394afc2ae628",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-01T13:56:42.012Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/now-on-dear-media-the-wall-street-skinny/id1680425507?i=1000803111312",
+            "published_at": "2026-11-20",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "fd9559880ae6e0d534f1f691fa8c70304b660e83a057a83d644eaf78e892416e",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-20T11:43:00Z",
-            "retrieved_at": "2026-12-01T13:56:36.667600+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-20",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "a37cbfc1c2cb1f8efdd81afde4e6a52a2fdc7e9f9d647cf5550fa244466e16b2",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "eb57fc3f362eaf19b09ff8a08f65dc43d8a728085e01d9a35507f6fd1ce0c8bf",
-      "duration": "74",
-      "content_hash": "3be8825fae9bcd0b3f5a338ba3af664501858d9f040a846bab15bf41ec053aae"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "89",
+      "content_hash": "e4d039b60bc2008ddc1df2fe50658d062455a772f7862eca9af2394afc2ae628"
     },
     {
       "id": "wall-85d53ce3eb8192c4d3cd864e",
@@ -3169,72 +2982,6 @@
       "content_hash": "72ae63f772ae9aaa073fe7fc90bb790e005df816a7124e882a9ec12ef0894149"
     },
     {
-      "id": "wall-6187f6cbe39e0970f2a89862",
-      "section": "sports",
-      "source_id": "sixers-highlights",
-      "title": "Game Highlights: Sixers Come Out on Top in Orlando",
-      "url": "https://www.youtube.com/watch?v=lEcvQR9hogs",
-      "published_at": "2026-11-18T19:01:55-08:00",
-      "first_seen_at": "2026-11-19T13:50:16Z",
-      "updated_at": "2026-11-19T13:50:16Z",
-      "format": "video",
-      "topics": [
-        "NBA",
-        "Sixers",
-        "Highlights"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The selected broadcast commentary connects defensive hands and unselfish passes to scoring chances, then highlights offensive rebounds and late kick-outs. This recap does not establish full-game efficiency or a broader team trend.",
-        "key_takeaway": "Extra possessions and passes to open shooters are the useful themes. A selected highlight reel cannot establish how consistently the Sixers defended or created good shots.",
-        "rationale": "Skim the steal-and-pass, second-chance and closing-possession sections; use the full game or official box score for a complete performance assessment.",
-        "basis": "Full available English auto-caption transcript read via the original YouTube transcript control: 82 segments, 0:03–9:00 of 9:08. Names contain transcription errors. No footage, full game or independent box-score review. Published November 18 Pacific / November 19 UTC; reviewed November 19.",
-        "video_citations": [
-          {
-            "start_seconds": 235,
-            "end_seconds": 251,
-            "note": "Commentary describes active hands followed by an unselfish pass for a basket."
-          },
-          {
-            "start_seconds": 354,
-            "end_seconds": 369,
-            "note": "An offensive rebound leads to a kick-out three; a second chance creates another scoring opportunity."
-          },
-          {
-            "start_seconds": 472,
-            "end_seconds": 548,
-            "note": "Late possessions feature corner and perimeter kick-outs. These selected plays do not show full-game shot quality."
-          }
-        ],
-        "worth_reading": "skim",
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-19T13:54:52.112127+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=lEcvQR9hogs"
-        ],
-        "content_hash": "6ce97da1ccabb17c510e6c0a1ca36469c1d3589ef16df91fb882db7f68138c49",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=lEcvQR9hogs",
-            "published_at": "2026-11-18T19:01:55-08:00",
-            "retrieved_at": "2026-11-19T13:52:26.142Z",
-            "content_hash": "b78998f04447f44115867c5c36f863bb8b099051a745ebd8f50d830e7b59e093",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=lEcvQR9hogs",
-            "published_at": "2026-11-18T19:01:55-08:00",
-            "retrieved_at": "2026-11-19T13:52:22.003Z",
-            "content_hash": "bcbc8dace52f6e8fe852ad18b54d8274f354be67a23ee62314cf2a9cf65e1b9e",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "9cf4a3b253998e445b9193cbe1865d8ef165f5c7bbbd79d0aba0b80fc85b9b0c",
-      "content_hash": "6ce97da1ccabb17c510e6c0a1ca36469c1d3589ef16df91fb882db7f68138c49"
-    },
-    {
       "id": "wall-91773ae1073d075855d9d7b3",
       "section": "markets",
       "source_id": "wall-street-skinny",
@@ -3242,7 +2989,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-19",
       "first_seen_at": "2026-11-19T13:50:16Z",
-      "updated_at": "2026-11-19T13:50:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3250,39 +2997,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 19 publisher excerpt advertises allegations and a historical NVIDIA market-value comparison. Only the dated episode identity and short introductory metadata were reviewed.",
-        "basis": "On December 1, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-01T13:57:36.818434+00:00",
+        "text": "The description points to developer dependence on CUDA, potential succession and Nvidia’s relationships with chipmakers and neocloud customers. The November framing is historical; the notes do not establish current leadership or substantiate personal allegations.",
+        "basis": "Matched the 2026-11-19 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/nvidia-after-jensen-huang-is-the-ai-giants-bubble-bursting/id1680425507?i=1000802882310",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "This historical allegation-focused introduction does not establish an official finding, current leadership status or the cause of today’s prices. The episode’s evidence remains unreviewed.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge the episode from metadata. No underlying allegation, price statistic or current company update was independently verified; historical commentary is not new December 1 news.",
+        "key_takeaway": "The durable question in the notes is whether CUDA’s ecosystem and Nvidia’s relationships matter more to its competitive position than executive headlines.",
+        "worth_reading": "skim",
+        "rationale": "Skim for the difference between platform advantage and governance risk; the notes are not evidence of a change in either.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "b104f0295ce6a34bf6370b7b57e8dddcba71e34c1df9e0dc888f114c75c1ca7a",
+        "content_hash": "8a1a50c69da4befb50f708c7bba93ae73c53721d973a5534c8dfb67eae815f99",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-01T13:56:42.012Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/nvidia-after-jensen-huang-is-the-ai-giants-bubble-bursting/id1680425507?i=1000802882310",
+            "published_at": "2026-11-19",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "b419a434ed66f32eb8a8368649a2d8a959ac056755a791a4e1e5b47bec35383c",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-19T08:00:00Z",
-            "retrieved_at": "2026-12-01T13:56:36.667600+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-19",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "c48d46d38f61f86edbdae5d9ed4de6e2379c0644a85b436b8185bc60be7b70a6",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "ec9d28ec34deb104c6b7df501eeefc72be4fb359d885f97cb2d264a02e8362d1",
-      "duration": "2993",
-      "content_hash": "b104f0295ce6a34bf6370b7b57e8dddcba71e34c1df9e0dc888f114c75c1ca7a"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "3008",
+      "content_hash": "8a1a50c69da4befb50f708c7bba93ae73c53721d973a5534c8dfb67eae815f99"
     },
     {
       "id": "wall-e7bbe7c664d6fdaf10c7c1ae",
@@ -3637,7 +3384,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-12",
       "first_seen_at": "2026-11-13T13:49:12Z",
-      "updated_at": "2026-11-14T13:19:46Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3645,39 +3392,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 12 metadata introduces a finance-professor discussion of Anthropic valuation, compute costs and AI model economics. The introductory excerpt advertises topics; it does not disclose enough analysis to assess the argument.",
-        "basis": "On December 2, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-02T13:25:06.674067+00:00",
+        "text": "The episode description highlights owning versus renting infrastructure, open versus closed models and potentially useful proprietary data. It gives no verified amount for commitments and does not establish what the company is worth.",
+        "basis": "Matched the 2026-11-12 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/how-to-value-anthropic-and-the-ai-trade-with/id1680425507?i=1000801555749",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "Valuation topics and a guest’s credentials do not establish a supported fair value or an investable conclusion. This is historical episode context, not reviewed valuation research.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge without the actual discussion, assumptions and source evidence. No episode transcript or audio was accessed, and no entry price or investment recommendation is inferred.",
+        "key_takeaway": "The Jason Reed episode notes put compute costs and future commitments next to revenue growth when assessing an AI lab’s valuation.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Dig deeper for an analytical framework, then check valuation assumptions against primary financial disclosures.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "b8cfc13676736c2e086fa677ad0f8b8fcc7af0319b1efd1bb7b67ca195b7d433",
+        "content_hash": "01d778b98c88c8f8e9d2d0999a13d3ba2d0dfe9205160e89670b6020cb761d58",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-02T13:24:41.280Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/how-to-value-anthropic-and-the-ai-trade-with/id1680425507?i=1000801555749",
+            "published_at": "2026-11-12",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "15dc64eeed3d15aeee799c098adc30642761560d9f1cc2d79066f4f8bba1d8d6",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-12T23:24:00Z",
-            "retrieved_at": "2026-12-02T13:24:19.622965+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-12",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "fc83633bd951f683ea5aca3696d4f0572a2af7179b51f6ee13781e84d0bc9572",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "4e015fa8a48def088e4b0e1b2cf169467db2bea0c78b872cd37b9785b1a629a4",
-      "duration": "2931",
-      "content_hash": "b8cfc13676736c2e086fa677ad0f8b8fcc7af0319b1efd1bb7b67ca195b7d433"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "2946",
+      "content_hash": "01d778b98c88c8f8e9d2d0999a13d3ba2d0dfe9205160e89670b6020cb761d58"
     },
     {
       "id": "wall-9059df8642439caf9955ece5",
@@ -3762,7 +3509,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-11",
       "first_seen_at": "2026-11-11T13:10:16Z",
-      "updated_at": "2026-11-14T13:19:46Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3770,39 +3517,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 11 publisher introduction advertises an episode about allegations involving NVIDIA leadership and a dated Anthropic IPO discussion. Only its exact feed identity, date and short description excerpt were read.",
-        "basis": "On December 2, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-02T13:25:06.674000+00:00",
+        "text": "The Nov. 11 notes flag Nvidia’s customer and investment links and distinguish an IPO price from the broader valuation it implies. The allegations, hearing details and proposed pricing are not independently verified here.",
+        "basis": "Matched the 2026-11-11 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/emergency-episode-nvidias-spy-scandal-plus-anthropics/id1680425507?i=1000801194104",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "A publisher’s allegation-focused introduction is not a regulatory finding or a current company update. The episode’s evidence and conclusions remain unreviewed.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge the episode from metadata. Its historical allegations and price talk require dated primary disclosures; no underlying allegation or valuation was independently verified.",
+        "key_takeaway": "The publisher’s chapter list separates the risks of one executive being central to Nvidia from the financing and pricing questions around an Anthropic offering.",
+        "worth_reading": "skim",
+        "rationale": "Skim the chapter list for the capital-raising and governance sections; do not rely on the episode listing to confirm allegations.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "2c3d7af70d1931cc216dd61f436430dfee60478a9a8728de248ffc2dd614c754",
+        "content_hash": "b956c32c44ccf296aa88060ac74b53733cd4083a93c89de984719db9358ed042",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-02T13:24:41.280Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/emergency-episode-nvidias-spy-scandal-plus-anthropics/id1680425507?i=1000801194104",
+            "published_at": "2026-11-11",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "ad867d3e647421800723cafe64a3def0e8c859b267dc36971ff00c5193d54270",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-11T11:00:00Z",
-            "retrieved_at": "2026-12-02T13:24:19.622965+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-11",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "9150121b877ecd91fb53e067dcc5236359472550570ee96c6035fb4b752a1d4f",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "4e015fa8a48def088e4b0e1b2cf169467db2bea0c78b872cd37b9785b1a629a4",
-      "duration": "2119",
-      "content_hash": "2c3d7af70d1931cc216dd61f436430dfee60478a9a8728de248ffc2dd614c754"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "2134",
+      "content_hash": "b956c32c44ccf296aa88060ac74b53733cd4083a93c89de984719db9358ed042"
     },
     {
       "id": "wall-8d1c426cd12fb175c09efad7",
@@ -3812,7 +3559,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-11-05",
       "first_seen_at": "2026-11-07T13:50:35Z",
-      "updated_at": "2026-11-14T13:19:46Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3820,39 +3567,39 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The November 5 publisher introduction presents the hosts’ theory about how SpaceX and Tesla could support one another. The short excerpt frames a proposed corporate relationship, not a verified new transaction.",
-        "basis": "On December 1, matched the exact title and GUID in the official RSS feed and read a short public description excerpt (up to 360 characters), plus inspected the page identity and available transcript controls. The ordinary signed-out show page is generic and exposes no episode transcript. Audio was not played and no transcript was accessed. Scope is publisher metadata only, not full episode review; original publication dates are preserved.",
-        "reviewed_at": "2026-12-01T13:57:36.818427+00:00",
+        "text": "The description discusses operating and finance leases, the difference between the accounting label and the payment obligation, and the cost of borrowing for AI infrastructure. It does not establish that any deal between the companies is planned.",
+        "basis": "Matched the 2026-11-05 publisher RSS episode and exact Apple Podcasts page by title, date and duration. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:28Z",
         "source_urls": [
-          "https://thewallstreetskinny.com/podcast/",
+          "https://podcasts.apple.com/us/podcast/why-spacex-needs-tesla/id1680425507?i=1000799992299",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "A proposed relationship between Musk-controlled businesses is a podcast thesis, not evidence of a deal, financing transfer or cash benefit. The supporting discussion remains unreviewed.",
-        "worth_reading": "unavailable",
-        "rationale": "Unable to judge the argument without its actual assumptions, sources and complete discussion. No transaction terms, current company financials or investor conclusion were established.",
+        "key_takeaway": "The claim that SpaceX needs Tesla is the hosts’ thesis; the episode notes offer a narrower question about who bears the cost and risk of financing GPUs.",
+        "worth_reading": "skim",
+        "rationale": "Skim for lease and credit questions, not for evidence of a transaction.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "4f1b7a274d75a82a8b0f4272535f239b70f891be56c115c0b639d7573b60bd25",
+        "content_hash": "b145883d9a52cbb0b10bd9e9e26888664dc450772fae469de3978f43eeef83d5",
         "evidence": [
           {
-            "url": "https://thewallstreetskinny.com/podcast/",
-            "published_at": null,
-            "retrieved_at": "2026-12-01T13:56:42.012Z",
-            "content_hash": "11916cfe2fa3abe1af6f3bf6dd81c59c7c026820d019977e8e13b422473b8382",
+            "url": "https://podcasts.apple.com/us/podcast/why-spacex-needs-tesla/id1680425507?i=1000799992299",
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "66d43fffcd455fc0ae993d9d6914eb7dccf26719970d8fe950bc27f2016bde72",
             "scope": "metadata"
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-11-05T08:00:00Z",
-            "retrieved_at": "2026-12-01T13:56:36.667600+00:00",
-            "content_hash": "00f8ec7bc00a943fe9c7fcb99e85857e080bda872f89ce0b14344cb6d581622d",
+            "published_at": "2026-11-05",
+            "retrieved_at": "2026-12-09T13:55:28Z",
+            "content_hash": "5706aa2130fb27a06cafa1fe405417d321139def80c908f36dfba1d787f52716",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "4e015fa8a48def088e4b0e1b2cf169467db2bea0c78b872cd37b9785b1a629a4",
-      "duration": "2170",
-      "content_hash": "4f1b7a274d75a82a8b0f4272535f239b70f891be56c115c0b639d7573b60bd25"
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
+      "duration": "2185",
+      "content_hash": "b145883d9a52cbb0b10bd9e9e26888664dc450772fae469de3978f43eeef83d5"
     },
     {
       "id": "wall-1a9edd0d3d26b34affef4751",
@@ -3928,7 +3675,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-10-28",
       "first_seen_at": "2026-11-04T02:59:12Z",
-      "updated_at": "2026-11-04T02:59:12Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3936,32 +3683,40 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The useful question is how commitments, cash needs and share structure fit together. The podcast description does not establish the filing’s figures or their accounting treatment.",
-        "basis": "Publisher RSS episode description reviewed by GPT; audio and transcript not reviewed. Financial and factual claims were not independently verified.",
-        "reviewed_at": "2026-11-04T05:17:14Z",
+        "text": "The publisher also lists operating metrics and share classes to examine. The timestamps are from the publisher’s notes; the filing itself, reported figures and any offer terms were not checked.",
+        "basis": "Matched the 2026-10-28 publisher RSS episode and exact Apple Podcasts page by title, date, duration and audio enclosure. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:29Z",
         "source_urls": [
+          "https://podcasts.apple.com/us/podcast/anthropics-s-1-explained-everything-you-need-to-know/id1680425507?i=1000798442610",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "The episode synopsis focuses on the gap between Anthropic’s growth story and the financing required by its compute commitments.",
+        "key_takeaway": "The October chapter list points to the distinction between recognized balance-sheet obligations and future commitments for compute and infrastructure.",
         "worth_reading": "dig_deeper",
-        "rationale": "Directly relevant to AI financing. Start with the filing discussion; validate numerical claims against the actual S-1.",
+        "rationale": "Dig deeper by comparing contract commitments and cash flows in the source filing rather than relying on the episode’s valuation framing.",
         "scope": "metadata",
-        "confidence": "medium",
-        "content_hash": "f3811b556bacb0c2ac6caa8814ed765e9a96d7bd9e49a45b4b41425f659bcd98",
+        "confidence": "low",
+        "content_hash": "d411f46bcc3b4b4b2b493272c68e565d2a39f99d63725ff78634f58154c05b0e",
         "evidence": [
+          {
+            "url": "https://podcasts.apple.com/us/podcast/anthropics-s-1-explained-everything-you-need-to-know/id1680425507?i=1000798442610",
+            "published_at": "2026-10-28",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "92666f7d004661c4bc99f0a96e8c99df29f83569de4e00c334e791ca15bed55e",
+            "scope": "metadata"
+          },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-10-28",
-            "retrieved_at": "2026-11-04T05:14:40.385673+00:00",
-            "content_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "942c3af0b09e1273a67cae8dcf9698161f881a8bf12d0dca87c009e107be4814",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
       "media_url": "https://traffic.megaphone.fm/TTNSE8034856537.mp3",
-      "duration": "1895",
-      "content_hash": "f3811b556bacb0c2ac6caa8814ed765e9a96d7bd9e49a45b4b41425f659bcd98"
+      "duration": "1910",
+      "content_hash": "d411f46bcc3b4b4b2b493272c68e565d2a39f99d63725ff78634f58154c05b0e"
     },
     {
       "id": "wall-58746fc0c796a32358740ffc",
@@ -3971,7 +3726,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-10-24",
       "first_seen_at": "2026-11-04T02:59:12Z",
-      "updated_at": "2026-11-04T02:59:12Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3979,32 +3734,40 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The synopsis offers a governance case study but mixes film interpretation with company history. It does not supply independent evidence for each allegation.",
-        "basis": "Publisher RSS episode description reviewed by GPT; audio and transcript not reviewed. Financial and factual claims were not independently verified.",
-        "reviewed_at": "2026-11-04T05:17:14Z",
+        "text": "The notes introduce the Theranos case but focus on the telling of the story and the documentary’s methods. They are not direct evidence about motives or factual claims made in the film.",
+        "basis": "Matched the 2026-10-24 publisher RSS episode and exact Apple Podcasts page by title, date, duration and audio enclosure. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:29Z",
         "source_urls": [
+          "https://podcasts.apple.com/us/podcast/you-can-see-everything-explained-were-we-all-just-willing/id1680425507?i=1000797960477",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "This is a Theranos documentary discussion about deception, diligence and how viewers interpret Elizabeth Holmes, rather than a current market update.",
-        "worth_reading": "skim",
-        "rationale": "Useful for governance context; lower priority than new filings or business developments in the Markets feed.",
+        "key_takeaway": "The podcast notes frame the documentary as an argument about narration, financial incentives and how viewers interpret the same scene.",
+        "worth_reading": "skip",
+        "rationale": "Skip for a markets feed; the notes may interest viewers looking for documentary criticism.",
         "scope": "metadata",
-        "confidence": "medium",
-        "content_hash": "395f86105a1d093ceb23dec26cc9c4b7b172d7e11dacc0fb292c7cdd1a34b4cd",
+        "confidence": "low",
+        "content_hash": "8d284cc24cc35a6e2269b39af14a05be4cb654c5d87bddf8dcdd67faf3d26561",
         "evidence": [
+          {
+            "url": "https://podcasts.apple.com/us/podcast/you-can-see-everything-explained-were-we-all-just-willing/id1680425507?i=1000797960477",
+            "published_at": "2026-10-24",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "cbb8810ae5b1323ffe6511511a1286e3896f9f415e47a1b7ce28ae074b932fc8",
+            "scope": "metadata"
+          },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-10-24",
-            "retrieved_at": "2026-11-04T05:14:40.385673+00:00",
-            "content_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "c31a179751d4c5ec81efdd6ad729a00f38e215962fc799144660bf6e3ab08850",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
       "media_url": "https://traffic.megaphone.fm/TTNSE2524974489.mp3",
-      "duration": "4219",
-      "content_hash": "395f86105a1d093ceb23dec26cc9c4b7b172d7e11dacc0fb292c7cdd1a34b4cd"
+      "duration": "4234",
+      "content_hash": "8d284cc24cc35a6e2269b39af14a05be4cb654c5d87bddf8dcdd67faf3d26561"
     },
     {
       "id": "wall-d55cea7e5e69a6d7cebd1d65",
@@ -4087,7 +3850,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-10-15",
       "first_seen_at": "2026-11-04T02:59:12Z",
-      "updated_at": "2026-11-04T02:59:12Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -4095,32 +3858,40 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The hosts explicitly distinguish the analogy from an accusation of AI-company fraud. The relevant reading lens is economic exposure beyond reported debt.",
-        "basis": "Publisher RSS episode description reviewed by GPT; audio and transcript not reviewed. Financial and factual claims were not independently verified.",
-        "reviewed_at": "2026-11-04T05:17:14Z",
+        "text": "The publisher’s chapter list turns to take-or-pay and lease structures around 40 minutes, then uses Meta’s Project Hyperion as a case for looking at obligations in the round. No project documents or audio were reviewed.",
+        "basis": "Matched the 2026-10-15 publisher RSS episode and exact Apple Podcasts page by title, date, duration and audio enclosure. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:29Z",
         "source_urls": [
+          "https://podcasts.apple.com/us/podcast/ai-stocks-just-tanked-why-is-wall-street-talking-about-enron/id1680425507?i=1000796526043",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "The synopsis uses Enron to explain accounting, financing obligations and why reported profit can differ from cash generation.",
+        "key_takeaway": "The Enron comparison raises useful diligence questions about cash flow, reported earnings and who guarantees long-term AI infrastructure payments; it does not establish fraud.",
         "worth_reading": "dig_deeper",
-        "rationale": "A useful accounting explainer for AI infrastructure research, provided the historical analogy is not treated as proof of current wrongdoing.",
+        "rationale": "Dig deeper for the accounting questions, but verify every comparison with original disclosures.",
         "scope": "metadata",
-        "confidence": "medium",
-        "content_hash": "b624a4407a827668e452699823fd53b7c15cd9147233e54fb456c57f6a3553ec",
+        "confidence": "low",
+        "content_hash": "8e99282ad498b8c979ef6ededdd254b3ca4c0f38d576c86289b83777a6710edf",
         "evidence": [
+          {
+            "url": "https://podcasts.apple.com/us/podcast/ai-stocks-just-tanked-why-is-wall-street-talking-about-enron/id1680425507?i=1000796526043",
+            "published_at": "2026-10-15",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "87c39a683939a3d5901330161c48988ce01dbd3d551031afa08942bb6ec5003b",
+            "scope": "metadata"
+          },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-10-15",
-            "retrieved_at": "2026-11-04T05:14:40.385673+00:00",
-            "content_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "ded6d36007b1125f33d1c2eff47979e31dee00145d6f683e927f12fc4d188f0b",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
       "media_url": "https://traffic.megaphone.fm/TTNSE4015551411.mp3",
-      "duration": "3704",
-      "content_hash": "b624a4407a827668e452699823fd53b7c15cd9147233e54fb456c57f6a3553ec"
+      "duration": "3719",
+      "content_hash": "8e99282ad498b8c979ef6ededdd254b3ca4c0f38d576c86289b83777a6710edf"
     },
     {
       "id": "wall-70baf3346906d2313c3bbfe0",
@@ -4130,7 +3901,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-10-11",
       "first_seen_at": "2026-11-04T02:59:12Z",
-      "updated_at": "2026-11-04T02:59:12Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -4138,98 +3909,168 @@
       ],
       "summary": "",
       "analysis": {
-        "text": "The central financing question is whether durable customer cash flow supports expensive assets and debt. The synopsis raises this question without verifying contract terms.",
-        "basis": "Publisher RSS episode description reviewed by GPT; audio and transcript not reviewed. Financial and factual claims were not independently verified.",
-        "reviewed_at": "2026-11-04T05:17:14Z",
+        "text": "The chapter list points to chip-backed lending, customer commitments and the possibility that a vendor’s investment and capacity support are tied to hardware sales. The notes do not verify specific loan terms or show who bears the ultimate loss.",
+        "basis": "Matched the 2026-10-11 publisher RSS episode and exact Apple Podcasts page by title, date, duration and audio enclosure. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
+        "reviewed_at": "2026-12-09T13:55:29Z",
         "source_urls": [
+          "https://podcasts.apple.com/us/podcast/neoclouds-explained-your-ultimate-guide-to-ais-least/id1680425507?i=1000795286534",
           "https://feeds.megaphone.fm/TTNSE2412391117"
         ],
-        "key_takeaway": "The episode description connects neocloud expansion to chip-backed borrowing, customer contracts and dependence on Nvidia.",
+        "key_takeaway": "The show notes separate specialized GPU cloud providers from diversified hyperscalers and ask how borrower, customer and chip supplier divide the financing risk.",
         "worth_reading": "dig_deeper",
-        "rationale": "High relevance to AI infrastructure. The chapter list points directly to chip financing and circular-financing risks.",
+        "rationale": "Dig deeper for the sections on chip financing and vendor backstops; verify terms in the actual deals.",
         "scope": "metadata",
-        "confidence": "medium",
-        "content_hash": "2c32b596f9763a5faffc8dee5a8f1c7eef06b660a43b2979181f616bbd231f52",
+        "confidence": "low",
+        "content_hash": "754fb0e521a67432017beba6078c59d3720735aa645575795cea44a496d3dc44",
         "evidence": [
+          {
+            "url": "https://podcasts.apple.com/us/podcast/neoclouds-explained-your-ultimate-guide-to-ais-least/id1680425507?i=1000795286534",
+            "published_at": "2026-10-11",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "71fae6ee40387aa70f19defa6bf857887edcd2563b30a9598c37b424ca3ba5fe",
+            "scope": "metadata"
+          },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-10-11",
-            "retrieved_at": "2026-11-04T05:14:40.385673+00:00",
-            "content_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+            "retrieved_at": "2026-12-09T13:55:29Z",
+            "content_hash": "fd92a9dfdafb2f7abeec3c863dfeeac182df142120266c9a77473d6ac4a104dd",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "ea3c2efaf5d0d8641cc88b2e4b88c0fe8eeaae26fab23b61f0c77e5ca07043bc",
+      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
       "media_url": "https://traffic.megaphone.fm/TTNSE9331160729.mp3",
-      "duration": "2157",
-      "content_hash": "2c32b596f9763a5faffc8dee5a8f1c7eef06b660a43b2979181f616bbd231f52"
+      "duration": "2172",
+      "content_hash": "754fb0e521a67432017beba6078c59d3720735aa645575795cea44a496d3dc44"
     },
     {
-      "id": "wall-e7bdee1644a8f344de1a7412",
+      "id": "wall-7223c24cce6501f2a645c2ad",
       "section": "sports",
-      "source_id": "thinking-basketball",
-      "title": "The Heat offense is built for Giannis",
-      "url": "https://www.youtube.com/watch?v=y1vIgYsO9Uw",
-      "published_at": "2026-10-04T23:58:25Z",
-      "first_seen_at": "2026-11-04T05:55:01Z",
-      "updated_at": "2026-11-04T05:55:01Z",
+      "source_id": "sixers-highlights",
+      "title": "Game Highlights: Shorthanded Sixers Handle Denver Nuggets",
+      "url": "https://www.youtube.com/watch?v=ai_eNsLctEo",
+      "published_at": null,
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
       "format": "video",
       "topics": [
         "NBA",
-        "Basketball analysis"
+        "Sixers",
+        "Highlights"
       ],
       "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
       "analysis": {
-        "key_takeaway": "Thinking Basketball argues early attacks, closeout drives and Giannis as a ball handler can partly offset Miami’s spacing questions. The evidence is a 14-minute preseason sample, not proof of regular-season performance.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Useful tactical ideas for watching Miami: follow the empty-side pick-and-roll and the next drive after a kick-out. This October 4 preseason analysis is historical context, not a current form assessment.",
-        "scope": "transcript",
-        "confidence": "medium",
-        "basis": "Read the full available English auto-generated transcript in the original public YouTube transcript panel, 0:00–8:33 (video duration 8:42). Names are sometimes mistranscribed. The transcript discusses a preseason sample; footage, lineup claims and later performance were not independently checked.",
-        "video_citations": [
-          {
-            "start_seconds": 47,
-            "end_seconds": 194,
-            "note": "The creator explains how multiple closeout attackers can recover some value despite imperfect shooting and spacing."
-          },
-          {
-            "start_seconds": 288,
-            "end_seconds": 410,
-            "note": "Empty-side actions and quick ball movement create a second point of attack after the defense forms a wall."
-          },
-          {
-            "start_seconds": 419,
-            "end_seconds": 488,
-            "note": "Giannis’s potential playmaking role is a projection from a small preseason sample, not a demonstrated season outcome."
-          }
-        ],
-        "text": "Thinking Basketball argues early attacks, closeout drives and Giannis as a ball handler can partly offset Miami’s spacing questions. The evidence is a 14-minute preseason sample, not proof of regular-season performance.",
-        "reviewed_at": "2026-11-04T13:47:29.735132+00:00",
+        "key_takeaway": "The Sixers’ highlight sequence against Denver was not viewed.",
+        "text": "The Sixers’ highlight sequence against Denver was not viewed.",
+        "basis": "The exact public YouTube watch page confirmed the video ID. Its English automatic caption track returned HTTP 200 with no text on a direct first-party check. No captions or footage were reviewed.",
+        "rationale": "The team title alone cannot identify the possessions, players or decisive sequence shown.",
+        "reviewed_at": "2026-12-09T16:29:04.085376+00:00",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "1b1a60aeb65c6d2e8423cc614bb95be2f1469b999123e236b022d23af6b546d6",
         "source_urls": [
-          "https://www.youtube.com/watch?v=y1vIgYsO9Uw"
+          "https://www.youtube.com/watch?v=ai_eNsLctEo"
         ],
-        "content_hash": "8e031e33d24e415c9965f97c73ac5bcfb55f8aff07749e9cb2d33b26040d769c",
         "evidence": [
           {
-            "url": "https://www.youtube.com/watch?v=y1vIgYsO9Uw",
-            "published_at": "2026-10-04T23:58:25Z",
-            "retrieved_at": "2026-11-04T13:40:53.066Z",
-            "content_hash": "d61a738a9cec069fa699ccfef6358f9b8f2c552f036ffe5704ee3056f1ebcfef",
-            "scope": "metadata"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=y1vIgYsO9Uw",
-            "published_at": "2026-10-04T23:58:25Z",
-            "retrieved_at": "2026-11-04T13:44:23.577422+00:00",
-            "content_hash": "da9c60c5b3d6246a6b60ebb178a966181f917c2366ce4a6905a94c3a8072612d",
-            "scope": "transcript"
+            "url": "https://www.youtube.com/watch?v=ai_eNsLctEo",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T16:28:51.089054+00:00",
+            "scope": "unavailable",
+            "content_hash": null
           }
         ]
       },
-      "provenance_hash": "756d0577c8a99b61e6aec19a3e593acad617c0b942a71ab10207c5f7322093f6",
-      "duration": "8:42",
-      "content_hash": "8e031e33d24e415c9965f97c73ac5bcfb55f8aff07749e9cb2d33b26040d769c"
+      "provenance_hash": "afc1bd7393e2f432c2336bbab84785def541cb4e065e37424e0ac7ba1cbeb38a",
+      "content_hash": "1b1a60aeb65c6d2e8423cc614bb95be2f1469b999123e236b022d23af6b546d6"
+    },
+    {
+      "id": "wall-de5643d407c37aa7e7b31cad",
+      "section": "sports",
+      "source_id": "formula1-video",
+      "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix | Qatar Airways",
+      "url": "https://www.youtube.com/watch?v=tanMSD59hc8",
+      "published_at": null,
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "video",
+      "topics": [
+        "F1",
+        "Highlights",
+        "Race analysis"
+      ],
+      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
+      "analysis": {
+        "key_takeaway": "The ten Abu Dhabi onboards were not viewed or ranked in this review.",
+        "text": "The ten Abu Dhabi onboards were not viewed or ranked in this review.",
+        "basis": "The exact official YouTube watch page confirmed the video ID but advertised no English caption track on a direct first-party check. No captions or footage were reviewed.",
+        "rationale": "The onboard camera views are the evidence; a title cannot substitute for the footage.",
+        "reviewed_at": "2026-12-09T16:29:04.085376+00:00",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "b0c399d9350abfd3e235aa5f1c6640fb0da083d548be9ee24043d042518fda36",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=tanMSD59hc8"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=tanMSD59hc8",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T16:28:52.102867+00:00",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "1e91434bc20132ed0ed0b6f22e7b858ffd1dd717e74f87d25624baf24102a9ef",
+      "duration": "12:43",
+      "content_hash": "b0c399d9350abfd3e235aa5f1c6640fb0da083d548be9ee24043d042518fda36"
+    },
+    {
+      "id": "wall-faefa69ff2aa4972bdde4646",
+      "section": "sports",
+      "source_id": "formula1-video",
+      "title": "Behind Max Verstappen's Overtaking MASTERCLASS In Abu Dhabi | F1 TV's Palmer's Analysis",
+      "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
+      "published_at": null,
+      "first_seen_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-09T13:53:16Z",
+      "format": "video",
+      "topics": [
+        "F1",
+        "Highlights",
+        "Race analysis"
+      ],
+      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
+      "analysis": {
+        "key_takeaway": "The analysis of Verstappen’s Abu Dhabi overtakes was not viewed.",
+        "text": "The analysis of Verstappen’s Abu Dhabi overtakes was not viewed.",
+        "basis": "The exact public YouTube watch page confirmed the video ID. Its English automatic caption track returned HTTP 200 with no text on a direct first-party check. No captions or footage were reviewed.",
+        "rationale": "Without the replay or commentary, the passing lines and the analyst’s interpretation cannot be attributed.",
+        "reviewed_at": "2026-12-09T16:29:04.085376+00:00",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "9c8c314fc9e00d7c5ee799228de98d41f65602bb75986c6769c3b05e274f331c",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=h_ftejhIp1M"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
+            "published_at": null,
+            "retrieved_at": "2026-12-09T16:28:51.119457+00:00",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "1e91434bc20132ed0ed0b6f22e7b858ffd1dd717e74f87d25624baf24102a9ef",
+      "duration": "13:56",
+      "content_hash": "9c8c314fc9e00d7c5ee799228de98d41f65602bb75986c6769c3b05e274f331c"
     }
   ],
   "coverage": [
