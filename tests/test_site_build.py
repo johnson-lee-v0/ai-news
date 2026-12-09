@@ -86,7 +86,9 @@ class PublicBuildTests(unittest.TestCase):
 
     def test_conditional_editorial_text_is_preserved(self):
         output=dashboard(self.raw,[],'a'*40)
-        self.assertEqual(output['articles'][0]['implication'],self.raw['articles'][0]['implication'])
+        # The public projection sorts editorial rows independently of input order.
+        self.assertEqual({row['id']: row['implication'] for row in output['articles']},
+                         {row['id']: row['implication'] for row in self.raw['articles']})
         self.assertEqual(output['publication']['commit'],'a'*40)
         self.assertEqual(output['sources'][0]['status'],'reviewed')
         self.assertNotIn('last_success_at',output['sources'][0])
