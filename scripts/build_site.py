@@ -225,10 +225,7 @@ def build(output, source=None):
     # Apply the same bounded projection that the reviewer queues. A raw refresh
     # may retain unreviewed local records, but none may enter this public build.
     wall_path=ROOT/'public/wall.json'
-    personal_wall=wall.public_projection(json.loads(wall_path.read_text(encoding='utf-8')))
-    review_coverage=wall_review.coverage(personal_wall)
-    if not review_coverage['complete']:
-        raise ValueError('Public wall publication blocked: '+str(review_coverage['missing_reviews'])+' displayed item(s) lack a current structured takeaway/access judgment. Complete scripts/review_wall.py queue, import and check before building; inaccessible content must be explicitly marked unavailable.')
+    personal_wall,_,_=wall_review.publication_wall(json.loads(wall_path.read_text(encoding='utf-8')))
     if output.exists():
         existing={str(p.relative_to(output)) for p in output.rglob('*') if p.is_file()}
         if existing-OUTPUTS or any(p.is_symlink() for p in output.rglob('*')): raise ValueError('Build output contains unexpected files; refusing to publish or remove them')

@@ -16,7 +16,9 @@ def main(argv=None):
     queue = commands.add_parser("queue", help="Write sanitized public candidates for the existing research agent")
     queue.add_argument("--data-file", required=True, type=Path)
     queue.add_argument("--output", type=Path, help="Keep review work outside the public source checkout")
-    queue.add_argument("--include-reviewed", action="store_true", help="Also revisit current reviews, including metadata-only triage")
+    modes = queue.add_mutually_exclusive_group()
+    modes.add_argument("--missing-only", action="store_true", help="Queue only missing required judgments, not optional access retries")
+    modes.add_argument("--include-reviewed", action="store_true", help="Also revisit current reviews, including metadata-only triage")
     queue.add_argument("--limit", type=int, default=wall_review.DEFAULT_QUEUE_LIMIT, help="Maximum review candidates, 1–200 (default 24)")
     queue.add_argument("--per-source", type=int, default=wall_review.DEFAULT_PER_SOURCE, help="Maximum candidates per source, 1–24 (default 4)")
     ingest = commands.add_parser("import", help="Atomically import an externally authored review packet")
@@ -33,7 +35,7 @@ def main(argv=None):
             result = wall_review.import_file(args.data_file, wall_review.read_packet(args.packet))
         else:
             payload = wall.load_file(args.data_file, strict=True)
-            result = wall_review.review_queue(payload, args.include_reviewed, args.limit, args.per_source) if args.command == "queue" else wall_review.coverage(payload)
+            result = wall_review.review_queue(payload, args.include_reviewed, args.limit, args.per_source, missing_only=args.missing_only) if args.command == "queue" else wall_review.coverage(payload)
         encoded = json.dumps(result, ensure_ascii=False, indent=2) + "\n"
         if args.command == "queue" and args.output:
             if args.output.resolve() == args.data_file.resolve():
@@ -42,7 +44,7 @@ def main(argv=None):
                 raise ValueError("Review queue output must not be a symlink")
             args.output.parent.mkdir(parents=True, exist_ok=True)
             args.output.write_text(encoded, encoding="utf-8")
-            print(json.dumps({"queued_items": len(result["items"]), "selection": result["selection"], "coverage": result["coverage"]}, indent=2))
+            print(json.dumps({"queued_items": len(result["items"]), "selection": result["selection"], "required_work": result["required_work"], "coverage": result["coverage"]}, indent=2))
         else:
             print(encoded, end="")
         return 2 if args.command == "check" and args.require_complete and not result["complete"] else 0

@@ -1,14 +1,392 @@
 {
-  "reviewed_at": "2026-11-27T13:40:49.476389+00:00",
-  "headline": "AI orders need delivered capacity and collected cash",
+  "reviewed_at": "2026-12-02T13:32:57.909532+00:00",
+  "headline": "Chip revenue and cloud access advance; purchase commitments still differ from paid usage",
   "bullets": [
-    "Dell reports higher AI-server revenue and backlog; orders and cash collection remain separate measures.",
-    "Applied Digital’s delayed-draw facility supports a specified project, while GDS’s results distinguish contracted demand from delivery and cash generation.",
-    "AMD’s Taalas acquisition is dated historical coverage: the transaction and resale registration do not establish customer revenue or new issuer proceeds.",
-    "Each displayed wall item has an explicit reading or access disposition. Kobeissi’s paid newsletter and free account-required chart remain access gaps, separate from selected public X posts."
+    "Marvell reports growing data-center revenue and company-wide cash generation; its next-quarter acceleration remains guidance.",
+    "Supplier commitments differ from discretionary Google purchase milestones, leaving conversion and inventory risk.",
+    "NVIDIA announces Rubin availability on AWS; regional access, utilization and collections remain unverified."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "marvell-q3-fy27-20261201",
+      "title": "Marvell’s data-center sales accelerate; future orders still carry risk",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+      "published_at": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+      "source_id": "marvell-q3-release-20261201",
+      "source_name": "Marvell · fiscal Q3 2027 results",
+      "source_role": "primary",
+      "lens": "demand",
+      "relevance": "material",
+      "rank": 65,
+      "entities": [
+        "Marvell",
+        "Google"
+      ],
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Q3 revenue reached $3.1552bn, only $5.2m above the prior $3.15bn midpoint; data-center sales rose 75% year over year to $2.6504bn.",
+      "summary": "Quarterly operating cash flow was $775.5m. The $3.9bn Q4 midpoint remains a forecast.",
+      "implication": "Revenue and company-wide cash generation support the supplier business. Marvell still bears conversion risk: supplier commitments are different from Google’s optional purchase milestones.",
+      "beneficiaries": "Marvell and manufacturing partners as orders become shipped products and collected cash.",
+      "risks": "Demand may fall short of reserved supply. Cancellation can cost money, and customer concentration amplifies changes in spending.",
+      "counterevidence": "Q3 landed near the old midpoint. Non-GAAP gross margin fell to 58.4% from 58.9% sequentially and 59.7% a year earlier, despite revenue growth.",
+      "confirms": "Guidance converted into delivered sales and cash, with inventory and receivables controlled; firm customer orders support supplier spending.",
+      "refutes": "Shipment delays, cancellations, rising inventory or weaker cash conversion would undermine the expected ramp.",
+      "uncertainty": "Data-center revenue includes non-AI products. Consolidated cash flow does not establish AI-only returns or customers’ utilization and profitability. The earnings call remains unreviewed.",
+      "claim_type": "Issuer-reported financial results and contract summaries; guidance and strategic outlook are management expectations; implications are analysis.",
+      "report_period": "Fiscal Q3 2027, three months ended October 31, 2026; Q4 guidance for the quarter ending January 30, 2027.",
+      "source_date_note": "Results published December 1 and reviewed December 2. Prior guide remains dated August 27; Google filing August 19 describes July 29 commercial terms and an August 18 warrant, not new December purchase commitments.",
+      "access_note": "Results and relevant tables, prior guide, selected deck pages and targeted contract summaries reviewed. Official webcast stopped at registration requiring personal details; no audio, prepared remarks or Q&A reviewed. Google excerpt hash and later direct-access failure are distinguished in the evidence receipt.",
+      "highlights": [
+        {
+          "title": "Growth is real; the beat was small",
+          "observation": "Actual revenue was about 0.17% above the prior midpoint and inside the $3.15bn ±5% range.",
+          "implication": "Strong year-over-year growth is different from a large surprise against management’s own forecast.",
+          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm",
+          "source_date": "2026-08-27",
+          "claim_type": "Calculation using reported actual and historical issuer guidance."
+        },
+        {
+          "title": "The next acceleration is still guidance",
+          "observation": "Q4 revenue guidance is $3.9bn ±5%, approximately 23.6% above Q3 at the midpoint.",
+          "implication": "Watch shipments and collections against this dated target; it is not earned revenue.",
+          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+          "source_date": "2026-12-01",
+          "claim_type": "Management forecast; sequential comparison calculated."
+        },
+        {
+          "title": "Cash generation has a defined scope",
+          "observation": "Q3 operating cash flow of $775.5m less $181.5m PP&E purchases equals $594.0m.",
+          "implication": "This is a consolidated calculation, not company-defined free cash flow or an AI-only cash measure.",
+          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+          "source_date": "2026-12-01",
+          "claim_type": "Reported quarterly cash-flow rows and arithmetic."
+        },
+        {
+          "title": "Supplier obligations are not customer backlog",
+          "observation": "At October 31, future supplier purchase commitments were $12.0912bn, plus $1.1062bn of technology-service/license fees.",
+          "implication": "These are multiyear payments Marvell expects to make. Order cancellation can require incurred costs and extra fees, so demand risk remains.",
+          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
+          "source_date": "2026-12-01",
+          "claim_type": "Targeted Note 9 commitment disclosure; not cash already paid."
+        },
+        {
+          "title": "Google milestones do not guarantee purchases",
+          "observation": "The August warrant links most share vesting to expressly discretionary Google purchases and revenue milestones.",
+          "implication": "An equity incentive can align interests without creating minimum orders, cash receipts or guaranteed backlog.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
+          "source_date": "2026-08-19",
+          "claim_type": "Historical primary contractual summary; not a new December order."
+        },
+        {
+          "title": "Margin evidence tempers the growth story",
+          "observation": "The results deck reports 58.4% non-GAAP gross margin, lower sequentially and year over year.",
+          "implication": "Track price, mix and cash conversion alongside growth rather than assuming every additional sale improves economics.",
+          "source_url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
+          "source_date": "2026-12-01",
+          "claim_type": "Issuer-reported non-GAAP metric; interpretation is analysis."
+        }
+      ],
+      "publication_note": "New earnings event, distinct from the dated November 2 Lumentum transaction story. No stock reaction, consensus beat, valuation or trading recommendation inferred.",
+      "reading_review": {
+        "key_takeaway": "Revenue and company-wide cash generation support the supplier business. Marvell still bears conversion risk: supplier commitments are different from Google’s optional purchase milestones.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Reported revenue and cash provide evidence; supplier obligations and optional customer milestones reveal who bears conversion risk.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+        "content_hash": "14fc0a255a428b0eaa8d6a94bc659b88da07f4de8995a6775ae1714a62abf332"
+      }
+    },
+    {
+      "id": "aws-rubin-ga-20261201",
+      "title": "NVIDIA says Rubin is generally available on AWS; paid use is the next test",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "published_at": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
+      "source_id": "nvidia-aws-rubin-ga-20261201",
+      "source_name": "NVIDIA · AWS Rubin availability",
+      "source_role": "primary",
+      "lens": "capacity",
+      "relevance": "material",
+      "rank": 65,
+      "entities": [
+        "NVIDIA",
+        "Amazon"
+      ],
+      "ai_layers": [
+        "chips",
+        "infrastructure",
+        "models"
+      ],
+      "observation": "NVIDIA says EC2 P7-VeraRubin UltraServers and P7-Rubin instances became generally available December 1. AWS lists these product configurations on its public site.",
+      "summary": "A stated customer-access milestone, not a disclosed utilization or cash result.",
+      "implication": "Broader cloud access can turn shipped systems into billable workloads. Customer usage, availability by region and cash returns remain separate tests.",
+      "beneficiaries": "NVIDIA and AWS if customers use the new systems profitably; model developers if realized performance lowers task costs.",
+      "risks": "Limited regional capacity, migration costs and weak paid utilization could prevent hardware availability from producing attractive returns.",
+      "counterevidence": "AWS publishes specific P7 configurations and reservation/get-started paths; this is stronger evidence of a product rollout than an undated roadmap alone.",
+      "confirms": "Verified regional availability, paying workloads and disclosed utilization, pricing or collections.",
+      "refutes": "Access delays, poor workload economics or weak repeat usage.",
+      "uncertainty": "No account or reservation test was performed. Regions, deployed fleet size, occupancy, paid usage and revenue were not verified. Performance figures are vendor claims and are not needed for this conclusion.",
+      "claim_type": "NVIDIA general-availability statement, corroborating AWS product documentation; financial implications are analysis.",
+      "report_period": "December 1 rollout announcement; distinct August 26 expansion plan for 2027–28.",
+      "source_date_note": "NVIDIA article is dated December 1. The AWS product page is undated, accessed December 2; no publication date is invented for it.",
+      "access_note": "Full public NVIDIA article and historical expansion release read. AWS product descriptions/tables reviewed at https://aws.amazon.com/ec2/instance-types/p7/ without signing in, reserving capacity or testing a workload.",
+      "highlights": [
+        {
+          "title": "The two-million-GPU plan is older and still prospective",
+          "observation": "The August 26 release planned two million additional GPUs across AWS in 2027–28.",
+          "implication": "Do not count it as a new December commitment or as GPUs already delivered.",
+          "source_url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+          "source_date": "2026-08-26",
+          "claim_type": "Historical issuer plan, not completed deployment."
+        }
+      ],
+      "publication_note": "Separate from Azure preview and prior AWS earnings/Quick coverage. Hardware access does not establish downstream model profitability.",
+      "reading_review": {
+        "key_takeaway": "Broader cloud access can turn shipped systems into billable workloads. Customer usage, availability by region and cash returns remain separate tests.",
+        "worth_reading": "skim",
+        "rationale": "A dated cloud-access milestone is useful; utilization and financial returns are still undisclosed.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
+        "content_hash": "4d6f15319723f9872d8230ab6737261ff41ff2adbf86b3f5cb55b4419fff0f2a"
+      }
+    },
+    {
+      "id": "core-scientific-bridge-draw-20261130",
+      "title": "Core Scientific draws $925m; the bridge still needs a longer funding solution",
+      "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
+      "published_at": "2026-11-30",
+      "event_date": "2026-11-23",
+      "date_kind": "filing_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+      "source_id": "core-scientific-bridge-8k-20261130",
+      "source_name": "Core Scientific · financing filing",
+      "source_role": "primary",
+      "lens": "funding",
+      "relevance": "material",
+      "rank": 63,
+      "entities": [
+        "Core Scientific",
+        "Morgan Stanley"
+      ],
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The filing confirms $925m borrowed November 23 under a $1.125bn bridge; the remaining $200m is conditional.",
+      "summary": "Actual financing cash, with a 364-day maturity; not revenue or completed capacity.",
+      "implication": "The draw can support construction before tenant cash arrives. Refinancing and accepted delivery still determine whether the funding gap closes.",
+      "beneficiaries": "Core Scientific and project suppliers if the borrowed funds support timely completion.",
+      "risks": "The initial SOFR-plus-3.5% margin rises over time. Parent/subsidiary guarantees and first-priority liens on substantially all borrower/guarantor assets, subject to exceptions, leave risk beyond an isolated project.",
+      "counterevidence": "A disclosed draw is stronger than an undrawn commitment. Management still expects project bonds in early 2027; those bonds are not yet completed financing.",
+      "confirms": "Completed longer-term funding, accepted facilities and collected customer revenue.",
+      "refutes": "Refinancing delays, covenant pressure or construction delays despite new borrowing.",
+      "uncertainty": "No new customer utilization or amount actually spent is established. Further draws require specified conditions, including a $3bn market-capitalization threshold.",
+      "claim_type": "Filed financing terms and issuer draw confirmation; implications are analysis.",
+      "report_period": "November 23 financing event; November 30 filing and release.",
+      "source_date_note": "December 1 discovery does not change the November 23 event or November 30 publication date.",
+      "access_note": "Complete 8-K summary read on the issuer-hosted public filing. Underlying Exhibit 10.1 agreement not reviewed; ordinary HTTP200 source response hashed without retaining raw text.",
+      "highlights": [
+        {
+          "title": "Borrowed cash is not permanent funding",
+          "observation": "The November 30 release says project bonds are expected in early 2027.",
+          "implication": "Watch completed refinancing before treating this short bridge as a durable capital solution.",
+          "source_url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/novemberfinancingfacilit.htm",
+          "source_date": "2026-11-30",
+          "claim_type": "Management financing expectation; not a closed bond issue."
+        }
+      ],
+      "publication_note": "Distinct primary financing update; no duplicate of Applied Digital or CoreWeave financing and no model of customer profitability.",
+      "reading_review": {
+        "key_takeaway": "The draw can support construction before tenant cash arrives. Refinancing and accepted delivery still determine whether the funding gap closes.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Concrete financing and delivery distinctions; remaining evidence gaps are explicit.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+        "content_hash": "29efd0146481b24cccc6bacee4ffe54ceaf9c8c986be6e1400044f483a8eb8a6"
+      }
+    },
+    {
+      "id": "hut8-ai-lease-20261201",
+      "title": "Hut 8 signs an AI lease; energized power still needs the compute buildout",
+      "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
+      "published_at": "2026-12-01",
+      "event_date": "2026-12-01",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+      "source_id": "hut8-ai-lease-header-20261201",
+      "source_name": "Hut 8 · lease announcement",
+      "source_role": "primary",
+      "lens": "capacity",
+      "relevance": "material",
+      "rank": 64,
+      "entities": [
+        "Hut 8"
+      ],
+      "ai_layers": [
+        "energy",
+        "infrastructure",
+        "models"
+      ],
+      "observation": "Hut 8 announces an 18-year, $7.2bn lease with an unnamed frontier-model developer and approximately 200MW of energized, interconnected utility capacity.",
+      "summary": "The company targets Q2 2027 completion of its first in-house AI buildout.",
+      "implication": "Existing power and a signed lease reduce two development uncertainties. They do not establish completed AI halls, active customer workloads or collected rent.",
+      "beneficiaries": "Hut 8 and construction suppliers if the promised buildout reaches accepted service.",
+      "risks": "Construction execution, financing and tenant credit remain material.",
+      "counterevidence": "The issuer describes energized power rather than only a grid application; the AI conversion remains ahead.",
+      "confirms": "Completed facilities, tenant acceptance, rent collections and disclosed financing terms.",
+      "refutes": "Missed construction targets, funding gaps or weak collections.",
+      "uncertainty": "Only introductory primary text reviewed. Tenant identity, guarantees, commencement and termination terms, prepayments, funding completion, IT load and actual usage were not verified.",
+      "claim_type": "Issuer announcement and construction target; implications are analysis.",
+      "report_period": "December 1 announcement; prospective Q2 2027 buildout.",
+      "source_date_note": "December 1 is the announcement date; exact lease execution date was not established from the accessible primary text.",
+      "access_note": "Only official release heading, date and introductory bullets were available through the public reader. Full release, presentation and lease agreement not reviewed. Identified December 1 SEC 8-K could not be opened; ordinary HTTP request returned403 and that route was stopped. HTTP200 release-page hash retained; no raw content saved.",
+      "highlights": [
+        {
+          "title": "Power is ahead of compute",
+          "observation": "Hut 8 describes approximately 200MW of energized utility capacity and a Q2 2027 AI-buildout target.",
+          "implication": "Track accepted compute delivery separately from power availability.",
+          "source_url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
+          "source_date": "2026-12-01",
+          "claim_type": "Issuer capacity statement and construction target."
+        }
+      ],
+      "publication_note": "Narrow primary-supported addition. The 18-year contract headline is neither current revenue nor received cash. No identity or backing is borrowed from other Hut 8 projects.",
+      "reading_review": {
+        "key_takeaway": "Existing power and a signed lease reduce two development uncertainties. They do not establish completed AI halls, active customer workloads or collected rent.",
+        "worth_reading": "skim",
+        "rationale": "Concrete financing and delivery distinctions; remaining evidence gaps are explicit.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+        "content_hash": "373ac4263fd590ef6d3ce9f3f2a70744409472e169bd587d2906933babd23f15"
+      }
+    },
+    {
+      "id": "aws-quick-productivity-20261130",
+      "title": "AWS announces office tools; paid customer adoption remains the test",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "published_at": "2026-11-30",
+      "event_date": "2026-11-30",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
+      "source_id": "aws-quick-tools-20261130",
+      "source_name": "Amazon · AWS Quick",
+      "source_role": "primary",
+      "lens": "demand",
+      "relevance": "material",
+      "rank": 61,
+      "entities": [
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "HP"
+      ],
+      "ai_layers": [
+        "models",
+        "applications"
+      ],
+      "observation": "Amazon announced Quick Docs, Sheets and Slides. Docs customer preview starts in December 2026; Sheets and Slides follow in January 2027.",
+      "summary": "A new application offering, not broad availability or proven paid demand.",
+      "implication": "Embedding agents in everyday files could expand usage; subscriptions, retention and cost per completed task determine whether that becomes durable revenue.",
+      "beneficiaries": "AWS and business users if adoption and measurable savings follow.",
+      "risks": "Reliability, governance, switching costs and inference spending.",
+      "counterevidence": "Amazon reports over 150,000 internal monthly users of the technology behind Docs; internal use is not paid external adoption.",
+      "confirms": "Preview delivery, paying cohorts, renewals and independently measured productivity.",
+      "refutes": "Delayed access, weak repeat use or costs exceeding productivity gains.",
+      "uncertainty": "No new paid-seat, incremental-revenue or margin metric is established by these announcements.",
+      "claim_type": "Issuer product roadmap and internal-use claim; commercial implications are analysis.",
+      "report_period": "Product announcements; no new financial reporting period.",
+      "source_date_note": "Docs notice November 29; broader announcement November 30. Registration does not mean access has begun for every applicant.",
+      "access_note": "Relevant primary indexed excerpts read; not a complete article review. Direct HTTP200 response hashed; web-reader open failed and a separate normal browser locator timed out. No complete article or product demonstration review claimed.",
+      "highlights": [
+        {
+          "title": "Preview access is conditional",
+          "observation": "The November 29 Docs notice invites administrators to register; accepted applicants receive access starting in December.",
+          "implication": "Track actual access and paid conversion before inferring general availability.",
+          "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+          "source_date": "2026-11-29",
+          "claim_type": "Issuer preview-access terms; implication is analysis."
+        }
+      ],
+      "publication_note": "New source-backed application roadmap; no replacement of prior Amazon earnings or inference of infrastructure utilization.",
+      "reading_review": {
+        "key_takeaway": "Embedding agents in everyday files could expand usage; subscriptions, retention and cost per completed task determine whether that becomes durable revenue.",
+        "worth_reading": "skim",
+        "rationale": "Useful dated operating milestone to track; financing and paid-return evidence remain incomplete.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
+        "content_hash": "78c9e61be49c89af9f9c7b6570df0e02d18b75c8d25f5ecc441a51859c5c4a6e"
+      }
+    },
+    {
+      "id": "microchip-pmcs-plan-20261129",
+      "title": "Microchip plans a data-center carve-out; financing remains ahead",
+      "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+      "published_at": "2026-11-29",
+      "event_date": "2026-11-29",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
+      "source_id": "microchip-pmcs-plan-20261129",
+      "source_name": "Microchip · DCS separation plan",
+      "source_role": "primary",
+      "lens": "funding",
+      "relevance": "material",
+      "rank": 62,
+      "entities": [
+        "Microchip",
+        "PMC Solutions"
+      ],
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Microchip plans standalone PMC Solutions operations from April 1, 2027 and a conditional IPO within 12–18 months, retaining at least 80%.",
+      "summary": "A proposed capital-market route, not completed funding.",
+      "implication": "Separate reporting could clarify data-center economics; an IPO may fund growth but its proceeds, valuation and execution remain unknown.",
+      "beneficiaries": "PMCS and Microchip if greater focus and capital access improve operating returns.",
+      "risks": "Market conditions, separation costs, customer retention and order cancellations.",
+      "counterevidence": "Microchip improved its consolidated December-quarter sales outlook, but this is guidance rather than reported unit cash generation.",
+      "confirms": "Standalone operations, disclosed unit margins/cash, an IPO filing and completed financing.",
+      "refutes": "Delayed separation, weak orders or expensive funding undermine the plan.",
+      "uncertainty": "No IPO amount or unit financials disclosed. The November 30 call was not reviewed.",
+      "claim_type": "Issuer plan and financial guidance; implications are analysis.",
+      "report_period": "Fiscal Q3 ending December 31, 2026 guidance; prospective standalone operations.",
+      "source_date_note": "Issuer release dated November 29; November 30 media coverage does not reset that date.",
+      "access_note": "Complete issuer release read through public web reader and normal HTTP200 response hashed. November 30 conference call and SEC filings not reviewed.",
+      "highlights": [
+        {
+          "title": "Forecast improves, cash remains unreported",
+          "observation": "December-quarter net-sales guidance is now down 1% to up 1% sequentially, the upper half of the prior range.",
+          "implication": "A firmer company-wide forecast does not isolate AI demand or prove PMCS self-funding.",
+          "source_url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+          "source_date": "2026-11-29",
+          "claim_type": "Management guidance; no realized revenue or cash claim."
+        }
+      ],
+      "publication_note": "New planned corporate action versus the preserved archive; no funded debt, equity or revenue edge added.",
+      "reading_review": {
+        "key_takeaway": "Separate reporting could clarify data-center economics; an IPO may fund growth but its proceeds, valuation and execution remain unknown.",
+        "worth_reading": "skim",
+        "rationale": "Useful dated operating milestone to track; financing and paid-return evidence remain incomplete.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
+        "content_hash": "cb527a95524289606e4e22165dbf79f560a474236550587f7566cf46b6473c5e"
+      }
+    },
     {
       "id": "anthropic-ipo-expectations",
       "title": "Anthropic confirms IPO and supplier placement closed; execution is the next test",
@@ -242,489 +620,6 @@
       }
     },
     {
-      "id": "tensorwave-openai-20261116",
-      "title": "TensorWave adds an OpenAI customer commitment; delivery and funding remain separate",
-      "reviewed_at": "2026-11-17T13:16:42.048978+00:00",
-      "published_at": "2026-11-16T06:02:31-08:00",
-      "claim_type": "issuer announcement of signed agreement and future delivery targets; implications are inference",
-      "observation": "TensorWave says it signed a six-year agreement to provide OpenAI with 457 MW of dedicated AMD MI455X/Helios infrastructure across multiple U.S. sites. Initial capacity targets the first half of 2027 and full deployment early 2028.",
-      "implication": "A named customer commitment supports procurement planning and AMD's alternative compute ecosystem. TensorWave still must finance and deliver working capacity before contracted demand can become service revenue and cash; OpenAI's own downstream paid usage is a separate test.",
-      "uncertainty": "The announcement gives no contract dollar value, funding close, prepayment receipt, acceptance milestone, utilization, billing or collected-cash figure. It does not establish take-or-pay terms, termination rights or guarantees. Underlying executed agreements were not available in this review.",
-      "counterevidence": "A signed agreement with a named customer and TensorWave's existing AMD operations are more concrete than an uncontracted capacity plan. They do not independently establish that this deployment is financed or energized.",
-      "confirms": "Site-specific energized power, accepted GPU systems, disclosed financing closes and draws, followed by delivered service, invoices and collections would strengthen the conversion from commitment to cash.",
-      "refutes": "Missed delivery or acceptance milestones, cancellation disclosures, material changes to contract scope or inability to fund construction would weaken that conversion thesis.",
-      "url": "https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "source_id": "tensorwave-openai-release-20261116",
-      "source_name": "TensorWave · OpenAI infrastructure agreement",
-      "source_role": "primary",
-      "lens": "capacity",
-      "relevance": "material",
-      "rank": 3,
-      "entities": [
-        "TensorWave",
-        "OpenAI",
-        "AMD"
-      ],
-      "ai_layers": [
-        "energy",
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "event_date": "2026-11-16",
-      "summary": "A six-year, 457 MW agreement names OpenAI as customer; first service is targeted for H1 2027 and full deployment for early 2028.",
-      "beneficiaries": "AMD and its networking, memory and facility partners could benefit as systems are delivered.",
-      "risks": "TensorWave bears delivery and concentration risk; OpenAI depends on capacity arriving. Financing risk allocation is not disclosed.",
-      "source_date_note": "Agreement announced November 16. The issuer does not identify a separate signing date; the forecast delivery period is not the event date. Source updated November 16 at 11:13:27 Pacific; original review November 17. This is carried-forward reporting, not a November 18 deal.",
-      "access_note": "Full original article text read from the publicly delivered HTML's __NEXT_DATA__ page data, including the full plaintext article and exact publication/update metadata. No private API, login, contract or site-inspection access used.",
-      "publication_note": "November 16 announcement retained with its November 17 source review; no fresh financing or delivery is inferred.",
-      "highlights": [
-        {
-          "title": "Signed customer demand still needs a financed deployment",
-          "observation": "TensorWave says it signed a six-year agreement to provide OpenAI with 457 MW of dedicated AMD MI455X/Helios infrastructure across multiple U.S. sites. Initial capacity targets the first half of 2027 and full deployment early 2028.",
-          "implication": "Power, accepted systems and financing must converge before the capacity generates service revenue and cash.",
-          "source_url": "https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure",
-          "source_date": "2026-11-16",
-          "claim_type": "issuer announcement of signed agreement and future delivery targets; implications are inference"
-        },
-        {
-          "title": "No disclosed link to the terminated Fermi lease",
-          "observation": "The announcement names multiple U.S. sites without identifying them. The existing Fermi story describes a separate TensorWave lease termination.",
-          "implication": "Do not connect the 457 MW to Matador or assume a terminated lease has been reinstated.",
-          "source_url": "https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure",
-          "source_date": "2026-11-16",
-          "claim_type": "source boundary and separate historical context"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A named customer commitment supports procurement planning and AMD's alternative compute ecosystem. TensorWave still must finance and deliver working capacity before contracted demand can become service revenue and cash; OpenAI's own downstream paid usage is a separate test.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the specific contractual or regulatory conditions; these dated announcements do not establish new operating capacity or cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-18T13:21:34.621682+00:00",
-        "content_hash": "d04efd5840f26fb3fe39b09a60e8dff8576201d89e174e8fe269eea87f9c4bc2"
-      }
-    },
-    {
-      "id": "bis-remote-access-20261116",
-      "title": "Customer eligibility becomes another test between installed chips and billable compute",
-      "reviewed_at": "2026-11-17T13:16:42.048978+00:00",
-      "published_at": "2026-11-16",
-      "claim_type": "government announcement and on-display regulatory text; business consequences are inference",
-      "observation": "BIS posted an interim final rule addressing remote access to advanced computing through overseas data centers. The on-display text adds specified customer/end-use and destination licensing requirements, alongside due-diligence obligations and stated exceptions.",
-      "implication": "Installed chips and willing customers do not by themselves ensure legally serviceable demand. Customer eligibility and licensing may affect onboarding, deployment timing and collections, adding another dependency for operators and lenders financing capacity.",
-      "uncertainty": "This was a targeted review of the rule's opening restrictions and timing provisions, not a complete legal analysis. Final effective publication, company-specific exposure, licenses, affected revenue, cancellations and impairment amounts are unverified. The text is not a universal ban on overseas AI computing.",
-      "counterevidence": "The posted text includes case-by-case licensing and specified exceptions, including a reporting-conditioned exception for certain U.S.-headquartered recipients in the five newly listed destinations. Restrictions therefore do not establish that all capacity or customer revenue is lost.",
-      "confirms": "Final official publication and implementing guidance, followed by company disclosures of license decisions, customer reallocation, delivery changes or lost collections would establish the actual operating effect.",
-      "refutes": "Approved licenses, qualifying exceptions, replacement customers and continued deliveries or collections would weaken a broad revenue-loss thesis.",
-      "url": "https://media.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "source_id": "bis-remote-access-release-20261116",
-      "source_name": "BIS · remote-access rule and public-inspection text",
-      "source_role": "primary",
-      "lens": "policy",
-      "relevance": "material",
-      "rank": 4,
-      "entities": [
-        "BIS",
-        "AI infrastructure operators"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "event_date": "2026-11-16",
-      "summary": "BIS announced remote-computing controls on November 16. At the November 17 status review, the text was unpublished and scheduled for November 19.",
-      "beneficiaries": "Operators with eligible customers and documented compliance may have a relative execution advantage.",
-      "risks": "Suppliers, overseas data-center operators and lenders face customer-mix, licensing and collection-timing uncertainty; no specific loss is quantified.",
-      "source_date_note": "BIS announcement November 16; official public-inspection status reviewed November 17 says unpublished and scheduled for November 19. The posted rule makes effectiveness depend on Federal Register publication; this is not confirmation it is already effective. Source review remains November 17; no new effective-date verification is claimed.",
-      "access_note": "BIS release fully read; original 132-page PDF retained with targeted review of printed pages 1–14, particularly dates on page 3 and controls/exceptions on pages 7–11. Federal Register public-inspection status read through a permitted public reader. Direct HTTP to that status page redirected to an access page and is not treated as document evidence; no bypass attempted.",
-      "publication_note": "Carried-forward November 16 announcement and November 17 status review. The rule is not represented as already effective.",
-      "highlights": [
-        {
-          "title": "Customer eligibility matters alongside physical readiness",
-          "observation": "BIS posted an interim final rule addressing remote access to advanced computing through overseas data centers. The on-display text adds specified customer/end-use and destination licensing requirements, alongside due-diligence obligations and stated exceptions.",
-          "implication": "Installed computing capacity may still need eligible workloads and authorizations before producing billable service.",
-          "source_url": "https://media.bis.gov/media/documents/rin-0694-ak50.pdf",
-          "source_date": "2026-11-16",
-          "claim_type": "government announcement and on-display regulatory text; business consequences are inference"
-        },
-        {
-          "title": "Publication timing and exceptions limit the conclusion",
-          "observation": "The November 17 public-inspection record marked the rule unpublished and scheduled for November 19. The on-display text ties effectiveness to publication and includes licensing pathways and exceptions.",
-          "implication": "This is neither confirmation of current effectiveness nor a universal overseas-computing ban; company-specific revenue effects remain unquantified.",
-          "source_url": "https://www.federalregister.gov/public-inspection/2026-23529/addressing-remote-access-to-advanced-semiconductors",
-          "source_date": "2026-11-17",
-          "claim_type": "dated government publication status and targeted text review"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Installed chips and willing customers do not by themselves ensure legally serviceable demand. Customer eligibility and licensing may affect onboarding, deployment timing and collections, adding another dependency for operators and lenders financing capacity.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the specific contractual or regulatory conditions; these dated announcements do not establish new operating capacity or cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-18T13:21:34.621682+00:00",
-        "content_hash": "116a1989969574ba4a5f8bab59b67e47d99b9c0fd06511f706623182153dc7bd"
-      }
-    },
-    {
-      "id": "bdit-aws-jv-20261116",
-      "title": "AWS plans a property-capital transfer while keeping the lease obligation",
-      "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/d115778dex991.htm",
-      "published_at": "2026-11-16",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-16T15:01:17.001575+00:00",
-      "source_id": "bdit-aws-jv-20261116",
-      "source_name": "Blackstone Digital Infrastructure Trust · AWS portfolio agreement",
-      "source_role": "primary",
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 5,
-      "entities": [
-        "Blackstone Digital Infrastructure Trust",
-        "Amazon",
-        "AWS"
-      ],
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "BXDC signed to acquire 75% of two AWS joint ventures in a transaction valued around $5bn. The ventures cover 13 newly built powered shells.",
-      "summary": "AWS retains 25% and leases the full portfolio; closing is expected in Q4, subject to conditions.",
-      "implication": "Property investors gain contracted rent exposure; AWS can release property capital but retains payment obligations. Neither proves end-customer compute usage.",
-      "beneficiaries": "Inference: AWS gains capital flexibility if closing occurs; BXDC gains a long-term tenant.",
-      "risks": "Investors retain property, residual-value and tenant-credit exposure; AWS still must earn returns above lease and computing costs.",
-      "counterevidence": "An identified hyperscaler tenant and newly built assets offer stronger contractual support than an unleased development plan.",
-      "confirms": "Closing, rent collection and demonstrated productive occupancy would strengthen the financing-to-returns case.",
-      "refutes": "Closing failure, rent stress or weak use of the facilities would weaken it.",
-      "uncertainty": "The announcement establishes no completed sale, cash proceeds or utilization. The reported transaction value is not a verified cash payment.",
-      "source_date_note": "November 16 announcement and review. Q4 2026 closing remains prospective; no market quote used.",
-      "access_note": "Full original SEC exhibit read, including closing conditions; underlying purchase and lease contracts not reviewed.",
-      "claim_type": "Issuer-disclosed signed transaction and planned leases; implications are inference",
-      "highlights": [
-        {
-          "title": "Lease duration is not usage",
-          "observation": "The triple-net lease has a 12-year initial term and 32-year fully extended term. The longer term includes extensions.",
-          "implication": "Contracted property income and future renewals are distinct from measured compute demand.",
-          "claim_type": "issuer lease terms",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/d115778dex991.htm",
-          "source_date": "2026-11-16"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Property investors gain contracted rent exposure; AWS can release property capital but retains payment obligations. Neither proves end-customer compute usage.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the contract stages, who bears the obligations and the evidence needed before assuming delivered capacity or durable returns.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-16T15:04:43.937010+00:00",
-        "content_hash": "6250097eb0f650b63a05bf9b21ef03776807ad8933fce653df550099769e07f7"
-      }
-    },
-    {
-      "id": "corvex-take-or-pay-20261116",
-      "title": "Corvex links a customer contract to deployment financing; delivery remains ahead",
-      "url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026120168/ea031185401ex99-1.htm",
-      "published_at": "2026-11-16",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-16T15:01:17.001575+00:00",
-      "source_id": "corvex-take-or-pay-20261116",
-      "source_name": "Corvex · customer agreement and proposed deployment financing",
-      "source_role": "primary",
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 6,
-      "entities": [
-        "Corvex",
-        "USD.AI",
-        "NVIDIA"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "observation": "Corvex announced a $103m, three-year take-or-pay contract with an unnamed inference platform and a planned $78m deployment.",
-      "summary": "The announced package includes $26m customer prepayment and $38m committed debt; service is expected by Q1 2027’s end.",
-      "implication": "Contract protections can attract financing before usage is proven. Corvex still bears delivery risk, while the customer owes for reserved capacity under the stated terms.",
-      "beneficiaries": "Inference: Corvex and equipment suppliers benefit if funding closes and accepted capacity starts billing.",
-      "risks": "Customer credit, contract rights, equipment delivery and acceptance can interrupt collections; project lenders rely on collateral and cash generation.",
-      "counterevidence": "Take-or-pay terms and a financing commitment provide more support than an uncontracted capacity proposal.",
-      "confirms": "Verified funds received, accepted deployment and sustained collections would support the financing model.",
-      "refutes": "Failed financing, delayed acceptance or contract reductions would weaken it.",
-      "uncertainty": "The release does not establish prepayment receipt or debt funding. Take-or-pay is subject to performance and contract rights, not guaranteed realized revenue.",
-      "source_date_note": "November 16 announcement and review; Q1 2027 service timing is management’s expectation.",
-      "access_note": "Full original SEC exhibit and financing/acceptance cautions read. Underlying customer and loan contracts not reviewed.",
-      "claim_type": "Issuer contract disclosure, financing commitment and forward deployment target; implications are inference",
-      "highlights": [
-        {
-          "title": "The financing package is not collected revenue",
-          "observation": "USD.AI’s three-year asset-backed debt commitment is nonrecourse to Corvex Inc.; Corvex intends to provide the remaining $14m deployment cost.",
-          "implication": "Nonrecourse limits parent exposure under the stated structure; it does not remove execution risk or establish completed funding.",
-          "claim_type": "issuer financing terms and plan",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1734750/000121390026120168/ea031185401ex99-1.htm",
-          "source_date": "2026-11-16"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Contract protections can attract financing before usage is proven. Corvex still bears delivery risk, while the customer owes for reserved capacity under the stated terms.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the contract stages, who bears the obligations and the evidence needed before assuming delivered capacity or durable returns.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-16T15:04:43.937010+00:00",
-        "content_hash": "b6bb207b2e04a2165078d932669b6e8f32de11e70deabcc333893e34764ecc1a"
-      }
-    },
-    {
-      "id": "fermi-tenant-funding-20261112",
-      "title": "Fermi’s customer LOI does not clear its land and financing deadlines",
-      "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
-      "published_at": "2026-11-12",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "source_id": "fermi-10q-20261112",
-      "source_name": "Fermi · November 12 Form 10-Q",
-      "source_role": "primary",
-      "reviewed_at": "2026-11-15T13:17:33.826111+00:00",
-      "lens": "funding",
-      "relevance": "material",
-      "entities": [
-        "Fermi",
-        "TensorWave",
-        "AMD"
-      ],
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The filing identifies a nonbinding 600 MW customer LOI dated November 10 and confirms TensorWave’s lease ended that day.",
-      "summary": "An amendment removed one trigger; distinct land, customer-contract and project-financing conditions remain.",
-      "implication": "A proposed customer can support fundraising without satisfying the contracts that keep land and equipment available. Follow each condition through binding documents and cash.",
-      "beneficiaries": "Inference: Fermi and suppliers benefit if definitive agreements and financing support construction.",
-      "risks": "Losing land rights, accelerated repayment or collateral remedies could interrupt delivery before customer revenue begins.",
-      "counterevidence": "No payment default occurred and no turbine-facility default continued as of November 12. The October amendment eased one trigger; new customer agreements show continued interest.",
-      "confirms": "Unsatisfied conditions, demanded prepayment or lost site rights would confirm the risk to delivery.",
-      "refutes": "Executed tenant agreements, granted notice to proceed and completed phase-one financing would reduce that risk.",
-      "uncertainty": "Terms are as disclosed November 12, not a prediction of default. New customer cash receipt remains unverified. Standalone executed amendment exhibits and a full earnings call were not reviewed.",
-      "report_period": "Quarter ended September 30, 2026; subsequent events disclosed through November 12.",
-      "claim_type": "Issuer-disclosed contractual conditions and amendments; implications are analysis",
-      "access_note": "Direct original SEC HTML and current public submissions metadata retrieved successfully. Targeted review of Notes 5, 6 and 9; related MD&A, risk factors, defaults and exhibit index. No full-filing, full-call or standalone amendment-exhibit review claimed.",
-      "source_date_note": "Filed November 12; October 9 and November 6 amendments, November 10 customer events; reviewed November 15. This is additional review of prior events.",
-      "highlights": [
-        {
-          "title": "Three stages, not one cash total",
-          "claim_type": "issuer agreement status",
-          "observation": "The $200m prepayment and $15m development agreements are signed; a $90m materials agreement and definitive long-term lease remain unfinished.",
-          "implication": "Do not sum these as received cash or recognized revenue.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Power remains a delivery milestone",
-          "claim_type": "issuer development plan",
-          "observation": "The initial 600 MW is planned for development beginning in 2027; land-lease conditions precede vertical construction.",
-          "implication": "Planned capacity does not demonstrate energized power or paying compute usage.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "One trigger removed; project financing still required",
-          "claim_type": "amended contractual condition",
-          "observation": "The October 9 amendment removed the November 10 lease/offtake trigger. Fully committed phase-one financing sufficient with equity for at least 400 MW remains due February 10, 2027.",
-          "implication": "Removing a near-term trigger does not finance the project.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Two separate December 31 conditions",
-          "claim_type": "contractual conditions",
-          "observation": "Keystone requires an approved customer agreement or prepayment. TTU requires notice to proceed, including a tenant lease of at least 200 MW; that lease condition remained unsatisfied.",
-          "implication": "Customer approval and land permission are distinct. An LOI does not establish either.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Hillcore deadline was extended",
-          "claim_type": "amended framework agreement",
-          "observation": "A November 6 amendment moved Hillcore definitive-documentation timing to December 18, 2026, subject to further mutual written extension.",
-          "implication": "The framework remains conditional; do not treat the older deadline as a current breach or planned power as delivered.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
-          "source_date": "2026-11-12"
-        }
-      ],
-      "publication_note": "November 12 release and filed subsequent-event terms reviewed November 14–15; retained dates distinguish discovery from event timing.",
-      "rank": 7,
-      "reading_review": {
-        "key_takeaway": "A proposed customer can support fundraising without satisfying the contracts that keep land and equipment available. Follow each condition through binding documents and cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the contract stages, who bears the obligations and the evidence needed before assuming delivered capacity or durable returns.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-16T15:04:43.937010+00:00",
-        "content_hash": "a4f6293b5c5f9586ca52a0109039a9a7c6c808df77ed9638680a2b55e93a2599"
-      }
-    },
-    {
-      "id": "ai-credit-selectivity-20261025",
-      "title": "The Fed flags AI financing exposure beyond reported debt",
-      "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
-      "published_at": "2026-11-13",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "source_id": "fed-financial-stability-20261113",
-      "source_name": "Federal Reserve · November Financial Stability Report",
-      "source_role": "primary",
-      "lens": "funding",
-      "relevance": "material",
-      "observation": "The Fed highlights growing lease, guarantee and project-finance links between large technology firms and weaker-credit developers.",
-      "summary": "A new official assessment adds contingent obligations to the earlier evidence of selective credit tightening.",
-      "implication": "Follow who must pay when a project disappoints. A guarantor may absorb losses that are not obvious in its reported debt.",
-      "beneficiaries": "Inference: operators with reliable collections and clearly funded obligations remain better placed to finance delivery.",
-      "risks": "Correlated customer, developer and supplier obligations can transmit a project failure across the network.",
-      "counterevidence": "The Fed also says stronger technology firms may absorb losses and cushion the wider financial system. Its overall banking assessment remains sound and resilient; this is not a forecast of an AI-sector default wave.",
-      "confirms": "Activated guarantees, troubled leases or larger disclosed contingent obligations would support the transmission-risk concern.",
-      "refutes": "Strong cash generation and delivery without recourse claims would weaken the adverse scenario.",
-      "uncertainty": "The report assesses vulnerabilities, not default probabilities or a current financing freeze. Undiscounted commitments are not comparable to discounted debt and must not be summed as one cash bill.",
-      "entities": [
-        "OpenAI",
-        "Anthropic",
-        "SpaceX",
-        "Nebius",
-        "Crusoe"
-      ],
-      "rank": 8,
-      "reviewed_at": "2026-11-14T13:26:26.885646+00:00",
-      "claim_type": "Federal Reserve financial-stability assessment; implications are analysis",
-      "source_date_note": "Published November 13; report information generally through October 28. Box 2.2 obligations chart ends at Q2 2026. Review November 14; historical October/November sources remain dated below.",
-      "access_note": "Targeted primary PDF reader review of overview and Box 2.2, printed pages 23–25, including footnotes. Direct PDF download returned 403; the original report remained accessible through the ordinary public reader. No full-report or visual chart review claimed.",
-      "ai_layers": [
-        "energy",
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "highlights": [
-        {
-          "title": "Investor warning: GPUs can arrive before power and customers",
-          "observation": "Chamath links capitalization, customer-contract timing and power delays to possible idle GPUs, weak returns and consolidation. Forecasts and conditional rumors remain attributed to him.",
-          "claim_type": "investor opinion",
-          "implication": "Check energized MW and contracted paying demand against GPU deliveries and financing costs.",
-          "source_url": "https://x.com/chamath/status/2114389987563381004",
-          "source_date": "2026-10-25"
-        },
-        {
-          "title": "Executive claim: SpaceX’s broader revenue supports credit",
-          "observation": "Musk says SpaceX closed $40 billion of GPU debt using its investment-grade, Starlink and launch credit profile. A closing document was not independently verified.",
-          "claim_type": "unconfirmed executive financing claim",
-          "implication": "Do not count the claimed facility as confirmed incremental debt or add it to previously reported obligations.",
-          "source_url": "https://x.com/elonmusk/status/2114434646914068862",
-          "source_date": "2026-10-25"
-        },
-        {
-          "title": "Counterevidence: Nebius secured a short-term facility",
-          "observation": "Nebius announced a $3.5 billion Citi facility with 364-day maturity. The margin starts at SOFR plus 2.75% and can rise to 3.50%; the company cites over $40 billion of investment-grade customer contracts.",
-          "claim_type": "company financing announcement",
-          "implication": "Credit is available to at least some operators, while refinancing and contract-to-cash risks remain.",
-          "source_url": "https://nebius.com/newsroom/nebius-secures-3-5-billion-financing-facility-with-citi",
-          "source_date": "2026-10-22"
-        },
-        {
-          "title": "Counterevidence: Crusoe financed power equipment",
-          "observation": "Crusoe and Neuberger announced a $700 million facility secured by ordered generation equipment for AI factories.",
-          "claim_type": "company financing announcement",
-          "implication": "Collateral and power assets can unlock credit without proving energized capacity, utilization or profitability.",
-          "source_url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
-          "source_date": "2026-10-22"
-        },
-        {
-          "title": "November 9: lenders scrutinize contract protections",
-          "claim_type": "Attributed Reuters reporting, partly anonymous sources; historical opinions and company announcements remain separately labeled",
-          "observation": "Reuters reports some lenders are reluctant to add AI exposure and are scrutinizing cash flows, delivery deadlines and customer termination rights. Some accounts rely on unnamed sources.",
-          "implication": "A prominent customer or backstop alone may not secure financing. Projects must show cash generation and contract protections that survive delays.",
-          "source_url": "https://www.investing.com/news/stock-market-news/banks-investors-grow-wary-of-ai-debt-spooked-by-marketselloff-5011246",
-          "source_date": "2026-11-09"
-        },
-        {
-          "title": "November 13: support can shift losses to stronger firms",
-          "claim_type": "Federal Reserve assessment",
-          "observation": "The report describes leases, residual-value guarantees and equity links that help weaker developers obtain financing while exposing stronger counterparties to losses.",
-          "implication": "Track enforceable obligations and cash coverage; circular relationships alone do not establish fictitious revenue.",
-          "source_url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
-          "source_date": "2026-11-13"
-        }
-      ],
-      "publication_note": "Same-ID credit update. All four original dated highlights retained; November 9 Reuters evidence added as a dated highlight before the new Fed assessment.",
-      "reading_review": {
-        "key_takeaway": "Follow who must pay when a project disappoints. A guarantor may absorb losses that are not obvious in its reported debt.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the contract stages, who bears the obligations and the evidence needed before assuming delivered capacity or durable returns.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-16T15:04:43.937010+00:00",
-        "content_hash": "80db14b0f4b49d5297f606d86d671a5dfe71e7d586b8da9b5f775d8a0e2914ec"
-      }
-    },
-    {
-      "id": "openai-wallet-rollout-20261113",
-      "title": "OpenAI adds agent checkout; transaction economics remain unmeasured",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet/",
-      "published_at": "2026-11-13",
-      "event_date": "2026-11-13",
-      "report_period": null,
-      "quote_as_of": null,
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-14T13:24:01.789134+00:00",
-      "source_name": "OpenAI · ChatGPT Wallet announcement",
-      "source_role": "primary",
-      "lens": "applications",
-      "entities": [
-        "OpenAI",
-        "Visa",
-        "Mastercard",
-        "American Express"
-      ],
-      "ai_layers": [
-        "applications",
-        "models"
-      ],
-      "claim_type": "issuer-reported product rollout; implications are inference",
-      "observation": "OpenAI says Wallet began rolling out November 13 through dots for US Pro subscribers aged 18+ with eligible US cards. Each purchase requires approval; agents receive payment tokens rather than actual card details.",
-      "implication": "Agent checkout creates a potential route from recommendations to purchases. Payment networks and merchants may benefit if completed transactions increase; no incremental revenue is established.",
-      "counterevidence": "The issuer says website access and payment-risk systems can still block transactions. Fully delegated purchasing remains a future expectation.",
-      "uncertainty": "No Wallet transaction volume, conversion rate, take rate, revenue or ROI disclosed. Security claims are issuer statements, not an independent audit.",
-      "beneficiaries": "Inference: participating payment networks, compatible merchants and payment-risk providers if adoption converts into incremental transactions.",
-      "risks": "Failed checkouts, fraud controls, cancellations and limited availability could constrain adoption.",
-      "confirms": "Disclosed completed purchases, repeat use and incremental merchant economics would support commercial significance.",
-      "refutes": "Persistently weak completion, high declines or negligible repeat use would weaken it.",
-      "source_date_note": "Announcement and initial rollout November 13; reviewed November 14. No financial reporting period or market quote used.",
-      "access_note": "Issuer article body and availability section read through supported public web reader. Direct urllib HTML returned HTTP 403 once; no retry/bypass. No payment, account or purchase action.",
-      "source_id": "openai-wallet-release-20261113",
-      "rank": 9,
-      "relevance": "material",
-      "summary": "A limited rollout connects agent recommendations with approved purchases; commercial performance remains undisclosed.",
-      "highlights": [
-        {
-          "title": "Checkout access is not demonstrated adoption",
-          "claim_type": "issuer product rollout and availability",
-          "observation": "OpenAI says Wallet began rolling out November 13 through dots for US Pro subscribers aged 18+ with eligible US cards. Each purchase requires approval; agents receive payment tokens rather than actual card details.",
-          "implication": "A new purchase route may help merchants and payment providers only if users complete and repeat transactions.",
-          "source_url": "https://openai.com/index/introducing-chatgpt-wallet/",
-          "source_date": "2026-11-13"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Agent checkout creates a potential route from recommendations to purchases. Payment networks and merchants may benefit if completed transactions increase; no incremental revenue is established.",
-        "worth_reading": "skim",
-        "rationale": "Skim the rollout boundaries; transaction adoption and economics are not yet disclosed.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-16T15:04:43.937010+00:00",
-        "content_hash": "07cb83a78ece1fb0261c63c2428a3657cab698cae434a5e8e52c0d832c049c21"
-      }
-    },
-    {
       "id": "nvidia-gtc-berlin-20261021",
       "title": "Huang returns to NVIDIA; investigations and operating tests remain",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
@@ -840,88 +735,6 @@
       "report_period": "Governance event November22; announcement and filing November23; no new financial reporting period"
     },
     {
-      "id": "nscale-credit-talks-20261030",
-      "title": "Nscale discloses an Anthropic funding gap and a power-related contract loss",
-      "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-      "source_id": "nscale-s1a-20261112",
-      "source_name": "Nscale · November 12 SEC prospectus amendment",
-      "source_role": "primary",
-      "published_at": "2026-11-12",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-13T13:53:36.576037+00:00",
-      "entities": [
-        "NVIDIA",
-        "Nscale",
-        "Anthropic",
-        "Microsoft"
-      ],
-      "ai_layers": [
-        "energy",
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 14,
-      "observation": "Nscale says financing for its Anthropic agreements lacks binding commitments. A $3.22bn Microsoft statement of work was terminated after a power allocation was withdrawn.",
-      "summary": "Newly reviewed November 12 filing; exact termination date is unspecified.",
-      "implication": "A signed customer contract still needs financing and reliable power before it becomes revenue.",
-      "claim_type": "filed company disclosures; implications are analysis",
-      "report_period": "Contract status in November 12, 2026 preliminary prospectus",
-      "beneficiaries": "Nscale, construction and power suppliers could benefit if financing closes and work progresses; Anthropic gains only if useful capacity arrives.",
-      "risks": "Construction delays can postpone customer fees while financing costs continue. A guarantor may absorb losses; terms determine its actual exposure.",
-      "counterevidence": "Other Microsoft contracts remain intact; Nscale reports prior financing through several channels.",
-      "confirms": "A signed instrument with a cap, expiry and recourse, followed by debt funding, energized capacity, customer acceptance and collections, would strengthen the financing-to-revenue case.",
-      "refutes": "Failed financing, missed delivery dates or service failures could weaken the project’s ability to turn contracts into collected cash.",
-      "uncertainty": "Neither the reported guarantee nor future tranche closing is verified. This was a targeted contract review, not a full prospectus analysis.",
-      "source_date_note": "Filed November 12; reviewed November 13. Historical October reporting and August/September contracts retain their original dates below.",
-      "access_note": "SEC public text reader: cover and selected customer-contract/financing sections read; no original-byte archive or complete financial-statement review claimed.",
-      "highlights": [
-        {
-          "title": "Fees depend on accepted capacity",
-          "observation": "Anthropic’s October 26 S-1 describes August Nscale agreements for up to $44.6bn through 2033. Fees accrue only when capacity is delivered and accepted; Nscale must pursue qualifying financing. Delivery and service failures are among the limited exit grounds.",
-          "implication": "The existing map already records this contract ceiling. It is not an unconditional cash balance, and no new guarantee or speculative second contract should be added to it.",
-          "claim_type": "filed historical contract terms; implication is analysis",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-          "source_date": "2026-10-26"
-        },
-        {
-          "title": "Earlier financing has a different instrument and date",
-          "observation": "Nscale’s September 25 announcement described $3.36bn of convertible financing: $2.36bn at initial closing and a $1bn NVIDIA commitment expected in mid-November. Conversion is tied to an IPO.",
-          "implication": "Convertible funding and a contingent guarantee carry different economics. Neither proves the full construction budget is available or a factory is delivering paid compute.",
-          "claim_type": "historical issuer announcement; future tranche timing is a plan",
-          "source_url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
-          "source_date": "2026-09-25"
-        },
-        {
-          "title": "Customer commitments still require financing",
-          "observation": "The up-to-$44.6bn Anthropic agreements lack binding financing commitments; delivery and sustained uptime failures permit termination.",
-          "implication": "Contract value is not financed capacity or cash.",
-          "claim_type": "filed contract and financing status",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "One power-linked contract was terminated",
-          "observation": "The $3.22bn Loughton statement of work ended after its connection date and power allocation were withdrawn; other Microsoft statements were unaffected.",
-          "implication": "This is a site-specific delivery failure, not evidence of a general demand collapse.",
-          "claim_type": "company disclosure; termination date unspecified",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-          "source_date": "2026-11-12"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A signed customer contract still needs financing and reliable power before it becomes revenue.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Relevant to how the buildout is funded. Read what is proposed versus already closed, and keep supplier support distinct from delivered capacity or revenue.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-13T14:00:27.537204+00:00",
-        "content_hash": "fc591365b297d41b60f822011341c3f8dee91a031f8d04095b4587d2badc776d"
-      }
-    },
-    {
       "access_note": "Complete SEC 8-K public-reader text reviewed, including Item 8.01 and signature. Saved reader text and hashes document access; original HTML bytes were not retrieved. No additional exhibits are attached to this disclosure. Earlier financing source reviews are retained without new verification.",
       "ai_layers": [
         "chips",
@@ -1035,103 +848,6 @@
         "content_hash": "c465415e00c4de754c9894f1e397a5abe9fc6cdad23b949d72cb3d9f72371b82"
       },
       "report_period": "November 18 earliest reported event; November 23 filing; future litigation and issuance conditions"
-    },
-    {
-      "id": "nebius-q3-20261112",
-      "title": "Nebius grows revenue; power delays push the next ramp into 2027",
-      "url": "https://assets.nebius.com/assets/e2ac679c-fc62-4799-ba0e-6611e59c6863/Nebius-2026-Q3.pdf",
-      "published_at": "2026-11-12",
-      "event_date": "2026-11-12",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "source_id": "nebius-q3-release-20261112",
-      "source_name": "Nebius · Q3 results and shareholder letter",
-      "source_role": "primary",
-      "reviewed_at": "2026-11-12T13:29:31.641132+00:00",
-      "lens": "funding",
-      "entities": [
-        "Nebius",
-        "Microsoft",
-        "Bloom Energy"
-      ],
-      "ai_layers": [
-        "energy",
-        "chips",
-        "infrastructure"
-      ],
-      "rank": 16,
-      "relevance": "material",
-      "observation": "For the quarter ended September 30, revenue rose 571% to $980.8m. Approximately $325m came from nonrecurring initial work deploying Nebius technology on partners’ funded capacity.",
-      "summary": "For the quarter ended September 30, revenue rose 571% to $980.8m. Approximately $325m came from nonrecurring initial work deploying Nebius technology on partners’ funded capacity.",
-      "implication": "Power delivery, recurring sales and collections will determine whether rapid revenue growth produces durable cash returns. Expansion still needs financing.",
-      "beneficiaries": "Inference: accepted deployments support compute, equipment and power suppliers; benefits depend on delivery and customer payment.",
-      "risks": "Power delays, slow collections, nonrecurring revenue and financing costs can leave cash returns behind reported growth.",
-      "counterevidence": "Management reports four new revenue-generating sites. Positive Q3 operating profit and continuing customer contracts counter a no-demand thesis.",
-      "confirms": "Accepted New Jersey tranches, stronger collections and recurring revenue growth would strengthen the case for durable monetization.",
-      "refutes": "Further delivery delays, weak collections or greater dependence on one-off fees would weaken it.",
-      "uncertainty": "No fleet utilization or customer-level AI return is established. Contracted power and forecast financing are not operating capacity or cash received.",
-      "report_period": "Three months ended September 30, 2026; guidance as of November 12, 2026",
-      "claim_type": "unaudited reported results; management operational claims and forecasts; implications are analysis",
-      "access_note": "Original issuer earnings PDF and full shareholder letter reviewed, including financial tables; critical guidance and rollout pages visually checked. Full earnings call not reviewed.",
-      "source_date_note": "Published November 12. All revenue, operating cash and investment figures below cover Q3 ended September 30; cash balance is September 30. Delivery and funding forecasts are dated November 12.",
-      "highlights": [
-        {
-          "title": "A third of revenue is nonrecurring",
-          "claim_type": "reported results and management revenue description",
-          "observation": "About $325m of $980.8m revenue comes from the initial rollout on partner-funded capacity. AI cloud revenue was $973.8m.",
-          "implication": "Do not annualize all quarterly revenue as recurring GPU rental or paid compute consumption.",
-          "source_url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Quarterly investment exceeds operating cash",
-          "claim_type": "reported cash flows and calculation",
-          "observation": "Q3 operating cash was minus $273.0m; cash purchases of PP&E and intangibles were $7.3004bn. Their difference is minus $7.5734bn, calculated.",
-          "implication": "This is not company-defined free cash flow or lease-inclusive investment. September cash was $7.4256bn, excluding $1.2155bn restricted cash.",
-          "source_url": "https://assets.nebius.com/assets/e2ac679c-fc62-4799-ba0e-6611e59c6863/Nebius-2026-Q3.pdf",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Operating profit is not cash generation",
-          "claim_type": "reported GAAP and non-GAAP results; accounting policy",
-          "observation": "Q3 operating profit was $50.4m and adjusted EBITDA $465.8m. Server/network useful life became five years in 2026, versus four previously.",
-          "implication": "Positive operating profit matters, but depreciation assumptions and working capital affect the link to cash returns.",
-          "source_url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Power transition delays customer delivery",
-          "claim_type": "management operational claim and forecast",
-          "observation": "Nebius expects over half of Microsoft-contracted New Jersey capacity by year-end; remaining tranches move to Q2 2027. Some temporary generation was retired; Bloom generation is online and scaling.",
-          "implication": "Partial power progress is not full contract delivery. Existing customer contracts remain in place, according to management.",
-          "source_url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Lower near-term revenue timing; higher investment",
-          "claim_type": "management guidance",
-          "observation": "2026 revenue is now expected at the low end of $3.0–3.4bn, with capex about $27bn versus $20–25bn previously. Initial 2027 guidance is $12–13bn revenue and $40–45bn capex.",
-          "implication": "Spending precedes the delayed ramp; these forecasts do not establish delivered capacity or profitable occupancy.",
-          "source_url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Expected financing is not settled cash",
-          "claim_type": "management funding forecast",
-          "observation": "Management expects customer prepayments and asset-backed financing against investment-grade contracts to fund 75–85% of 2027 capex.",
-          "implication": "Track signed terms, actual cash receipt and subsequent service obligations separately; future prepayments are not earned revenue.",
-          "source_url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf",
-          "source_date": "2026-11-12"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Power delivery, recurring sales and collections will determine whether rapid revenue growth produces durable cash returns. Expansion still needs financing.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Reported cash conversion and management funding plans show what must happen before growing AI revenue can support expansion.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-12T13:30:42.052195+00:00",
-        "content_hash": "b49c49126dd5104905e50587bd03aace40dbfdffef22c0c3190132f3848f9d59"
-      }
     },
     {
       "access_note": "November 19 NVIDIA announcement retrieved and read in full; no new full earnings-call review performed. Historical access: Official prepared-remarks DOCX retrieved and read in full. Third-party Q&A reviewed by coordinating research, not company-edited text; local re-download unavailable. Outlook deck reviewed by coordinating research; guidance independently corroborated in the official remarks. Original 10-Q downloaded; selected related-party, lease and cash sections checked. Original SEC pricing term sheet and preliminary prospectus retrieved; ten tranche amounts and dates checked against the original text. November 7 financing follow-up: Relevant original SEC filing body read through the ordinary public web reader. Direct original HTML retrieval returned HTTP 403; preserved hashes cover reader outputs, not original filing bytes. No alternate authenticated access was used.",
@@ -2086,79 +1802,6 @@
         "reviewed_at": "2026-11-26T13:30:44.455685+00:00",
         "content_hash": "3778b2d04041906ce6db4c81b4c828b102a052a2c417cdd5d2d2aea43bf86148"
       }
-    },
-    {
-      "id": "amd-taalas-close-20261117",
-      "title": "AMD closes Taalas; inference products and returns still need proof",
-      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
-      "source_id": "amd-taalas-close-20261117",
-      "source_name": "AMD · completion announcement and filings",
-      "source_role": "primary",
-      "published_at": "2026-11-17",
-      "event_date": "2026-11-17",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-27T13:25:27.659492+00:00",
-      "entities": [
-        "AMD",
-        "Taalas"
-      ],
-      "ai_layers": [
-        "chips",
-        "models",
-        "infrastructure"
-      ],
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 60,
-      "observation": "AMD completed the Taalas acquisition on November17; its November23 filing confirms closing and partial share consideration.",
-      "summary": "Ownership has changed; the specialized inference roadmap remains a commercial execution task.",
-      "implication": "AMD gains technology for inference competition, but acquisition spending is not product revenue, customer deployment or proven lower computing costs.",
-      "claim_type": "Disclosed transaction facts; integration plans are management statements; implications are analysis",
-      "beneficiaries": "AMD and potential customers if integration yields useful, economical inference products.",
-      "risks": "Integration, talent retention, contingent obligations, dilution and failure to turn technical advantages into paid demand.",
-      "counterevidence": "Completion removes closing uncertainty and brings the team under AMD; it does not settle product-market or investment-return uncertainty.",
-      "confirms": "Named products reach customers with disclosed shipments, paid usage, validated economics and returns on the acquisition.",
-      "refutes": "Integration delays, unmet milestones or weak commercial uptake undermine the expected benefit.",
-      "uncertainty": "Reviewed documents do not establish exact closing cash paid, achievement of all contingencies, Taalas-specific sales or commercial efficiency gains.",
-      "report_period": "Transaction completed November17,2026; prior terms disclosed November4 for quarter ended September26; resale filing November23",
-      "source_date_note": "Newly reviewed November27. Completion occurred and was announced November17; subsequent S-3 filed November23. Exact announcement time unverified.",
-      "access_note": "Full short completion announcement and targeted issuer-hosted filing sections read from HTTP200 originals. No complete 10-Q/S-3 review, product demonstration or benchmark replication claimed.",
-      "publication_note": "New coverage in the archive, not a new November27 event. Later secondary reporting does not reset the original disclosure date.",
-      "highlights": [
-        {
-          "title": "A completed deal still has conditional economics",
-          "observation": "The November4 10-Q described an approximately US$2.9bn cash-and-stock transaction, including up to US$1.4bn contingent consideration. Those are prior agreement terms, not a closing-cash figure.",
-          "implication": "Do not add the contingent amount again or treat the full headline value as paid cash.",
-          "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
-          "source_date": "2026-11-04",
-          "claim_type": "Note5 disclosed agreement terms; cash-payment inference explicitly limited"
-        },
-        {
-          "title": "Resale registration does not fund AMD",
-          "observation": "The November23 S-3 confirms November17 closing, distinguishes issued shares from possible contingent shares, and says seller resales provide no proceeds to AMD.",
-          "implication": "Registration is not proof that contingent shares vested or were sold; it does not add operating cash.",
-          "source_url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-472370/d171551ds3asr.htm",
-          "source_date": "2026-11-23",
-          "claim_type": "Filed transaction and resale terms; no actual resale or full contingent payout inferred"
-        },
-        {
-          "title": "The inference roadmap is still forward-looking",
-          "observation": "AMD plans to combine Taalas technology with its accelerator and system portfolio. The closing release supplies no product-shipment, revenue or customer cost measurements.",
-          "implication": "Watch delivery and paid economics before treating technical ambition as realized competitive gains.",
-          "source_url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
-          "source_date": "2026-11-17",
-          "claim_type": "Management integration plan; absence of commercial metrics in the reviewed release"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "AMD gains technology for inference competition, but acquisition spending is not product revenue, customer deployment or proven lower computing costs.",
-        "worth_reading": "skim",
-        "rationale": "A concise ownership-versus-commercialization update; the event is dated November17, with payment and resale distinctions.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-27T13:25:27.659492+00:00",
-        "content_hash": "2a20a7233173287f584e76dbc39e1b11e26b074601d2f930590254d23a188382"
-      }
     }
   ],
   "sources": [
@@ -2593,36 +2236,6 @@
         "funding",
         "capacity"
       ]
-    },
-    {
-      "id": "chamath-ai-credit-20261025",
-      "name": "Chamath Palihapitiya · original commentary",
-      "url": "https://x.com/chamath/status/2114389987563381004",
-      "role": "primary",
-      "kind": "investor_commentary",
-      "reviewed_at": "2026-10-25T20:55:54Z",
-      "source_date": "2026-10-25T16:13:00Z",
-      "quality_note": "Primary evidence of the author’s opinion, not independent confirmation of financing conditions. Energized-land investor perspective.",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "access_note": "Public post inspected on October 25. Post time approximately 16:13 UTC; not comprehensive X monitoring."
-    },
-    {
-      "id": "elon-ai-credit-20261025",
-      "name": "Elon Musk · executive statement",
-      "url": "https://x.com/elonmusk/status/2114434646914068862",
-      "role": "primary",
-      "kind": "executive_commentary",
-      "reviewed_at": "2026-10-25T20:55:54Z",
-      "source_date": "2026-10-25T19:11:00Z",
-      "quality_note": "Primary evidence of an executive’s statement. The claimed new $40 billion financing has no independent closing document in this review.",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "access_note": "Public reply inspected on October 25. Post time approximately 19:11 UTC; engagement counts are not evidence."
     },
     {
       "id": "spacex-q3-filing-neocloud-20261025-source-2",
@@ -3282,20 +2895,6 @@
       "access_note": "Indexed Reuters article text reviewed. Direct origin HTTP 401; web open unavailable. No original-byte hash or independent confirmation of negotiations."
     },
     {
-      "id": "nscale-convertible-20260925",
-      "name": "Nscale · September convertible financing",
-      "url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
-      "source_date": "2026-09-25",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-30T12:19:36+00:00",
-      "quality_note": "Historical financing announcement; initial tranche and future NVIDIA commitment remain separate.",
-      "topics": [
-        "funding"
-      ],
-      "access_note": "Original issuer HTML retrieved with HTTP 200; financing and future-tranche paragraphs reviewed and SHA256 retained privately."
-    },
-    {
       "id": "microsoft-debt-pricing-20261030",
       "name": "Microsoft · priced debt terms",
       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526439794/d799291dfwp.htm",
@@ -3757,21 +3356,6 @@
       "publication_note": "Issuer page dated November8; reviewed November9. No exact publication time inferred from page."
     },
     {
-      "id": "reuters-ai-credit-20261109",
-      "name": "Reuters via Investing.com · AI credit scrutiny",
-      "url": "https://www.investing.com/news/stock-market-news/banks-investors-grow-wary-of-ai-debt-spooked-by-marketselloff-5011246",
-      "role": "secondary",
-      "kind": "reported_news",
-      "source_date": "2026-11-09",
-      "reviewed_at": "2026-11-09T14:08:42.044744+00:00",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "quality_note": "Reuters reporting partly relies on unnamed sources. It supports attributed selective tightening, not a universal financing freeze or a confirmed new transaction.",
-      "access_note": "Full Reuters syndication text read through the public web reader. Direct Reuters returned 401 and Investing.com HTML returned 403; no bypass or direct-HTML verification claimed. Reader text provenance retained privately."
-    },
-    {
       "id": "bitdeer-operations-20261019",
       "name": "Bitdeer · September operations SEC exhibit",
       "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026110703/ea030767901ex99-1.htm",
@@ -3817,37 +3401,6 @@
       "quality_note": "One-paragraph statement from independent directors naming outside investigators. No findings, timetable, financial effect or delivery disruption disclosed.",
       "access_note": "Full statement read through public text reader. Direct original HTML download failed DNS resolution; retained reader output is not original HTML bytes.",
       "publication_note": "Statement dated November 10, concerning investigation announced November 8. Exact engagement date is unspecified."
-    },
-    {
-      "id": "nebius-q3-release-20261112",
-      "name": "Nebius · Q3 2026 earnings release",
-      "url": "https://assets.nebius.com/assets/e2ac679c-fc62-4799-ba0e-6611e59c6863/Nebius-2026-Q3.pdf",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-11-12T13:29:31.641132+00:00",
-      "source_date": "2026-11-12",
-      "topics": [
-        "earnings",
-        "funding",
-        "infrastructure"
-      ],
-      "quality_note": "Issuer unaudited results; original PDF reviewed, including Q3 versus nine-month financial columns. Not an earnings-call review."
-    },
-    {
-      "id": "nebius-q3-letter-20261112",
-      "name": "Nebius · Q3 2026 shareholder letter",
-      "url": "https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-11-12T13:29:31.641132+00:00",
-      "source_date": "2026-11-12",
-      "topics": [
-        "earnings",
-        "funding",
-        "capacity",
-        "energy"
-      ],
-      "quality_note": "Full issuer letter reviewed. Pages 10, 14, 16 and 17 visually checked for power transition, nonrecurring revenue, funding and guidance. Operational statements and forecasts remain management claims."
     },
     {
       "id": "nvidia-ceo-transition-20261112",
@@ -3925,35 +3478,6 @@
       "quality_note": "Targeted SEC-reader review of cover and customer-contract/financing sections. No full-prospectus review, actual draw, new guarantee or realized utilization inferred."
     },
     {
-      "id": "fermi-q3-release-20261112",
-      "name": "Fermi · November 12 Q3 earnings exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026118351/ea031197701ex99-1.htm",
-      "role": "primary",
-      "kind": "company_release",
-      "source_date": "2026-11-12",
-      "reviewed_at": "2026-11-14T13:26:26.885646+00:00",
-      "topics": [
-        "funding",
-        "capacity",
-        "energy"
-      ],
-      "quality_note": "SEC-furnished issuer release read through public reader; confirms termination and signed versus unfinished agreements. Unnamed customer stays unnamed; funding receipt, full call and 10-Q not verified."
-    },
-    {
-      "id": "fed-financial-stability-20261113",
-      "name": "Federal Reserve · November 2026 Financial Stability Report",
-      "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
-      "role": "primary",
-      "kind": "public_report",
-      "source_date": "2026-11-13",
-      "reviewed_at": "2026-11-14T13:26:26.885646+00:00",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "quality_note": "Overview and Box 2.2 printed pp23–25 reviewed through primary PDF reader, including footnotes. Report generally reflects October 28 information; obligations chart ends Q2 2026. Assessment is not a default forecast; no additive debt/commitment total."
-    },
-    {
       "id": "fermi-10q-20261112",
       "name": "Fermi · November 12 Form 10-Q",
       "url": "https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm",
@@ -3967,21 +3491,6 @@
         "energy"
       ],
       "quality_note": "Direct original SEC HTML and current public submissions metadata retrieved successfully. Targeted review of Notes 5, 6 and 9; related MD&A, risk factors, defaults and exhibit index. No full-filing, full-call or standalone amendment-exhibit review claimed."
-    },
-    {
-      "id": "openai-wallet-release-20261113",
-      "name": "OpenAI · ChatGPT Wallet announcement",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet/",
-      "source_date": "2026-11-13",
-      "reviewed_at": "2026-11-14T13:24:01.789134+00:00",
-      "access_note": "Issuer article body and availability section read through supported public web reader. Direct urllib HTML returned HTTP 403 once; no retry/bypass. No payment, account or purchase action.",
-      "quality_note": "Issuer product claims and limited rollout; no independent security audit or commercial performance metrics.",
-      "role": "primary",
-      "kind": "company_release",
-      "topics": [
-        "applications",
-        "models"
-      ]
     },
     {
       "id": "bdit-aws-jv-20261116",
@@ -4122,51 +3631,6 @@
       ],
       "quality_note": "Dated original-source review retained from November 17; not reverified as a November 18 event. Issuer announcement; underlying commercial contracts or control effectiveness not independently audited.",
       "access_note": "Full original article text read from the publicly delivered HTML's __NEXT_DATA__ page data, including the full plaintext article and exact publication/update metadata. No private API, login, contract or site-inspection access used."
-    },
-    {
-      "id": "bis-remote-access-release-20261116",
-      "name": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
-      "url": "https://media.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
-      "source_date": "2026-11-16",
-      "reviewed_at": "2026-11-17T13:16:42.048978+00:00",
-      "role": "primary",
-      "kind": "government_release",
-      "topics": [
-        "policy",
-        "capacity"
-      ],
-      "quality_note": "Dated original-source review retained from November 17; not reverified as a November 18 event. Targeted regulatory review, not full legal analysis; public-inspection status is as of November 17.",
-      "access_note": "BIS release fully read; original 132-page PDF retained with targeted review of printed pages 1–14, particularly dates on page 3 and controls/exceptions on pages 7–11. Federal Register public-inspection status read through a permitted public reader. Direct HTTP to that status page redirected to an access page and is not treated as document evidence; no bypass attempted."
-    },
-    {
-      "id": "bis-remote-access-rule-20261116",
-      "name": "On-display interim final rule: Addressing Remote Access to Advanced Semiconductors, RIN 0694-AK50",
-      "url": "https://media.bis.gov/media/documents/rin-0694-ak50.pdf",
-      "source_date": "2026-11-16",
-      "reviewed_at": "2026-11-17T13:16:42.048978+00:00",
-      "role": "primary",
-      "kind": "government_release",
-      "topics": [
-        "policy",
-        "capacity"
-      ],
-      "quality_note": "Dated original-source review retained from November 17; not reverified as a November 18 event. Targeted regulatory review, not full legal analysis; public-inspection status is as of November 17.",
-      "access_note": "BIS release fully read; original 132-page PDF retained with targeted review of printed pages 1–14, particularly dates on page 3 and controls/exceptions on pages 7–11. Federal Register public-inspection status read through a permitted public reader. Direct HTTP to that status page redirected to an access page and is not treated as document evidence; no bypass attempted."
-    },
-    {
-      "id": "bis-remote-access-status-20261117",
-      "name": "Public-inspection status checked November 17: unpublished, scheduled for November 19",
-      "url": "https://www.federalregister.gov/public-inspection/2026-23529/addressing-remote-access-to-advanced-semiconductors",
-      "source_date": "2026-11-17",
-      "reviewed_at": "2026-11-17T13:16:42.048978+00:00",
-      "role": "primary",
-      "kind": "government_release",
-      "topics": [
-        "policy",
-        "capacity"
-      ],
-      "quality_note": "Dated original-source review retained from November 17; not reverified as a November 18 event. Targeted regulatory review, not full legal analysis; public-inspection status is as of November 17.",
-      "access_note": "BIS release fully read; original 132-page PDF retained with targeted review of printed pages 1–14, particularly dates on page 3 and controls/exceptions on pages 7–11. Federal Register public-inspection status read through a permitted public reader. Direct HTTP to that status page redirected to an access page and is not treated as document evidence; no bypass attempted."
     },
     {
       "id": "nvda-export-oversight-20261117",
@@ -4649,49 +4113,211 @@
       "access_note": "All six pages of issuer-hosted transcript read through operator close, including all three Q&A exchanges. Public PDF text extraction; not video review."
     },
     {
-      "id": "amd-taalas-close-20261117",
-      "name": "AMD · Taalas acquisition completion",
-      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+      "id": "aws-quick-tools-20261130",
+      "name": "Amazon · AWS Quick productivity tools",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
       "role": "primary",
-      "source_date": "2026-11-17",
-      "reviewed_at": "2026-11-27T13:25:27.659492+00:00",
+      "source_date": "2026-11-30",
+      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
       "topics": [
-        "chips",
-        "funding",
+        "applications",
         "models"
       ],
-      "quality_note": "Issuer disclosure. Closing is distinguished from contingent consideration, securities resale and future product claims.",
-      "access_note": "Entire short issuer announcement read; no media assets downloaded."
+      "quality_note": "Issuer product claims and roadmap; no paid-adoption or return metric established.",
+      "access_note": "Relevant primary indexed excerpts read; not a complete article review. Direct HTTP200 response hashed; web-reader open failed and a separate normal browser locator timed out. No complete article or product demonstration review claimed."
     },
     {
-      "id": "amd-q3-taalas-terms-20261104",
-      "name": "AMD · Q3 10-Q, acquisition terms",
-      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+      "id": "aws-quick-docs-preview-20261129",
+      "name": "AWS · Quick Docs preview access",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
       "role": "primary",
-      "source_date": "2026-11-04",
-      "reviewed_at": "2026-11-27T13:25:27.659492+00:00",
+      "source_date": "2026-11-29",
+      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
       "topics": [
-        "chips",
-        "funding",
-        "models"
+        "applications"
       ],
-      "quality_note": "Issuer disclosure. Closing is distinguished from contingent consideration, securities resale and future product claims.",
-      "access_note": "Targeted Note5 pending-acquisition paragraph and acquisition-risk discussion read; not a complete filing review."
+      "quality_note": "Preview registration and planned access, not general availability.",
+      "access_note": "Short official news-item text read through public indexed source; direct HTTP200 response hashed. No product login or trial."
     },
     {
-      "id": "amd-taalas-resale-20261123",
-      "name": "AMD · S-3 resale registration",
-      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-472370/d171551ds3asr.htm",
+      "id": "microchip-pmcs-plan-20261129",
+      "name": "Microchip · proposed DCS separation and guidance",
+      "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
       "role": "primary",
-      "source_date": "2026-11-23",
-      "reviewed_at": "2026-11-27T13:25:27.659492+00:00",
+      "source_date": "2026-11-29",
+      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
       "topics": [
         "chips",
         "funding",
-        "models"
+        "earnings"
       ],
-      "quality_note": "Issuer disclosure. Closing is distinguished from contingent consideration, securities resale and future product claims.",
-      "access_note": "Targeted cover, use-of-proceeds and selling-stockholders sections read; not a complete filing review."
+      "quality_note": "Issuer intention and forecast; no completed separation or IPO.",
+      "access_note": "Complete issuer release read through public web reader and normal HTTP200 response hashed. November 30 conference call and SEC filings not reviewed."
+    },
+    {
+      "id": "core-scientific-bridge-8k-20261130",
+      "name": "Core Scientific · November 30 financing 8-K",
+      "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
+      "role": "primary",
+      "source_date": "2026-11-30",
+      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+      "topics": [
+        "funding",
+        "infrastructure"
+      ],
+      "quality_note": "Filed facility terms and actual initial borrowing; development spending and customer collections are distinct.",
+      "access_note": "Complete 8-K summary read on the issuer-hosted public filing. Underlying Exhibit 10.1 agreement not reviewed; ordinary HTTP200 source response hashed without retaining raw text."
+    },
+    {
+      "id": "core-scientific-bridge-release-20261130",
+      "name": "Core Scientific · bridge financing release",
+      "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/novemberfinancingfacilit.htm",
+      "role": "primary",
+      "source_date": "2026-11-30",
+      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+      "topics": [
+        "funding",
+        "infrastructure"
+      ],
+      "quality_note": "Issuer confirms draw; planned project bonds remain forward-looking.",
+      "access_note": "Complete issuer-hosted Exhibit 99.1 read, including risk statement; ordinary HTTP200 response hashed without retaining raw text."
+    },
+    {
+      "id": "hut8-ai-lease-header-20261201",
+      "name": "Hut 8 · December 1 lease announcement",
+      "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
+      "role": "primary",
+      "source_date": "2026-12-01",
+      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
+      "topics": [
+        "infrastructure",
+        "energy",
+        "funding"
+      ],
+      "quality_note": "Issuer headline and three introductory bullets only; signed lease value and existing utility capacity do not establish delivered AI compute.",
+      "access_note": "Only official release heading, date and introductory bullets were available through the public reader. Full release, presentation and lease agreement not reviewed. Identified December 1 SEC 8-K could not be opened; ordinary HTTP request returned403 and that route was stopped. HTTP200 release-page hash retained; no raw content saved."
+    },
+    {
+      "id": "marvell-q3-release-20261201",
+      "name": "Marvell · fiscal Q3 2027 results",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+      "source_date": "2026-12-01",
+      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+      "role": "primary",
+      "kind": "issuer_release",
+      "topics": [
+        "chips",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
+      "access_note": "Reported results, cash-flow rows, Q4 guidance and end-market table reviewed; not every reconciliation or boilerplate section. No call audio, prepared remarks or Q&A reviewed."
+    },
+    {
+      "id": "marvell-q2-guide-20260827",
+      "name": "Marvell · prior Q3 outlook",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm",
+      "source_date": "2026-08-27",
+      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+      "role": "primary",
+      "kind": "issuer_release",
+      "topics": [
+        "chips",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
+      "access_note": "Prior Q3 outlook and introductory results section reviewed; comparison source, not new December news."
+    },
+    {
+      "id": "marvell-q3-10q-20261201",
+      "name": "Marvell · supplier commitments",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
+      "source_date": "2026-12-01",
+      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+      "role": "primary",
+      "kind": "sec_filing",
+      "topics": [
+        "chips",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
+      "access_note": "Targeted Note 9, printed pages 20–21, reviewed. Full filing and underlying supplier contracts not reviewed."
+    },
+    {
+      "id": "marvell-google-warrant-20260819",
+      "name": "Marvell · Google warrant terms",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
+      "source_date": "2026-08-19",
+      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+      "role": "primary",
+      "kind": "sec_filing",
+      "topics": [
+        "chips",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
+      "access_note": "Selected Item 1.01 public-reader excerpt reviewed before a later direct HTTP 403; no retry. Hash covers transformed reader lines, not raw filing bytes. Full warrant/commercial contract not reviewed."
+    },
+    {
+      "id": "marvell-q3-deck-20261201",
+      "name": "Marvell · fiscal Q3 results presentation",
+      "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
+      "source_date": "2026-12-01",
+      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
+      "role": "primary",
+      "kind": "investor_presentation",
+      "topics": [
+        "chips",
+        "capacity",
+        "funding"
+      ],
+      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
+      "access_note": "Selected financial and strategic sections, printed pages 11–20, reviewed; full deck and call not reviewed."
+    },
+    {
+      "id": "nvidia-aws-rubin-ga-20261201",
+      "name": "NVIDIA · December 1 Rubin on AWS availability",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "role": "primary",
+      "source_date": "2026-12-01",
+      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
+      "topics": [
+        "chips",
+        "infrastructure"
+      ],
+      "quality_note": "Issuer availability statement, not independently measured fleet utilization or cash.",
+      "access_note": "Full public article read in public web reader."
+    },
+    {
+      "id": "aws-p7-product-undated",
+      "name": "AWS · P7 product specifications",
+      "url": "https://aws.amazon.com/ec2/instance-types/p7/",
+      "role": "primary",
+      "source_date": null,
+      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
+      "topics": [
+        "chips",
+        "infrastructure"
+      ],
+      "quality_note": "Undated public product configurations corroborate the rollout; no regional access, account or workload test.",
+      "access_note": "Full visible public product content reviewed from Why through product tables and getting-started sections; no account, reservation, console or workload test."
+    },
+    {
+      "id": "nvidia-aws-expansion-20260826",
+      "name": "NVIDIA · August 26 AWS expansion plan",
+      "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+      "role": "primary",
+      "source_date": "2026-08-26",
+      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
+      "topics": [
+        "chips",
+        "infrastructure"
+      ],
+      "quality_note": "Historical two-million-GPU plan for 2027–28; not new December delivery or funded end demand.",
+      "access_note": "Full public release through forward-looking statements read in public web reader; historical expansion plan."
     }
   ],
   "ledger": [

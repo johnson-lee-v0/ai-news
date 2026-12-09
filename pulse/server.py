@@ -35,7 +35,7 @@ def refresh(db_path):
         # store is refreshed under the same lock; market counts remain unchanged.
         # Normal local refresh never writes the public publication dataset.
         try:
-            result["personal_wall"] = wall.refresh_file(db_path.parent / "wall.json")
+            result["personal_wall"] = wall.refresh_file(db_path.parent / "wall.json", hold_if_pending=True)
         except (ValueError, OSError, RuntimeError):
             result["personal_wall"] = {"error_count": 1, "error": "Personal wall store could not be updated; existing files were preserved", "public_written": False}
         snapshot = dashboard(db_path)

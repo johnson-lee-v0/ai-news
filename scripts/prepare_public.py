@@ -49,16 +49,14 @@ def prepare(source, wall_source, archive_dir, output_dir, dry_run=False):
     if wall_source.is_symlink() or wall_source.stat().st_size > 10_000_000:
         raise ValueError('Unexpected wall store type or size')
     original_wall = wall_source.read_bytes()
-    safe_wall = wall.public_projection(wall.validate_public(json.loads(original_wall)))
-    safe_text(safe_wall)
-    coverage = wall_review.coverage(safe_wall)
-    if not coverage['complete']:
-        raise ValueError('Public wall publication blocked: '+str(coverage['missing_reviews'])+' displayed item(s) lack a current structured takeaway/access judgment')
+    wall_candidate = json.loads(original_wall)
+    safe_text(wall_candidate)
+    safe_wall, coverage, wall_rotation = wall_review.publication_wall(wall_candidate)
     output_bytes = {
         'brief.json': (json.dumps(selected, ensure_ascii=False, indent=2)+'\n').encode(),
         'wall.json': (json.dumps(safe_wall, ensure_ascii=False, indent=2)+'\n').encode(),
     }
-    report = {'dry_run':dry_run, 'rotation':rotation, 'wall_coverage':coverage,
+    report = {'dry_run':dry_run, 'rotation':rotation, 'wall_coverage':coverage, 'wall_rotation':wall_rotation,
               'candidate_sha256':hashlib.sha256(original).hexdigest(),
               'wall_input_sha256':hashlib.sha256(original_wall).hexdigest(),
               'output_sha256':{key:hashlib.sha256(data).hexdigest() for key,data in output_bytes.items()},

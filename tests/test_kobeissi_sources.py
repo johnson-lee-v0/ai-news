@@ -131,7 +131,8 @@ class KobeissiSourceTests(unittest.TestCase):
     def test_cli_source_selection_checks_only_requested_public_products(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "wall.json"
-            seed(path)
+            # Start without a pending predecessor; targeted checks must not
+            # replace outstanding review candidates from an earlier intake.
             argv = ["refresh_wall.py", "--data-file", str(path), "--source", IDS[0], "--source", IDS[1]]
             with patch("sys.argv", argv), patch.object(wall, "fetch_feed", side_effect=product) as fetch, redirect_stdout(io.StringIO()):
                 self.assertEqual(wall_main(), 0)

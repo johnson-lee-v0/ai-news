@@ -167,9 +167,16 @@ class WallTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             wall.write_public(Path(self.temp.name) / "raw.json", value)
         target = Path(self.temp.name) / "public" / "wall.json"
-        receipt = wall.write_public(target, value)
+        with self.assertRaisesRegex(ValueError, "lack a current structured"):
+            wall.write_public(target, value)
+        self.assertFalse(target.exists())
+        from test_wall_review import fixture
+        from pulse import wall_review
+        reviewed, packet = fixture()
+        reviewed, _ = wall_review.apply_packet(reviewed, packet)
+        receipt = wall.write_public(target, reviewed)
         self.assertEqual(receipt["items"], 1)
-        self.assertEqual(json.loads(target.read_text()), wall.public_projection(value))
+        self.assertEqual(json.loads(target.read_text()), wall_review.publication_wall(reviewed)[0])
 
     def test_media_allowlist_and_csp_do_not_allow_general_external_requests(self):
         self.refresh(feed())

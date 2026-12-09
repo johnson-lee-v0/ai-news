@@ -748,7 +748,7 @@ def _refresh_file(path, fetcher=None, now=None, source_ids=None):
     return receipt
 
 
-def refresh_file(path, fetcher=None, now=None, source_ids=None):
+def refresh_file(path, fetcher=None, now=None, source_ids=None, *, hold_if_pending=False):
     """Default daily collection, or an explicit subset without re-fetching peers."""
     if source_ids is not None:
         if (not isinstance(source_ids, (list, tuple)) or not source_ids
@@ -766,13 +766,37 @@ def refresh_file(path, fetcher=None, now=None, source_ids=None):
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise RuntimeError("A personal-wall refresh is already running")
+        # A scheduled run must not sweep a waiting edition forward while the
+        # reviewer is working through its bounded batches. The same lock covers
+        # check + fetch; import uses that lock too. This is a successful hold,
+        # not a failed source check and not a claim new articles were absent.
+        if hold_if_pending and path.exists():
+            from .wall_review import coverage
+            previous = load_file(path, strict=True)
+            debt = coverage(previous)["missing_reviews"]
+            if debt:
+                return {"state": "review_pending", "source_fetch_attempted": False,
+                        "snapshot_at": previous["updated_at"], "missing_reviews": debt,
+                        "public_written": False}
         return _refresh_file(path, fetcher=fetcher, now=now, source_ids=source_ids)
 
 
-def write_public(path, payload):
+def staging_output(path):
     path = Path(path)
     if path.name != "wall.json" or path.parent.name != "public":
         raise ValueError("Public output must explicitly target public/wall.json")
-    value = public_projection(payload)
+    target = path.resolve()
+    # The collection project and Pages checkout may be different directories.
+    # Also recognizes linked Git worktrees, where .git is a file.
+    if (target == Path(__file__).resolve().parent.parent / "public" / "wall.json"
+            or any((parent / ".git").exists() for parent in target.parents)):
+        raise ValueError("Use scripts/prepare_public.py for the paired public snapshots")
+    return path
+
+
+def write_public(path, payload):
+    path = staging_output(path)
+    from .wall_review import publication_wall
+    value, _, _ = publication_wall(payload)
     _write(path, value)
     return {"items": len(value["items"]), "source_status": len(value["source_status"]), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
