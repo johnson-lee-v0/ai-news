@@ -43,14 +43,66 @@
     if (!response.ok) throw new Error(body.error || body.message || `Request failed (${response.status}).`);
     return body;
   }
-  function loadSnapshot() {
-    if (!snapshotRequest) snapshotRequest = fetch('./data/dashboard.json', {cache:'no-store'}).then(async response => {
-      if (!response.ok) throw new Error(`The published snapshot is unavailable (${response.status}).`);
-      const data = await response.json();
-      if (data?.publication?.mode !== 'static') throw new Error('This file is not a published research snapshot.');
-      return data;
-    });
+  // Only read same-origin, published files. Opening Pulse never triggers source collection.
+  const pollEvery=10*60*1000;
+  let snapshotHash='', editionIdentity='', checkedAt=0, checking=false, pendingEdition=null;
+  async function sha256(bytes){
+    if(!window.crypto?.subtle)return '';
+    const digest=await window.crypto.subtle.digest('SHA-256',bytes);
+    return Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('');
+  }
+  async function readEdition(expectedHash='') {
+    const response=await fetch('./data/dashboard.json',{cache:'no-store',credentials:'same-origin'});
+    if(!response.ok) throw new Error(`The published snapshot is unavailable (${response.status}).`);
+    const bytes=await response.arrayBuffer();
+    const hash=await sha256(bytes);
+    if(expectedHash && hash!==expectedHash) throw new Error('The published files do not match yet.');
+    const data=JSON.parse(new TextDecoder().decode(bytes));
+    if(data?.publication?.mode!=='static') throw new Error('This file is not a published research snapshot.');
+    // Build provenance advances for a CSS-only release. It is not a news revision.
+    const content={...data,publication:{...data.publication,commit:undefined}};
+    const identity=await sha256(new TextEncoder().encode(JSON.stringify(content)));
+    return {data,hash,identity};
+  }
+  function loadSnapshot(){
+    if(!snapshotRequest) snapshotRequest=readEdition().then(({data,hash,identity})=>{snapshotHash=hash;editionIdentity=identity;checkedAt=Date.now();return data;}).catch(err=>{snapshotRequest=null;throw err;});
     return snapshotRequest;
+  }
+  function applyEdition() {
+    if(!pendingEdition)return;
+    const {data,hash,identity}=pendingEdition;pendingEdition=null;editionIdentity=identity;
+    state.data=data;snapshotHash=hash;snapshotRequest=Promise.resolve(data);
+    updateVisit();render();$('edition-change').hidden=true;
+  }
+  async function checkEdition(){
+    if(!isStatic||!state.data||!snapshotHash||!navigator.onLine||document.visibilityState!=='visible'||checking||Date.now()-checkedAt<pollEvery)return;
+    checkedAt=Date.now();checking=true;
+    try{
+      const response=await fetch('./build.json',{cache:'no-store',credentials:'same-origin'});
+      if(!response.ok)throw new Error();
+      const manifest=await response.json(),hash=manifest?.files?.['data/dashboard.json'];
+      if(!/^[a-f0-9]{64}$/.test(hash))throw new Error();
+      if(hash===snapshotHash){pendingEdition=null;$('edition-change').hidden=true;renderPublication();return;}
+      if(hash!==pendingEdition?.hash)pendingEdition=await readEdition(hash);
+      if(pendingEdition.identity===editionIdentity){
+        snapshotHash=hash;pendingEdition=null;$('edition-change').hidden=true;renderPublication();return;
+      }
+      // Don't change the order under a reader or discard focused/open work.
+      if(window.scrollY<24 && (document.activeElement===document.body || !document.activeElement)
+          && !document.querySelector('main details[open]') && !document.querySelector('input[type="search"]:not(:placeholder-shown)'))applyEdition();
+      else{
+        $('edition-change').hidden=false;$('edition-status').textContent='A new published edition is ready.';$('apply-edition').hidden=false;
+      }
+    }catch(_){
+      // A partial deploy or network failure must never replace the last good edition.
+      $('edition-change').hidden=false;$('edition-status').textContent='Could not verify a newer edition. Showing the last loaded snapshot.';$('apply-edition').hidden=true;
+    }finally{checking=false;}
+  }
+  if(isStatic){
+    document.addEventListener('visibilitychange',checkEdition);
+    window.addEventListener('pageshow',checkEdition);
+    window.setInterval(checkEdition,pollEvery);
+    $('apply-edition').addEventListener('click',()=>{applyEdition();$('main').focus({preventScroll:true});});
   }
   function hideLocalControls() {
     document.querySelectorAll('.local-only').forEach(element => {
@@ -88,8 +140,11 @@
     if (!isStatic) return;
     const publication = state.data.publication || {};
     const reviewedAt = publication.reviewed_at || publication.as_of;
+    const when=dateValue(reviewedAt), age=when?Date.now()-when.getTime():null;
+    const freshness=age===null?'Review date unavailable':age<0?'Review date unverified':age>=48*3600000?`Reviewed ${Math.floor(age/86400000)} days ago`:`Reviewed ${dateLabel(reviewedAt)}`;
+    $('publication-banner').dataset.freshness=age!==null&&age>=0&&age<48*3600000?'recent':'attention';
     $('publication-banner').hidden = false;
-    $('publication-banner').innerHTML = `${publication.draft ? '<strong class="publication-draft">Local draft · publication approval pending.</strong>' : ''}<span>Published snapshot · not live</span><a href="#sources">Coverage & missing sources ↗</a>`;
+    $('publication-banner').innerHTML = `<span>${publication.draft?'Draft':'Published'} snapshot · not live <b>· ${esc(freshness)}</b>${publication.draft?' · approval pending':''}</span><a href="#sources">Coverage & missing sources ↗</a>`;
   }
   function selectPage() {
     const hash = location.hash.slice(1).split('?')[0].split('/')[0];
@@ -153,8 +208,8 @@
     const dated = value => value ? dateLabel(value, String(value).includes('T')) : null;
     const sourceContext = [['Claim type', article.claim_type], ['Item reviewed', dated(article.reviewed_at)], ['Event date', dated(article.event_date)], ['Event starts', dated(article.event_start)], ['Event ends', dated(article.event_end)], ['Report period', article.report_period], ['Republished', dated(article.republished_at)], ['Market quote as of', dated(article.quote_as_of)], ['Source date context', article.source_date_note || article.publication_note], ['Source access', article.access_note]].filter(([,value]) => value);
     return `<article data-wall-id="${esc(article.id)}" class="article news-card ${window.PulseWall?.isSeen(article)?'wall-seen':''} ${reviewed === 'dismissed' ? 'article-dismissed' : ''}"><div class="article-rank" aria-hidden="true">${String(rank).padStart(2, '0')}</div><div class="article-main">
+      <h3 class="news-card-title">${link(article.url, esc(article.title || 'Untitled source item'))}</h3>
       <div class="article-meta news-card-meta"><span class="badge ${lens}">${labels[lens]}</span><span class="badge source-${role}">${roleLabels[role]}</span>${claimBadge ? `<span class="badge amber">${esc(claimBadge)}</span>` : ''}${newly ? '<span class="badge new">New since visit</span>' : ''}${revised ? '<span class="badge amber">Materially revised</span>' : ''}${reviewed !== 'unreviewed' ? `<span class="badge subtle">${reviewed === 'reviewed' ? 'Read' : 'Dismissed'}</span>` : ''}<span class="source-name">${esc(article.publisher_name || article.source_name || article.source_id || 'Source')}</span><span class="meta-separator" aria-hidden="true">/</span><span>${esc(publication)}</span></div>
-      <h3 class="news-card-title">${link(article.url, `${esc(article.title || 'Untitled source item')} <span class="article-link-icon" aria-hidden="true">↗</span>`)}</h3>
       <p class="news-card-implication"><strong>Why it matters:</strong> ${esc(text(article.implication, 'Interpretation not assessed. Open the source before drawing a conclusion.'))}</p>
       ${window.PulseWall?.renderAnalysis(article)||''}<div class="wall-card-actions curated-wall-actions">${window.PulseWall?.seenButton(article)||''}<button type="button" class="wall-action wall-quiet" data-wall-hide="${esc(article.id)}">Hide</button></div>
       <details class="article-details news-card-details"><summary>Evidence & caveats</summary>
@@ -198,7 +253,7 @@
     const q=($('news-search')?.value || '').trim().toLowerCase();
     const lens=$('news-lens')?.value || 'all', entity=$('news-entity')?.value || 'all', layer=$('news-layer')?.value || 'all';
     const wallSource=$('news-source')?.value || 'all', wallFormat=$('news-format')?.value || 'all';
-    items=items.filter(a => (!q || [a.title,a.summary,a.observation,a.implication,a.analysis?.text,a.analysis?.key_takeaway,a.analysis?.rationale,...list(a.analysis?.video_citations).map(c=>c.note),a.reading_review?.key_takeaway,a.reading_review?.rationale,a.url,a.source_name,a.publisher_name,window.PulseWall?.sourceName(a),...list(a.entities),...list(a.topics)].join(' ').toLowerCase().includes(q)) && (lens==='all' || a.lens===lens) && (entity==='all' || list(a.entities).includes(entity)) && (layer==='all' || list(a.ai_layers).includes(layer)) && (window.PulseWall?.sourceFilter(a,wallSource) !== false) && (window.PulseWall?.formatFilter(a,wallFormat) !== false));
+    items=items.filter(a => (!q || [a.title,a.summary,a.observation,a.implication,...(window.PulseWall?.searchableReview(a)||[]),a.reading_review?.key_takeaway,a.reading_review?.rationale,a.url,a.source_name,a.publisher_name,window.PulseWall?.sourceName(a),...list(a.entities),...list(a.topics)].join(' ').toLowerCase().includes(q)) && (lens==='all' || a.lens===lens) && (entity==='all' || list(a.entities).includes(entity)) && (layer==='all' || list(a.ai_layers).includes(layer)) && (window.PulseWall?.sourceFilter(a,wallSource) !== false) && (window.PulseWall?.formatFilter(a,wallFormat) !== false));
     const sourceTime=a => a.date_precision==='future_unverified' || timestamp(a.published_at)>Date.now() ? 0 : timestamp(a.published_at);
     const important=(a,b) => isStatic ? (Number(a.editorial_rank)||999)-(Number(b.editorial_rank)||999) : (Number(b.score)||0)-(Number(a.score)||0);
     const secondary=state.newsOrder==='mix' ? (a,b)=>(window.PulseWall?.score(b)||0)-(window.PulseWall?.score(a)||0)||sourceTime(b)-sourceTime(a) : state.newsOrder==='important' ? (a,b)=>important(a,b)||sourceTime(b)-sourceTime(a) : (a,b)=>sourceTime(b)-sourceTime(a)||important(a,b);
@@ -237,11 +292,11 @@
     const issues = [];
     if (!dateValue(latestTime)) issues.push(isStatic ? 'The snapshot review date is unavailable. Check original sources before relying on these claims.' : 'No refresh has completed. Refresh sources to begin; no example articles are mixed into this feed.');
     else if (timestamp(latestTime) > Date.now()) issues.push(isStatic ? 'The supplied review date is in the future and has not been validated.' : 'The recorded refresh time is in the future. Check the local clock.');
-    else if (Date.now() - timestamp(latestTime) > 48 * 3600000) issues.push(isStatic ? 'This snapshot was reviewed over 48 hours ago. It may be stale; inspect source updates before treating it as current.' : 'The last refresh is over 48 hours old. Refresh before treating this as a current brief.');
+    else if (Date.now() - timestamp(latestTime) > 48 * 3600000) issues.push(isStatic ? 'Review is over 48 hours old. Check sources for changes.' : 'The last refresh is over 48 hours old. Refresh before treating this as a current brief.');
     const failed = sources.filter((s) => s.status === 'error').length;
     if (failed && !isStatic) issues.push(`${plural(failed, 'source')} failed on the latest attempt. Stored evidence may be older; inspect Sources & leads.`);
     const freshestPublication = Math.max(0, ...articles.filter((a) => a.date_precision !== 'future_unverified' && timestamp(a.published_at) <= Date.now()).map((a) => timestamp(a.published_at)));
-    if (articles.length && freshestPublication && Date.now() - freshestPublication > 7 * 86400000) issues.push(isStatic ? 'The newest published source date is over seven days old. This is a historical snapshot.' : 'The newest loaded source date is over seven days old. A successful fetch does not mean the articles are new.');
+    if (articles.length && freshestPublication && Date.now() - freshestPublication > 7 * 86400000) issues.push(isStatic ? 'Latest source is over seven days old.' : 'The newest loaded source date is over seven days old. A successful fetch does not mean the articles are new.');
     $('freshness').textContent = issues.join(' ');
     $('freshness').hidden = !issues.length;
     $('brief-headline').textContent = data.brief?.headline || (isStatic ? 'A dated view of the evidence.' : articles.length ? 'The evidence is ready for review.' : 'Your brief starts with primary sources.');
