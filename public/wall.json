@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T13:53:16Z",
+  "updated_at": "2026-12-10T13:16:14Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 10
     },
     {
@@ -30,8 +30,8 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 10
     },
     {
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
-      "item_count": 9
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
+      "item_count": 5
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 8
     },
     {
@@ -131,8 +131,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 4
     },
     {
@@ -149,8 +149,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 3
     },
     {
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 3
     },
     {
@@ -183,8 +183,8 @@
       ],
       "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 3
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-09T13:53:16Z",
-      "last_success_at": "2026-12-09T13:53:16Z",
+      "last_attempt_at": "2026-12-10T13:16:14Z",
+      "last_success_at": "2026-12-10T13:16:14Z",
       "item_count": 0
     },
     {
@@ -355,6 +355,206 @@
     }
   ],
   "items": [
+    {
+      "id": "wall-0cb3e67c68e56bd88d3e53bf",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Stock funds slip before the bell; Adobe falls 5.6% after its annual report",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/",
+      "published_at": "2026-12-10T12:46:35Z",
+      "first_seen_at": "2026-12-10T13:16:14Z",
+      "updated_at": "2026-12-10T13:16:14Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Adobe fell 5.6% in Unusual Whales’ Dec. 10 premarket snapshot even though it had reported record fiscal-year revenue and operating cash flow.",
+        "text": "Adobe’s move was smaller than the roughly 8.1% move implied by options, according to the publisher. Ciena was also lower while Broadcom was higher. The brief doesn’t establish why Adobe fell.",
+        "basis": "Read the full 7:44 a.m. ET premarket brief; figures are the publisher’s dated prices and estimates, not live quotes or independently checked filings.",
+        "rationale": "Skim for the gap between the reported results and the market reaction, not for current prices.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "0f553131a98b81027e995485367f0842aa60766a765055709b25f0ade5863240",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/"
+        ],
+        "reviewed_at": "2026-12-10T13:17:06Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/",
+            "published_at": "2026-12-10T12:46:35Z",
+            "retrieved_at": "2026-12-10T13:16:46Z",
+            "content_hash": "08cbc61d7cfc0feda55875339eb9332a50acd5fe09e8fd50ca1632ced5235755",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
+      "content_hash": "0f553131a98b81027e995485367f0842aa60766a765055709b25f0ade5863240"
+    },
+    {
+      "id": "wall-4057cfff80a7de3941394160",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "UWM Holdings 10% owner Oco Capital buys $6.14M of stock as shares slide",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/uwm-holdings-owner-oco-capital-buys-stock-as-shares-slide-2026-12-09/",
+      "published_at": "2026-12-10T00:23:01Z",
+      "first_seen_at": "2026-12-10T13:16:14Z",
+      "updated_at": "2026-12-10T13:16:14Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports that existing large holder Oco Capital bought about $6.14 million of UWM Holdings stock on Dec. 8.",
+        "text": "According to the article’s account of a Form 4, Oco bought about 5.7 million shares at $1.08. The article separately reports that quarterly earnings turned positive while revenue fell year over year. The purchase does not settle how durable the earnings recovery is.",
+        "basis": "Read the full publisher report; the Form 4, earnings and dated share prices were not independently checked.",
+        "rationale": "The filing can confirm stake changes. Operating results are a separate question from what a shareholder paid.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "c8e51370bee5876dd51d64eddd3c0938ae71f3560e98b306359903393f4c1969",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/uwm-holdings-owner-oco-capital-buys-stock-as-shares-slide-2026-12-09/"
+        ],
+        "reviewed_at": "2026-12-10T13:17:06Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/uwm-holdings-owner-oco-capital-buys-stock-as-shares-slide-2026-12-09/",
+            "published_at": "2026-12-10T00:23:01Z",
+            "retrieved_at": "2026-12-10T13:16:46Z",
+            "content_hash": "7da1d10b5da35b7b7e08222ae20c59440b17edb209fb5bb3f102386771d58f13",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
+      "content_hash": "c8e51370bee5876dd51d64eddd3c0938ae71f3560e98b306359903393f4c1969"
+    },
+    {
+      "id": "wall-5ac255426ae2b606691f3711",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Skydance director Gerald Cardinale buys $500,708 of stock in two purchases",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/skydance-director-gerald-cardinale-buys-stock-2026-12-09/",
+      "published_at": "2026-12-09T23:50:51Z",
+      "first_seen_at": "2026-12-10T13:16:14Z",
+      "updated_at": "2026-12-10T13:16:14Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports two Skydance share purchases by a director totaling about $501,000 on Dec. 7 and 9, following November purchases.",
+        "text": "The publisher attributes the trades to Form 4 disclosures. The article also describes management’s cost-saving goal, which is a target, not a result verified by the insider buying.",
+        "basis": "Read the full publisher report; the disclosures, prices and company’s cost-saving progress were not independently reviewed.",
+        "rationale": "Skim for the repeat purchases; assess the cost plan separately against future company reporting.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "a936131d01d7ce895a26b816a0ed6f025be3c5d21694ed265cefbec80538b923",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/skydance-director-gerald-cardinale-buys-stock-2026-12-09/"
+        ],
+        "reviewed_at": "2026-12-10T13:17:06Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/skydance-director-gerald-cardinale-buys-stock-2026-12-09/",
+            "published_at": "2026-12-09T23:50:51Z",
+            "retrieved_at": "2026-12-10T13:16:46Z",
+            "content_hash": "5aaca0dbcb988e692ad19060ebaee6d46b78956220bd2278ca3aa4dac5dbc2d4",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
+      "content_hash": "a936131d01d7ce895a26b816a0ed6f025be3c5d21694ed265cefbec80538b923"
+    },
+    {
+      "id": "wall-95b7172f7b68fc10ca1a4192",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "CIA Is Sharing Top-Secret Intelligence on China's AI Work With US AI Companies, WaPo Reports",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/cia-sharing-intelligence-china-ai-companies-wapo/",
+      "published_at": "2026-12-09T23:42:14Z",
+      "first_seen_at": "2026-12-10T13:16:14Z",
+      "updated_at": "2026-12-10T13:16:14Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "The Washington Post reported, via Unusual Whales, that U.S. intelligence officials briefed some domestic AI companies about China’s AI work.",
+        "text": "The available story describes reported government-industry coordination, not independently verified results or a measurable lead for either country.",
+        "basis": "Read only the introductory public reporting from Unusual Whales; did not seek any underlying material or independently verify the alleged briefings.",
+        "rationale": "Skim the headline-level account; it does not establish company-specific investment implications.",
+        "worth_reading": "skim",
+        "scope": "excerpt",
+        "confidence": "low",
+        "content_hash": "33b1b6c0a7c19d135334548361f6b8089ba075ea9a8ae76ba3937533c7491db4",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/cia-sharing-intelligence-china-ai-companies-wapo/"
+        ],
+        "reviewed_at": "2026-12-10T13:17:06Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/cia-sharing-intelligence-china-ai-companies-wapo/",
+            "published_at": "2026-12-09T23:42:14Z",
+            "retrieved_at": "2026-12-10T13:16:46Z",
+            "content_hash": "5f1bb613648f06572d0468b21225157bd505a76578e8ede37bafc04a1df1ee3a",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
+      "content_hash": "33b1b6c0a7c19d135334548361f6b8089ba075ea9a8ae76ba3937533c7491db4"
+    },
+    {
+      "id": "wall-b81ca2fec0701efdab426a5c",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Gen Z Is More Likely to Bet on Sports Than to Invest, Harris Poll Finds",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/gen-z-sports-betting-investing-harris-poll/",
+      "published_at": "2026-12-09T23:40:00Z",
+      "first_seen_at": "2026-12-10T13:16:14Z",
+      "updated_at": "2026-12-10T13:16:14Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "In a U.S. survey commissioned by investing platform dub, 44% of Gen Z respondents reported sports betting in the past year versus 29% who reported traditional investing.",
+        "text": "Unusual Whales describes an online Harris Poll of 2,004 adults overall. Those figures describe answers from a subgroup, not transaction records; self-reported betting gains aren’t an audited measure of profitability.",
+        "basis": "Read the full publisher report, including the survey sponsor and field dates; original tables, subgroup size and question wording were not independently checked.",
+        "rationale": "Skim the reported gap, but check subgroup details before generalizing it to all Gen Z adults.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "946b59d5a87b0f0cae4c452599144300a2c8975ed7e5683720660ba04f0e4d53",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/gen-z-sports-betting-investing-harris-poll/"
+        ],
+        "reviewed_at": "2026-12-10T13:17:06Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/gen-z-sports-betting-investing-harris-poll/",
+            "published_at": "2026-12-09T23:40:00Z",
+            "retrieved_at": "2026-12-10T13:16:46Z",
+            "content_hash": "baef22725efa58d34219aa6b1f334077ba14893d5a2096c67e2a698e7cbac093",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
+      "content_hash": "946b59d5a87b0f0cae4c452599144300a2c8975ed7e5683720660ba04f0e4d53"
+    },
     {
       "id": "wall-33ad3c21ff61c18657daab54",
       "section": "markets",
@@ -716,6 +916,46 @@
       "content_hash": "06614ffcb927d19501570f9aa5560e4ca8249f68c9ebc096177f54554fe4301e"
     },
     {
+      "id": "wall-4fb6d5f648793bd7f5feb0f0",
+      "section": "sports",
+      "source_id": "nba-communications",
+      "title": "Michael Jordan contributes $20 million to NBA Players Legacy Fund to launch new initiative, ‘The Jordan Assist’",
+      "url": "https://pr.nba.com/michael-jordan-nba-players-legacy-fund/",
+      "published_at": "2026-12-08T01:33:53Z",
+      "first_seen_at": "2026-12-10T13:16:14Z",
+      "updated_at": "2026-12-10T13:16:14Z",
+      "format": "article",
+      "topics": [
+        "NBA"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "The NBA and its players’ union announced a $20 million gift from Michael Jordan to expand support for eligible retired players.",
+        "text": "The Jordan Assist will build on the existing Legacy Fund with more career-transition, health and financial support. The fund serves eligible former NBA or ABA players with at least three seasons.",
+        "basis": "Read the complete official joint NBA and NBPA release dated Dec. 7; it announces plans, not outcomes from the new initiative.",
+        "rationale": "The release explains what the money is meant to expand and which players the fund serves.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "d7e54cd7570bf098e03f27d5c63eb70bc74c117c5a2e3c53896ab13877fb0cec",
+        "source_urls": [
+          "https://pr.nba.com/michael-jordan-nba-players-legacy-fund/"
+        ],
+        "reviewed_at": "2026-12-10T13:17:06Z",
+        "evidence": [
+          {
+            "url": "https://pr.nba.com/michael-jordan-nba-players-legacy-fund/",
+            "published_at": "2026-12-08T01:33:53Z",
+            "retrieved_at": "2026-12-10T13:16:46Z",
+            "content_hash": "bec0e1ef9576822590d077e5a7bfc7099b7cf81bdd18f4191c2c26d530a20c86",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "54608f57f1735b80deb79af162b433cf5afa4c0f9f765aedf4439967cc115c1e",
+      "content_hash": "d7e54cd7570bf098e03f27d5c63eb70bc74c117c5a2e3c53896ab13877fb0cec"
+    },
+    {
       "id": "wall-05cd91abb81480355ce3d73f",
       "section": "markets",
       "source_id": "polymarket-news",
@@ -1006,46 +1246,6 @@
       "content_hash": "9d14e0fc8f87b5ebffa332076996c32bb188715024f943fc595ef6f2087b2951"
     },
     {
-      "id": "wall-edcde9a1790b031eadd0e12c",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Clean Energy Technologies discloses Nasdaq deficiency notice over late quarterly report",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/clean-energy-technologies-8-k-nasdaq-deficiency-notice-late-quarterly-report-2026-12-02/",
-      "published_at": "2026-12-02T11:18:00Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Nasdaq flagged a late quarterly filing at Clean Energy Technologies; the notice did not itself remove the shares from trading.",
-        "text": "Unusual Whales says the Nov. 27 notice gave the company 60 calendar days to propose a compliance plan. Extra time depended on Nasdaq accepting it; the article did not establish that the report had been filed.",
-        "basis": "Read the full report of the Dec. 2 disclosure, including the notice date and conditional extension. No later company filing or Nasdaq decision was checked.",
-        "rationale": "The next useful evidence is the missing quarterly filing or a Nasdaq decision, not the dated share price.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/clean-energy-technologies-8-k-nasdaq-deficiency-notice-late-quarterly-report-2026-12-02/"
-        ],
-        "content_hash": "3f45cf420344b80f4d1be580419747914485fe2480f2e8cb8bc071b48608f19c",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/clean-energy-technologies-8-k-nasdaq-deficiency-notice-late-quarterly-report-2026-12-02/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T11:18:00Z",
-            "retrieved_at": "2026-12-09T07:40:46Z",
-            "content_hash": "821cbb7a7309f92561fe0800f5d76e57a75340f726b135e57ab61a9a68e8de69"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "3f45cf420344b80f4d1be580419747914485fe2480f2e8cb8bc071b48608f19c"
-    },
-    {
       "id": "wall-4a115e8e8b75797975cb6413",
       "section": "sports",
       "source_id": "thinking-basketball",
@@ -1105,46 +1305,6 @@
       "provenance_hash": "df31529b9d6eb903e012ebdf3922f78968a77897eeeccff89b382503e9e7ee56",
       "duration": "9:39",
       "content_hash": "ed00aee7491ce4e6a014e71fbd70064be7591f13b8a90ec1f6bf85d021a3736a"
-    },
-    {
-      "id": "wall-285116ea3aafcf9ccaa032b6",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Zscaler revenue rises 20% to $949.3 million, company withdraws its guidance",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/zscaler-zs-earnings-crowdstrike-guidance-withdrawn-2026-12-02/",
-      "published_at": "2026-12-02T05:04:34Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Zscaler withdrew its outlook after agreeing to a proposed sale to CrowdStrike, not because its reported quarterly revenue had stopped growing.",
-        "text": "Unusual Whales reports 20% revenue growth and a wider GAAP loss in fiscal Q1 2027. The company gave no new forecast, so the results describe its recent business, not a standalone projection or a completed deal.",
-        "basis": "Read the full earnings article, including the passage tying guidance withdrawal to the acquisition agreement. Neither the deal filing nor its subsequent status was independently checked.",
-        "rationale": "Read the original agreement for conditions and closing risks; this earnings report does not resolve them.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "dig_deeper",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/zscaler-zs-earnings-crowdstrike-guidance-withdrawn-2026-12-02/"
-        ],
-        "content_hash": "33b40388fd180cf9cdae41d65312cc79024cc369c82ead7b4690bd1d4733c5c6",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/zscaler-zs-earnings-crowdstrike-guidance-withdrawn-2026-12-02/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T05:04:34Z",
-            "retrieved_at": "2026-12-09T07:40:46Z",
-            "content_hash": "3a31fff98d82b8e78883a8d396b284a393502a11ca31173c135bc657fe1c3f28"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "33b40388fd180cf9cdae41d65312cc79024cc369c82ead7b4690bd1d4733c5c6"
     },
     {
       "id": "wall-72962291d53fe516b82b0a93",
@@ -1211,134 +1371,6 @@
       },
       "provenance_hash": "0ae10521d22da102514d48ad579ae987887e6f7f303353787105a724c877872e",
       "content_hash": "1937671554b260ef25248bf65d10bd8d09b1f083b745952dbd257ca257b4764b"
-    },
-    {
-      "id": "wall-c6fa2c78f81f053226b89011",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Apple Now Says OpenAI Stole at Least 481 of Its Trade Secrets, per New Filing",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/apple-openai-481-trade-secrets-lawsuit/",
-      "published_at": "2026-12-02T01:33:30Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Apple raised its allegation from 104 to at least 481 trade secrets in a proposed amended complaint. That is Apple’s count, not a judicial finding.",
-        "text": "Unusual Whales reports that Apple sought an order barring products developed with the disputed information. OpenAI denied the allegations. The requested order would matter for hardware plans if granted; the article did not report an injunction.",
-        "basis": "Read the full report on Apple’s Nov. 30 proposed amendment, including the denial and relief requested. The complaint and subsequent docket were not independently checked.",
-        "rationale": "The court’s treatment of the requested order matters more than the larger count; follow the docket for a ruling.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "dig_deeper",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/apple-openai-481-trade-secrets-lawsuit/"
-        ],
-        "content_hash": "0728a76e737f40d429d7fcd3131c664744973f16756beeea3a5f4c97b9324da1",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/apple-openai-481-trade-secrets-lawsuit/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T01:33:30Z",
-            "retrieved_at": "2026-12-09T07:40:46Z",
-            "content_hash": "7c502cb1b119ab334050574eb9a80619c7a6fa54ff27504da4b390eb4a427a70"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "0728a76e737f40d429d7fcd3131c664744973f16756beeea3a5f4c97b9324da1"
-    },
-    {
-      "id": "wall-eb7b991e2e86cfbe14d3488c",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Warren Buffett, the Greatest Investor of His Era, Has Died at 96",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/warren-buffett-dies-96-berkshire-hathaway/",
-      "published_at": "2026-12-02T01:29:06Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Berkshire confirmed Warren Buffett’s death on Dec. 1. Greg Abel was already CEO, making this different from an unexpected CEO vacancy.",
-        "text": "Berkshire’s Dec. 1 release identifies Buffett as chairman emeritus and Abel as chief executive. The publisher’s predictions about a share-price reaction are not evidence of one.",
-        "basis": "Read the Unusual Whales article and checked the issuer’s Dec. 1 announcement for the death and leadership titles. No share-price reaction was verified.",
-        "rationale": "Read the short issuer announcement for confirmation; the secondary article adds interpretation, not a new succession plan.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/warren-buffett-dies-96-berkshire-hathaway/",
-          "https://www.berkshirehathaway.com/news/dec0126.pdf"
-        ],
-        "content_hash": "b0d6dde31ff811d29a88d6fd144ca7e47f1e654af050806c6ce62eef3625e882",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/warren-buffett-dies-96-berkshire-hathaway/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T01:29:06Z",
-            "retrieved_at": "2026-12-09T07:40:46Z",
-            "content_hash": "7cfc31619f95c1a5402696e0064ce349a5fc27044b0c95ee311b5c4b3bfec173"
-          },
-          {
-            "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
-            "published_at": "2026-12-01",
-            "retrieved_at": "2026-12-09T07:42:44Z",
-            "scope": "excerpt",
-            "content_hash": "39e9f6d671912d7264120fe400a6390b540456e303ba7571669a04108c4e32d0"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "b0d6dde31ff811d29a88d6fd144ca7e47f1e654af050806c6ce62eef3625e882"
-    },
-    {
-      "id": "wall-a671c6a285c53ab10bddea6e",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Nvidia Healthcare VP Kimberly Powell Is on Leave After Affair Report, per Bloomberg",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-kimberly-powell-on-leave-speaker-lineup-bloomberg/",
-      "published_at": "2026-12-02T01:21:35Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "The article raises a healthcare leadership question at Nvidia but establishes no change to products, customers or guidance.",
-        "text": "Unusual Whales relays a Bloomberg report about a healthcare executive’s absence. It does not supply a company statement confirming the status, duration or business impact.",
-        "basis": "Read the Dec. 2 Unusual Whales article, which relies on secondary reporting and unnamed sources. Neither the underlying report nor a company confirmation was reviewed.",
-        "rationale": "A company-confirmed change in responsibility would matter more than unverified personal claims.",
-        "scope": "full_text",
-        "confidence": "low",
-        "worth_reading": "skip",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-kimberly-powell-on-leave-speaker-lineup-bloomberg/"
-        ],
-        "content_hash": "ccd1c500e94b8b83bd31ffc9c612488507cc483f73e7be2f372618842519c71d",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-kimberly-powell-on-leave-speaker-lineup-bloomberg/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T01:21:35Z",
-            "retrieved_at": "2026-12-09T07:40:47Z",
-            "content_hash": "36013ce7e2718615b2ee7ff565b9189e162050d9cba9e2df99123f453ec000aa"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "ccd1c500e94b8b83bd31ffc9c612488507cc483f73e7be2f372618842519c71d"
     },
     {
       "id": "wall-4c5d7f3f8fdc0b74e2bd8659",
@@ -2338,72 +2370,6 @@
       },
       "provenance_hash": "25e53acf87f320f4637e08ef9d8683aec420e0b4735e0aa034f5a64e9e19e631",
       "content_hash": "cd97a9b241f7f79d6f250c95d9e6098b74a21d846b8c60772292c958de67d032"
-    },
-    {
-      "id": "wall-bb9b7711049b76ec7ccb3e2c",
-      "section": "sports",
-      "source_id": "sixers-highlights",
-      "title": "Game Highlights: Sixers Cool Off the Heat in Win",
-      "url": "https://www.youtube.com/watch?v=IcwM-h9PBd0",
-      "published_at": "2026-11-26T01:02:15Z",
-      "first_seen_at": "2026-11-26T13:19:33Z",
-      "updated_at": "2026-11-26T13:19:33Z",
-      "format": "video",
-      "topics": [
-        "NBA",
-        "Sixers",
-        "Highlights"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The official highlights commentary follows LeBron’s second-quarter scoring burst and transition passing, then Maxey creating late offense. This is a selected offensive recap rather than a full-game tactical or defensive review.",
-        "key_takeaway": "LeBron’s scoring burst and passing complement Maxey’s late shot creation. The short highlights are useful for those sequences, but cannot establish how consistently the offense or defense worked across the entire game.",
-        "worth_reading": "skim",
-        "rationale": "A concise official Sixers recap with identifiable scoring and passing sequences for a Sixers follower. The timestamps help locate useful moments; an edited highlight selection is insufficient for broader performance conclusions.",
-        "basis": "Full available English auto-caption transcript read through the exact original public YouTube transcript control: 89 segments, 0:03–9:46 of 9:53. Original publication November 26 at 01:02:15 UTC; game date November 25. Auto-captions contain player-name errors. No audio or footage watched. No Cup-rule, qualification or standings conclusion is drawn from the commentary. Separate official box-score context was checked privately and does not substitute for video evidence.",
-        "video_citations": [
-          {
-            "start_seconds": 147,
-            "end_seconds": 253,
-            "note": "Commentary follows LeBron’s second-quarter scoring run, ending with the call that he has scored 14 straight."
-          },
-          {
-            "start_seconds": 493,
-            "end_seconds": 518,
-            "note": "Commentary describes LeBron finding the transition finish; a useful passing sequence within the edited recap."
-          },
-          {
-            "start_seconds": 574,
-            "end_seconds": 586,
-            "note": "Late sequences feature a LeBron-assisted finish and Maxey’s step-back shot; the commentary notes Maxey reaching 30."
-          }
-        ],
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-26T13:25:03.061937+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=IcwM-h9PBd0"
-        ],
-        "content_hash": "9669821cf7a1d302534590d3800b74cae8090ede6f13ccac76ae062ac01dc94a",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=IcwM-h9PBd0",
-            "published_at": "2026-11-26T01:02:15Z",
-            "retrieved_at": "2026-11-26T13:21:24.300Z",
-            "content_hash": "8d6c3b977dadcfae4a00457e5912e072d120b224113df0396cdb6c0456e9ea32",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=IcwM-h9PBd0",
-            "published_at": "2026-11-26T01:02:15Z",
-            "retrieved_at": "2026-11-26T13:21:20.131Z",
-            "content_hash": "15441a437d5ad284b5af69a28d57f1f8efaa8782ca3db671934e8a01bf35b5ed",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "ecc236c8bb9e24e73fd4c0e56a73bea261fe42675df0d27fecabeb3086cc82b3",
-      "content_hash": "9669821cf7a1d302534590d3800b74cae8090ede6f13ccac76ae062ac01dc94a"
     },
     {
       "id": "wall-579b8f626bbb677e4430ca61",
@@ -3892,57 +3858,6 @@
       "media_url": "https://traffic.megaphone.fm/TTNSE4015551411.mp3",
       "duration": "3719",
       "content_hash": "8e99282ad498b8c979ef6ededdd254b3ca4c0f38d576c86289b83777a6710edf"
-    },
-    {
-      "id": "wall-70baf3346906d2313c3bbfe0",
-      "section": "markets",
-      "source_id": "wall-street-skinny",
-      "title": "NEOCLOUDS EXPLAINED: Your ULTIMATE Guide to AI’s Least Understood Business",
-      "url": "https://thewallstreetskinny.com/podcast/",
-      "published_at": "2026-10-11",
-      "first_seen_at": "2026-11-04T02:59:12Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "podcast",
-      "topics": [
-        "Markets",
-        "Finance education"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The chapter list points to chip-backed lending, customer commitments and the possibility that a vendor’s investment and capacity support are tied to hardware sales. The notes do not verify specific loan terms or show who bears the ultimate loss.",
-        "basis": "Matched the 2026-10-11 publisher RSS episode and exact Apple Podcasts page by title, date, duration and audio enclosure. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
-        "reviewed_at": "2026-12-09T13:55:29Z",
-        "source_urls": [
-          "https://podcasts.apple.com/us/podcast/neoclouds-explained-your-ultimate-guide-to-ais-least/id1680425507?i=1000795286534",
-          "https://feeds.megaphone.fm/TTNSE2412391117"
-        ],
-        "key_takeaway": "The show notes separate specialized GPU cloud providers from diversified hyperscalers and ask how borrower, customer and chip supplier divide the financing risk.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Dig deeper for the sections on chip financing and vendor backstops; verify terms in the actual deals.",
-        "scope": "metadata",
-        "confidence": "low",
-        "content_hash": "754fb0e521a67432017beba6078c59d3720735aa645575795cea44a496d3dc44",
-        "evidence": [
-          {
-            "url": "https://podcasts.apple.com/us/podcast/neoclouds-explained-your-ultimate-guide-to-ais-least/id1680425507?i=1000795286534",
-            "published_at": "2026-10-11",
-            "retrieved_at": "2026-12-09T13:55:29Z",
-            "content_hash": "71fae6ee40387aa70f19defa6bf857887edcd2563b30a9598c37b424ca3ba5fe",
-            "scope": "metadata"
-          },
-          {
-            "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-10-11",
-            "retrieved_at": "2026-12-09T13:55:29Z",
-            "content_hash": "fd92a9dfdafb2f7abeec3c863dfeeac182df142120266c9a77473d6ac4a104dd",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
-      "media_url": "https://traffic.megaphone.fm/TTNSE9331160729.mp3",
-      "duration": "2172",
-      "content_hash": "754fb0e521a67432017beba6078c59d3720735aa645575795cea44a496d3dc44"
     },
     {
       "id": "wall-7223c24cce6501f2a645c2ad",
