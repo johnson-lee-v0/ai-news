@@ -1,13 +1,274 @@
 {
-  "reviewed_at": "2026-12-10T13:19:56.815292+00:00",
-  "headline": "Broadcom sales grow as cash conversion slows; the Fed projects higher rates",
+  "reviewed_at": "2026-12-11T13:11:18.798926+00:00",
+  "headline": "Power projects are separating: Texas screens requests, Illinois starts a funded build",
   "bullets": [
-    "NVIDIA filed its delayed 10-Q with a more specific, unquantified export contingency; the earlier control conclusions were already disclosed.",
-    "The Fed lifted rates and officials’ 2027 median; an actual hike and a projection are different.",
-    "Broadcom’s sales are real, CoreWeave’s equity has closed, and Ciena’s margin rebound remains a forecast."
+    "ERCOT excluded 18 requests representing 11.237 GW, not 11.237 GW of operating electricity demand.",
+    "Broadwing’s developer reported financing complete for about 400 MW shared by Google and ADM; commercial operation is targeted for 2030.",
+    "November headline CPI fell 0.1% on the month, while core rose 0.2%.",
+    "Nscale reported a construction ramp-down at Monarch; a financing close and accepted compute remain separate checks."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "ercot-batch-zero-verification-20261210",
+      "source_id": "ercot-batch-zero-audit-20261210",
+      "source_name": "ERCOT · Batch Zero eligibility audit",
+      "source_role": "primary",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
+      "reviewed_at": "2026-12-11T13:11:18.798735+00:00",
+      "published_at": "2026-12-10",
+      "event_date": "2026-12-10",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Texas screens out 11.2 GW of large-load requests; grid studies come next",
+      "rank": 97,
+      "entities": [
+        "ERCOT",
+        "PUCT"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "ERCOT’s Dec. 10 Batch Zero report disqualified 18 large-load requests representing 11,237 MW. Twelve advancing loads account for 7,589 MW and six studied loads for 3,648 MW.",
+      "summary": "The audit checked eligibility for a group of large-load requests. The requests do not all represent data centers. Neither exclusion nor eligibility measures lost or delivered power.",
+      "implication": "Count financing-ready sites and interconnection milestones rather than treating all queued megawatts as buildable. Even a qualifying studied load still needs study and an allocation.",
+      "counterevidence": "This is one administrative screening step, not a statewide shutdown. The audit does not establish cancellation; disqualified requests can pursue future processes.",
+      "confirms": "ERCOT files a dated proposed study schedule and PUCT shows the next concrete steps and timing; project-specific allocation and energization evidence follow.",
+      "refutes": "A changed schedule, unresolved challenges or materially delayed allocations would weaken the idea that cleared requests translate quickly into powered sites.",
+      "uncertainty": "Unknown project-level names, timing and commercial economics; qualification is not connection approval or delivered power.",
+      "report_period": "Batch Zero eligibility verification as of Dec. 10; proposed schedule expected Dec. 15, with Dec. 17 PUCT review.",
+      "highlights": [
+        {
+          "title": "The clearly comparable cut",
+          "observation": "18 disqualified requests add to 11,237 MW across advancing and studied categories.",
+          "implication": "This is requested load removed from this batch, not physically delivered electricity lost.",
+          "source_url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
+          "source_date": "2026-12-10",
+          "claim_type": "ERCOT official report, verification table."
+        },
+        {
+          "title": "The next step is a study schedule",
+          "observation": "The filing letter says ERCOT plans to submit its proposed schedule by Dec. 15 for the Dec. 17 open meeting.",
+          "implication": "Watch the commission response; separately verify project-specific allocation and energy milestones.",
+          "source_url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf#page=3",
+          "source_date": "2026-12-10",
+          "claim_type": "ERCOT filing letter; agency procedural target."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Count financing-ready sites and interconnection milestones rather than treating all queued megawatts as buildable. Even a qualifying studied load still needs study and an allocation.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read the verified exclusions rather than equating an interconnection request, study or eligibility with energized capacity.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-11T13:11:18.798735+00:00",
+        "content_hash": "c530d17cad06e7afed43356efccfa15f9c92dfffd3779e315dd09b059da2d4fc"
+      }
+    },
+    {
+      "id": "broadwing-power-fid-20261209",
+      "source_id": "mhi-broadwing-construction-20261210",
+      "source_name": "Mitsubishi Heavy Industries · Broadwing equipment and groundbreaking",
+      "source_role": "primary",
+      "url": "https://www.mhi.com/news/261210.html",
+      "reviewed_at": "2026-12-11T13:11:18.798829+00:00",
+      "published_at": "2026-12-10",
+      "event_date": "2026-12-09",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Google-linked Illinois power project advances from contract to construction",
+      "rank": 95,
+      "entities": [
+        "Google",
+        "ADM",
+        "Low Carbon Infrastructure",
+        "Mitsubishi Heavy Industries"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "LCI and I Squared announced a final investment decision Dec. 9, reporting completed financing and permits; MHI confirmed groundbreaking and its equipment role in a Dec. 10 release.",
+      "summary": "The plant is designed to supply about 400 MW total to Google and ADM, plus industrial steam for ADM. The developer targets commercial operation in 2030; no party’s allocation was quantified here.",
+      "implication": "A reported funded, permitted build is further along than a power request. Treat this as a delivery milestone, not current power consumption, project returns or realized carbon capture.",
+      "counterevidence": "The underlying Google offtake was signed in 2025, per the developer. No current electricity delivery or measured capture was verified; this is a shared supply project.",
+      "confirms": "Equipment installation, commissioning, start of commercial operation, and independently measured delivered electricity and capture.",
+      "refutes": "Build or commissioning slips, reductions in delivered output, or unachieved capture levels would weaken the promised economics.",
+      "uncertainty": "Reported financing completion is company-sourced; no loan agreements, allocation split, electricity prices or measured operating data reviewed.",
+      "report_period": "Dec. 9 investment decision and Dec. 10 supplier disclosure.",
+      "source_date_note": "The underlying customer agreement dates to 2025. December changes are the decision to build and reported groundbreaking, not a new customer contract.",
+      "highlights": [
+        {
+          "title": "Investment decision, not just application",
+          "observation": "The developer reported financing and permits complete and major equipment procured.",
+          "implication": "This reduces some development risk but does not establish generated electricity or cash collections.",
+          "source_url": "https://www.prnewswire.com/news-releases/low-carbon-infrastructure-and-i-squared-capital-declare-final-investment-decision-and-commit-to-build-broadwing-energy-a-landmark-carbon-capture-power-plant-in-illinois-302961023.html",
+          "source_date": "2026-12-09",
+          "claim_type": "Developer-issued report of project stage."
+        },
+        {
+          "title": "Supplier corroborates construction start",
+          "observation": "MHI says groundbreaking has occurred and it will provide power and carbon-capture equipment.",
+          "implication": "Watch installation and commissioning rather than adding nominal MW to current supply.",
+          "source_url": "https://www.mhi.com/news/261210.html",
+          "source_date": "2026-12-10",
+          "claim_type": "Original supplier disclosure."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A reported funded, permitted build is further along than a power request. Treat this as a delivery milestone, not current power consumption, project returns or realized carbon capture.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Unlike a queue request, this has a reported build decision and equipment supplier. Check commercial operation separately.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-11T13:11:18.798829+00:00",
+        "content_hash": "ab3f0f47b47a5f97945a9dc590a654b2fcdca77d6a22227b8a8b84ffacadd1d3"
+      }
+    },
+    {
+      "id": "us-cpi-november-20261210",
+      "source_id": "bls-cpi-nov-20261210",
+      "source_name": "BLS · November 2026 CPI (Dec. 10 release)",
+      "source_role": "primary",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "reviewed_at": "2026-12-11T13:11:18.798802+00:00",
+      "published_at": "2026-12-10",
+      "event_date": "2026-12-10",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "November U.S. inflation eases, but gasoline drives the headline drop",
+      "rank": 94,
+      "entities": [
+        "Bureau of Labor Statistics",
+        "Federal Reserve"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "November headline CPI fell 0.1% month over month and rose 3.7% year over year. Core CPI rose 0.2% monthly after three 0.3% readings, and 2.9% annually.",
+      "summary": "Gasoline fell 8.6% on the month, the largest downward contributor. Shelter still rose 0.4% monthly. The Dec. 10 release followed the Dec. 9 rate decision.",
+      "implication": "Core cooling is worth tracking but the energy-led headline decline alone does not establish a durable lower rate path or cheaper project funding.",
+      "counterevidence": "A softer core month is not just gasoline, but shelter increased. The Fed’s PCE projections use a different inflation measure.",
+      "confirms": "The next CPI print, scheduled Jan. 13, and later core PCE show repeated cooling; market funding costs are checked separately.",
+      "refutes": "Reaccelerating core or shelter inflation, or no easing in realized borrowing costs, would limit this print’s financing significance.",
+      "uncertainty": "One release; no inference on realized credit spreads, an upcoming rate vote or returns.",
+      "report_period": "November 2026 CPI, released Dec. 10 at 8:30 a.m. Eastern time.",
+      "highlights": [
+        {
+          "title": "What declined",
+          "observation": "Headline CPI fell 0.1% from October after seasonal adjustment; gasoline fell 8.6% and led the decline.",
+          "implication": "Headline relief may not carry across other price categories.",
+          "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "source_date": "2026-12-10",
+          "claim_type": "BLS national CPI-U and Table A."
+        },
+        {
+          "title": "What still rose",
+          "observation": "Core rose 0.2% from October and 2.9% from a year earlier; shelter rose 0.4% monthly.",
+          "implication": "Repeated core cooling and separate PCE data matter more than one gasoline-led move.",
+          "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "source_date": "2026-12-10",
+          "claim_type": "BLS core and shelter indexes."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Core cooling is worth tracking but the energy-led headline decline alone does not establish a durable lower rate path or cheaper project funding.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The headline drop and slower core both matter, but gasoline and shelter explain why one CPI print is not a new Fed path.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-11T13:11:18.798802+00:00",
+        "content_hash": "9b5555561237c82b4d52a027467f174543b7671226fdde834b3229d873ef6943"
+      }
+    },
+    {
+      "id": "nscale-credit-talks-20261030",
+      "source_id": "nscale-monarch-statement-via-wsaz-20261209",
+      "source_name": "Nscale statement reproduced by WSAZ",
+      "source_role": "secondary",
+      "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+      "reviewed_at": "2026-12-11T13:11:18.798874+00:00",
+      "published_at": "2026-12-09",
+      "event_date": "2026-12-09",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Nscale says it is winding down work at Monarch until it secures financing",
+      "rank": 88,
+      "entities": [
+        "Nscale",
+        "Anthropic"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure",
+        "models"
+      ],
+      "observation": "In a Dec. 9 statement carried by WSAZ, Nscale said it was beginning a staged reduction in work and expected a temporary pause while arranging financing for its West Virginia Monarch campus.",
+      "summary": "Nscale said it expects a first-quarter 2027 financing close and work to resume afterward. Neither a close, restart nor accepted capacity was verified.",
+      "implication": "A signed compute contract is not proof a project is financed; the disclosed Anthropic fees require delivered and accepted capacity.",
+      "counterevidence": "Nscale says it has already invested in Monarch. The statement says temporary pause, not cancellation; earlier SEC documents describe separate financing and contract terms.",
+      "confirms": "Binding financing closes with disclosed terms, construction restarts, capacity is accepted, and billing begins.",
+      "refutes": "Financing fails to close, work does not restart or Anthropic’s delivery/acceptance slips.",
+      "uncertainty": "Developer statement reproduced by a broadcaster; no independent on-site confirmation, new payment, financing agreement, or restart documented.",
+      "source_date_note": "Dec. 9 operational update; prior Oct. 26/Nov. 12 filed contract facts retain their dates below.",
+      "publication_note": "Reuses the existing stable Nscale financing story; not a second contract or duplicate exposure.",
+      "highlights": [
+        {
+          "title": "An actual construction-stage change, according to the developer",
+          "observation": "The company described a work ramp-down pending project financing and a target of Q1 2027 to close.",
+          "implication": "No basis to treat target closing, work resumption or customer billing as accomplished.",
+          "source_url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+          "source_date": "2026-12-09",
+          "claim_type": "Developer statement reproduced by WSAZ, not independently verified."
+        },
+        {
+          "title": "Fees depend on accepted capacity",
+          "observation": "Anthropic’s October 26 S-1 describes August Nscale agreements for up to $44.6bn through 2033. Fees accrue only when capacity is delivered and accepted; Nscale must pursue qualifying financing. Delivery and service failures are among the limited exit grounds.",
+          "implication": "The existing map already records this contract ceiling. It is not an unconditional cash balance, and no new guarantee or speculative second contract should be added to it.",
+          "claim_type": "filed historical contract terms; implication is analysis",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+          "source_date": "2026-10-26"
+        },
+        {
+          "title": "Earlier financing has a different instrument and date",
+          "observation": "Nscale’s September 25 announcement described $3.36bn of convertible financing: $2.36bn at initial closing and a $1bn NVIDIA commitment expected in mid-November. Conversion is tied to an IPO.",
+          "implication": "Convertible funding and a contingent guarantee carry different economics. Neither proves the full construction budget is available or a factory is delivering paid compute.",
+          "claim_type": "historical issuer announcement; future tranche timing is a plan",
+          "source_url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
+          "source_date": "2026-09-25"
+        },
+        {
+          "title": "Customer commitments still require financing",
+          "observation": "The up-to-$44.6bn Anthropic agreements lack binding financing commitments; delivery and sustained uptime failures permit termination.",
+          "implication": "Contract value is not financed capacity or cash.",
+          "claim_type": "filed contract and financing status",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+          "source_date": "2026-11-12"
+        },
+        {
+          "title": "One power-linked contract was terminated",
+          "observation": "The $3.22bn Loughton statement of work ended after its connection date and power allocation were withdrawn; other Microsoft statements were unaffected.",
+          "implication": "This is a site-specific delivery failure, not evidence of a general demand collapse.",
+          "claim_type": "company disclosure; termination date unspecified",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+          "source_date": "2026-11-12"
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A signed compute contract is not proof a project is financed; the disclosed Anthropic fees require delivered and accepted capacity.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The statement is a timely operating milestone but company-reported via a secondary publisher. Read the prior SEC disclosures for the actual contract conditions.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-11T13:11:18.798874+00:00",
+        "content_hash": "698cda5d558701fe065b8e26f6f438b4a264ae1f7d3bbb0f958df8eb17f7d013"
+      }
+    },
     {
       "id": "nvda-q3-10q-export-risk-20261209",
       "relevance": "material",
@@ -1137,119 +1398,6 @@
         "content_hash": "30877672b00600c81e969a19743f1ea3d338a475035447ea8b11bb2581b97912"
       },
       "report_period": "2026 trading outlook; 2026–2031 cash-flow ambition; November 23 development status"
-    },
-    {
-      "id": "oracle-chip-options-20261027",
-      "title": "Oracle says OpenAI funding is secured; delivery and cash returns remain the test",
-      "url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-      "source_id": "oracle-funding-statement-20261120",
-      "source_name": "Oracle · November 20 funding statement",
-      "source_role": "primary",
-      "published_at": "2026-11-20",
-      "event_date": "2026-11-20",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-23T13:32:40.839550+00:00",
-      "entities": [
-        "Oracle",
-        "NVIDIA",
-        "Google"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 41,
-      "observation": "Oracle says its OpenAI contract is fully funded, including vendor financing. Further vendor discussions are optional, according to its November 20 statement.",
-      "summary": "A material update to the October financing plan; earlier chip and Investor Day evidence remains below with its original dates.",
-      "implication": "The stated funding contingency narrows, but lenders, vendors and customers still depend on timely delivery, paid workloads and collections.",
-      "claim_type": "Issuer financing assurance and operating outlook; not an independently reconciled closing or utilization result",
-      "report_period": "November 20 funding statement; FY2028–FY2029 cash-flow targets; October 27–28 historical evidence retained",
-      "beneficiaries": "Oracle, OpenAI and suppliers if financed equipment becomes accepted, revenue-producing capacity.",
-      "risks": "Power, commissioning, customer collections and financing obligations can still undermine returns.",
-      "counterevidence": "The issuer says financing is in place and Abilene is nearly complete; those are stronger execution claims than an unfunded plan, but cash self-sufficiency remains a forecast.",
-      "confirms": "Accepted racks, customer collections, financing terms and reported cash flow meeting the stated fiscal targets.",
-      "refutes": "Delivery slippage, revised funding needs or weaker collections would challenge the plan.",
-      "uncertainty": "No complete financing reconciliation, supplier terms, new delivered GW or utilization is disclosed. No new call or deck was reviewed.",
-      "source_date_note": "Original statement published November 20, newly reviewed November 23. It is not a new November 23 financing event. Prior highlights remain dated October 27–28.",
-      "access_note": "Complete original November 20 issuer statement accessed through ordinary public HTTP200 and read; raw and extracted-text hashes retained privately. Historical evidence is preserved, not claimed newly re-fetched.",
-      "highlights": [
-        {
-          "title": "Funding assurance is not a complete obligation ledger",
-          "observation": "Oracle says its final capital raise earlier in November and vendor financing fund this investment cycle.",
-          "implication": "No new amount or full reconciliation is supplied; do not add unspecified financing to known commitments.",
-          "source_url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-          "source_date": "2026-11-20",
-          "claim_type": "Issuer statement; forward targets and conditions distinguished; implication is analysis"
-        },
-        {
-          "title": "Rack handover comes before cash self-sufficiency",
-          "observation": "Management expects Shackelford Rubin handover in coming weeks, positive FCF in FY2028 H2 and more than $30bn FCF in FY2029.",
-          "implication": "Permits and funding precede acceptance, utilization and cash returns; each milestone still needs evidence.",
-          "source_url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-          "source_date": "2026-11-20",
-          "claim_type": "Issuer statement; forward targets and conditions distinguished; implication is analysis"
-        },
-        {
-          "title": "The financing ceiling excludes refinancing",
-          "observation": "Oracle targets at most $20bn of additional capital raises through FY2030, currently split $10bn equity and $10bn gross debt. Existing-debt refinancing is excluded; $20bn of ATM equity already raised in FY27 Q1 is separate.",
-          "implication": "This is a future financing plan, not fresh cash received or a cap on every funding obligation. Supplier finance and customer advances also affect exposure.",
-          "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation/default.aspx",
-          "source_date": "2026-10-28",
-          "claim_type": "management financing outlook; implication is analysis"
-        },
-        {
-          "title": "Cash self-sufficiency is a future target",
-          "observation": "Management expects positive free cash flow in fiscal H2 2028 and at least $30bn in FY2029, following peak capex in FY2027–2028. Vendor financing, customer hardware and prepayments are expected to reduce upfront cash needs.",
-          "implication": "Watch commissioning, collections and obligations shifted to partners. The forecast does not establish that today’s buildout funds itself.",
-          "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation/default.aspx",
-          "source_date": "2026-10-28",
-          "claim_type": "management outlook; implication is analysis"
-        },
-        {
-          "title": "Long-term sales remain conditional",
-          "observation": "Oracle sets FY2030 revenue at $225bn or more and reaffirms FY2027 revenue of at least $90bn.",
-          "implication": "Keep projected sales separate from reported revenue, cash and deployed compute; no new customer demand is proven by the forecast alone.",
-          "source_url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Investor-Day-2026-Accelerating-Value-Creation/default.aspx",
-          "source_date": "2026-10-28",
-          "claim_type": "management outlook; implication is analysis"
-        },
-        {
-          "title": "Rubin availability is not multi-gigawatt delivery",
-          "claim_type": "issuer availability announcement and forward plan",
-          "observation": "Rubin NVL72 is announced as generally available; expansion to multi-gigawatt scale and smaller Rubin NVL8 systems remain plans.",
-          "implication": "Test actual regional availability, paid usage and cash conversion before treating the pipeline as realized supply.",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure",
-          "source_date": "2026-10-27"
-        },
-        {
-          "title": "CPU rollout has regional qualifications",
-          "claim_type": "issuer rollout statement",
-          "observation": "Oracle says 150,000 Vera CPUs will initially be made available and availability will reach select regions this quarter.",
-          "implication": "Do not call the whole amount installed or utilized. Performance claims are not measured OCI customer returns.",
-          "source_url": "https://blogs.oracle.com/cloud-infrastructure/nvidia-vera-cpus-oci",
-          "source_date": "2026-10-27"
-        },
-        {
-          "title": "Google TPU option starts later",
-          "claim_type": "future product rollout",
-          "observation": "TPUs on OCI target calendar 2027, followed by a multi-year ramp; no spend or delivered GW is specified.",
-          "implication": "Choice may increase competitive pressure, but it is not today’s usable capacity or booked revenue.",
-          "source_url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
-          "source_date": "2026-10-27"
-        }
-      ],
-      "publication_note": "Same story updated for a new issuer funding statement. October financing projections are historical context, not an assertion that those raises remain outstanding.",
-      "reading_review": {
-        "key_takeaway": "The stated funding contingency narrows, but lenders, vendors and customers still depend on timely delivery, paid workloads and collections.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the new source alongside the dated earlier milestones; financing, delivery and cash are different stages.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-23T13:32:40.839550+00:00",
-        "content_hash": "8aec1af39d63d4d08aa20d39363af67867823cb27616a06434f214962a2744ad"
-      }
     },
     {
       "id": "spacex-lease-commitment-20261026",
@@ -2451,51 +2599,6 @@
       "access_note": "Full 644-line issuer page retrieved by public web-reader via link99 on issuer press-release index after direct resolver error. Original HTTP download returned403; no source-body hash claimed."
     },
     {
-      "id": "oracle-nvidia-rubin-20261027",
-      "name": "NVIDIA and Oracle Expand NVIDIA Vera Rubin to Multi-Gigawatt Scale and Bring NVIDIA Vera CPU to Oracle Cloud Infrastructure",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure",
-      "source_date": "2026-10-27",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-28T12:34:06+00:00",
-      "quality_note": "Reported results, issuer operational statements and forward plans remain distinct.",
-      "topics": [
-        "capacity",
-        "demand"
-      ],
-      "access_note": "Full public issuer release retrieved and read with web reader, 232 parsed lines. No authenticated access; no original HTTP body archive claimed."
-    },
-    {
-      "id": "oracle-vera-cpu-20261027",
-      "name": "Announcing General Availability of OCI Compute with NVIDIA Vera CPUs",
-      "url": "https://blogs.oracle.com/cloud-infrastructure/nvidia-vera-cpus-oci",
-      "source_date": "2026-10-27",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-28T12:34:06+00:00",
-      "quality_note": "Reported results, issuer operational statements and forward plans remain distinct.",
-      "topics": [
-        "capacity",
-        "demand"
-      ],
-      "access_note": "Full public Oracle product post read with web reader, 146 parsed lines; no signed-in cloud console or region-capacity API used."
-    },
-    {
-      "id": "oracle-google-tpu-20261027",
-      "name": "Oracle Brings Google TPUs to Oracle Cloud Infrastructure",
-      "url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
-      "source_date": "2026-10-27",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-28T12:34:06+00:00",
-      "quality_note": "Reported results, issuer operational statements and forward plans remain distinct.",
-      "topics": [
-        "capacity",
-        "demand"
-      ],
-      "access_note": "Full public issuer release read with web reader, 99 parsed lines."
-    },
-    {
       "id": "microsoft-fy27q1-20261028",
       "name": "Microsoft · FY27 Q1 release",
       "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
@@ -2800,6 +2903,20 @@
         "capacity"
       ],
       "access_note": "Indexed Reuters article text reviewed. Direct origin HTTP 401; web open unavailable. No original-byte hash or independent confirmation of negotiations."
+    },
+    {
+      "id": "nscale-convertible-20260925",
+      "name": "Nscale · September convertible financing",
+      "url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
+      "source_date": "2026-09-25",
+      "role": "primary",
+      "kind": "company_disclosure",
+      "reviewed_at": "2026-10-30T12:19:36+00:00",
+      "quality_note": "Historical financing announcement; initial tranche and future NVIDIA commitment remain separate.",
+      "topics": [
+        "funding"
+      ],
+      "access_note": "Original issuer HTML retrieved with HTTP 200; financing and future-tranche paragraphs reviewed and SHA256 retained privately."
     },
     {
       "id": "microsoft-debt-pricing-20261030",
@@ -3553,21 +3670,6 @@
       "access_note": "Complete original public HTML read; HTTP200 receipt and response/text hashes preserved privately."
     },
     {
-      "id": "oracle-funding-statement-20261120",
-      "name": "Oracle · funding and delivery statement",
-      "url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-      "source_date": "2026-11-20",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-23T13:32:40.839550+00:00",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "quality_note": "Issuer financing assurance and forward operating targets; no complete closing/obligation reconciliation or independent utilization measurement.",
-      "access_note": "Original full release reviewed; HTTP200 and raw/text hashes preserved privately."
-    },
-    {
       "id": "drax-trading-cmd-20261123",
       "name": "Drax · trading update and CMD outlook",
       "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
@@ -4239,6 +4341,90 @@
       "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
       "access_note": "Read the prior notice for novelty comparison: previously known ineffective controls and no identified financial misstatement.",
       "reviewed_at": "2026-12-10T13:19:56.815114+00:00"
+    },
+    {
+      "id": "ercot-batch-zero-audit-20261210",
+      "name": "ERCOT · Batch Zero eligibility audit",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
+      "source_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T13:11:18.798605+00:00",
+      "kind": "agency_report",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Primary operator report. Verification table and process timeline reviewed; no company-specific interconnection or operating power inferred."
+    },
+    {
+      "id": "ercot-batch-zero-puc-letter-20261210",
+      "name": "ERCOT · Dec. 10 filing letter to PUCT",
+      "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf#page=3",
+      "source_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T13:11:18.798728+00:00",
+      "kind": "agency_report",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Primary filing letter. Proposed study schedule and planned Dec. 17 discussion, not an approved schedule."
+    },
+    {
+      "id": "bls-cpi-nov-20261210",
+      "name": "BLS · November 2026 CPI (Dec. 10 release)",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "source_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T13:11:18.798730+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "funding",
+        "macro"
+      ],
+      "role": "primary",
+      "quality_note": "Official BLS release and Table A, distinguishing seasonally adjusted monthly changes and unadjusted 12-month readings."
+    },
+    {
+      "id": "nscale-monarch-statement-via-wsaz-20261209",
+      "name": "Nscale statement reproduced by WSAZ",
+      "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+      "source_date": "2026-12-09",
+      "reviewed_at": "2026-12-11T13:11:18.798731+00:00",
+      "kind": "attributed_reporting",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "secondary",
+      "quality_note": "Read the developer statement reproduced by WSAZ. No independent construction or financing close verified. Prior SEC terms are linked separately."
+    },
+    {
+      "id": "mhi-broadwing-construction-20261210",
+      "name": "Mitsubishi Heavy Industries · Broadwing equipment and groundbreaking",
+      "url": "https://www.mhi.com/news/261210.html",
+      "source_date": "2026-12-10",
+      "reviewed_at": "2026-12-11T13:11:18.798824+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Supplier’s original release reports groundbreaking and equipment scope; future output and carbon capture are not independently verified."
+    },
+    {
+      "id": "lci-broadwing-fid-20261209",
+      "name": "LCI and I Squared · Broadwing investment decision",
+      "url": "https://www.prnewswire.com/news-releases/low-carbon-infrastructure-and-i-squared-capital-declare-final-investment-decision-and-commit-to-build-broadwing-energy-a-landmark-carbon-capture-power-plant-in-illinois-302961023.html",
+      "source_date": "2026-12-09",
+      "reviewed_at": "2026-12-11T13:11:18.798826+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Company-issued release distributed by PR Newswire; reviewed investment decision, reported financing and permits, expected commissioning, and joint customer allocations."
     }
   ],
   "ledger": [
@@ -7478,29 +7664,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-10T13:19:56.815292+00:00",
+    "reviewed_at": "2026-12-11T13:11:18.798926+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "avgo-q4-fy26-cash-conversion-20261209",
-        "what_changed": "Broadcom reported $22.3B in Q4 AI chip sales. Company-wide free cash flow slipped to $13.34B from $13.67B in Q3 despite higher total sales.",
-        "why_it_matters": "Reported sales are stronger evidence than orders. Receivables consumed $6.20B of company-wide operating cash; that is not an AI-only figure.",
-        "watch_next": "See whether Q1 AI sales approach the $26B guide and whether the hit to cash from receivables eases. The guide doesn’t promise cash conversion.",
-        "evidence_hash": "f738b48fd44b9a3ffeb5f78866ce67cae00d3f75c212940a8a6a8c2dd3a630e4"
+        "article_id": "ercot-batch-zero-verification-20261210",
+        "what_changed": "ERCOT screened 18 large-load requests totaling 11.2 GW out of its first review batch. It did not cut 11.2 GW of operating load.",
+        "why_it_matters": "A request is not usable power. Even qualifying projects may still need grid studies, an allocation and a confirmed connection date.",
+        "watch_next": "Check ERCOT’s proposed study schedule due Dec. 15 and the Dec. 17 PUCT meeting. Then look for project-specific power allocations and connection milestones.",
+        "evidence_hash": "c530d17cad06e7afed43356efccfa15f9c92dfffd3779e315dd09b059da2d4fc"
       },
       {
-        "article_id": "fomc-rate-path-20261209",
-        "what_changed": "The Fed raised its target to 4.00%–4.25%; officials raised their median end-2027 rate projection to 4.6% from 4.1%.",
-        "why_it_matters": "A higher rate path keeps pressure on projects funded with floating-rate debt. The median is a forecast, not another hike.",
-        "watch_next": "Compare subsequent inflation prints and actual project borrowing costs. Sustained disinflation or cheaper new deals would weaken this read.",
-        "evidence_hash": "1a0659c0c54df6da17623d488fbff5d768b8da60ccacb4147656ebe89a31f506"
+        "article_id": "broadwing-power-fid-20261209",
+        "what_changed": "Broadwing’s developer reported financing and permits complete. Its equipment supplier confirmed groundbreaking for about 400 MW shared by Google and ADM.",
+        "why_it_matters": "A funded build is stronger evidence than a queue request. This is shared output, not 400 MW for Google or power it can use today.",
+        "watch_next": "Watch equipment installation and commissioning against the 2030 target. Verify actual electricity delivery and carbon capture separately.",
+        "evidence_hash": "ab3f0f47b47a5f97945a9dc590a654b2fcdca77d6a22227b8a8b84ffacadd1d3"
       },
       {
-        "article_id": "crwv-2027-backlog-financing-20261207",
-        "what_changed": "CoreWeave confirmed its previously priced equity and warrant offering closed Dec. 9 for about $2.96B net. This is the same financing, not an extra raise.",
-        "why_it_matters": "It removes one near-term funding hurdle. It does not prove the loan funded, the customer deposit arrived, or the backlog will earn a return.",
-        "watch_next": "Look for funded loan proceeds available outside escrow, receipt of the expected customer prepayment, and billed capacity.",
-        "evidence_hash": "b81f5a192bdeec93b1db3b88cb09e844083ced4dd8ec4341601d989a22303f11"
+        "article_id": "us-cpi-november-20261210",
+        "what_changed": "November CPI fell 0.1% from October as gasoline fell 8.6%. Core CPI slowed to 0.2% from 0.3%, while shelter rose 0.4%.",
+        "why_it_matters": "That is some core cooling, not broad price declines or proof of a lower Fed path. CPI also differs from the Fed’s preferred PCE measure.",
+        "watch_next": "Look for another softer core and shelter print on Jan. 13 and confirmation in core PCE. Check actual borrowing costs separately.",
+        "evidence_hash": "9b5555561237c82b4d52a027467f174543b7671226fdde834b3229d873ef6943"
       }
     ]
   }

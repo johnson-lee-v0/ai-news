@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T13:16:14Z",
+  "updated_at": "2026-12-11T13:07:23Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 10
     },
     {
@@ -30,8 +30,8 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 10
     },
     {
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
-      "item_count": 5
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
+      "item_count": 4
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 8
     },
     {
@@ -131,8 +131,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 4
     },
     {
@@ -149,8 +149,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 3
     },
     {
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 3
     },
     {
@@ -183,8 +183,8 @@
       ],
       "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 3
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-10T13:16:14Z",
-      "last_success_at": "2026-12-10T13:16:14Z",
+      "last_attempt_at": "2026-12-11T13:07:23Z",
+      "last_success_at": "2026-12-11T13:07:23Z",
       "item_count": 0
     },
     {
@@ -356,6 +356,206 @@
   ],
   "items": [
     {
+      "id": "wall-d269fdf3d0165fe27a302182",
+      "section": "sports",
+      "source_id": "nba-communications",
+      "title": "Emirates NBA Cup 2026 Championship Notes",
+      "url": "https://pr.nba.com/emirates-nba-cup-2026-championship-notes/",
+      "published_at": "2026-12-11T11:48:33Z",
+      "first_seen_at": "2026-12-11T13:07:23Z",
+      "updated_at": "2026-12-11T13:07:23Z",
+      "format": "article",
+      "topics": [
+        "NBA"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "NBA Communications says San Antonio and Boston are the first pair of wild cards to reach the NBA Cup final.",
+        "text": "Both won on the road in the quarterfinal and semifinal rounds, and San Antonio is the first repeat finalist. The official notes also mark the NBA’s return to Indianapolis’s Hinkle Fieldhouse for its first game there since 1953.",
+        "basis": "Read the full official NBA championship notes as posted before the game. The page was set to update; this review does not cover the result.",
+        "rationale": "Skim for the matchup and venue history rather than a game recap.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "416c80f9f0bcbb355a8c12b26278b57efdb3bebfca6cb370f516e6207c462062",
+        "source_urls": [
+          "https://pr.nba.com/emirates-nba-cup-2026-championship-notes/"
+        ],
+        "reviewed_at": "2026-12-11T13:08:23Z",
+        "evidence": [
+          {
+            "url": "https://pr.nba.com/emirates-nba-cup-2026-championship-notes/",
+            "published_at": "2026-12-11T11:48:33Z",
+            "retrieved_at": "2026-12-11T13:07:57Z",
+            "content_hash": "f7b2ad11197fb1a9ab8793756d797c90af6bbcbd7a417b9aeca0b80a9a2d9bab",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "ff9d1c6b43b10786caa98a3cd7362443c909596ad1c611f4288d20b07b054260",
+      "content_hash": "416c80f9f0bcbb355a8c12b26278b57efdb3bebfca6cb370f516e6207c462062"
+    },
+    {
+      "id": "wall-3169e0f5525958f2856bed10",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Austin Has the Worst-Performing Housing Market of America's 50 Largest Metros, Zillow Finds",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/austin-worst-housing-market-50-largest-metros-zillow/",
+      "published_at": "2026-12-11T03:48:37Z",
+      "first_seen_at": "2026-12-11T13:07:23Z",
+      "updated_at": "2026-12-11T13:07:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales says Zillow put Austin last among the 50 largest U.S. metros for annual home-value growth in October 2026, down 4.1%.",
+        "text": "The report also says listings were about 57% above October 2019 levels. Zillow’s forecast for another decline is separate from the observed index and is not a prediction about individual properties.",
+        "basis": "Read the full publisher report. Zillow’s underlying data, methodology and forecast were not independently checked.",
+        "rationale": "The inventory comparison helps explain why Austin is worth looking at separately from the national average.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "7eeb9749b5478642d7941c6ace2aac1a28d0a2cfb436b9f8ef2ab17183a37f6b",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/austin-worst-housing-market-50-largest-metros-zillow/"
+        ],
+        "reviewed_at": "2026-12-11T13:08:23Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/austin-worst-housing-market-50-largest-metros-zillow/",
+            "published_at": "2026-12-11T03:48:37Z",
+            "retrieved_at": "2026-12-11T13:07:57Z",
+            "content_hash": "c2a72f88a69883193a60041941d2d0e108a2fdebac6ed16529bd48bde2391dc9",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "a8225c77cd6858fc8dc5bdc3c6a13749c0876f53e58ab9fadfbdd0690a043a82",
+      "content_hash": "7eeb9749b5478642d7941c6ace2aac1a28d0a2cfb436b9f8ef2ab17183a37f6b"
+    },
+    {
+      "id": "wall-db965b9e0ef89c6bafb1da4c",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Odds the fed funds rate ends 2027 above its current range jump to 70%",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-funds-rate-end-of-2027-odds-jump-2026-12-10/",
+      "published_at": "2026-12-11T03:47:22Z",
+      "first_seen_at": "2026-12-11T13:07:23Z",
+      "updated_at": "2026-12-11T13:07:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reported that the midpoint on one Kalshi contract rose from 50% to 70% for rates ending 2027 above the reported December range.",
+        "text": "The move concerns one contract and one snapshot. It is not the same as the Fed’s policy decision, officials’ projections, or pricing in the federal funds futures market.",
+        "basis": "Read the full publisher report and its bid-offer methodology note; did not independently reprice the contract or check the Fed releases.",
+        "rationale": "Skim to see how that contract repriced; don’t treat the midpoint as a live or calibrated forecast.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "b06a86fc9f52777ae8c34dde9eefe51b61fff488b9a5be30ccde7a9ba76b1d06",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/fed-funds-rate-end-of-2027-odds-jump-2026-12-10/"
+        ],
+        "reviewed_at": "2026-12-11T13:08:23Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-funds-rate-end-of-2027-odds-jump-2026-12-10/",
+            "published_at": "2026-12-11T03:47:22Z",
+            "retrieved_at": "2026-12-11T13:07:57Z",
+            "content_hash": "75139deaf231b50359e280cba3ceb2545633b757529a358c8daa207342edc479",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "a8225c77cd6858fc8dc5bdc3c6a13749c0876f53e58ab9fadfbdd0690a043a82",
+      "content_hash": "b06a86fc9f52777ae8c34dde9eefe51b61fff488b9a5be30ccde7a9ba76b1d06"
+    },
+    {
+      "id": "wall-d4773714a32a2f10c54520db",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Huang Tells House Intelligence Committee Nvidia Chips \"Have Been Diverted to China\"",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/huang-house-intelligence-committee-nvidia-chips-diverted-china/",
+      "published_at": "2026-12-11T03:44:00Z",
+      "first_seen_at": "2026-12-11T13:07:23Z",
+      "updated_at": "2026-12-11T13:07:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports that Nvidia’s chief executive acknowledged to a House committee that some chips had been diverted to China.",
+        "text": "The public account raises an export-compliance question but does not establish how widespread the issue is or what it means for Nvidia’s sales.",
+        "basis": "Reviewed a limited, non-operational excerpt of the original publisher's account. The committee correspondence and extent of the diversion were not independently verified.",
+        "rationale": "Useful as a compliance headline, not a measure of the scale of the issue.",
+        "worth_reading": "skim",
+        "scope": "excerpt",
+        "confidence": "low",
+        "content_hash": "acc8634281cc9b23bd54443f73816f83cde840a7e71256c9a4ead8a23c097325",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/huang-house-intelligence-committee-nvidia-chips-diverted-china/"
+        ],
+        "reviewed_at": "2026-12-11T13:08:23Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/huang-house-intelligence-committee-nvidia-chips-diverted-china/",
+            "published_at": "2026-12-11T03:44:00Z",
+            "retrieved_at": "2026-12-11T13:07:57Z",
+            "content_hash": "f6c66a6d2331da154453b055e4296fbb98f043bf4c3f56d5d081edca9fc3f1b2",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "a8225c77cd6858fc8dc5bdc3c6a13749c0876f53e58ab9fadfbdd0690a043a82",
+      "content_hash": "acc8634281cc9b23bd54443f73816f83cde840a7e71256c9a4ead8a23c097325"
+    },
+    {
+      "id": "wall-ac3b89d609f785986392846d",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Trump Blames the Fed for the Selloff: \"The Federal Reserve Board Just Drove Down the Stock Market 1500 Points, or $2.3 Trillion\"",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-blames-fed-stock-market-1500-points-2-3-trillion/",
+      "published_at": "2026-12-11T03:39:16Z",
+      "first_seen_at": "2026-12-11T13:07:23Z",
+      "updated_at": "2026-12-11T13:07:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Donald Trump blamed the Federal Reserve for the Dec. 10 selloff, according to Unusual Whales. His post does not establish what caused the decline.",
+        "text": "The article places the market drop after a rate increase and alongside new inflation data. The dollar figure in the post refers to an estimated fall in market value, not cash leaving the market.",
+        "basis": "Read the full publisher report. The political attribution, closing levels and market-value estimate are presented as reported, not independently verified.",
+        "rationale": "Skim to separate the political reaction from the market outcome and its possible causes.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "e4b2e5568f52eb7e628cbf7c452edc0003aeaea643413dd4f25ff8773baccddc",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/trump-blames-fed-stock-market-1500-points-2-3-trillion/"
+        ],
+        "reviewed_at": "2026-12-11T13:08:23Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-blames-fed-stock-market-1500-points-2-3-trillion/",
+            "published_at": "2026-12-11T03:39:16Z",
+            "retrieved_at": "2026-12-11T13:07:57Z",
+            "content_hash": "f9aaeff4cd7bcf3553f2e510fbf0894c729ff45476e1057f9b942d77e14e4ecc",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "a8225c77cd6858fc8dc5bdc3c6a13749c0876f53e58ab9fadfbdd0690a043a82",
+      "content_hash": "e4b2e5568f52eb7e628cbf7c452edc0003aeaea643413dd4f25ff8773baccddc"
+    },
+    {
       "id": "wall-0cb3e67c68e56bd88d3e53bf",
       "section": "markets",
       "source_id": "unusual-whales-blog",
@@ -434,6 +634,56 @@
       },
       "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
       "content_hash": "c8e51370bee5876dd51d64eddd3c0938ae71f3560e98b306359903393f4c1969"
+    },
+    {
+      "id": "wall-bbf251c3b1e0fd49f540ea96",
+      "section": "markets",
+      "source_id": "wall-street-skinny",
+      "title": "The Surprising Connection Between the Crypto Crash and Today's AI Leaders",
+      "url": "https://thewallstreetskinny.com/podcast/",
+      "published_at": "2026-12-10",
+      "first_seen_at": "2026-12-11T13:07:23Z",
+      "updated_at": "2026-12-11T13:07:23Z",
+      "format": "podcast",
+      "topics": [
+        "Markets",
+        "Finance education"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "The Dec. 10 show notes put FTX and an AI-focused hedge fund side by side to ask how probability-driven thinking can justify concentrated risks. The notes do not establish a causal link or verify the fund losses and portfolio sale they describe.",
+        "basis": "Matched the Dec. 10 publisher RSS record and exact Apple Podcasts episode by title, date and 57-minute duration. Publisher show notes only; no public transcript link was found on those surfaces and audio was not reviewed.",
+        "reviewed_at": "2026-12-11T13:08:19Z",
+        "source_urls": [
+          "https://podcasts.apple.com/us/podcast/the-surprising-connection-between-the-crypto-crash/id1680425507?i=1000806823462",
+          "https://feeds.megaphone.fm/TTNSE2412391117"
+        ],
+        "key_takeaway": "The hosts use the crypto crash to ask when confidence in a probability model turns into too much exposure to a bad outcome.",
+        "worth_reading": "skim",
+        "rationale": "Skim for a question about concentration and downside. Consult primary records before relying on the episode’s reported losses or market impact.",
+        "scope": "metadata",
+        "confidence": "low",
+        "content_hash": "289d926899da9660dc830ca7332a767d24a0b64dd4980281f67d81b24b5d8bab",
+        "evidence": [
+          {
+            "url": "https://podcasts.apple.com/us/podcast/the-surprising-connection-between-the-crypto-crash/id1680425507?i=1000806823462",
+            "published_at": "2026-12-10",
+            "retrieved_at": "2026-12-11T13:08:19Z",
+            "content_hash": "9a9732b53428029947b66d9a925f4c228d20d3042b89b119a75d4974ffb42f2a",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://feeds.megaphone.fm/TTNSE2412391117",
+            "published_at": "2026-12-10",
+            "retrieved_at": "2026-12-11T13:08:19Z",
+            "content_hash": "9d00cab00dacefe16f8e0a5094d78c5c1a686b59c892a970ab360721a0e6a46f",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "dfe0a1435d8a1b3438fe94f22725fb3e386e97874b26ec96a45f32d1a7a77af7",
+      "duration": "3428",
+      "content_hash": "289d926899da9660dc830ca7332a767d24a0b64dd4980281f67d81b24b5d8bab"
     },
     {
       "id": "wall-5ac255426ae2b606691f3711",
@@ -836,86 +1086,6 @@
       "content_hash": "e2932579a93f8403422679e91d552a200b0c082bac0fae03cba5c4cd8c237bd4"
     },
     {
-      "id": "wall-9e77134c512ded81a2301fd9",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Morgan Stanley's Mike Wilson Says the Correction Is Over and the Fed Will Fuel a Year-End Rally",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/morgan-stanley-mike-wilson-correction-over-fed-year-end-rally/",
-      "published_at": "2026-12-09T00:50:21Z",
-      "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Morgan Stanley's Mike Wilson saw a year-end rally case in a lighter-volume retest and stronger expected 2027 earnings. That's a strategist's forecast.",
-        "text": "Unusual Whales says Wilson interpreted the November retest as easing selling pressure. The forward case also rests on roughly 14% earnings growth and a less restrictive Fed message than he thought markets feared.",
-        "basis": "Read the full Unusual Whales write-up; the bank note and inputs were not independently reviewed. Its policy and earnings outlooks are forecasts.",
-        "rationale": "The assumptions are more useful than the targets: check actual earnings revisions and credit spreads for confirmation.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "045bddb26fdc414178e435636516e5ffbbce9340eca0013f02ebf199ea5c68e8",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/morgan-stanley-mike-wilson-correction-over-fed-year-end-rally/"
-        ],
-        "reviewed_at": "2026-12-09T13:54:51Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/morgan-stanley-mike-wilson-correction-over-fed-year-end-rally/",
-            "published_at": "2026-12-09T00:50:21Z",
-            "retrieved_at": "2026-12-09T13:54:03Z",
-            "content_hash": "4865ab984328b581ced91817d71055f45900cccb3d61a2dc5cc3370f7b26f844",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
-      "content_hash": "045bddb26fdc414178e435636516e5ffbbce9340eca0013f02ebf199ea5c68e8"
-    },
-    {
-      "id": "wall-4c3dfcdf6db90468f91616a3",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "SPY closes at $724.36, a hair above its $724.29 gamma flip, before the Fed decision",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/spy-qqq-gamma-flip-levels-before-fed-decision-2026-12-08/",
-      "published_at": "2026-12-08T22:35:43Z",
-      "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales put SPY's Dec. 8 close just above one modeled gamma crossover, but listed several nearby crossovers.",
-        "text": "The publisher estimated negative options exposure for SPY and QQQ using open interest. That may affect how moves are amplified in its model; it gives no reliable direction and no single decisive level.",
-        "basis": "Read the full Dec. 8 close and methods breakdown; levels are the publisher's historical estimates, not independently reconstructed positioning.",
-        "rationale": "Skim for the caveat about multiple crossovers rather than treating a dated number as a trading rule.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "06614ffcb927d19501570f9aa5560e4ca8249f68c9ebc096177f54554fe4301e",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/spy-qqq-gamma-flip-levels-before-fed-decision-2026-12-08/"
-        ],
-        "reviewed_at": "2026-12-09T13:54:51Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/spy-qqq-gamma-flip-levels-before-fed-decision-2026-12-08/",
-            "published_at": "2026-12-08T22:35:43Z",
-            "retrieved_at": "2026-12-09T13:54:03Z",
-            "content_hash": "15ccb117e9647a4b229e228ed5f4b2859f289eb0b94f8cf7c7b3192eacf51c63",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
-      "content_hash": "06614ffcb927d19501570f9aa5560e4ca8249f68c9ebc096177f54554fe4301e"
-    },
-    {
       "id": "wall-4fb6d5f648793bd7f5feb0f0",
       "section": "sports",
       "source_id": "nba-communications",
@@ -1164,86 +1334,6 @@
       },
       "provenance_hash": "e9f39d37517d85b1cc07a42c6b6c92df40218eab16223dfc5a7ea614f90d0fde",
       "content_hash": "c932f316e6f05d7b130ebca860c9d4213c904d06366e9acfa093b76aaf22a9f3"
-    },
-    {
-      "id": "wall-fe97021cf60123e4d8d10b14",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "MongoDB sinks 12.2% before the bell; Credo and Marvell also fall after earnings",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02/",
-      "published_at": "2026-12-02T12:47:30Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "MongoDB raised its outlook, yet its Dec. 2 premarket drop was nearly the size options had already implied.",
-        "text": "Unusual Whales put the move at 12.2%, versus a 12.1% implied move. Revenue grew 24% after 30% the quarter before. Slower growth is one explanation for the drop, not a demonstrated cause.",
-        "basis": "Read the full premarket brief, including its 7:45 a.m. ET update. The thin-volume quotes and implied move are the publisher’s dated observations, not independently checked prices.",
-        "rationale": "The expectations comparison is worth a skim; the prices are not current.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02/"
-        ],
-        "content_hash": "2147cab45927a30c37dd67b4151aebc66b8c1e410f6f479796f1ed1e4d298634",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T12:47:30Z",
-            "retrieved_at": "2026-12-09T07:40:46Z",
-            "content_hash": "b0629da4390f36bbce2d90a43803e7b940b5cd966fab55bf74df98839fecfc36"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "2147cab45927a30c37dd67b4151aebc66b8c1e410f6f479796f1ed1e4d298634"
-    },
-    {
-      "id": "wall-6969063b6664456fecc19378",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Sprinklr revenue falls 2% to $215.5 million, adds $100 million to buyback",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/sprinklr-8-k-third-quarter-results-buyback-expansion-2026-12-02/",
-      "published_at": "2026-12-02T12:20:52Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Sprinklr’s subscription sales rose 3% while total quarterly revenue fell 2%. The extra $100 million buyback is authorization, not money already spent.",
-        "text": "Unusual Whales reports $215.5 million in sales for the quarter ending Oct. 31. The value of contracts not yet recognized as revenue rose 15%, but the portion expected sooner rose only 5%.",
-        "basis": "Read the full Dec. 2 results report, including its breakdown of subscription sales, contractual obligations and the board authorization. The underlying 8-K was not independently reviewed.",
-        "rationale": "The filing is worth opening to see when those contracts convert to revenue, rather than reading a buyback as evidence that demand recovered.",
-        "scope": "full_text",
-        "confidence": "medium",
-        "worth_reading": "dig_deeper",
-        "reviewed_at": "2026-12-09T07:42:44Z",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/sprinklr-8-k-third-quarter-results-buyback-expansion-2026-12-02/"
-        ],
-        "content_hash": "9d14e0fc8f87b5ebffa332076996c32bb188715024f943fc595ef6f2087b2951",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/sprinklr-8-k-third-quarter-results-buyback-expansion-2026-12-02/",
-            "scope": "full_text",
-            "published_at": "2026-12-02T12:20:52Z",
-            "retrieved_at": "2026-12-09T07:40:46Z",
-            "content_hash": "1e43be3d135c7b25775777fd846224fb1a38fed357e8cc7b79142b8ac823f1bd"
-          }
-        ]
-      },
-      "provenance_hash": "cbb3f60d44d3cf6ddfd7418570effa8d04bb7acbefe551ec135491514c4c7063",
-      "content_hash": "9d14e0fc8f87b5ebffa332076996c32bb188715024f943fc595ef6f2087b2951"
     },
     {
       "id": "wall-4a115e8e8b75797975cb6413",
@@ -3952,7 +4042,7 @@
       "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
       "published_at": null,
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
+      "updated_at": "2026-12-11T13:10:07.652593+00:00",
       "format": "video",
       "topics": [
         "F1",
@@ -3961,11 +4051,11 @@
       ],
       "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
       "analysis": {
-        "key_takeaway": "The analysis of Verstappen’s Abu Dhabi overtakes was not viewed.",
-        "text": "The analysis of Verstappen’s Abu Dhabi overtakes was not viewed.",
-        "basis": "The exact public YouTube watch page confirmed the video ID. Its English automatic caption track returned HTTP 200 with no text on a direct first-party check. No captions or footage were reviewed.",
-        "rationale": "Without the replay or commentary, the passing lines and the analyst’s interpretation cannot be attributed.",
-        "reviewed_at": "2026-12-09T16:29:04.085376+00:00",
+        "key_takeaway": "The video’s analysis could not be assessed without accessible footage or captions.",
+        "text": "The exact Formula 1 video title was checked; the overtaking footage and analysis could not be reviewed.",
+        "basis": "The exact Formula 1 watch page confirmed the title and video ID and was used in preference to conflicting feed metadata. The advertised English automatic caption track returned no text. No captions or footage were reviewed.",
+        "rationale": "A changing title cannot establish a penalty, a race result, or the analyst’s account of an overtake.",
+        "reviewed_at": "2026-12-11T13:10:07.652593+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -3977,13 +4067,13 @@
           {
             "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
             "published_at": null,
-            "retrieved_at": "2026-12-09T16:28:51.119457+00:00",
+            "retrieved_at": "2026-12-11T13:08:00Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "1e91434bc20132ed0ed0b6f22e7b858ffd1dd717e74f87d25624baf24102a9ef",
+      "provenance_hash": "90832b88e08ec6ec7150f5b241ae7b7dd06613ba53b13ad67eb10fdfe851f7cc",
       "duration": "13:56",
       "content_hash": "9c8c314fc9e00d7c5ee799228de98d41f65602bb75986c6769c3b05e274f331c"
     }
