@@ -1,14 +1,186 @@
 {
-  "reviewed_at": "2026-12-11T13:11:18.798926+00:00",
-  "headline": "Power projects are separating: Texas screens requests, Illinois starts a funded build",
+  "reviewed_at": "2026-12-12T13:29:19.554105+00:00",
+  "headline": "Sea plans a S$1.2B-plus AI build; Nasdaq confirms CoreWeave’s index exit",
   "bullets": [
-    "ERCOT excluded 18 requests representing 11.237 GW, not 11.237 GW of operating electricity demand.",
-    "Broadwing’s developer reported financing complete for about 400 MW shared by Google and ADM; commercial operation is targeted for 2030.",
-    "November headline CPI fell 0.1% on the month, while core rose 0.2%.",
-    "Nscale reported a construction ramp-down at Monarch; a financing close and accepted compute remain separate checks."
+    "Sea got approval for 40 MW of AI compute on Jurong Island. More than S$1.2B is a ten-year commitment, not cash spent.",
+    "The Nasdaq-100 will drop CoreWeave and Microchip before the Dec. 21 open. Anthropic’s addition was already announced.",
+    "OpenAI began rolling out GPT-6.3 Astra at the same standard API token rates as 6.2 Astra."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "sea-jurong-40mw-20261210",
+      "source_id": "sea-jurong-island-20261210",
+      "source_name": "Sea Limited · Jurong Island release via JTC",
+      "source_role": "primary",
+      "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
+      "reviewed_at": "2026-12-12T13:29:19.554017+00:00",
+      "published_at": "2026-12-10",
+      "event_date": "2026-12-10",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Sea gets approval for a 40 MW AI data center in Singapore",
+      "rank": 98,
+      "entities": [
+        "Sea Limited",
+        "Sea Cloud",
+        "Shopee",
+        "Garena",
+        "Monee"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure",
+        "applications"
+      ],
+      "observation": "Sea announced approval to develop 40 MW of IT capacity on Jurong Island, committing more than S$1.2 billion over ten years. It targets groundbreaking in early 2027 and operations by 2029.",
+      "summary": "This is Sea’s first center it will design and develop itself. Sea Cloud, announced in October, could use it to serve customers that need their workloads to stay in Singapore.",
+      "implication": "Sea is committing capital to owning infrastructure for its applications and enterprise cloud. This sets a tangible timeline to test whether utilization or internal savings justify the investment.",
+      "counterevidence": "Sea already uses a network of data centers and has internal workloads. The company describes third-party and sovereign use cases as opportunities, not booked customers.",
+      "confirms": "Groundbreaking, disclosed spending and capacity milestones, and evidence of either internal yield or paying Sea Cloud customers.",
+      "refutes": "A delayed opening, higher spending without utilization, or no evidence of third-party customers or internal savings would weaken the case.",
+      "uncertainty": "No independently confirmed spend to date, energized IT capacity, customer commitments, utilization or return estimates.",
+      "report_period": "Dec. 10 project announcement from Sea; development targets for 2027–2029.",
+      "highlights": [
+        {
+          "title": "Approval marks the start, not 40 MW in service",
+          "observation": "Sea committed more than S$1.2 billion over a decade and plans to begin operating by 2029.",
+          "implication": "Watch use of the approved site and capacity, not just the promised build.",
+          "source_url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
+          "source_date": "2026-12-10",
+          "claim_type": "Issuer release hosted by the park developer."
+        },
+        {
+          "title": "Sea Cloud already existed",
+          "observation": "The October enterprise platform builds on in-house tools already used by Shopee, Garena and Monee.",
+          "implication": "New dedicated capacity could serve local workloads; no paid external demand is confirmed.",
+          "source_url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
+          "source_date": "2026-12-10",
+          "claim_type": "Issuer describes an opportunity, not a customer disclosure."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Sea is committing capital to owning infrastructure for its applications and enterprise cloud. This sets a tangible timeline to test whether utilization or internal savings justify the investment.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The project approval and spend horizon are decision-relevant; paid third-party demand is still a separate test.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-12T13:29:19.554017+00:00",
+        "content_hash": "968a4bb53c8956f0148a4d53063f809d02218407b1de9a81baaf7c3c2bf6614c"
+      }
+    },
+    {
+      "id": "nasdaq100-coreweave-removal-20261211",
+      "source_id": "nasdaq-reconstitution-20261211",
+      "source_name": "Nasdaq · Dec. 11 annual reconstitution",
+      "source_role": "primary",
+      "url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
+      "reviewed_at": "2026-12-12T13:29:19.554051+00:00",
+      "published_at": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Nasdaq-100 to drop CoreWeave and Microchip on Dec. 21",
+      "rank": 96,
+      "entities": [
+        "Nasdaq",
+        "CoreWeave",
+        "Microchip Technology",
+        "Anthropic"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure",
+        "chips",
+        "models"
+      ],
+      "observation": "Nasdaq announced Dec. 11 that CoreWeave and Microchip are two of five removals effective before the Dec. 21 open. It already announced Anthropic’s inclusion on Dec. 3.",
+      "summary": "The annual reconstitution changes index exposure. Index-tracking funds may need to rebalance; actual trades, volumes and price direction are not established by this release.",
+      "implication": "Separate benchmark-driven trading around the change from operating developments. CoreWeave’s term loan and anticipated prepayment remain independent evidence checks.",
+      "counterevidence": "The announcement does not change customer contracts, credit terms or financing receipts. The signed or funded status of separate facilities cannot be inferred from an index change.",
+      "confirms": "Published Dec. 21 constituent list and actual holdings or closing volumes around the changes. Separately look for filed loan execution or funding and a reported customer payment.",
+      "refutes": "If actual trading activity or fund holdings show limited adjustments, the near-term liquidity effect would be smaller than anticipated.",
+      "uncertainty": "No estimate of passive flows, timing of individual fund trades, price direction, or causal read on balance-sheet liquidity.",
+      "report_period": "Annual reconstitution announced Dec. 11; effective before the Dec. 21 opening.",
+      "highlights": [
+        {
+          "title": "What was disclosed Friday",
+          "observation": "CoreWeave and Microchip are among the five removals.",
+          "implication": "Benchmark exposure changes; credit, revenue and received cash are separate.",
+          "source_url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
+          "source_date": "2026-12-11",
+          "claim_type": "Nasdaq original release."
+        },
+        {
+          "title": "What was not new",
+          "observation": "Nasdaq announced Anthropic’s inclusion on Dec. 3.",
+          "implication": "Do not count confirmation of the same addition as a new independent event.",
+          "source_url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+          "source_date": "2026-12-03",
+          "claim_type": "Nasdaq’s dated advance release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Separate benchmark-driven trading around the change from operating developments. CoreWeave’s term loan and anticipated prepayment remain independent evidence checks.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The primary release confirms the removals and timing. This affects benchmark mechanics, not proof of deteriorating operating cash.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-12T13:29:19.554051+00:00",
+        "content_hash": "ff10eee405eccdb157927b75fb6c512d1ec1d1799d22263ecc020bbebe4ae599"
+      }
+    },
+    {
+      "id": "openai-gpt63-astra-release-20261211",
+      "source_id": "openai-astra-63-20261211",
+      "source_name": "OpenAI · GPT-6.3 Astra release",
+      "source_role": "primary",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "reviewed_at": "2026-12-12T13:29:19.554072+00:00",
+      "published_at": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "OpenAI rolls out GPT-6.3 Astra at unchanged standard API token rates",
+      "rank": 92,
+      "entities": [
+        "OpenAI",
+        "GPT-6.3 Astra"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "models",
+        "applications"
+      ],
+      "observation": "OpenAI began releasing GPT-6.3 Astra for ChatGPT, Codex and the API on Dec. 11, with audio and video understanding rolling out. It kept GPT-6.2 Astra’s standard API token rates.",
+      "summary": "Standard API rates per million tokens are US$8 input, US$0.40 cached input and US$40 output. The release describes a rollout, not access in every workspace.",
+      "implication": "The unit worth comparing is cost per acceptable completed task, including retries and review time, not token price or a vendor benchmark alone.",
+      "counterevidence": "Unchanged token prices do not establish lower end-to-end cost. Token use, retries, processing time and human review can move in different directions.",
+      "confirms": "Run a fixed, representative workload against both versions; record completion, input/output/cache use, human correction and cost per accepted result.",
+      "refutes": "If savings vanish with quality held constant or retry/review effort rises, the unchanged pricing does not improve task economics.",
+      "uncertainty": "No independently verified adoption, production cost savings, revenue, broad availability or publisher-access change.",
+      "report_period": "OpenAI release dated Dec. 11; availability by product and workspace can follow rollout.",
+      "highlights": [
+        {
+          "title": "Same standard rates, different capability",
+          "observation": "OpenAI reports unchanged standard API token pricing versus 6.2 Astra and a rollout of audio/video understanding.",
+          "implication": "Test equivalent accepted outputs with real cost and correction time rather than assuming a benefit.",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_date": "2026-12-11",
+          "claim_type": "OpenAI first-party pricing and availability."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The unit worth comparing is cost per acceptable completed task, including retries and review time, not token price or a vendor benchmark alone.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Same standard token rates make comparable workflow evaluation cleaner; vendor benchmarks are not an invoice or acceptance test.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-12T13:29:19.554072+00:00",
+        "content_hash": "1542a57c8099ef21646cdb2e0c0447be9bf3543080b0d2b98a6972561a8f8a48"
+      }
+    },
     {
       "id": "ercot-batch-zero-verification-20261210",
       "source_id": "ercot-batch-zero-audit-20261210",
@@ -1072,408 +1244,6 @@
       }
     },
     {
-      "id": "nvidia-gtc-berlin-20261021",
-      "title": "Huang returns to NVIDIA; investigations and operating tests remain",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-      "published_at": "2026-11-23",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-24T13:14:25.090326+00:00",
-      "source_id": "nvidia-reinstatement-8k-20261123",
-      "source_name": "NVIDIA · reinstatement 8-K and issuer statement",
-      "source_role": "primary",
-      "lens": "capacity",
-      "relevance": "material",
-      "rank": 10,
-      "entities": [
-        "NVIDIA",
-        "KYEC"
-      ],
-      "ai_layers": [
-        "energy",
-        "chips",
-        "infrastructure",
-        "models",
-        "applications"
-      ],
-      "observation": "NVIDIA reinstated Jensen Huang as President, CEO and a director effective November 22. Colette Kress remains EVP/CFO; Harvey Jones remains board chair.",
-      "summary": "The November 23 filing confirms the leadership reversal. The independent board investigation continues; reinstatement does not resolve the separately reported SEC accounting inquiry.",
-      "implication": "The interim-CEO period ends, but this is not clearance of the inquiries or proof of stronger demand. Deliveries, collections and compliance outcomes still need evidence.",
-      "beneficiaries": "Customers and suppliers may benefit from steadier decision-making; no quantified commercial benefit is disclosed.",
-      "risks": "Governance and compliance uncertainty persists; no new delivery, utilization or financing outcome is established.",
-      "counterevidence": "The board unanimously supports Huang’s return while retaining independent investigation and oversight. Reinstatement alone is neither a finding of wrongdoing nor exoneration.",
-      "confirms": "Published investigation findings, effective controls, accepted deliveries and customer collections would clarify operating consequences.",
-      "refutes": "New adverse findings, compliance restrictions or execution delays would undermine a return-to-normal thesis.",
-      "uncertainty": "No investigation conclusion or quantifiable business impact is disclosed. The board inquiry and Reuters’ November 20 report of an SEC accounting inquiry are distinct; no regulator closure or finding is established.",
-      "highlights": [
-        {
-          "title": "Leadership change is confirmed",
-          "observation": "Kress retains CFO duties during the permanent-CEO search. The November 17 results schedule remains unchanged.",
-          "implication": "Do not treat expected continuity as independently verified execution.",
-          "claim_type": "issuer disclosure and board expectation",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "Counsel retained for the existing inquiry",
-          "observation": "The independent directors name Joon H. Kim and Wachtell, Lipton, Rosen & Katz to conduct the investigation announced November 8.",
-          "implication": "This identifies who will investigate; it does not establish a finding, deadline or effect on sales and deliveries.",
-          "claim_type": "issuer_governance_process_disclosure",
-          "source_url": "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board",
-          "source_date": "2026-11-10"
-        },
-        {
-          "title": "Independent review is an action, not a finding",
-          "observation": "An independent-director committee and outside counsel will oversee the inquiry. The board states it has no reason to believe secrets or national security were compromised, while still examining the available information.",
-          "implication": "Separate announced oversight from the unproven allegations; watch actual findings and business consequences.",
-          "claim_type": "issuer_governance_disclosure_and_attributed_board_assessment",
-          "source_url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
-          "source_date": "2026-11-08"
-        },
-        {
-          "title": "DSX POD: installation, not site development",
-          "observation": "NVIDIA claims prepared-site deployment can fall from six months to as little as 14 days; partner deliveries target early 2027.",
-          "claim_type": "issuer_performance_claim_and_forward_plan",
-          "implication": "Site power, cooling and networking must already be ready.",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment",
-          "source_date": "2026-10-21"
-        },
-        {
-          "title": "Efficiency: separate power from cooling water",
-          "observation": "MaxLPS claims up to 30% less power for equal token output. Separately, closed-loop/dry-cooler designs target near-zero facility cooling water; climate matters.",
-          "claim_type": "conditional_issuer_performance_claim",
-          "implication": "Check workload and climate conditions; facility cooling water is not the total water footprint.",
-          "source_url": "https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx",
-          "source_date": "2026-10-21"
-        },
-        {
-          "title": "OpenShell: an architecture for agents",
-          "observation": "The available reference architecture combines Rubin inference, Vera CPUs and BlueField/Sentry controls for agents.",
-          "claim_type": "issuer_product_announcement",
-          "implication": "Available architecture proves neither material sales nor perfect security; test production adoption and controls.",
-          "source_url": "https://nvidianews.nvidia.com/news/openshell-reference-architecture",
-          "source_date": "2026-10-21"
-        },
-        {
-          "title": "Manufacturing: commitments precede output",
-          "observation": "NVIDIA announced a $1.1bn KYEC reservation advance, with U.S. testing targeted for April 2027. Other plans: 2.5x substrate capacity over three years; Amkor advanced packaging more than 300% higher by end-2028; SPIL optical-engine capacity 15x by mid-2027.",
-          "claim_type": "announced_advance_and_forward_capacity_target",
-          "implication": "Future capacity is not delivered output or sales. Advance disbursement and KYEC revenue recognition remain unverified.",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
-          "source_date": "2026-10-21"
-        },
-        {
-          "title": "Physical AI: demonstrations precede adoption",
-          "observation": "The keynote showed industrial, healthcare and robotics uses and announced the Isaac GR00T-based Agile ONE SN humanoid, expected in 2027.",
-          "claim_type": "issuer_demonstration",
-          "implication": "Scaled deployment, reliability and customer economics need evidence.",
-          "source_url": "https://blogs.nvidia.com/blog/gtc-berlin-2026-keynote/",
-          "source_date": "2026-10-21"
-        }
-      ],
-      "source_date_note": "Reinstatement event November 22; SEC filing, signature and attached press release November 23; reviewed November 24. Accession 0001045810-26-000090. Earlier October 21 GTC and November 8/10/12 governance highlights remain historical.",
-      "access_note": "Full 8-K and complete attached issuer release read through the public web reader; direct SEC HTTP returned403 and was not retried. Reader receipts and text hashes are retained privately; original-byte retrieval is not claimed. Attached release: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm . Earlier source reviews are preserved without new verification.",
-      "claim_type": "Filed governance action; attributed board assessments; implications are analysis. Investigations are not findings.",
-      "publication_note": "Same-ID update supersedes the interim-CEO status. All eight prior dated highlights remain historical context, not a current CEO search or newly delivered GTC milestones. The separate November20 Reuters accounting report remains in the existing earnings story, without a new conclusion inferred here.",
-      "reading_review": {
-        "key_takeaway": "The interim-CEO period ends, but this is not clearance of the inquiries or proof of stronger demand. Deliveries, collections and compliance outcomes still need evidence.",
-        "worth_reading": "skim",
-        "rationale": "A confirmed leadership reversal updates governance; investigations and commercial execution remain separate tests.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-24T13:14:25.090326+00:00",
-        "content_hash": "5d45b46c9832e96a52b7be9567b40e3890e72629c8702a9d6fb3fe86c8d56bee"
-      },
-      "event_date": "2026-11-22",
-      "report_period": "Governance event November22; announcement and filing November23; no new financial reporting period"
-    },
-    {
-      "access_note": "Complete SEC 8-K public-reader text reviewed, including Item 8.01 and signature. Saved reader text and hashes document access; original HTML bytes were not retrieved. No additional exhibits are attached to this disclosure. Earlier financing source reviews are retained without new verification.",
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "beneficiaries": "No new beneficiary or cash inflow is established; customers and suppliers still depend on Meta’s overall funding and accepted deployment plans.",
-      "claim_type": "Filed company agreement and financing-timing expectation; litigation outcome unresolved; implications are analysis",
-      "confirms": "Stock-dividend payment, Class C trading, an actual ATM launch and disclosed proceeds would establish progress on this funding route.",
-      "counterevidence": "Earlier completed euro, dollar and preferred financings remain valid separate evidence. The filing does not cancel the ATM or rule out an earlier litigation resolution.",
-      "date_kind": "filing_date",
-      "date_precision": "day",
-      "entities": [
-        "Meta",
-        "NVIDIA",
-        "AMD",
-        "Broadcom"
-      ],
-      "event_date": "2026-11-18",
-      "highlights": [
-        {
-          "title": "Euro offering completes",
-          "claim_type": "filed completion; implication is analysis",
-          "source_date": "2026-11-12",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526458525/d177728d8k.htm",
-          "observation": "Six series total €9bn principal, with coupons4.30–6.40% and maturities2031–2065. The offering completed November12.",
-          "implication": "This is the closing of the previously priced transaction, not an additional €9bn raise. Actual net cash is not stated."
-        },
-        {
-          "title": "Dollar debt is issued; net cash remains an estimate",
-          "claim_type": "filed completed offering and prospectus estimate; implication is analysis",
-          "source_date": "2026-11-05",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm",
-          "observation": "The 8-K confirms completion November 5 of five note series totaling $15bn face principal. The final prospectus estimates about $14.9bn net after underwriting discounts and expenses; it does not report actual net cash received.",
-          "implication": "The closing confirms execution of the priced financing. Face value and estimated net proceeds are the same offering on different measurement bases, not two sources of funds."
-        },
-        {
-          "claim_type": "filed completed issuance and net proceeds",
-          "implication": "This is the option within the earlier preferred offering, not a new standalone raise. Base gross size and option net proceeds cannot be added as a net-cash total.",
-          "observation": "Underwriters exercised 37.5m additional depositary shares October 29; Meta issued them November 2 and reports approximately $1.869bn net proceeds received.",
-          "source_date": "2026-11-04",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526446110/d44678d424b5.htm",
-          "title": "Preferred option delivers an incremental $1.869bn net"
-        },
-        {
-          "title": "Euro terms are final; delivery remains ahead",
-          "claim_type": "final filed offering terms and expected delivery; implication is analysis",
-          "source_date": "2026-11-06",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450754/d44678d424b5.htm",
-          "observation": "The November 4 supplement, filed November 6, sets six euro series totaling €9bn with 4.30–6.40% coupons and 2031–2065 maturities. Delivery is expected around November 12; approximately €8.96bn net proceeds are estimated.",
-          "implication": "This resolves the earlier blank preliminary terms but does not establish euro cash receipt. Keep euro and dollar amounts separate; general corporate uses do not establish an AI-only allocation."
-        },
-        {
-          "claim_type": "rating-agency action; implication is analysis",
-          "implication": "The action signals greater credit concern, not default, failed financing or a new probability estimate. Future borrowing costs depend on market terms and any later rating action.",
-          "observation": "S&P changed Meta’s outlook from stable to negative on October 30; its AA− rating remained unchanged.",
-          "source_date": "2026-10-30",
-          "source_url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3652897",
-          "title": "A negative outlook is not a rating downgrade"
-        },
-        {
-          "claim_type": "issuer proposed investment and collaboration",
-          "implication": "Do not add $3bn to the offering total or to the earlier aggregate up-to-$5bn supplier indications. Equity exposure and hardware revenue are different flows.",
-          "observation": "NVIDIA announced proposed participation and expanded hardware/model work on October 26. No completed investment, quantified shipment or realized sales figure was established.",
-          "source_date": "2026-10-26",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth",
-          "title": "NVIDIA's proposed $3bn is inside the offering"
-        },
-        {
-          "claim_type": "prior proposal retained as historical context",
-          "implication": "Keep it separate from priced offerings and cash received. The earlier $95bn headline is not a current cash balance.",
-          "observation": "The October 26 launch also described a future roughly $60bn Class C ATM. Establishment and completed sales have not been verified in this update.",
-          "source_date": "2026-10-26",
-          "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Announces-Launch-of-Offering-of-Depositary-Shares-Representing-Series-A-Mandatory-Convertible-Preferred-Stock-and-Offering-of-Class-A-Common-Stock-in-Connection-with-Forward-Sale-Agreements/default.aspx",
-          "title": "The earlier ATM remains a separate plan"
-        },
-        {
-          "title": "The common-forward option adds shares, not confirmed cash",
-          "claim_type": "filed option exercise and forward agreements; implication is analysis",
-          "source_date": "2026-11-05",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450074/d166273d8k.htm",
-          "observation": "Underwriters exercised the full six-million-share option November 4, alongside the original 40-million-share forward. Two additional agreements each cover three million shares and initially price the forward at $622.91875 per share, subject to adjustments.",
-          "implication": "The resulting 46-million-share aggregate base is a share count, not a received-cash amount. Cash delivery remains tied to later settlement; the preferred option already received is a separate instrument."
-        }
-      ],
-      "id": "meta-financing-20261026",
-      "implication": "One prospective equity-funding route stays conditional while spending and fixed obligations continue. This filing does not establish a cash shortfall or reverse completed financing.",
-      "lens": "funding",
-      "observation": "Meta agreed not to issue Class C shares during the shareholder litigation’s pretrial and trial proceedings. It expects to launch the ATM only after the stock dividend is paid and Class C begins trading.",
-      "publication_note": "Same-ID update adds the new Class C timing restriction. All eight prior dated financing highlights remain unchanged historical evidence, including the earlier ATM plan. No new raise, received cash, cancellation of completed offerings or aggregate funding total is inferred.",
-      "published_at": "2026-11-23",
-      "refutes": "Prolonged litigation or an adverse outcome could further delay the route; operating cash and other completed funding could reduce reliance on it.",
-      "relevance": "material",
-      "reviewed_at": "2026-11-24T13:22:37.754779+00:00",
-      "risks": "Litigation and issuance timing may constrain financing flexibility; the historical ATM ceiling is not usable cash.",
-      "source_date_note": "8-K earliest report date November 18; filed and signed November 23; reviewed November 24. Trial is scheduled April 19, 2027. Earlier financing highlights retain their original dates and stages.",
-      "source_id": "meta-class-c-litigation-20261123",
-      "source_name": "Meta · Class C and ATM timing 8-K",
-      "source_role": "primary",
-      "summary": "November 23 filing adds a timing restriction to the previously planned Class C ATM. Completed bond and preferred transactions remain separate.",
-      "title": "Meta’s planned Class C funding route waits on litigation",
-      "uncertainty": "No assured ATM launch date or sales are disclosed. The April 19, 2027 trial date and June 30 waiver longstop are not guaranteed fundraising dates; no financing-gap amount is established.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
-      "rank": 15,
-      "reading_review": {
-        "key_takeaway": "One prospective equity-funding route stays conditional while spending and fixed obligations continue. This filing does not establish a cash shortfall or reverse completed financing.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Updates a prospective funding route’s actual conditions without confusing it with completed financing or cash received.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-24T13:22:37.754779+00:00",
-        "content_hash": "c465415e00c4de754c9894f1e397a5abe9fc6cdad23b949d72cb3d9f72371b82"
-      },
-      "report_period": "November 18 earliest reported event; November 23 filing; future litigation and issuance conditions"
-    },
-    {
-      "id": "drax-brookfield-campus-agreement-20261103",
-      "title": "Drax raises its power outlook; AI-campus income still needs tenants and approvals",
-      "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
-      "source_id": "drax-trading-cmd-20261123",
-      "source_name": "Drax · November 23 trading update",
-      "source_role": "primary",
-      "published_at": "2026-11-23",
-      "event_date": "2026-11-23",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-23T13:32:40.839550+00:00",
-      "entities": [
-        "Drax",
-        "Brookfield",
-        "Radiant",
-        "Qai"
-      ],
-      "ai_layers": [
-        "infrastructure",
-        "energy"
-      ],
-      "lens": "capacity",
-      "relevance": "material",
-      "observation": "Drax raises its 2026 earnings outlook after strong generation and system-support performance. The proposed AI campus still lacks completed tenant and approval milestones.",
-      "summary": "A current power-business update and new conditional land economics, not operating data-centre revenue. November 3 development evidence is retained below.",
-      "implication": "Existing generation can help fund development, but the earnings upgrade does not validate AI-campus demand or future tenant collections.",
-      "claim_type": "Issuer trading update, financing disclosures and conditional development outlook; implications are analysis",
-      "beneficiaries": "Drax benefits from dispatchable power; prospective campus suppliers benefit only if tenants, approvals and investment decisions follow.",
-      "risks": "Tenant, network, planning and commercial conditions remain unresolved; future cash targets include nonrecurring working-capital release.",
-      "counterevidence": "An existing power business and completed refinancing distinguish Drax from a pre-revenue developer. Neither establishes operating AI-campus capacity.",
-      "confirms": "Accepted tenant contracts, approved import capacity, final investment decisions and subsequently collected campus revenue.",
-      "refutes": "Delayed approvals or absent tenants, weaker power earnings or missed cash targets would weaken the development case.",
-      "uncertainty": "No delivered data-centre capacity or committed tenant is established. Release reviewed; today’s CMD webcast, deck and Q&A were not reviewed.",
-      "source_date_note": "Trading update published November 23. October loan and November bond events are distinguished; original campus agreement dates to November 3.",
-      "access_note": "Complete original trading-update release and footnotes accessed through ordinary public HTTP200 and read; raw and extracted-text hashes retained privately.",
-      "publication_note": "Same campus story updated with current trading and conditional development disclosures; the power earnings upgrade is not attributed to AI revenue.",
-      "highlights": [
-        {
-          "title": "Generation supports the upgrade",
-          "observation": "The company raises its 2026 adjusted-EBITDA outlook after stronger power and system-support activity.",
-          "implication": "Treat the upgrade as power-business evidence, not data-centre sales.",
-          "source_url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer statement; forward targets and conditions distinguished; implication is analysis"
-        },
-        {
-          "title": "Import request and land value remain conditional",
-          "observation": "Drax requested 1.2GW of import capacity; powered land is provisionally valued around $1m/MW. Tenant talks continue.",
-          "implication": "A request is not approval; provisional land economics are not cash proceeds.",
-          "source_url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer statement; forward targets and conditions distinguished; implication is analysis"
-        },
-        {
-          "title": "Long-term cash target includes a release of working capital",
-          "observation": "The >£3bn 2026–2031 FCF target is pre-dividend and includes about £0.5bn from the end of the RO scheme.",
-          "implication": "Do not treat the whole target as recurring AI cash generation.",
-          "source_url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer statement; forward targets and conditions distinguished; implication is analysis"
-        },
-        {
-          "title": "Refinancing does not prove new AI funding",
-          "observation": "An October £0.3bn loan and November €1bn bond repaid the BSIF bridge and other loans.",
-          "implication": "Do not allocate these refinancing proceeds to the campus without evidence.",
-          "source_url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer statement; forward targets and conditions distinguished; implication is analysis"
-        },
-        {
-          "title": "First phase remains conditional",
-          "observation": "Phase 1 targets up to 100MW from Q1 2028; the planning application is being prepared.",
-          "implication": "Approvals, an acceptable tenant, commercial agreements and final investment decisions must precede delivery.",
-          "claim_type": "Issuer-disclosed target and conditions",
-          "source_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
-          "source_date": "2026-11-03"
-        },
-        {
-          "title": "Investment estimate includes chips",
-          "observation": "Brookfield estimates potential investment above £20 billion, including semiconductors, with £2.5 billion for Phase 1.",
-          "implication": "The estimate does not establish closed financing, supplier orders or revenue.",
-          "claim_type": "Issuer-disclosed estimate; implication is analysis",
-          "source_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
-          "source_date": "2026-11-03"
-        }
-      ],
-      "rank": 27,
-      "reading_review": {
-        "key_takeaway": "Existing generation can help fund development, but the earnings upgrade does not validate AI-campus demand or future tenant collections.",
-        "worth_reading": "skim",
-        "rationale": "Read the new source alongside the dated earlier milestones; financing, delivery and cash are different stages.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-23T13:32:40.839550+00:00",
-        "content_hash": "30877672b00600c81e969a19743f1ea3d338a475035447ea8b11bb2581b97912"
-      },
-      "report_period": "2026 trading outlook; 2026–2031 cash-flow ambition; November 23 development status"
-    },
-    {
-      "id": "spacex-lease-commitment-20261026",
-      "title": "SpaceX GPU notes are priced; lease delivery and cash returns remain ahead",
-      "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
-      "published_at": "2026-11-20",
-      "event_date": "2026-11-20",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "source_id": "apollo-spacex-pricing-20261120",
-      "source_name": "Apollo and Goldman Sachs · equipment-financing pricing",
-      "source_role": "primary",
-      "reviewed_at": "2026-11-21T13:13:38.532857+00:00",
-      "lens": "funding",
-      "entities": [
-        "SpaceX",
-        "Apollo",
-        "Goldman Sachs",
-        "NVIDIA"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "rank": 2,
-      "relevance": "material",
-      "observation": "Apollo and Goldman Sachs announced pricing of about $44bn of notes for SpaceX’s terrestrial Rubin equipment. This is a financing-stage advance, not confirmed settlement or delivered compute.",
-      "summary": "The October commitment has advanced to announced note pricing; lease commencement remains tied to future delivery.",
-      "implication": "Investor demand can help fund equipment supply. SpaceX still needs timely delivery, power and paying workloads to cover its obligations; financing alone does not establish returns.",
-      "access_note": "Complete Apollo original announcement read from HTTP200 HTML. Full October SEC filing body read through ordinary public web retrieval after directHTTP403; reader-text hash, not unavailable originalHTML, retained. No lease-closing or settlement document was reviewed.",
-      "source_date_note": "Announcement and pricing event November20; review November21. Historical commitment October24, 8-K signed/filed October26. H1 2027 delivery and lease commencements remain expected.",
-      "claim_type": "Financing-party announcement and historical filed terms; delivery timing is forecast; implications are analysis",
-      "beneficiaries": "NVIDIA and equipment suppliers could benefit from financed deliveries; SpaceX gains a clearer route to additional compute.",
-      "risks": "Equipment or power delays and weak paid usage can leave lease obligations ahead of operating cash. Investors retain exposure to credit, equipment value and contractual protections.",
-      "counterevidence": "Announced pricing and investor commitments contradict a universal financing shutdown. They do not establish equivalent credit access for smaller operators or independent customer demand.",
-      "confirms": "Settlement and executed lease documents, delivered equipment and lease commencement, then paid utilization, collections and customer economics.",
-      "refutes": "Failed settlement, delivery or power delays, weaker rental prices or insufficient collections would weaken the financing-to-returns case.",
-      "uncertainty": "No settled proceeds, actual new SpaceX lease principal, coupon or complete recourse/collateral terms are established here. Neither headline can be added to September debt or to previously included Valor financing. No Starlink pledge is verified.",
-      "highlights": [
-        {
-          "title": "Pricing is a step before equipment earns revenue",
-          "observation": "The announcement describes senior and subordinated notes, identifies NVIDIA Vera Rubin, and expects lease schedules to start when equipment arrives in H1 2027.",
-          "implication": "Terrestrial equipment financing is not commissioned capacity, paid use or operating cash.",
-          "claim_type": "Financing-party announcement; future delivery and commencement are expectations",
-          "source_url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
-          "source_date": "2026-11-20"
-        },
-        {
-          "title": "The two headline amounts measure different things",
-          "observation": "The October 8-K estimated about $40bn in aggregate lease principal. The new announcement describes approximately $44bn in priced notes and says the transaction was upsized, without reconciling revised lease principal.",
-          "implication": "Do not add them or call the difference $4bn of incremental SpaceX principal.",
-          "claim_type": "Two source-scoped amounts; no reconciliation or settlement inferred",
-          "source_url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
-          "source_date": "2026-11-20"
-        },
-        {
-          "title": "October commitment baseline remains historical",
-          "observation": "An Apollo-managed lessor would buy GPU pods in tranches, with leases lasting about 5–5.25 years. Quarterly advance rent included principal, a pricing-dependent fixed charge and expenses. October guidance expected master-lease closing before year-end, subject to conditions.",
-          "implication": "The letter supported the executive financing claim at the commitment stage, without establishing a completed closing. Delivery and lease commencement still require evidence.",
-          "claim_type": "October26 filed terms and expectations; historical baseline, not current closing confirmation",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
-          "source_date": "2026-10-26"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Investor demand can help fund equipment supply. SpaceX still needs timely delivery, power and paying workloads to cover its obligations; financing alone does not establish returns.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The financing stage changed, but comparing note face value with expected lease principal would misstate debt and cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-21T13:13:38.532857+00:00",
-        "content_hash": "d949326070ce9a5bdf88bd2abb2ec4a94eee1a346be705082a8e1877456c5947"
-      },
-      "report_period": "November 20 note-pricing announcement; October 24 commitment disclosed October 26; expected H1 2027 delivery",
-      "publication_note": "Same-ID update advances the earlier commitment story to announced pricing. The earlier expected-principal measure remains dated context; no additional financing edge or additive debt total is inferred."
-    },
-    {
       "id": "shirudo-runtime-security-20261123",
       "title": "Shirudo targets the patching gap; production economics remain unproven",
       "url": "https://openai.com/index/introducing-shirudo/",
@@ -1921,22 +1691,6 @@
       "source_date": "2026-10-21"
     },
     {
-      "id": "nvidia-gtc-berlin",
-      "name": "NVIDIA Blog",
-      "url": "https://blogs.nvidia.com/blog/gtc-berlin-2026-keynote/",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-25T15:28:13Z",
-      "quality_note": "Issuer keynote account; demonstrations are not adoption.",
-      "topics": [
-        "energy",
-        "chips",
-        "infrastructure",
-        "models",
-        "applications"
-      ]
-    },
-    {
       "id": "nvidia-gtc-dates",
       "name": "NVIDIA GTC FAQ",
       "url": "https://www.nvidia.com/en-eu/gtc/faq/",
@@ -1946,46 +1700,6 @@
       "quality_note": "Undated FAQ; event dates, not publication date.",
       "topics": [
         "events"
-      ]
-    },
-    {
-      "id": "nvidia-dsx-pod",
-      "name": "NVIDIA Newsroom · DSX POD",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-25T15:28:13Z",
-      "quality_note": "Prepared-site claim; future delivery target.",
-      "topics": [
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "nvidia-dsx-efficiency",
-      "name": "NVIDIA Newsroom · DSX efficiency",
-      "url": "https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-25T15:28:13Z",
-      "quality_note": "Conditional issuer claims; facility and workload boundaries matter.",
-      "topics": [
-        "energy",
-        "infrastructure"
-      ]
-    },
-    {
-      "id": "nvidia-openshell",
-      "name": "NVIDIA Newsroom · OpenShell",
-      "url": "https://nvidianews.nvidia.com/news/openshell-reference-architecture",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-25T15:28:13Z",
-      "quality_note": "Architecture availability does not establish sales.",
-      "topics": [
-        "chips",
-        "infrastructure",
-        "models",
-        "applications"
       ]
     },
     {
@@ -2993,20 +2707,6 @@
       "access_note": "Full SEC HTML available through public web reader; selected notes 1–5 and liquidity sections reviewed. Direct original download returned HTTP403, so no original-byte hash is claimed."
     },
     {
-      "id": "meta-sp-outlook-20261030",
-      "name": "S&P Global Ratings · Meta outlook action",
-      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3652897",
-      "source_date": "2026-10-30",
-      "role": "primary",
-      "kind": "rating_action",
-      "reviewed_at": "2026-10-31T13:11:59+00:00",
-      "quality_note": "Rating-agency action and outlook are distinct from reported earnings, a default probability or a financing transaction.",
-      "topics": [
-        "funding"
-      ],
-      "access_note": "Agency press-release index confirms October 30 at 17:03 EDT. Indexed agency action table shows AA− unchanged and outlook Stable→Negative. Full release body unavailable; direct retrieval returned HTTP 403."
-    },
-    {
       "id": "meta-sp-reuters-20261030",
       "name": "Reuters · S&P outlook and Meta response",
       "url": "https://uk.marketscreener.com/news/s-p-global-revises-meta-s-outlook-to-negative-on-ai-spending-cash-flow-worries-ce785fdbd081ff2c",
@@ -3114,20 +2814,6 @@
         "demand"
       ],
       "access_note": "23-page issuer PDF reviewed through public web extraction. Direct download returned 403; evidence hash covers stored web extraction, not PDF bytes."
-    },
-    {
-      "id": "drax-rns-20261103",
-      "name": "Drax · RNS 5051B",
-      "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
-      "role": "primary",
-      "kind": "company_ir",
-      "reviewed_at": "2026-11-03T14:13:02+00:00",
-      "quality_note": "Full regulatory announcement. Agreement to develop partnership; tenant, approvals, commercial terms and investment decisions remain outstanding.",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "source_date": "2026-11-03T07:01:35+00:00"
     },
     {
       "id": "drax-release-20261103",
@@ -3363,23 +3049,6 @@
       "publication_note": "Published November 8 at03:26:43UTC; exact decision/withdrawal event date is not established by the ABC article."
     },
     {
-      "id": "nvidia-board-20261108",
-      "name": "NVIDIA · Board announces independent review",
-      "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
-      "role": "primary",
-      "kind": "issuer_release",
-      "source_date": "2026-11-08",
-      "reviewed_at": "2026-11-09T14:02:17.676468+00:00",
-      "topics": [
-        "policy",
-        "chips",
-        "capacity"
-      ],
-      "quality_note": "Issuer disclosure verifies an announced independent review. The board’s confidence and its statement about no reason to believe compromise are attributed statements, not completed investigative findings.",
-      "access_note": "Full original issuer HTML retrieved HTTP200 and read. Publication day checked in page body and embedded PublishDate metadata.",
-      "publication_note": "Issuer page dated November8; reviewed November9. No exact publication time inferred from page."
-    },
-    {
       "id": "bitdeer-operations-20261019",
       "name": "Bitdeer · September operations SEC exhibit",
       "url": "https://www.sec.gov/Archives/edgar/data/1899123/000121390026110703/ea030767901ex99-1.htm",
@@ -3409,38 +3078,6 @@
       ],
       "quality_note": "Filed Microsoft and Lambda contract disclosures. Minimum and ceiling changes are distinguished; exercisable rights are not cancellation, and commitments are not cash. Prior dated financial highlights remain historical.",
       "access_note": "Selected commitment and contract sections read via public SEC web reader and compared with November 2 sections. Direct original HTML returned 403; retained hashes identify reader output, not original HTML. Full financial statements were not re-reviewed."
-    },
-    {
-      "id": "nvidia-board-counsel-20261110",
-      "name": "NVIDIA · Independent directors retain investigation counsel",
-      "url": "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board",
-      "source_date": "2026-11-10",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-11-11T13:15:53.360539+00:00",
-      "topics": [
-        "governance",
-        "chips"
-      ],
-      "quality_note": "One-paragraph statement from independent directors naming outside investigators. No findings, timetable, financial effect or delivery disruption disclosed.",
-      "access_note": "Full statement read through public text reader. Direct original HTML download failed DNS resolution; retained reader output is not original HTML bytes.",
-      "publication_note": "Statement dated November 10, concerning investigation announced November 8. Exact engagement date is unspecified."
-    },
-    {
-      "id": "nvidia-ceo-transition-20261112",
-      "name": "NVIDIA · CEO transition",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-      "source_date": "2026-11-12",
-      "role": "primary",
-      "kind": "issuer_press_release",
-      "reviewed_at": "2026-11-13T13:53:32.622704+00:00",
-      "topics": [
-        "governance",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Leadership change is disclosed; uninterrupted operations are a board expectation, not an independent outcome.",
-      "access_note": "Full original HTML retrieved and reviewed. No investigation finding or financing cancellation disclosed."
     },
     {
       "id": "nvidia-transition-8k-20261112",
@@ -3668,53 +3305,6 @@
       ],
       "quality_note": "Financing-party announcement of pricing, not settlement or confirmed customer utilization. Notes and historical expected lease principal are distinct measures.",
       "access_note": "Complete original public HTML read; HTTP200 receipt and response/text hashes preserved privately."
-    },
-    {
-      "id": "drax-trading-cmd-20261123",
-      "name": "Drax · trading update and CMD outlook",
-      "url": "https://www.drax.com/financial-news/trading-update-and-cmd-with-earnings-upgrades/",
-      "source_date": "2026-11-23",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-23T13:32:40.839550+00:00",
-      "topics": [
-        "energy",
-        "capacity",
-        "funding",
-        "earnings"
-      ],
-      "quality_note": "Issuer trading and refinancing disclosures, forward cash targets and conditional campus economics. Existing power performance is separate from prospective AI revenue.",
-      "access_note": "Original full release and footnotes reviewed; HTTP200 and raw/text hashes preserved privately. CMD webcast/deck not reviewed."
-    },
-    {
-      "id": "nvidia-reinstatement-8k-20261123",
-      "name": "NVIDIA · Huang reinstatement 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-      "source_date": "2026-11-23",
-      "reviewed_at": "2026-11-24T13:14:25.090326+00:00",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "policy",
-        "capacity"
-      ],
-      "quality_note": "Filed November23; reinstatement effective November22. Establishes an officer/director change, not financial or investigation outcomes.",
-      "access_note": "Complete SEC filing text read through public web reader. Direct HTTP returned403; reader text receipt retained, no original-byte archive claimed."
-    },
-    {
-      "id": "nvidia-reinstatement-release-20261123",
-      "name": "NVIDIA · reinstatement statement and continuing inquiry",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
-      "source_date": "2026-11-23",
-      "reviewed_at": "2026-11-24T13:14:25.090326+00:00",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "policy",
-        "capacity"
-      ],
-      "quality_note": "Issuer release in SEC Exhibit99.1. Board confidence is an attributed assessment; independent investigation and government cooperation continue.",
-      "access_note": "Complete attached release read through public web reader. Public reader receipt and text hash retained; no original-byte retrieval claimed."
     },
     {
       "id": "meta-class-c-litigation-20261123",
@@ -4425,6 +4015,62 @@
       ],
       "role": "primary",
       "quality_note": "Company-issued release distributed by PR Newswire; reviewed investment decision, reported financing and permits, expected commissioning, and joint customer allocations."
+    },
+    {
+      "id": "sea-jurong-island-20261210",
+      "name": "Sea Limited · Jurong Island release via JTC",
+      "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
+      "source_date": "2026-12-10",
+      "reviewed_at": "2026-12-12T13:29:19.553897+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original Sea Limited press release hosted by JTC; confirms development approval, planned IT capacity, multiyear commitment and stated targets, not actual cash spent, operation, or contracted demand."
+    },
+    {
+      "id": "nasdaq-reconstitution-20261211",
+      "name": "Nasdaq · Dec. 11 annual reconstitution",
+      "url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
+      "source_date": "2026-12-11",
+      "reviewed_at": "2026-12-12T13:29:19.554010+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original index-provider release; read five added and five removed constituents and effective date, not order flow or a credit event."
+    },
+    {
+      "id": "nasdaq-anthropic-add-20261203",
+      "name": "Nasdaq · Dec. 3 Anthropic inclusion",
+      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "source_date": "2026-12-03",
+      "reviewed_at": "2026-12-12T13:29:19.554012+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "The advance announcement establishes that Anthropic’s addition was already disclosed; not a Dec. 11 surprise."
+    },
+    {
+      "id": "openai-astra-63-20261211",
+      "name": "OpenAI · GPT-6.3 Astra release",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source_date": "2026-12-11",
+      "reviewed_at": "2026-12-12T13:29:19.554013+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Read official rollout and standard API pricing. Real-world adoption, workloads, cost per acceptable task and publisher video access are unverified."
     }
   ],
   "ledger": [
@@ -7664,29 +7310,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-11T13:11:18.798926+00:00",
+    "reviewed_at": "2026-12-12T13:29:19.554105+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "ercot-batch-zero-verification-20261210",
-        "what_changed": "ERCOT screened 18 large-load requests totaling 11.2 GW out of its first review batch. It did not cut 11.2 GW of operating load.",
-        "why_it_matters": "A request is not usable power. Even qualifying projects may still need grid studies, an allocation and a confirmed connection date.",
-        "watch_next": "Check ERCOT’s proposed study schedule due Dec. 15 and the Dec. 17 PUCT meeting. Then look for project-specific power allocations and connection milestones.",
-        "evidence_hash": "c530d17cad06e7afed43356efccfa15f9c92dfffd3779e315dd09b059da2d4fc"
+        "article_id": "sea-jurong-40mw-20261210",
+        "what_changed": "Sea got approval for a 40 MW AI data center and committed more than S$1.2B over ten years. It targets operations by 2029.",
+        "why_it_matters": "Sea plans to design and run this facility itself. Paid Sea Cloud demand and returns on that capital are not yet proven.",
+        "watch_next": "Look for early-2027 groundbreaking, disclosed spending and evidence of paying Sea Cloud customers or measurable internal savings.",
+        "evidence_hash": "968a4bb53c8956f0148a4d53063f809d02218407b1de9a81baaf7c3c2bf6614c"
       },
       {
-        "article_id": "broadwing-power-fid-20261209",
-        "what_changed": "Broadwing’s developer reported financing and permits complete. Its equipment supplier confirmed groundbreaking for about 400 MW shared by Google and ADM.",
-        "why_it_matters": "A funded build is stronger evidence than a queue request. This is shared output, not 400 MW for Google or power it can use today.",
-        "watch_next": "Watch equipment installation and commissioning against the 2030 target. Verify actual electricity delivery and carbon capture separately.",
-        "evidence_hash": "ab3f0f47b47a5f97945a9dc590a654b2fcdca77d6a22227b8a8b84ffacadd1d3"
+        "article_id": "nasdaq100-coreweave-removal-20261211",
+        "what_changed": "Nasdaq confirmed CoreWeave and Microchip leave the Nasdaq-100 before the Dec. 21 open. Anthropic’s addition was already disclosed.",
+        "why_it_matters": "Index trackers may rebalance. That is not a sign of new cash, lost contracts or a change in CoreWeave’s credit position.",
+        "watch_next": "Check actual index-fund holdings and closing volumes. Separately look for a filed CoreWeave loan draw or a confirmed customer payment.",
+        "evidence_hash": "ff10eee405eccdb157927b75fb6c512d1ec1d1799d22263ecc020bbebe4ae599"
       },
       {
-        "article_id": "us-cpi-november-20261210",
-        "what_changed": "November CPI fell 0.1% from October as gasoline fell 8.6%. Core CPI slowed to 0.2% from 0.3%, while shelter rose 0.4%.",
-        "why_it_matters": "That is some core cooling, not broad price declines or proof of a lower Fed path. CPI also differs from the Fed’s preferred PCE measure.",
-        "watch_next": "Look for another softer core and shelter print on Jan. 13 and confirmation in core PCE. Check actual borrowing costs separately.",
-        "evidence_hash": "9b5555561237c82b4d52a027467f174543b7671226fdde834b3229d873ef6943"
+        "article_id": "openai-gpt63-astra-release-20261211",
+        "what_changed": "OpenAI began rolling out GPT-6.3 Astra and audio/video understanding. Standard API token rates are unchanged from 6.2 Astra.",
+        "why_it_matters": "Same token rates do not mean cheaper work. Retries, token use and human editing determine whether an accepted result costs less.",
+        "watch_next": "Compare the same tasks on both versions. Count successful outputs, correction time and all token costs before judging the upgrade.",
+        "evidence_hash": "1542a57c8099ef21646cdb2e0c0447be9bf3543080b0d2b98a6972561a8f8a48"
       }
     ]
   }
