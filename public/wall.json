@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T13:20:30Z",
+  "updated_at": "2026-12-13T13:18:17Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 10
     },
     {
@@ -30,8 +30,8 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 10
     },
     {
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
-      "item_count": 5
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
+      "item_count": 9
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 8
     },
     {
@@ -131,9 +131,9 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
-      "item_count": 4
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
+      "item_count": 3
     },
     {
       "id": "knicks-highlights",
@@ -149,9 +149,9 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
-      "item_count": 3
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
+      "item_count": 2
     },
     {
       "id": "ben-felix",
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 3
     },
     {
@@ -181,9 +181,9 @@
         "Markets",
         "AI education"
       ],
-      "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
-      "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
+      "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news. Latest fetch failed; previously stored items and last-success date are retained.",
+      "status": "error",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
       "last_success_at": "2026-12-12T13:20:30Z",
       "item_count": 2
     },
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 3
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-12T13:20:30Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "last_attempt_at": "2026-12-13T13:18:17Z",
+      "last_success_at": "2026-12-13T13:18:17Z",
       "item_count": 0
     },
     {
@@ -355,6 +355,346 @@
     }
   ],
   "items": [
+    {
+      "id": "wall-5b3c3871224deffa0906d87d",
+      "source_id": "knicks-highlights",
+      "section": "sports",
+      "format": "video",
+      "url": "https://www.nba.com/heat/videos/highlights-knicks-98-vs-heat-104",
+      "title": "Highlights: Knicks 98 vs HEAT 104",
+      "published_at": "2026-12-13T04:30:00Z",
+      "first_seen_at": "2026-12-13T13:20:46Z",
+      "updated_at": "2026-12-13T13:20:46Z",
+      "topics": [
+        "NBA",
+        "Knicks",
+        "Highlights"
+      ],
+      "summary": "Official Miami Heat team edit of the Dec. 12 Eastern game, filed under Knicks coverage. Captions consulted; no video footage reviewed.",
+      "analysis": {
+        "key_takeaway": "The Heat’s cut highlights Giannis Antetokounmpo on the offensive glass and at the rim, plus a run of Bobby Portis threes.",
+        "text": "The Heat’s cut highlights Giannis Antetokounmpo on the offensive glass and at the rim, plus a run of Bobby Portis threes.",
+        "basis": "Official Miami Heat team recap selected for the Knicks highlight source; the Knicks team site did not show a full-game cut for this matchup when checked. NBA game 0022600345 confirms the Dec. 12 matchup and Miami’s 104–98 win. Page metadata is the evidence hashed here; separate publisher-linked English captions were reviewed, not footage. Publisher-linked English captions came from the NBA’s separate official media CDN, not an independent transcript. Third-party transcript; not verified against video footage. The timed notes are based only on selected calls, not a full-video assessment.",
+        "rationale": "Skim for Miami’s paint plays and the Portis shooting stretch. This is the opponent’s recap, not a Knicks-team edit. Moment labels rely on official English captions; footage was not viewed.",
+        "reviewed_at": "2026-12-13T13:20:46.369135+00:00",
+        "scope": "partial_transcript",
+        "confidence": "medium",
+        "worth_reading": "skim",
+        "content_hash": "41a59c39f969075224f08dd7267b8b4cf69066ad30918062795ca2aab0c0a756",
+        "source_urls": [
+          "https://www.nba.com/heat/videos/highlights-knicks-98-vs-heat-104",
+          "https://cdn.nba.com/videos/teams/wordpress/media/sites/heat/649c9e30-7c2c-4eaf-b67b-de1051a26b19_eng.vtt"
+        ],
+        "video_citations": [
+          {
+            "start_seconds": 18,
+            "end_seconds": 22,
+            "note": "The commentary credits Giannis Antetokounmpo with an offensive rebound and dunk."
+          },
+          {
+            "start_seconds": 76,
+            "end_seconds": 84,
+            "note": "The call identifies another Bobby Portis three and describes it as his third straight."
+          },
+          {
+            "start_seconds": 90,
+            "end_seconds": 93,
+            "note": "The broadcast credits Antetokounmpo with a block on James Wiseman."
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://www.nba.com/heat/videos/highlights-knicks-98-vs-heat-104",
+            "published_at": "2026-12-13T04:30:00Z",
+            "retrieved_at": "2026-12-13T13:18:39Z",
+            "scope": "metadata",
+            "content_hash": "b3618678b6bd8a9bbb712b36864f8e37dd916c7a2299f4ae43fd72fb14781b47"
+          },
+          {
+            "url": "https://cdn.nba.com/videos/teams/wordpress/media/sites/heat/649c9e30-7c2c-4eaf-b67b-de1051a26b19_eng.vtt",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T13:19:03Z",
+            "scope": "partial_transcript",
+            "content_hash": "74e95eef7313c81ed7c0d28660e3c515c809e54044f83ea7bbcb39e24b8c17c6",
+            "video_url": "https://www.nba.com/heat/videos/highlights-knicks-98-vs-heat-104"
+          }
+        ]
+      },
+      "duration": 114,
+      "provenance_hash": "b3618678b6bd8a9bbb712b36864f8e37dd916c7a2299f4ae43fd72fb14781b47",
+      "content_hash": "41a59c39f969075224f08dd7267b8b4cf69066ad30918062795ca2aab0c0a756"
+    },
+    {
+      "id": "wall-15ece0dc970a1fb62b1d6f69",
+      "source_id": "sixers-highlights",
+      "section": "sports",
+      "format": "video",
+      "url": "https://www.nba.com/sixers/videos/philadelphia-76ers-vs-orlando-magic-game-highlights-12-12-2026",
+      "title": "Philadelphia 76ers vs. Orlando Magic - Game Highlights 12/12/2026",
+      "published_at": "2026-12-13T03:19:07Z",
+      "first_seen_at": "2026-12-13T13:20:46Z",
+      "updated_at": "2026-12-13T13:20:46Z",
+      "topics": [
+        "NBA",
+        "Sixers",
+        "Highlights"
+      ],
+      "summary": "Official Philadelphia team edit of the Dec. 12 Eastern game. Captions consulted; no video footage reviewed.",
+      "analysis": {
+        "key_takeaway": "The team cut includes Jalen Suggs from the corner, LeBron James setting up a dunk for Dominick Barlow, and a VJ Edgecombe finish.",
+        "text": "The team cut includes Jalen Suggs from the corner, LeBron James setting up a dunk for Dominick Barlow, and a VJ Edgecombe finish.",
+        "basis": "Official Sixers team page confirms clip title, publisher upload time and duration. NBA game 0022600343 confirms the Dec. 12 matchup and Orlando’s 118–100 win. Page metadata is the evidence hashed here; separate publisher-linked English captions were reviewed, not footage. Publisher-linked English captions came from the NBA’s separate official media CDN, not an independent transcript. Third-party transcript; not verified against video footage. The timed notes are based only on selected calls, not a full-video assessment.",
+        "rationale": "Skim for a short set of scoring plays from both teams. The official English captions support these calls, but some names are mistranscribed; the footage was not viewed.",
+        "reviewed_at": "2026-12-13T13:20:46.369075+00:00",
+        "scope": "partial_transcript",
+        "confidence": "medium",
+        "worth_reading": "skim",
+        "content_hash": "9d43a0847c51d9306c4170d914194b414505f320e23704b31746b6904bbce7c2",
+        "source_urls": [
+          "https://www.nba.com/sixers/videos/philadelphia-76ers-vs-orlando-magic-game-highlights-12-12-2026",
+          "https://cdn.nba.com/videos/teams/wsc-feed/media/team/sixers/2026/12/12/0022600343/3B108A0FC7A0E6291FA8BCFC32937066A741D49F_eng.vtt"
+        ],
+        "video_citations": [
+          {
+            "start_seconds": 14,
+            "end_seconds": 21,
+            "note": "The broadcast call describes Jalen Suggs making a corner three."
+          },
+          {
+            "start_seconds": 26,
+            "end_seconds": 31,
+            "note": "The announcer calls a pass from LeBron James to Dominick Barlow for a dunk."
+          },
+          {
+            "start_seconds": 98,
+            "end_seconds": 105,
+            "note": "The call describes VJ Edgecombe hesitating before finishing with a two-handed dunk."
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://www.nba.com/sixers/videos/philadelphia-76ers-vs-orlando-magic-game-highlights-12-12-2026",
+            "published_at": "2026-12-13T03:19:07Z",
+            "retrieved_at": "2026-12-13T13:18:38Z",
+            "scope": "metadata",
+            "content_hash": "2026bb0abdc185ac4c22ccf468698ef8fb215eee1413067e926900817f4be8a8"
+          },
+          {
+            "url": "https://cdn.nba.com/videos/teams/wsc-feed/media/team/sixers/2026/12/12/0022600343/3B108A0FC7A0E6291FA8BCFC32937066A741D49F_eng.vtt",
+            "published_at": null,
+            "retrieved_at": "2026-12-13T13:19:04Z",
+            "scope": "partial_transcript",
+            "content_hash": "b4eb017cf67112f726799b3c60ad4caeaf597b7da7c3cb9214cd227863da31cc",
+            "video_url": "https://www.nba.com/sixers/videos/philadelphia-76ers-vs-orlando-magic-game-highlights-12-12-2026"
+          }
+        ]
+      },
+      "duration": 119,
+      "provenance_hash": "2026bb0abdc185ac4c22ccf468698ef8fb215eee1413067e926900817f4be8a8",
+      "content_hash": "9d43a0847c51d9306c4170d914194b414505f320e23704b31746b6904bbce7c2"
+    },
+    {
+      "id": "wall-2627e4961205827403d0f3e5",
+      "section": "markets",
+      "source_id": "tevis-investing",
+      "title": "Wall Street Is WRONG About This Stock...",
+      "url": "https://www.youtube.com/watch?v=xmqsoUFfQcU",
+      "published_at": "2026-12-12T15:36:25-08:00",
+      "first_seen_at": "2026-12-13T13:18:17Z",
+      "updated_at": "2026-12-13T13:20:46Z",
+      "format": "video",
+      "topics": [
+        "Markets",
+        "Company analysis"
+      ],
+      "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
+      "analysis": {
+        "key_takeaway": "The creator’s disagreement with Wall Street could not be evaluated from the video.",
+        "text": "The creator’s disagreement with Wall Street could not be evaluated from the video.",
+        "basis": "The exact public YouTube watch page matched Tevis’s video. Its advertised English automatic caption track returned HTTP 200 with zero bytes. No usable publicly linked transcript was located; no footage or timed speech was reviewed.",
+        "rationale": "The headline does not identify the stock or provide the valuation, consensus estimate, or reasoning needed to evaluate the claim.",
+        "reviewed_at": "2026-12-13T13:20:46.368923+00:00",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "abdc0a2ec0e59068d143654f6316bae646002625ee69787d4672ad8f3bb13c7d",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=xmqsoUFfQcU"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=xmqsoUFfQcU",
+            "published_at": "2026-12-12T15:36:25-08:00",
+            "retrieved_at": "2026-12-13T13:18:58Z",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "fd8e4be161b1290623ad7ce81ec46881fc38db416f2f76772c23e45f693ae348",
+      "content_hash": "abdc0a2ec0e59068d143654f6316bae646002625ee69787d4672ad8f3bb13c7d",
+      "duration": 627
+    },
+    {
+      "id": "wall-9f571ff58278b6b3b805400d",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Odds OpenAI announces another Millennium Prize solution in 2026 jump to 98%",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-openai-another-millennium-prize-solution-odds-2026-12-12/",
+      "published_at": "2026-12-12T21:33:22Z",
+      "first_seen_at": "2026-12-13T13:18:17Z",
+      "updated_at": "2026-12-13T13:18:17Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales’ later Dec. 12 account reports 98% on Polymarket for a qualifying OpenAI Millennium Prize solution announcement by year-end.",
+        "text": "This is an update to the earlier snapshot of the same announcement question. As reported, the contract filters which problems and announcements count. Its price does not establish that a proof exists, has been independently accepted, or has won a prize.",
+        "basis": "Read the full Unusual Whales report, including its contract explanation and Polymarket marketing-partnership disclosure. Did not independently verify the trades, rules or research.",
+        "rationale": "Use this account for the updated historical snapshot and its scope rather than counting the earlier price as a separate development.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "5aeb0e72d7a85ec71f04fc6defd009273050dff175aafab1c0a8a953fb943aef",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-openai-another-millennium-prize-solution-odds-2026-12-12/"
+        ],
+        "reviewed_at": "2026-12-13T13:19:04Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-openai-another-millennium-prize-solution-odds-2026-12-12/",
+            "published_at": "2026-12-12T21:33:22Z",
+            "retrieved_at": "2026-12-13T13:18:51Z",
+            "content_hash": "7ac19763bf24f271728f0dc0cc930279af54be5dd2e3dee2780d1ddc2d0bb88b",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
+      "content_hash": "5aeb0e72d7a85ec71f04fc6defd009273050dff175aafab1c0a8a953fb943aef"
+    },
+    {
+      "id": "wall-06dc0de6519bf0a92e1828e1",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Traders price a 93% chance OpenAI announces another Millennium Prize solution",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-millennium-prize-solution-odds-jump-2026-12-12/",
+      "published_at": "2026-12-12T18:14:46Z",
+      "first_seen_at": "2026-12-13T13:18:17Z",
+      "updated_at": "2026-12-13T13:18:17Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales’ earlier Dec. 12 report put the Kalshi midpoint at 93% for another OpenAI Millennium Prize solution announcement by year-end, up from 7% a day earlier.",
+        "text": "The same report gave 94% on Polymarket, using its latest trade rather than a midpoint. A later report of 98% covers the same question. These are two snapshots of one story, not two research developments.",
+        "basis": "Read the full Unusual Whales article and price-method note; did not independently check either contract or verify any mathematical claim.",
+        "rationale": "Skim for the repricing. The contract concerns an announcement, not independent acceptance or a prize award.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "c8d80864f2c6ef670d33fe3488d4506c9592548a23be3bccab911f8919975ac9",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/openai-millennium-prize-solution-odds-jump-2026-12-12/"
+        ],
+        "reviewed_at": "2026-12-13T13:19:04Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-millennium-prize-solution-odds-jump-2026-12-12/",
+            "published_at": "2026-12-12T18:14:46Z",
+            "retrieved_at": "2026-12-13T13:18:51Z",
+            "content_hash": "e5bfdbaeed288849e22b036b7f19b73613b2cab3d5fd02c6925fe108a700a8cd",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
+      "content_hash": "c8d80864f2c6ef670d33fe3488d4506c9592548a23be3bccab911f8919975ac9"
+    },
+    {
+      "id": "wall-7271b128bf1bd63c59f9a8a7",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Traders price a 74% chance of a quarter-point Fed hike in January",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hike-odds-rise-2026-12-12/",
+      "published_at": "2026-12-12T15:54:09Z",
+      "first_seen_at": "2026-12-13T13:18:17Z",
+      "updated_at": "2026-12-13T13:18:17Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reported that separate Kalshi and Polymarket contracts both showed 74% for a quarter-point hike at the January Fed meeting.",
+        "text": "That is a specific hike outcome, not the inverse of every no-change quote. Another article from the same date reported a much higher Polymarket no-change price. Without matched timestamps, quote methods and rules, the two posts do not form a consistent probability breakdown.",
+        "basis": "Read the full Unusual Whales article, including the publisher’s Kalshi pricing note. The contract rules, market depth and prices were not independently verified.",
+        "rationale": "Skim for what the contract asks, not for a reliable probability of the decision.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "1e723ec6e51c412400de1ad38aa9eaa6e3187cf32ac7237fff85c29c96a3c74d",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hike-odds-rise-2026-12-12/"
+        ],
+        "reviewed_at": "2026-12-13T13:19:04Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hike-odds-rise-2026-12-12/",
+            "published_at": "2026-12-12T15:54:09Z",
+            "retrieved_at": "2026-12-13T13:18:51Z",
+            "content_hash": "20278ae5053b876e94900f75ed8f862ae153789e4a1045f3eb5189ed0556e5c6",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
+      "content_hash": "1e723ec6e51c412400de1ad38aa9eaa6e3187cf32ac7237fff85c29c96a3c74d"
+    },
+    {
+      "id": "wall-ef73e5cd82a48ca3677edf60",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Kalshi prices a 24% chance the Fed holds in January; Polymarket shows 77%",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hold-odds-fall-kalshi-2026-12-12/",
+      "published_at": "2026-12-12T14:36:35Z",
+      "first_seen_at": "2026-12-13T13:18:17Z",
+      "updated_at": "2026-12-13T13:18:17Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reported very different Dec. 12 prices for no January Fed move: a 24% Kalshi midpoint and a 77% Polymarket last trade.",
+        "text": "One is the midpoint of bid and ask, the other is a transaction that could have occurred earlier. The article does not establish that exact rules, liquidity and quote times match. These prices should not be averaged or combined with the separate hike-contract story.",
+        "basis": "Read the full Unusual Whales report and the description of how each price was obtained; did not independently check the order books, contracts or Fed releases.",
+        "rationale": "The disagreement is more informative than either number taken as a stand-alone forecast.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "180f5b7f437e3f356e8a90fdd9eff1b95082f38dca2b439cd22beeee8c69bd05",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hold-odds-fall-kalshi-2026-12-12/"
+        ],
+        "reviewed_at": "2026-12-13T13:19:04Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hold-odds-fall-kalshi-2026-12-12/",
+            "published_at": "2026-12-12T14:36:35Z",
+            "retrieved_at": "2026-12-13T13:18:51Z",
+            "content_hash": "19f6587fbbf6eadcdb4e426aceec8fbbcc7659ddf5395dd21919d0086a0ee880",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
+      "content_hash": "180f5b7f437e3f356e8a90fdd9eff1b95082f38dca2b439cd22beeee8c69bd05"
+    },
     {
       "id": "wall-145e4f4e7d813e39fed1c67b",
       "source_id": "f1-official",
@@ -1133,166 +1473,6 @@
       "content_hash": "a936131d01d7ce895a26b816a0ed6f025be3c5d21694ed265cefbec80538b923"
     },
     {
-      "id": "wall-95b7172f7b68fc10ca1a4192",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "CIA Is Sharing Top-Secret Intelligence on China's AI Work With US AI Companies, WaPo Reports",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/cia-sharing-intelligence-china-ai-companies-wapo/",
-      "published_at": "2026-12-09T23:42:14Z",
-      "first_seen_at": "2026-12-10T13:16:14Z",
-      "updated_at": "2026-12-10T13:16:14Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "The Washington Post reported, via Unusual Whales, that U.S. intelligence officials briefed some domestic AI companies about China’s AI work.",
-        "text": "The available story describes reported government-industry coordination, not independently verified results or a measurable lead for either country.",
-        "basis": "Read only the introductory public reporting from Unusual Whales; did not seek any underlying material or independently verify the alleged briefings.",
-        "rationale": "Skim the headline-level account; it does not establish company-specific investment implications.",
-        "worth_reading": "skim",
-        "scope": "excerpt",
-        "confidence": "low",
-        "content_hash": "33b1b6c0a7c19d135334548361f6b8089ba075ea9a8ae76ba3937533c7491db4",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/cia-sharing-intelligence-china-ai-companies-wapo/"
-        ],
-        "reviewed_at": "2026-12-10T13:17:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/cia-sharing-intelligence-china-ai-companies-wapo/",
-            "published_at": "2026-12-09T23:42:14Z",
-            "retrieved_at": "2026-12-10T13:16:46Z",
-            "content_hash": "5f1bb613648f06572d0468b21225157bd505a76578e8ede37bafc04a1df1ee3a",
-            "scope": "excerpt"
-          }
-        ]
-      },
-      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
-      "content_hash": "33b1b6c0a7c19d135334548361f6b8089ba075ea9a8ae76ba3937533c7491db4"
-    },
-    {
-      "id": "wall-b81ca2fec0701efdab426a5c",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Gen Z Is More Likely to Bet on Sports Than to Invest, Harris Poll Finds",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/gen-z-sports-betting-investing-harris-poll/",
-      "published_at": "2026-12-09T23:40:00Z",
-      "first_seen_at": "2026-12-10T13:16:14Z",
-      "updated_at": "2026-12-10T13:16:14Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "In a U.S. survey commissioned by investing platform dub, 44% of Gen Z respondents reported sports betting in the past year versus 29% who reported traditional investing.",
-        "text": "Unusual Whales describes an online Harris Poll of 2,004 adults overall. Those figures describe answers from a subgroup, not transaction records; self-reported betting gains aren’t an audited measure of profitability.",
-        "basis": "Read the full publisher report, including the survey sponsor and field dates; original tables, subgroup size and question wording were not independently checked.",
-        "rationale": "Skim the reported gap, but check subgroup details before generalizing it to all Gen Z adults.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "946b59d5a87b0f0cae4c452599144300a2c8975ed7e5683720660ba04f0e4d53",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/gen-z-sports-betting-investing-harris-poll/"
-        ],
-        "reviewed_at": "2026-12-10T13:17:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/gen-z-sports-betting-investing-harris-poll/",
-            "published_at": "2026-12-09T23:40:00Z",
-            "retrieved_at": "2026-12-10T13:16:46Z",
-            "content_hash": "baef22725efa58d34219aa6b1f334077ba14893d5a2096c67e2a698e7cbac093",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
-      "content_hash": "946b59d5a87b0f0cae4c452599144300a2c8975ed7e5683720660ba04f0e4d53"
-    },
-    {
-      "id": "wall-33ad3c21ff61c18657daab54",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Freedom Holding insider Sergey Lukyanov buys $1.65M of stock after SEC lawsuit plunge",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/freedom-holding-insider-sergey-lukyanov-buys-stock-after-sec-lawsuit-plunge-2026-12-09/",
-      "published_at": "2026-12-09T13:05:59Z",
-      "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "An insider bought roughly $1.65 million of Freedom Holding stock after its Dec. 4 selloff. The trade does not resolve the SEC's allegations.",
-        "text": "Unusual Whales reports that the Dec. 9 Form 4 disclosed 12,000 shares bought on Dec. 7. It also reports that Freedom Holding disputes the civil complaint. A purchase and a rebound are separate from whether the regulator can prove its case.",
-        "basis": "Read the full Unusual Whales report on the purchase and civil case; the Form 4, complaint and prices were not checked separately.",
-        "rationale": "The Form 4 and complaint are worth reading separately; the insider trade cannot settle a legal or accounting question.",
-        "worth_reading": "dig_deeper",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "da77c6a1c8379dd311d37fc58c29313be77986631da4eaf998aded2adbdbe2a1",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/freedom-holding-insider-sergey-lukyanov-buys-stock-after-sec-lawsuit-plunge-2026-12-09/"
-        ],
-        "reviewed_at": "2026-12-09T13:54:51Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/freedom-holding-insider-sergey-lukyanov-buys-stock-after-sec-lawsuit-plunge-2026-12-09/",
-            "published_at": "2026-12-09T13:05:59Z",
-            "retrieved_at": "2026-12-09T13:54:03Z",
-            "content_hash": "139548a6fe15a9fd96c591dd73cc62851015dc7cf576b361de529b42714693ed",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
-      "content_hash": "da77c6a1c8379dd311d37fc58c29313be77986631da4eaf998aded2adbdbe2a1"
-    },
-    {
-      "id": "wall-9fb2d988c3b45d6572519fad",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Stocks slip before the bell; Synopsys rises 3.3% after record quarter",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-synopsys-caseys-2026-12-09/",
-      "published_at": "2026-12-09T12:47:27Z",
-      "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Synopsys rose 3.3% in Unusual Whales' Dec. 9 premarket snapshot, below the 7.7% move its options had implied.",
-        "text": "The brief reports record backlog near $14 billion and higher year-over-year quarterly sales. It also says Casey's raised its full-year profit-growth outlook, a separate update from the broader decline in index funds before the open.",
-        "basis": "Read the full 7:45 a.m. ET brief; the price and options estimate are the publisher's historical snapshot, not current quotes or independent calculations.",
-        "rationale": "Skim for the difference between the earnings result and what traders expected, not for live prices.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "c482a66a8e6d97fd84a3665de2a2e262d45ef2874db338a979cc5f65b7fc3dc6",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-synopsys-caseys-2026-12-09/"
-        ],
-        "reviewed_at": "2026-12-09T13:54:51Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-synopsys-caseys-2026-12-09/",
-            "published_at": "2026-12-09T12:47:27Z",
-            "retrieved_at": "2026-12-09T13:54:03Z",
-            "content_hash": "f2a3f036cd962ef720b335e8b535c37eddba6c73bb39f842747756a8efd61151",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "fa1428cf0847e1512275be761e74b0fffa2ac02d77996e54eba0d9e1a5d1f848",
-      "content_hash": "c482a66a8e6d97fd84a3665de2a2e262d45ef2874db338a979cc5f65b7fc3dc6"
-    },
-    {
       "id": "wall-faefa69ff2aa4972bdde4646",
       "section": "sports",
       "source_id": "formula1-video",
@@ -1300,24 +1480,24 @@
       "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
       "published_at": "2026-12-08T10:30:32-08:00",
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-12T13:29:37Z",
+      "updated_at": "2026-12-13T13:20:46Z",
       "format": "video",
       "topics": [
         "F1",
         "Highlights",
         "Race analysis"
       ],
-      "summary": "Official Formula 1 watch page. Date and duration are publisher metadata; footage is not assessed.",
+      "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
       "analysis": {
-        "key_takeaway": "The exact official video is a Palmer analysis of Verstappen’s overtaking; its interpretation was not verified.",
-        "text": "The exact official video is a Palmer analysis of Verstappen’s overtaking; its interpretation was not verified.",
-        "basis": "The original Formula 1 watch page confirmed the stable video ID, title and upload timestamp. The earlier exact-video English caption check returned HTTP 200 without text. No footage or timed speech was reviewed.",
-        "rationale": "The channel listing disagreed with the exact watch title. The listing title is not evidence of a race result or penalty.",
-        "reviewed_at": "2026-12-12T13:29:37.395652+00:00",
+        "key_takeaway": "The overtaking analysis as presented in the video could not be verified.",
+        "text": "The overtaking analysis as presented in the video could not be verified.",
+        "basis": "The exact Formula 1 watch page confirmed the video identity and the title about Verstappen’s Abu Dhabi overtakes. Its advertised English automatic caption track returned HTTP 200 with zero bytes. No usable publicly linked transcript was located; no footage or timed speech was reviewed.",
+        "rationale": "The title does not establish the analyst’s interpretation, a race result or a stewards’ decision.",
+        "reviewed_at": "2026-12-13T13:20:46.368909+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "1b8a6278ad346198cb57aab71fa44d174dd1685793915f5b0350b32ac17ab16c",
+        "content_hash": "7db4ac54a0d443527f0768f4be63260be340706f846185a9f01d74ae142840b9",
         "source_urls": [
           "https://www.youtube.com/watch?v=h_ftejhIp1M"
         ],
@@ -1325,15 +1505,15 @@
           {
             "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
             "published_at": "2026-12-08T10:30:32-08:00",
-            "retrieved_at": "2026-12-12T13:22:35.867025+00:00",
+            "retrieved_at": "2026-12-13T13:18:58Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "37cbbf7004a2fdf4362ec9c39f298190e6374c36c6453c9a696a5cb176c83131",
+      "provenance_hash": "0e3a07b62e308812503bedf354987d1c8b1a75c55f4f8ddaf171dfd9816694ea",
       "duration": 836,
-      "content_hash": "1b8a6278ad346198cb57aab71fa44d174dd1685793915f5b0350b32ac17ab16c"
+      "content_hash": "7db4ac54a0d443527f0768f4be63260be340706f846185a9f01d74ae142840b9"
     },
     {
       "id": "wall-4fb6d5f648793bd7f5feb0f0",
@@ -1383,24 +1563,24 @@
       "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
       "published_at": "2026-12-06T07:27:19-08:00",
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-12T13:29:37Z",
+      "updated_at": "2026-12-13T13:20:46Z",
       "format": "video",
       "topics": [
         "F1",
         "Highlights",
         "Race analysis"
       ],
-      "summary": "Official Formula 1 watch page. Date and duration are publisher metadata; footage is not assessed.",
+      "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
       "analysis": {
-        "key_takeaway": "The official Dec. 6 race-highlights link is available; the video itself was not reviewed.",
-        "text": "The official Dec. 6 race-highlights link is available; the video itself was not reviewed.",
-        "basis": "Verified the Formula 1 watch page, video ID and publisher upload timestamp. The advertised English automatic caption track returned HTTP 200 with no text; no footage or timed speech was reviewed.",
-        "rationale": "Exact official race-highlight link and upload date verified; no specific race moments are asserted.",
-        "reviewed_at": "2026-12-12T13:29:37.395666+00:00",
+        "key_takeaway": "The official Abu Dhabi race-highlight edit was not viewed.",
+        "text": "The official Abu Dhabi race-highlight edit was not viewed.",
+        "basis": "The exact Formula 1 watch page confirmed the race highlights and video identity. Its advertised English automatic caption track returned HTTP 200 with zero bytes. No usable publicly linked transcript was located; no footage or timed speech was reviewed.",
+        "rationale": "The official title identifies the event, not the incidents that this particular edit shows.",
+        "reviewed_at": "2026-12-13T13:20:46.368934+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "8c23e42abcef3b709a0cdec4133e4f0bfc806c2e70a35aec5fc1e9dad941cbd8",
+        "content_hash": "c2fe09de4fd69b86fcb0dadf075cc53acad2471280a70b891ef5fbe935d95c5e",
         "source_urls": [
           "https://www.youtube.com/watch?v=gYVEQWkpIMA"
         ],
@@ -1408,15 +1588,15 @@
           {
             "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
             "published_at": "2026-12-06T07:27:19-08:00",
-            "retrieved_at": "2026-12-12T13:22:35.866521+00:00",
+            "retrieved_at": "2026-12-13T13:18:58Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "c699a89e5696f4c5a3f64dda7d026f8f5adee2af11e428eef576190572018ab5",
+      "provenance_hash": "e16d8ceaf1102fe4faddc9fa043f1aee99aaf00b8e5889da32363bda9fe49547",
       "duration": 491,
-      "content_hash": "8c23e42abcef3b709a0cdec4133e4f0bfc806c2e70a35aec5fc1e9dad941cbd8"
+      "content_hash": "c2fe09de4fd69b86fcb0dadf075cc53acad2471280a70b891ef5fbe935d95c5e"
     },
     {
       "id": "wall-05cd91abb81480355ce3d73f",
@@ -2118,180 +2298,6 @@
       },
       "provenance_hash": "9a5963ac2e1654d6dfbccdb9117739229ddd7c4c50498cf5881e0b7a5ebfc722",
       "content_hash": "cd9297207340fe89d00cc9d331c04cf628d854d3bd9db65ed5fed37bfd5f6599"
-    },
-    {
-      "id": "wall-cbb76b83a77c95801ce47fb8",
-      "section": "sports",
-      "source_id": "formula1-video",
-      "title": "Race Highlights | 2026 Qatar Grand Prix",
-      "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
-      "published_at": "2026-11-29T18:38:49Z",
-      "first_seen_at": "2026-11-30T13:22:46Z",
-      "updated_at": "2026-11-30T13:22:46Z",
-      "format": "video",
-      "topics": [
-        "F1",
-        "Highlights",
-        "Race analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The sampled Qatar Grand Prix captions describe Russell taking the lead at the start, a VSC-to-green transition involving Hamilton, and the closing Mercedes one-two recap. Only those short portions were read.",
-        "key_takeaway": "These excerpts are useful for the launch and restart context, but they cannot explain the whole race strategy. Pit-stop timing, damage and the distinction between initial and later stops were not reviewed in these samples.",
-        "rationale": "Skim the cited moments for a brief official-highlights catch-up. Names and transitions in auto-captions can be inaccurate; no full classification, pit-window analysis, footage or audio review is claimed.",
-        "basis": "Partial English auto-caption review: 6 selected segments across 0:00–0:10, 3:47–4:03 and 7:27–7:39 of 8:10. The other available segments were not read. Original YouTube transcript controls used; no footage or audio reviewed. Captions contain name/terminology errors. Exact publication time is 2026-11-29T18:38:49Z. Only these ranges support the judgment. Raw transcripts were not saved; hashes cover the selected text. Creator statements are attributed, and sampled commentary is not a complete review.",
-        "worth_reading": "skim",
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-30T13:26:23.674590+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=G_FfByX4QBI"
-        ],
-        "content_hash": "6f630755bbcca704af72e6f2d0f06779c94c42a2d55eba6c60a490111745cf22",
-        "video_citations": [
-          {
-            "start_seconds": 0,
-            "end_seconds": 10,
-            "note": "Opening commentary says Russell takes the lead at the launch. This is start context, not an explanation of the eventual finishing order."
-          },
-          {
-            "start_seconds": 227,
-            "end_seconds": 243,
-            "note": "Commentary describes Hamilton being passed around the VSC-to-green transition and changing a steering-wheel mode. Footage would be needed to assess the incident."
-          },
-          {
-            "start_seconds": 447,
-            "end_seconds": 459,
-            "note": "The closing sample describes a Mercedes one-two and a Piastri podium. The full classification and pit-stop sequence were not reviewed here."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
-            "published_at": "2026-11-29T18:38:49Z",
-            "retrieved_at": "2026-11-30T13:25:04.866Z",
-            "content_hash": "9d7dbb5e0a5f6debf3ea7cb53481aedd51f9cba4584f4c6dbeb98d28ae4b488f",
-            "scope": "partial_transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
-            "published_at": "2026-11-29T18:38:49Z",
-            "retrieved_at": "2026-11-30T13:25:03.411Z",
-            "content_hash": "9ca8a4817fe51b6dc6320251b2ba9b226e6a00fcc28f589663089446047a474e",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "f0eae4eb869e3fd49cf2a571a647affa6789cf703a184bf0a1d2c526c31252de",
-      "duration": "8:10",
-      "content_hash": "6f630755bbcca704af72e6f2d0f06779c94c42a2d55eba6c60a490111745cf22"
-    },
-    {
-      "id": "wall-66431a816f09ede8ae773fd6",
-      "section": "sports",
-      "source_id": "formula1-video",
-      "title": "F2 Feature Race Highlights | 2026 Qatar Grand Prix",
-      "url": "https://www.youtube.com/watch?v=jVMtFjrA3mc",
-      "published_at": "2026-11-29T17:33:43Z",
-      "first_seen_at": "2026-11-30T13:22:46Z",
-      "updated_at": "2026-11-30T13:22:46Z",
-      "format": "video",
-      "topics": [
-        "F1",
-        "Highlights",
-        "Race analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "Selected F2 feature-race captions cover the launch, a mid-race overtake on soft tyres and part of the later classification recap. This is the support race, distinct from the Formula 1 Grand Prix.",
-        "key_takeaway": "The cited launch and overtaking moments offer a brief F2 catch-up. Partial auto-captions do not establish the complete classification, incident responsibility or Formula 1 tyre strategy.",
-        "rationale": "Skim these three short passages if following F2; names are visibly mistranscribed and omitted footage limits interpretation. The full race and championship implications were not reviewed.",
-        "basis": "Partial English auto-caption review: 6 selected segments across 0:00–0:17, 4:25–4:35 and 8:26–8:42 of 9:22. The other available segments were not read. Original YouTube transcript controls used; no footage or audio reviewed. Captions contain name/terminology errors. Exact publication time is 2026-11-29T17:33:43Z. Only these ranges support the judgment. Raw transcripts were not saved; hashes cover the selected text. Creator statements are attributed, and sampled commentary is not a complete review.",
-        "worth_reading": "skim",
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-30T13:26:23.674590+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=jVMtFjrA3mc"
-        ],
-        "content_hash": "c2a9d241e51fd1b525295473c4db6b82118cff417db67f02cd94f7e3dfa1171c",
-        "video_citations": [
-          {
-            "start_seconds": 0,
-            "end_seconds": 17,
-            "note": "The opening commentary describes the pole-sitter losing places at the start. Auto-caption name errors prevent a precise driver reconstruction from text alone."
-          },
-          {
-            "start_seconds": 265,
-            "end_seconds": 275,
-            "note": "A mid-race caption passage describes an overtake on soft tyres; it is not sufficient evidence of sustained degradation or race-wide pace."
-          },
-          {
-            "start_seconds": 506,
-            "end_seconds": 522,
-            "note": "This excerpt gives part of the post-race position recap. It is incomplete and is not a verified full classification."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=jVMtFjrA3mc",
-            "published_at": "2026-11-29T17:33:43Z",
-            "retrieved_at": "2026-11-30T13:25:00.882Z",
-            "content_hash": "99e84d46bfaf369f204e73781dfbf68ac59f43486e3d0119049f9d53b94e86bf",
-            "scope": "partial_transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=jVMtFjrA3mc",
-            "published_at": "2026-11-29T17:33:43Z",
-            "retrieved_at": "2026-11-30T13:24:59.449Z",
-            "content_hash": "0194aa12163fb83c6266868520f4e0963041cad533a0f8f3ad82757ce0916c8e",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "f0eae4eb869e3fd49cf2a571a647affa6789cf703a184bf0a1d2c526c31252de",
-      "duration": "9:23",
-      "content_hash": "c2a9d241e51fd1b525295473c4db6b82118cff417db67f02cd94f7e3dfa1171c"
-    },
-    {
-      "id": "wall-646dedac4517cc7bbe12b708",
-      "section": "sports",
-      "source_id": "nba-communications",
-      "title": "Capital City’s Felix Okpara suspended",
-      "url": "https://pr.nba.com/felix-okpara-suspension/",
-      "published_at": "2026-11-29T01:01:45Z",
-      "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "article",
-      "topics": [
-        "NBA"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "The NBA G League announced a five-game suspension for Capital City center Felix Okpara.",
-        "text": "The league said Okpara was ejected from the Nov. 27 game against Westchester and was scheduled to begin serving the suspension Nov. 29.",
-        "basis": "Read the complete official G League disciplinary release dated Nov. 28; no subsequent status was checked.",
-        "rationale": "The release answers the roster question directly with the duration and announced start.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "7d127603eec0394fc8976f47f4f5cf7fe27508deaa4161074a0c4adcfd521804",
-        "source_urls": [
-          "https://pr.nba.com/felix-okpara-suspension/"
-        ],
-        "reviewed_at": "2026-12-09T13:54:51Z",
-        "evidence": [
-          {
-            "url": "https://pr.nba.com/felix-okpara-suspension/",
-            "published_at": "2026-11-29T01:01:45Z",
-            "retrieved_at": "2026-12-09T13:54:04Z",
-            "content_hash": "724aff07fcc965e2e4c02c92762bbadaf6eef7731d7d2269802bb2652e528c0a",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "90c2e9d57f28c463ccd6a80e08f8f8f908847335db963fde3eaa6424b8de0501",
-      "content_hash": "7d127603eec0394fc8976f47f4f5cf7fe27508deaa4161074a0c4adcfd521804"
     },
     {
       "id": "wall-f6ccf26f978be2aeb39eb04c",
@@ -3508,81 +3514,6 @@
       "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
       "duration": "2946",
       "content_hash": "01d778b98c88c8f8e9d2d0999a13d3ba2d0dfe9205160e89670b6020cb761d58"
-    },
-    {
-      "id": "wall-9059df8642439caf9955ece5",
-      "section": "markets",
-      "source_id": "tevis-investing",
-      "title": "CoreWeave CEO Fires BACK at Bears! (CRWV +23%)",
-      "url": "https://www.youtube.com/watch?v=VuI-2VWuCBY",
-      "published_at": "2026-11-11T08:40:17-08:00",
-      "first_seen_at": "2026-11-12T13:22:44Z",
-      "updated_at": "2026-11-12T13:22:44Z",
-      "format": "video",
-      "topics": [
-        "Markets",
-        "Company analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "key_takeaway": "Tevis’s bullish CoreWeave case rests on contract-backed borrowing, expected customer advances and re-renting older GPUs. These are financing and renewal plans; cash receipts, borrowing terms and usable equipment still determine the outcome.",
-        "text": "He relays management’s funding and permitting assurances, then acknowledges debt, interest and cash-conversion risks. A historical average borrowing cost does not fix future financing costs, and repaid GPU financing does not eliminate operating costs. His reported stock move and call quotations were not independently verified in this video review.",
-        "rationale": "Skim the funding distinctions, GPU renewal discussion and closing checkpoints. The creator is strongly bullish and sometimes overstates the removal of risk; primary filings and actual cash receipts remain essential.",
-        "worth_reading": "skim",
-        "basis": "Full available English auto-caption transcript read through the original public YouTube Show transcript control: all 113 segments, 0:00–14:27 of a 14:33 video. Captions contain name and numerical transcription errors. No footage review or independent verification of financial figures, call quotations, prices, forecasts or customer identities. Published 2026-11-11; reviewed November 12, 2026. Promotional links were not followed.",
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-12T13:26:58.382099+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=VuI-2VWuCBY"
-        ],
-        "content_hash": "e89ced6d6674a499b9a1ca3b87f667c429065d37c1224a7fd3c328ce8394557a",
-        "video_citations": [
-          {
-            "start_seconds": 184,
-            "end_seconds": 257,
-            "note": "The creator distinguishes parent-level unsecured debt from equipment/customer-backed loans. A historical average debt cost does not establish future borrowing terms."
-          },
-          {
-            "start_seconds": 270,
-            "end_seconds": 334,
-            "note": "Expected customer advances and a possible financing facility remain management plans. The creator also acknowledges the existing equity-sale program."
-          },
-          {
-            "start_seconds": 365,
-            "end_seconds": 425,
-            "note": "He separates the higher capex floor from the unchanged ceiling and discusses management’s ability to slow new projects; delivery and cash still test that discipline."
-          },
-          {
-            "start_seconds": 556,
-            "end_seconds": 634,
-            "note": "Re-renting GPUs after the first contract could improve cash economics, but the creator acknowledges remaining operating costs and uncertain future rental rates."
-          },
-          {
-            "start_seconds": 788,
-            "end_seconds": 812,
-            "note": "The closing checkpoints are actual financing terms, advance receipts and GPU renewal pricing, rather than revenue growth alone."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=VuI-2VWuCBY",
-            "published_at": "2026-11-11T08:40:17-08:00",
-            "retrieved_at": "2026-11-12T13:24:35.206Z",
-            "content_hash": "9c4894bd14e6ef333b8f77c2b4ae2156a020c5ff727bb776730d330972e00cd0",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=VuI-2VWuCBY",
-            "published_at": "2026-11-11T08:40:17-08:00",
-            "retrieved_at": "2026-11-12T13:24:30.884Z",
-            "content_hash": "1d6df9f97567cca2ca316429d54ee3d707f1cbafba312c9869c683ca7673ceb4",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "496acbcb256777db3ae71ab808a085264b64db649a7f7c5f00c6d0b0cc6bbd77",
-      "content_hash": "e89ced6d6674a499b9a1ca3b87f667c429065d37c1224a7fd3c328ce8394557a"
     },
     {
       "id": "wall-126745013eda03efe0d42ac9",

@@ -1,13 +1,80 @@
 {
-  "reviewed_at": "2026-12-12T13:29:19.554105+00:00",
-  "headline": "Sea plans a S$1.2B-plus AI build; Nasdaq confirms CoreWeave’s index exit",
+  "reviewed_at": "2026-12-13T13:20:12.742063+00:00",
+  "headline": "Dorothy 3 venture closes with a signed lease from an affiliated tenant",
   "bullets": [
-    "Sea got approval for 40 MW of AI compute on Jurong Island. More than S$1.2B is a ten-year commitment, not cash spent.",
-    "The Nasdaq-100 will drop CoreWeave and Microchip before the Dec. 21 open. Anthropic’s addition was already announced.",
-    "OpenAI began rolling out GPT-6.3 Astra at the same standard API token rates as 6.2 Astra."
+    "Applied Digital and Soluna closed the Dorothy 3 venture; a ChronoScale subsidiary signed for 52.8 MW of planned critical IT load.",
+    "The roughly $1.053B is base rent over ten years, not cash collected. Applied Digital also majority-owns ChronoScale.",
+    "Track energization, rent starting, and evidence of binding terms or payments from an independent end customer."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "soluna-apld-dorothy3-close-20261211",
+      "source_id": "soluna-dorothy3-close-original-20261211",
+      "source_name": "Soluna · issuer-hosted Dorothy 3 announcement",
+      "source_role": "primary",
+      "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+      "reviewed_at": "2026-12-13T13:20:12.742011+00:00",
+      "published_at": "2026-12-11",
+      "event_date": "2026-12-11",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Applied Digital and Soluna close Dorothy 3 venture; affiliated tenant signs lease",
+      "rank": 98,
+      "entities": [
+        "Applied Digital",
+        "Soluna",
+        "ChronoScale"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Soluna reported the Dorothy 3 venture closed and a ChronoScale subsidiary signed its 10-year lease for 52.8 MW of planned critical IT load. The issuer estimates about $1.053B in base rent over the initial term.",
+      "summary": "Applied Digital owns 51% of the venture and is also ChronoScale’s majority owner. Soluna owns the other 49%. This replaces October’s non-binding lease intent. Soluna said the first building shell was nearly complete, not that the facility was serving workloads.",
+      "implication": "A closed venture and signed lease are more concrete than an announced plan. Because the tenant is affiliated, proof of independent demand still depends on an end customer and realized billing.",
+      "counterevidence": "Soluna expects ChronoScale to serve a U.S. hyperscaler, but this release does not identify it, publish end-customer contract terms or confirm payments. It does not show rent started or verify an electrical connection.",
+      "confirms": "Commissioning, independently verified energization, rent commencement and disclosed binding terms or payments from an independent end customer.",
+      "refutes": "Power or construction delays, no rent commencement, or a failure to show independent customer demand despite the related-party lease.",
+      "uncertainty": "Base rent is contract value over a decade, not received or consolidated revenue. This is a Texas venture, not confirmation of Applied Digital’s separate Louisiana note offering.",
+      "report_period": "Dec. 11, 2026 closing and lease announcement, newly reviewed Dec. 13; prior October terms retain their own date.",
+      "highlights": [
+        {
+          "title": "The prior intent became a lease",
+          "observation": "The 51%-Applied Digital venture signed an approximately $1.053B, ten-year base-rent lease for 52.8 MW of planned IT load with a ChronoScale subsidiary.",
+          "implication": "That is a project milestone, not cash collected or 52.8 MW in service.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
+          "source_date": "2026-12-11",
+          "claim_type": "Soluna release furnished with a current report."
+        },
+        {
+          "title": "Read both sides of the ownership",
+          "observation": "Applied Digital majority-owns the tenant’s parent, which Soluna expects will serve a U.S. hyperscaler.",
+          "implication": "The signed affiliate lease is not proof of an independent customer’s binding payment.",
+          "source_url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+          "source_date": "2026-12-11",
+          "claim_type": "Original issuer announcement; expected end use, not verified demand."
+        },
+        {
+          "title": "October was an earlier stage",
+          "observation": "The prior disclosure described a non-binding tenant letter while a close was still conditional.",
+          "implication": "The signed lease is the change; count deployment and collection only when they happen.",
+          "source_url": "https://www.solunacomputing.com/news/soluna-applied-digital-chronoscale/",
+          "source_date": "2026-10-21",
+          "claim_type": "Soluna October release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A closed venture and signed lease are more concrete than an announced plan. Because the tenant is affiliated, proof of independent demand still depends on an end customer and realized billing.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The signed lease and closed venture are real milestones. Read the ownership and operating caveats before counting external customer demand.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-13T13:20:12.742011+00:00",
+        "content_hash": "06229b695b57d7e1da99b03fc519dd28ffe5dc3f27dcc2c92a19ebb5ac3e5f64"
+      }
+    },
     {
       "id": "sea-jurong-40mw-20261210",
       "source_id": "sea-jurong-island-20261210",
@@ -4071,6 +4138,48 @@
       ],
       "role": "primary",
       "quality_note": "Read official rollout and standard API pricing. Real-world adoption, workloads, cost per acceptable task and publisher video access are unverified."
+    },
+    {
+      "id": "soluna-dorothy3-final-20261211",
+      "name": "Soluna · Dorothy 3 close and lease (SEC Exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
+      "source_date": "2026-12-11",
+      "reviewed_at": "2026-12-13T13:20:12.741887+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Read the issuer press release furnished by Soluna with its Dec. 11 Form 8-K. The close and lease signature do not establish funding proceeds, external cash, or operating capacity."
+    },
+    {
+      "id": "soluna-dorothy3-close-original-20261211",
+      "name": "Soluna · issuer-hosted Dorothy 3 announcement",
+      "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
+      "source_date": "2026-12-11",
+      "reviewed_at": "2026-12-13T13:20:12.742006+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original company announcement of joint venture close, ownership, related-party tenant, project power plan and construction stage."
+    },
+    {
+      "id": "soluna-dorothy3-intent-20261021",
+      "name": "Soluna · October venture announcement and lease intent",
+      "url": "https://www.solunacomputing.com/news/soluna-applied-digital-chronoscale/",
+      "source_date": "2026-10-21",
+      "reviewed_at": "2026-12-13T13:20:12.742007+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior issuer disclosure distinguished signed JV transaction documents from a non-binding tenant letter and conditional closing."
     }
   ],
   "ledger": [
@@ -7310,29 +7419,15 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-12T13:29:19.554105+00:00",
+    "reviewed_at": "2026-12-13T13:20:12.742063+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "sea-jurong-40mw-20261210",
-        "what_changed": "Sea got approval for a 40 MW AI data center and committed more than S$1.2B over ten years. It targets operations by 2029.",
-        "why_it_matters": "Sea plans to design and run this facility itself. Paid Sea Cloud demand and returns on that capital are not yet proven.",
-        "watch_next": "Look for early-2027 groundbreaking, disclosed spending and evidence of paying Sea Cloud customers or measurable internal savings.",
-        "evidence_hash": "968a4bb53c8956f0148a4d53063f809d02218407b1de9a81baaf7c3c2bf6614c"
-      },
-      {
-        "article_id": "nasdaq100-coreweave-removal-20261211",
-        "what_changed": "Nasdaq confirmed CoreWeave and Microchip leave the Nasdaq-100 before the Dec. 21 open. Anthropic’s addition was already disclosed.",
-        "why_it_matters": "Index trackers may rebalance. That is not a sign of new cash, lost contracts or a change in CoreWeave’s credit position.",
-        "watch_next": "Check actual index-fund holdings and closing volumes. Separately look for a filed CoreWeave loan draw or a confirmed customer payment.",
-        "evidence_hash": "ff10eee405eccdb157927b75fb6c512d1ec1d1799d22263ecc020bbebe4ae599"
-      },
-      {
-        "article_id": "openai-gpt63-astra-release-20261211",
-        "what_changed": "OpenAI began rolling out GPT-6.3 Astra and audio/video understanding. Standard API token rates are unchanged from 6.2 Astra.",
-        "why_it_matters": "Same token rates do not mean cheaper work. Retries, token use and human editing determine whether an accepted result costs less.",
-        "watch_next": "Compare the same tasks on both versions. Count successful outputs, correction time and all token costs before judging the upgrade.",
-        "evidence_hash": "1542a57c8099ef21646cdb2e0c0447be9bf3543080b0d2b98a6972561a8f8a48"
+        "article_id": "soluna-apld-dorothy3-close-20261211",
+        "what_changed": "Soluna and Applied Digital closed Dorothy 3. ChronoScale signed a 10-year lease worth about $1.05B in base rent for 52.8 MW of planned capacity.",
+        "why_it_matters": "This moves beyond a nonbinding letter. Applied Digital majority-owns the tenant, so the lease is not proof of independent demand or cash collected.",
+        "watch_next": "Look for energized capacity, rent starting, and disclosed contract terms or payments from an independent end customer.",
+        "evidence_hash": "06229b695b57d7e1da99b03fc519dd28ffe5dc3f27dcc2c92a19ebb5ac3e5f64"
       }
     ]
   }
