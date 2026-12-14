@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T13:18:17Z",
+  "updated_at": "2026-12-14T13:18:03Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 10
     },
     {
@@ -30,8 +30,8 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 10
     },
     {
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
-      "item_count": 9
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
+      "item_count": 8
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 8
     },
     {
@@ -131,8 +131,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 3
     },
     {
@@ -149,8 +149,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 2
     },
     {
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 3
     },
     {
@@ -181,10 +181,10 @@
         "Markets",
         "AI education"
       ],
-      "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news. Latest fetch failed; previously stored items and last-success date are retained.",
-      "status": "error",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-12T13:20:30Z",
+      "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
+      "status": "ok",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 3
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-13T13:18:17Z",
-      "last_success_at": "2026-12-13T13:18:17Z",
+      "last_attempt_at": "2026-12-14T13:18:03Z",
+      "last_success_at": "2026-12-14T13:18:03Z",
       "item_count": 0
     },
     {
@@ -355,6 +355,256 @@
     }
   ],
   "items": [
+    {
+      "id": "wall-40bb3a5aa844a891c0af15cd",
+      "section": "sports",
+      "source_id": "f1-official",
+      "title": "Ferrari announce shock resignation of Fred Vasseur as Team Principal",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+      "published_at": "2026-12-14T09:34:19.892Z",
+      "first_seen_at": "2026-12-14T13:18:03Z",
+      "updated_at": "2026-12-14T13:20:03Z",
+      "format": "article",
+      "topics": [
+        "F1"
+      ],
+      "summary": "Ferrari accepted Fred Vasseur’s resignation as Scuderia Ferrari team principal and general manager with immediate effect. Ferrari CEO Benedetto Vigna assumes interim responsibility for the team. The announcement did not name a permanent successor.",
+      "analysis": {
+        "key_takeaway": "Ferrari accepted Fred Vasseur’s resignation as Scuderia Ferrari team principal and general manager with immediate effect. Ferrari CEO Benedetto Vigna assumes interim responsibility for the team. The announcement did not name a permanent successor.",
+        "text": "Ferrari accepted Fred Vasseur’s resignation as Scuderia Ferrari team principal and general manager with immediate effect. Ferrari CEO Benedetto Vigna assumes interim responsibility for the team. The announcement did not name a permanent successor.",
+        "basis": "Read the official Formula 1 report reproducing Ferrari’s team statement and the separate official F1 report of the chairman’s reaction. Both attribute the change to Ferrari.",
+        "rationale": "The management decision and interim leadership were announced; no permanent appointment or reason for the resignation is inferred.",
+        "reviewed_at": "2026-12-14T13:20:03.988690+00:00",
+        "scope": "full_text",
+        "confidence": "high",
+        "worth_reading": "skim",
+        "content_hash": "040ab40e74e9f2cdba6907ff85855b2c8357288a3524bec8d978580c002dac86",
+        "source_urls": [
+          "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+          "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+            "published_at": "2026-12-14T09:34:19.892Z",
+            "retrieved_at": "2026-12-14T13:19:20Z",
+            "scope": "full_text",
+            "content_hash": "c53188d5e535425ef407b8a2af692f6f1e59827b65de4742e92e07296f7be1a4"
+          },
+          {
+            "url": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
+            "published_at": "2026-12-14T11:44:47.183Z",
+            "retrieved_at": "2026-12-14T13:19:21Z",
+            "scope": "full_text",
+            "content_hash": "b6944bbb1bc52a1a1f8adfb0e8ea50bc5d96436a89b542b5b8aabd82da8819d4"
+          }
+        ]
+      },
+      "provenance_hash": "c53188d5e535425ef407b8a2af692f6f1e59827b65de4742e92e07296f7be1a4",
+      "content_hash": "040ab40e74e9f2cdba6907ff85855b2c8357288a3524bec8d978580c002dac86"
+    },
+    {
+      "id": "wall-74fb3e04a8af0dbd61c58374",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "OpenAI Is Looking to IPO in Early 2027, per BI",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-ipo-early-2027-business-insider/",
+      "published_at": "2026-12-14T00:44:18Z",
+      "first_seen_at": "2026-12-14T13:18:03Z",
+      "updated_at": "2026-12-14T13:18:03Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Business Insider, via Unusual Whales, reports that OpenAI wants to be ready to go public in the first half of 2027. No IPO date, terms or public prospectus were confirmed by this review.",
+        "text": "The article describes an internal readiness target, not a commitment to list in that window. It says public executive comments were less specific and that the timetable and offering terms remained unsettled.",
+        "basis": "Read the full Unusual Whales account of Business Insider’s reporting. No public prospectus or independent SEC filing confirmation was reviewed.",
+        "rationale": "Treat the timing as a reported plan until the company confirms it or a public filing establishes the terms.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "643c75be0452f3c830081615e357c2245660e0dbf9916f82e2703e4b12131010",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/openai-ipo-early-2027-business-insider/"
+        ],
+        "reviewed_at": "2026-12-14T13:18:42Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-ipo-early-2027-business-insider/",
+            "published_at": "2026-12-14T00:44:18Z",
+            "retrieved_at": "2026-12-14T13:18:26Z",
+            "content_hash": "7c3882f2e6a970f50dbbb1486a4bb64677c00388dfb28bef8db8cd86c27f5acb",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "79b1ea54f15f4a07f9a124d5d552f7386bef5bef435fdd4d6fc29f15391a3450",
+      "content_hash": "643c75be0452f3c830081615e357c2245660e0dbf9916f82e2703e4b12131010"
+    },
+    {
+      "id": "wall-f96eea3f16f3207bfa3546e5",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Anthropic Co-Founder Tom Brown to Give One Anthropic Share to Every US Child Born From 2022 to 2026 via Trump Accounts",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-tom-brown-share-every-child-trump-accounts/",
+      "published_at": "2026-12-14T00:42:39Z",
+      "first_seen_at": "2026-12-14T13:18:03Z",
+      "updated_at": "2026-12-14T13:18:03Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports that Anthropic co-founder Tom Brown and his wife pledged one of their shares per eligible U.S. child born from 2022 through 2026.",
+        "text": "The announced mechanism is a stock contribution through Trump Accounts, separate from the Treasury’s federal deposit program. The article says final eligibility, distribution arrangements and timing are unresolved. It does not establish completed transfers or a fixed dollar value.",
+        "basis": "Read the full publisher report. The pledge, government approvals and account rules were not independently checked.",
+        "rationale": "The remaining questions are who qualifies and when the shares would actually arrive.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "7f4213e17ece6ba6956644510e496545032734ba9fbcbd9daba19dfb5b9a5abb",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-tom-brown-share-every-child-trump-accounts/"
+        ],
+        "reviewed_at": "2026-12-14T13:18:42Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-tom-brown-share-every-child-trump-accounts/",
+            "published_at": "2026-12-14T00:42:39Z",
+            "retrieved_at": "2026-12-14T13:18:27Z",
+            "content_hash": "c7e878ad62d600cae7da2c30df4117ba7daa2c7b9c943c0b9c03a632b88d2c25",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "79b1ea54f15f4a07f9a124d5d552f7386bef5bef435fdd4d6fc29f15391a3450",
+      "content_hash": "7f4213e17ece6ba6956644510e496545032734ba9fbcbd9daba19dfb5b9a5abb"
+    },
+    {
+      "id": "wall-6fa6895925610593bbcfd191",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Fed's Waller on Trump Email Demanding Rate Cuts: \"I Read It and Deleted It\"",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-waller-deleted-trump-email-rate-cuts/",
+      "published_at": "2026-12-14T00:40:58Z",
+      "first_seen_at": "2026-12-14T13:18:03Z",
+      "updated_at": "2026-12-14T13:18:03Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports that Fed Governor Christopher Waller dismissed a White House appeal for rate cuts; the committee raised rates instead.",
+        "text": "Waller said the email repeated arguments he had already heard. He argued that cutting too early could worsen inflation and raise long-term borrowing costs. That is his stated view, not a finding about what influenced every policymaker.",
+        "basis": "Read the full Unusual Whales article. The event recording, email and official vote were not independently reviewed.",
+        "rationale": "Skim for the difference between the White House’s request and Waller’s reasoning.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "989957cc1f54cf1a170abf283e27b372e55f4891bc19164e11074c53cbfd2fbd",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/fed-waller-deleted-trump-email-rate-cuts/"
+        ],
+        "reviewed_at": "2026-12-14T13:18:42Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-waller-deleted-trump-email-rate-cuts/",
+            "published_at": "2026-12-14T00:40:58Z",
+            "retrieved_at": "2026-12-14T13:18:27Z",
+            "content_hash": "174f1a19db2bfb4e14142414aa16c392b33715c2b57150d176a948b7f3c9d9f7",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "79b1ea54f15f4a07f9a124d5d552f7386bef5bef435fdd4d6fc29f15391a3450",
+      "content_hash": "989957cc1f54cf1a170abf283e27b372e55f4891bc19164e11074c53cbfd2fbd"
+    },
+    {
+      "id": "wall-8b1d2ca98a8fe212bddea9be",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "November PPI lands Tuesday as Polymarket prices a January Fed hike at 77%",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13/",
+      "published_at": "2026-12-13T21:03:08Z",
+      "first_seen_at": "2026-12-14T13:18:03Z",
+      "updated_at": "2026-12-14T13:18:03Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales’ Dec. 13 preview lists producer prices Tuesday and retail sales Wednesday. Its reported 77% January hike figure was a Sunday Polymarket snapshot.",
+        "text": "Wholesale inflation and consumer demand are separate releases. The article’s figures are forecasts, not results. The reported level comes from one contract’s last trade, not an official Fed outlook or a live market reading.",
+        "basis": "Read the full preview, including its odds methodology and disclosed Polymarket marketing partnership. The calendars and market prices were not independently checked.",
+        "rationale": "Skim for the release sequence and which forecasts the data will test, not for a trading signal.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "4c30e4606b11aad8c8607ed90efec12c579337d0705b67b2bc0b18c0804f2772",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13/"
+        ],
+        "reviewed_at": "2026-12-14T13:18:42Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13/",
+            "published_at": "2026-12-13T21:03:08Z",
+            "retrieved_at": "2026-12-14T13:18:27Z",
+            "content_hash": "29367868b36cdb0059e20774ec3e7bc38d0c88d9ef5f7848a4aa1df6a7dd6b60",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "79b1ea54f15f4a07f9a124d5d552f7386bef5bef435fdd4d6fc29f15391a3450",
+      "content_hash": "4c30e4606b11aad8c8607ed90efec12c579337d0705b67b2bc0b18c0804f2772"
+    },
+    {
+      "id": "wall-035fd57e9d40639cda32a978",
+      "section": "markets",
+      "source_id": "tevis-investing",
+      "title": "This Stock Just COLLAPSED 70%... Did We MISS Something?!",
+      "url": "https://www.youtube.com/watch?v=EqgCa806tx4",
+      "published_at": "2026-12-13T08:00:17-08:00",
+      "first_seen_at": "2026-12-14T13:18:03Z",
+      "updated_at": "2026-12-14T13:20:03Z",
+      "format": "video",
+      "topics": [
+        "Markets",
+        "Company analysis"
+      ],
+      "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
+      "analysis": {
+        "key_takeaway": "The reported stock move and its explanation could not be checked against the video.",
+        "text": "The reported stock move and its explanation could not be checked against the video.",
+        "basis": "The exact public YouTube watch page matched Tevis’s title and video ID. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
+        "rationale": "The headline alone does not verify the quoted percentage, period, company or cause.",
+        "reviewed_at": "2026-12-14T13:20:03.988631+00:00",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "59f19726ac5ee6d3559d4a79d6c3ae02c0c0a4493a7487c76a1ed1274d3d1d5a",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=EqgCa806tx4"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=EqgCa806tx4",
+            "published_at": "2026-12-13T08:00:17-08:00",
+            "retrieved_at": "2026-12-14T13:18:32Z",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "458f5229f576a15296d2f2444d873a29077a0af8a7fdbdd56dc584a5c9af7a66",
+      "content_hash": "59f19726ac5ee6d3559d4a79d6c3ae02c0c0a4493a7487c76a1ed1274d3d1d5a",
+      "duration": 687
+    },
     {
       "id": "wall-5b3c3871224deffa0906d87d",
       "source_id": "knicks-highlights",
@@ -501,7 +751,7 @@
       "url": "https://www.youtube.com/watch?v=xmqsoUFfQcU",
       "published_at": "2026-12-12T15:36:25-08:00",
       "first_seen_at": "2026-12-13T13:18:17Z",
-      "updated_at": "2026-12-13T13:20:46Z",
+      "updated_at": "2026-12-14T13:20:03Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -509,11 +759,11 @@
       ],
       "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
       "analysis": {
-        "key_takeaway": "The creator’s disagreement with Wall Street could not be evaluated from the video.",
-        "text": "The creator’s disagreement with Wall Street could not be evaluated from the video.",
-        "basis": "The exact public YouTube watch page matched Tevis’s video. Its advertised English automatic caption track returned HTTP 200 with zero bytes. No usable publicly linked transcript was located; no footage or timed speech was reviewed.",
-        "rationale": "The headline does not identify the stock or provide the valuation, consensus estimate, or reasoning needed to evaluate the claim.",
-        "reviewed_at": "2026-12-13T13:20:46.368923+00:00",
+        "key_takeaway": "Tevis’s disagreement with Wall Street could not be evaluated from the video.",
+        "text": "Tevis’s disagreement with Wall Street could not be evaluated from the video.",
+        "basis": "The exact public YouTube watch page matched Tevis’s title and video ID. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
+        "rationale": "The headline does not identify the stock or give the consensus estimate or reasoning needed to evaluate the claim.",
+        "reviewed_at": "2026-12-14T13:20:03.988608+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -525,13 +775,13 @@
           {
             "url": "https://www.youtube.com/watch?v=xmqsoUFfQcU",
             "published_at": "2026-12-12T15:36:25-08:00",
-            "retrieved_at": "2026-12-13T13:18:58Z",
+            "retrieved_at": "2026-12-14T13:18:32Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "fd8e4be161b1290623ad7ce81ec46881fc38db416f2f76772c23e45f693ae348",
+      "provenance_hash": "578932b2a3df4cc4c31f58f1e364fd6588e484f46d11084a470046640b46b51e",
       "content_hash": "abdc0a2ec0e59068d143654f6316bae646002625ee69787d4672ad8f3bb13c7d",
       "duration": 627
     },
@@ -1177,46 +1427,6 @@
       "content_hash": "acc8634281cc9b23bd54443f73816f83cde840a7e71256c9a4ead8a23c097325"
     },
     {
-      "id": "wall-ac3b89d609f785986392846d",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Trump Blames the Fed for the Selloff: \"The Federal Reserve Board Just Drove Down the Stock Market 1500 Points, or $2.3 Trillion\"",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-blames-fed-stock-market-1500-points-2-3-trillion/",
-      "published_at": "2026-12-11T03:39:16Z",
-      "first_seen_at": "2026-12-11T13:07:23Z",
-      "updated_at": "2026-12-11T13:07:23Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Donald Trump blamed the Federal Reserve for the Dec. 10 selloff, according to Unusual Whales. His post does not establish what caused the decline.",
-        "text": "The article places the market drop after a rate increase and alongside new inflation data. The dollar figure in the post refers to an estimated fall in market value, not cash leaving the market.",
-        "basis": "Read the full publisher report. The political attribution, closing levels and market-value estimate are presented as reported, not independently verified.",
-        "rationale": "Skim to separate the political reaction from the market outcome and its possible causes.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "e4b2e5568f52eb7e628cbf7c452edc0003aeaea643413dd4f25ff8773baccddc",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/trump-blames-fed-stock-market-1500-points-2-3-trillion/"
-        ],
-        "reviewed_at": "2026-12-11T13:08:23Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-blames-fed-stock-market-1500-points-2-3-trillion/",
-            "published_at": "2026-12-11T03:39:16Z",
-            "retrieved_at": "2026-12-11T13:07:57Z",
-            "content_hash": "f9aaeff4cd7bcf3553f2e510fbf0894c729ff45476e1057f9b942d77e14e4ecc",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "a8225c77cd6858fc8dc5bdc3c6a13749c0876f53e58ab9fadfbdd0690a043a82",
-      "content_hash": "e4b2e5568f52eb7e628cbf7c452edc0003aeaea643413dd4f25ff8773baccddc"
-    },
-    {
       "id": "wall-92a0dd7338cbf4a09bcd842c",
       "source_id": "knicks-highlights",
       "section": "sports",
@@ -1303,86 +1513,6 @@
       "content_hash": "a84dbfdc25eda1d505cb72c56972f049c6964307960ca1e790e22fd4bd9d427e"
     },
     {
-      "id": "wall-0cb3e67c68e56bd88d3e53bf",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Stock funds slip before the bell; Adobe falls 5.6% after its annual report",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/",
-      "published_at": "2026-12-10T12:46:35Z",
-      "first_seen_at": "2026-12-10T13:16:14Z",
-      "updated_at": "2026-12-10T13:16:14Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Adobe fell 5.6% in Unusual Whales’ Dec. 10 premarket snapshot even though it had reported record fiscal-year revenue and operating cash flow.",
-        "text": "Adobe’s move was smaller than the roughly 8.1% move implied by options, according to the publisher. Ciena was also lower while Broadcom was higher. The brief doesn’t establish why Adobe fell.",
-        "basis": "Read the full 7:44 a.m. ET premarket brief; figures are the publisher’s dated prices and estimates, not live quotes or independently checked filings.",
-        "rationale": "Skim for the gap between the reported results and the market reaction, not for current prices.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "0f553131a98b81027e995485367f0842aa60766a765055709b25f0ade5863240",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/"
-        ],
-        "reviewed_at": "2026-12-10T13:17:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-adobe-ciena-2026-12-10/",
-            "published_at": "2026-12-10T12:46:35Z",
-            "retrieved_at": "2026-12-10T13:16:46Z",
-            "content_hash": "08cbc61d7cfc0feda55875339eb9332a50acd5fe09e8fd50ca1632ced5235755",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
-      "content_hash": "0f553131a98b81027e995485367f0842aa60766a765055709b25f0ade5863240"
-    },
-    {
-      "id": "wall-4057cfff80a7de3941394160",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "UWM Holdings 10% owner Oco Capital buys $6.14M of stock as shares slide",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/uwm-holdings-owner-oco-capital-buys-stock-as-shares-slide-2026-12-09/",
-      "published_at": "2026-12-10T00:23:01Z",
-      "first_seen_at": "2026-12-10T13:16:14Z",
-      "updated_at": "2026-12-10T13:16:14Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reports that existing large holder Oco Capital bought about $6.14 million of UWM Holdings stock on Dec. 8.",
-        "text": "According to the article’s account of a Form 4, Oco bought about 5.7 million shares at $1.08. The article separately reports that quarterly earnings turned positive while revenue fell year over year. The purchase does not settle how durable the earnings recovery is.",
-        "basis": "Read the full publisher report; the Form 4, earnings and dated share prices were not independently checked.",
-        "rationale": "The filing can confirm stake changes. Operating results are a separate question from what a shareholder paid.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "c8e51370bee5876dd51d64eddd3c0938ae71f3560e98b306359903393f4c1969",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/uwm-holdings-owner-oco-capital-buys-stock-as-shares-slide-2026-12-09/"
-        ],
-        "reviewed_at": "2026-12-10T13:17:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/uwm-holdings-owner-oco-capital-buys-stock-as-shares-slide-2026-12-09/",
-            "published_at": "2026-12-10T00:23:01Z",
-            "retrieved_at": "2026-12-10T13:16:46Z",
-            "content_hash": "7da1d10b5da35b7b7e08222ae20c59440b17edb209fb5bb3f102386771d58f13",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
-      "content_hash": "c8e51370bee5876dd51d64eddd3c0938ae71f3560e98b306359903393f4c1969"
-    },
-    {
       "id": "wall-bbf251c3b1e0fd49f540ea96",
       "section": "markets",
       "source_id": "wall-street-skinny",
@@ -1433,46 +1563,6 @@
       "content_hash": "289d926899da9660dc830ca7332a767d24a0b64dd4980281f67d81b24b5d8bab"
     },
     {
-      "id": "wall-5ac255426ae2b606691f3711",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Skydance director Gerald Cardinale buys $500,708 of stock in two purchases",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/skydance-director-gerald-cardinale-buys-stock-2026-12-09/",
-      "published_at": "2026-12-09T23:50:51Z",
-      "first_seen_at": "2026-12-10T13:16:14Z",
-      "updated_at": "2026-12-10T13:16:14Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reports two Skydance share purchases by a director totaling about $501,000 on Dec. 7 and 9, following November purchases.",
-        "text": "The publisher attributes the trades to Form 4 disclosures. The article also describes management’s cost-saving goal, which is a target, not a result verified by the insider buying.",
-        "basis": "Read the full publisher report; the disclosures, prices and company’s cost-saving progress were not independently reviewed.",
-        "rationale": "Skim for the repeat purchases; assess the cost plan separately against future company reporting.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "a936131d01d7ce895a26b816a0ed6f025be3c5d21694ed265cefbec80538b923",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/skydance-director-gerald-cardinale-buys-stock-2026-12-09/"
-        ],
-        "reviewed_at": "2026-12-10T13:17:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/skydance-director-gerald-cardinale-buys-stock-2026-12-09/",
-            "published_at": "2026-12-09T23:50:51Z",
-            "retrieved_at": "2026-12-10T13:16:46Z",
-            "content_hash": "5aaca0dbcb988e692ad19060ebaee6d46b78956220bd2278ca3aa4dac5dbc2d4",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "5e73aaa8253a642ae436eb0fb6999d5f4ed47760f5ff9b194c6698af6291789f",
-      "content_hash": "a936131d01d7ce895a26b816a0ed6f025be3c5d21694ed265cefbec80538b923"
-    },
-    {
       "id": "wall-faefa69ff2aa4972bdde4646",
       "section": "sports",
       "source_id": "formula1-video",
@@ -1480,7 +1570,7 @@
       "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
       "published_at": "2026-12-08T10:30:32-08:00",
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-13T13:20:46Z",
+      "updated_at": "2026-12-14T13:20:03Z",
       "format": "video",
       "topics": [
         "F1",
@@ -1489,11 +1579,11 @@
       ],
       "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
       "analysis": {
-        "key_takeaway": "The overtaking analysis as presented in the video could not be verified.",
-        "text": "The overtaking analysis as presented in the video could not be verified.",
-        "basis": "The exact Formula 1 watch page confirmed the video identity and the title about Verstappen’s Abu Dhabi overtakes. Its advertised English automatic caption track returned HTTP 200 with zero bytes. No usable publicly linked transcript was located; no footage or timed speech was reviewed.",
+        "key_takeaway": "The overtaking analysis could not be assessed from the video.",
+        "text": "The overtaking analysis could not be assessed from the video.",
+        "basis": "The exact Formula 1 watch page confirmed the Palmer analysis of Verstappen’s Abu Dhabi overtakes. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
         "rationale": "The title does not establish the analyst’s interpretation, a race result or a stewards’ decision.",
-        "reviewed_at": "2026-12-13T13:20:46.368909+00:00",
+        "reviewed_at": "2026-12-14T13:20:03.988594+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1505,13 +1595,13 @@
           {
             "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
             "published_at": "2026-12-08T10:30:32-08:00",
-            "retrieved_at": "2026-12-13T13:18:58Z",
+            "retrieved_at": "2026-12-14T13:18:32Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "0e3a07b62e308812503bedf354987d1c8b1a75c55f4f8ddaf171dfd9816694ea",
+      "provenance_hash": "f7134b6c6b1ec432e3f34907637c71978a1fa8689aed60871afda3142ff8754b",
       "duration": 836,
       "content_hash": "7db4ac54a0d443527f0768f4be63260be340706f846185a9f01d74ae142840b9"
     },
@@ -1563,7 +1653,7 @@
       "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
       "published_at": "2026-12-06T07:27:19-08:00",
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-13T13:20:46Z",
+      "updated_at": "2026-12-14T13:20:03Z",
       "format": "video",
       "topics": [
         "F1",
@@ -1572,11 +1662,11 @@
       ],
       "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
       "analysis": {
-        "key_takeaway": "The official Abu Dhabi race-highlight edit was not viewed.",
-        "text": "The official Abu Dhabi race-highlight edit was not viewed.",
-        "basis": "The exact Formula 1 watch page confirmed the race highlights and video identity. Its advertised English automatic caption track returned HTTP 200 with zero bytes. No usable publicly linked transcript was located; no footage or timed speech was reviewed.",
-        "rationale": "The official title identifies the event, not the incidents that this particular edit shows.",
-        "reviewed_at": "2026-12-13T13:20:46.368934+00:00",
+        "key_takeaway": "The official Abu Dhabi race-highlight cut was not viewed.",
+        "text": "The official Abu Dhabi race-highlight cut was not viewed.",
+        "basis": "The exact Formula 1 watch page confirmed the race highlights and video identity. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
+        "rationale": "The event is identified, but the title does not establish the incidents shown in this edit.",
+        "reviewed_at": "2026-12-14T13:20:03.988620+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1588,13 +1678,13 @@
           {
             "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
             "published_at": "2026-12-06T07:27:19-08:00",
-            "retrieved_at": "2026-12-13T13:18:58Z",
+            "retrieved_at": "2026-12-14T13:18:32Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "e16d8ceaf1102fe4faddc9fa043f1aee99aaf00b8e5889da32363bda9fe49547",
+      "provenance_hash": "3552d94f966d2082eeb29fc99f43aa22be43c8f20198d3826a381a9c8895d780",
       "duration": 491,
       "content_hash": "c2fe09de4fd69b86fcb0dadf075cc53acad2471280a70b891ef5fbe935d95c5e"
     },
@@ -2128,46 +2218,6 @@
       "provenance_hash": "58f3e3ff79ac150b6c2ebab4d0e3f1fb4ad8fac4ea248a1b8610f6a4ba79c021",
       "duration": "8:06",
       "content_hash": "adecb0c8b622c86fbcc2f217b2f5713aa80725d0544f984d998abbfb9d76b2d8"
-    },
-    {
-      "id": "wall-7c408925a46a05a901c0acab",
-      "section": "sports",
-      "source_id": "nba-communications",
-      "title": "Miami to host NBA All-Star 2028",
-      "url": "https://pr.nba.com/miami-nba-all-star-2028/",
-      "published_at": "2026-11-30T20:02:58Z",
-      "first_seen_at": "2026-12-01T13:54:19Z",
-      "updated_at": "2026-12-01T13:54:19Z",
-      "format": "article",
-      "topics": [
-        "NBA"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The NBA selected Miami for All-Star 2028, with the game at Kaseya Center on February 20. This is a future event announcement, not a current-season result.",
-        "key_takeaway": "Save February 18–20, 2028 for Miami’s All-Star events. The release does not establish ticket availability or quantified tourism returns.",
-        "worth_reading": "skim",
-        "rationale": "Useful official calendar context for an NBA follower; no immediate Knicks or Sixers competitive implication is established.",
-        "basis": "Complete official release read through the public web reader on December 1, including event plans and historical context. A separate ordinary HTTP200 response supplied the source hash. No video, ticket checkout or economic-impact study reviewed. Primary page states November 30 publication without a clock time; the existing feed timestamp is preserved.",
-        "scope": "full_text",
-        "confidence": "high",
-        "reviewed_at": "2026-12-01T13:57:46.725277+00:00",
-        "source_urls": [
-          "https://pr.nba.com/miami-nba-all-star-2028/"
-        ],
-        "content_hash": "2ee8610640dc4a8695cf90c9bd03c6a29bda81228ace3e39159f4c53ef5c4910",
-        "evidence": [
-          {
-            "url": "https://pr.nba.com/miami-nba-all-star-2028/",
-            "published_at": "2026-11-30",
-            "retrieved_at": "2026-12-01T13:57:07.052004+00:00",
-            "content_hash": "42b8253af508ccd71d888ca21b792945bec791e70cd5030c03405a8313a61e6a",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "53630accb30572e1ba144c74bcd1add192dec7398d83ff8e4cd28dd2764281a6",
-      "content_hash": "2ee8610640dc4a8695cf90c9bd03c6a29bda81228ace3e39159f4c53ef5c4910"
     },
     {
       "id": "wall-4054f5cb9771252524331203",
@@ -3391,81 +3441,6 @@
       "content_hash": "b59b31a663c9bbb8a3dab59c87f03b266c2a137367805824ae05a22f983d8ac5"
     },
     {
-      "id": "wall-fca0dbcdbbd3c1db10c4f072",
-      "section": "markets",
-      "source_id": "tevis-investing",
-      "title": "EXCLUSIVE: I Asked Rocket Lab CEO Why Neutron Is DELAYED...",
-      "url": "https://www.youtube.com/watch?v=1MRNlkVb1kY",
-      "published_at": "2026-11-12T14:07:06-08:00",
-      "first_seen_at": "2026-11-13T13:49:12Z",
-      "updated_at": "2026-11-13T13:49:12Z",
-      "format": "video",
-      "topics": [
-        "Markets",
-        "Company analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "key_takeaway": "Beck presents Neutron as a launch-and-services platform: factory and recovery investment come before repeat launches and cash returns. He favors a cautious follower role in orbital data centers, rather than betting the business on unproven space-compute economics.",
-        "text": "The interview separates a first flight from a repeatable launch business. Beck describes preparation for multiple vehicles, a future balance between external customers and Rocket Lab services, and hoped-for integration benefits from Iridium. These are management plans and expectations, not verified delivery, margins or recurring cash.",
-        "rationale": "Dig deeper into the CEO’s explanation of schedule risk, launch cadence and external-versus-captive capacity. The orbital-compute section is particularly useful because he explicitly limits the company’s commitment; execution and economics still need evidence.",
-        "worth_reading": "dig_deeper",
-        "basis": "Full available English auto-caption transcript read through the original public YouTube Show transcript control: all 183 segments, 0:00–24:06 of a 24:16 video. Captions contain name and numerical transcription errors. No footage review or independent verification of financial figures, call quotations, prices, forecasts or customer identities. Published 2026-11-12; reviewed November 13, 2026. Promotional links were not followed.",
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-13T13:53:33.751585+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=1MRNlkVb1kY"
-        ],
-        "content_hash": "721d27c77dc0f23efbdd070e32c4c1a3b31b18484a90e6d1f5576cdaaf8d1aa6",
-        "video_citations": [
-          {
-            "start_seconds": 126,
-            "end_seconds": 231,
-            "note": "Beck describes an optimistic development schedule and the value of discovering faults on the ground. A revised target is not a completed first flight."
-          },
-          {
-            "start_seconds": 252,
-            "end_seconds": 385,
-            "note": "Recovery infrastructure, factories and parallel vehicle construction precede launch cadence. Beck acknowledges that building ahead can require scrapping parts."
-          },
-          {
-            "start_seconds": 411,
-            "end_seconds": 464,
-            "note": "His launch break-even and margin discussion is a prospective model dependent on cadence and reuse, not achieved Neutron profitability."
-          },
-          {
-            "start_seconds": 820,
-            "end_seconds": 881,
-            "note": "He balances external launch customers against future recurring services using Rocket Lab satellites. Allocated capacity is not yet realized service revenue."
-          },
-          {
-            "start_seconds": 921,
-            "end_seconds": 1020,
-            "note": "On orbital data centers, Beck prefers a fast-follower role and says he will not bet the business on the opportunity. This is caution, not a deployed compute business."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=1MRNlkVb1kY",
-            "published_at": "2026-11-12T14:07:06-08:00",
-            "retrieved_at": "2026-11-13T13:51:25.060Z",
-            "content_hash": "4357280e67fa22d1a8ffe413c485b2164e33bc482ef228774be727d1f42098ff",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=1MRNlkVb1kY",
-            "published_at": "2026-11-12T14:07:06-08:00",
-            "retrieved_at": "2026-11-13T13:51:20.579Z",
-            "content_hash": "4b763cd537d8cf8b12e3fb2c0c9fc57c2ee22f7695ac6e26c1084d1cea62aadd",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "70477ef34bce9a318cdac660d6fb7c44c8e63bf8fbb6cbdcc9d2a4b17dec8c0a",
-      "content_hash": "721d27c77dc0f23efbdd070e32c4c1a3b31b18484a90e6d1f5576cdaaf8d1aa6"
-    },
-    {
       "id": "wall-5980ba4051079c26c03370c3",
       "section": "markets",
       "source_id": "wall-street-skinny",
@@ -3855,57 +3830,6 @@
       "provenance_hash": "aae8910bbe7e5f9d07b7fe112f8c8e8994677f78477ac052d993509a115a6746",
       "duration": "18:57",
       "content_hash": "84e7c0659d92612ef77ca30138e0bc69dfa966a2698072f07749a1a902c26076"
-    },
-    {
-      "id": "wall-e06f19345961a407de9bfed3",
-      "section": "markets",
-      "source_id": "wall-street-skinny",
-      "title": "AI Stocks Just Tanked. Why Is Wall Street Talking About Enron?",
-      "url": "https://thewallstreetskinny.com/podcast/",
-      "published_at": "2026-10-15",
-      "first_seen_at": "2026-11-04T02:59:12Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "podcast",
-      "topics": [
-        "Markets",
-        "Finance education"
-      ],
-      "summary": "",
-      "analysis": {
-        "text": "The publisher’s chapter list turns to take-or-pay and lease structures around 40 minutes, then uses Meta’s Project Hyperion as a case for looking at obligations in the round. No project documents or audio were reviewed.",
-        "basis": "Matched the 2026-10-15 publisher RSS episode and exact Apple Podcasts page by title, date, duration and audio enclosure. Read publisher show notes only; no linked transcript was accessible there, and the audio was not reviewed.",
-        "reviewed_at": "2026-12-09T13:55:29Z",
-        "source_urls": [
-          "https://podcasts.apple.com/us/podcast/ai-stocks-just-tanked-why-is-wall-street-talking-about-enron/id1680425507?i=1000796526043",
-          "https://feeds.megaphone.fm/TTNSE2412391117"
-        ],
-        "key_takeaway": "The Enron comparison raises useful diligence questions about cash flow, reported earnings and who guarantees long-term AI infrastructure payments; it does not establish fraud.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Dig deeper for the accounting questions, but verify every comparison with original disclosures.",
-        "scope": "metadata",
-        "confidence": "low",
-        "content_hash": "8e99282ad498b8c979ef6ededdd254b3ca4c0f38d576c86289b83777a6710edf",
-        "evidence": [
-          {
-            "url": "https://podcasts.apple.com/us/podcast/ai-stocks-just-tanked-why-is-wall-street-talking-about-enron/id1680425507?i=1000796526043",
-            "published_at": "2026-10-15",
-            "retrieved_at": "2026-12-09T13:55:29Z",
-            "content_hash": "87c39a683939a3d5901330161c48988ce01dbd3d551031afa08942bb6ec5003b",
-            "scope": "metadata"
-          },
-          {
-            "url": "https://feeds.megaphone.fm/TTNSE2412391117",
-            "published_at": "2026-10-15",
-            "retrieved_at": "2026-12-09T13:55:29Z",
-            "content_hash": "ded6d36007b1125f33d1c2eff47979e31dee00145d6f683e927f12fc4d188f0b",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "6100d17c45174fa45e6bdbd13907571322ef9d079e65b79aa367c742b071cdf5",
-      "media_url": "https://traffic.megaphone.fm/TTNSE4015551411.mp3",
-      "duration": "3719",
-      "content_hash": "8e99282ad498b8c979ef6ededdd254b3ca4c0f38d576c86289b83777a6710edf"
     },
     {
       "id": "wall-7223c24cce6501f2a645c2ad",

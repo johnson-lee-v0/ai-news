@@ -1,13 +1,91 @@
 {
-  "reviewed_at": "2026-12-13T13:20:12.742063+00:00",
-  "headline": "Dorothy 3 venture closes with a signed lease from an affiliated tenant",
+  "reviewed_at": "2026-12-14T13:20:24.700725+00:00",
+  "headline": "Applied Digital closed its Louisiana notes; the power approval still gates $989M",
   "bullets": [
-    "Applied Digital and Soluna closed the Dorothy 3 venture; a ChronoScale subsidiary signed for 52.8 MW of planned critical IT load.",
-    "The roughly $1.053B is base rent over ten years, not cash collected. Applied Digital also majority-owns ChronoScale.",
-    "Track energization, rent starting, and evidence of binding terms or payments from an independent end customer."
+    "The Dec. 14 filing confirms a Dec. 11 closing on the same $1.49B notes priced Dec. 8, not a new tranche.",
+    "$989M of gross proceeds is designated for escrow tied to power approvals. This is not freely available capex or a cash receipt.",
+    "Watch Louisiana docket U-38035 for effective approvals and a subsequent release certificate. New operating capacity and rent remain separate milestones."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "apld-delta-forge-1-note-pricing-20261208",
+      "source_id": "apld-delta-forge-1-close-8k-20261214",
+      "source_name": "Applied Digital · Dec. 14 Form 8-K",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+      "reviewed_at": "2026-12-14T13:20:24.700638+00:00",
+      "published_at": "2026-12-14",
+      "event_date": "2026-12-11",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Applied Digital’s Louisiana notes closed, but $989M is earmarked for escrow",
+      "rank": 99,
+      "entities": [
+        "Applied Digital",
+        "Meta Platforms",
+        "Cleco Power",
+        "Louisiana Public Service Commission"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The Dec. 14 filing confirms Applied Digital’s subsidiary closed the $1.49B face-value issue on Dec. 11. The notes carry an 8.5% coupon and sold at 95.607% of face. It is the same financing priced Dec. 8.",
+      "summary": "The issue covers a planned 150 MW critical IT building at Delta Forge 1 in Boyce, Louisiana, leased to a Meta subsidiary. The filing requires $989M of gross proceeds to go to segregated escrow; no bank receipt or release was verified.",
+      "implication": "The offering closed, but most gross proceeds are not freely available for construction. The key next milestone is power-contract approval and evidence the escrow conditions were met.",
+      "counterevidence": "The escrow needs effective, unstayed Louisiana approvals for Cleco service without materially adverse changes, an officer’s certificate by June 30, 2027 and satisfaction of a specified no-default condition. If unmet or terminated early, the indenture requires special mandatory redemption.",
+      "confirms": "Louisiana PSC docket U-38035 shows effective approval; a filing confirms the release certificate and money moving into project accounts. Confirm energization, acceptance and rent start separately.",
+      "refutes": "A stayed approval, missed condition or termination notice could lead to special mandatory redemption instead of releasing the funds to the project. No delay or termination assumed.",
+      "uncertainty": "No freely deployable cash figure, actual escrow receipt, power delivery, tenant acceptance or collected rent was established. This is distinct from the Texas Dorothy 3 affiliate lease.",
+      "publication_note": "Updates the same Dec. 8 pricing record rather than adding a second tranche or relabeling the Texas deal.",
+      "source_date_note": "Notes closed Dec. 11; EDGAR accepted the confirming 8-K Dec. 14 at 12:30:26 UTC. June 30, 2027 is an escrow deadline, not a regulatory decision date.",
+      "report_period": "Dec. 11 financing close, publicly confirmed Dec. 14.",
+      "highlights": [
+        {
+          "title": "Pricing became a closed issuance",
+          "observation": "The Dec. 14 filing confirms the Dec. 11 sale of the notes previously priced Dec. 8.",
+          "implication": "Face value differs from actual net proceeds. The filing does not report accepted compute or paid rent.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "Issuer 8-K, Item 1.01."
+        },
+        {
+          "title": "The cash is subject to an electricity milestone",
+          "observation": "The indenture requires effective, unstayed Louisiana authorizations and a qualifying release certificate.",
+          "implication": "If the June 30, 2027 deadline is missed or the condition is terminated, special mandatory redemption applies rather than release to project accounts.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "Executed indenture, Sections 15.02 and 15.04."
+        },
+        {
+          "title": "Previously priced, not additional capital",
+          "observation": "The Dec. 8 pricing release set the same face amount, coupon and issue discount.",
+          "implication": "The Dec. 14 filing confirms the previously priced deal and does not add another borrowing.",
+          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
+          "source_date": "2026-12-08",
+          "claim_type": "Original issuer pricing release."
+        },
+        {
+          "title": "Who covers a construction shortfall",
+          "observation": "The filing states that Applied Digital provided a completion guarantee if available project funds are insufficient.",
+          "implication": "Project-level debt and collateral do not remove all construction risk from the parent.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "Issuer 8-K, completion guarantee."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The offering closed, but most gross proceeds are not freely available for construction. The key next milestone is power-contract approval and evidence the escrow conditions were met.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The actual close resolves the earlier condition about whether the offering would complete. The filed escrow terms explain why the debt sale is not equivalent to unrestricted construction cash.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-14T13:20:24.700638+00:00",
+        "content_hash": "5f840b36cd337b7926ef260c8435913ec781eb91ae549d26e195edf6978e7bef"
+      }
+    },
     {
       "id": "soluna-apld-dorothy3-close-20261211",
       "source_id": "soluna-dorothy3-close-original-20261211",
@@ -803,78 +881,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-10T13:19:56.815251+00:00",
         "content_hash": "986802815ab51ecf91f02981c22575765e8ad9c86cdb818571603d0637600d2c"
-      }
-    },
-    {
-      "id": "apld-delta-forge-1-note-pricing-20261208",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
-      "source_id": "apld-delta-forge-pricing-20261208",
-      "source_name": "Applied Digital · Delta Forge 1 note pricing",
-      "source_role": "primary",
-      "published_at": "2026-12-08",
-      "event_date": "2026-12-08",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-12-09T13:58:05.452724+00:00",
-      "relevance": "material",
-      "title": "Applied Digital prices $1.49bn for one 150 MW Delta Forge building",
-      "rank": 70,
-      "lens": "funding",
-      "entities": [
-        "Applied Digital",
-        "Meta"
-      ],
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The developer priced $1.49bn of secured notes on Dec. 8, at an 8.5% coupon and 95.607% of face value; it expects a conditional Dec. 11 closing.",
-      "summary": "Debt proceeds are earmarked for a 150 MW critical IT load building, possible bridge repayment, reserves and fees. The SEC filing names a Meta subsidiary as the campus lessee.",
-      "implication": "Pricing advances financing, not operation. A lease helps underwrite the build, but only successful delivery and rent commencement turn it into operating cash flow.",
-      "beneficiaries": "Applied Digital if it delivers the building and receives rent; the Meta subsidiary if it gets contract-ready capacity.",
-      "risks": "A below-par issue costs more than the coupon suggests. The parent completion backstop can require additional funding, and a delayed building can delay rent.",
-      "counterevidence": "Part of proceeds can refinance earlier bridge debt or fund reserves and costs. Neither $1.49bn face value nor 150 MW implies cash available for construction, utility energization or occupancy today.",
-      "confirms": "Offering close and disclosed net proceeds; construction and utility milestones; tenant acceptance, commenced rent and collections.",
-      "refutes": "Delayed or failed close, construction or power delay, unexpected cash support, or slower tenant acceptance and collections.",
-      "uncertainty": "No close, date of site energization, rent start, lease economics or utilization was verified.",
-      "claim_type": "Issuer financing terms and SEC-filed development scope; conditional dates and uses are not completed outcomes.",
-      "report_period": "Dec. 7 proposed offering and Dec. 8 pricing update.",
-      "source_date_note": "Dec. 8 pricing supersedes Dec. 7 proposal; Dec. 11 is a target, not a completed close.",
-      "access_note": "Reviewed SEC filing and Dec. 8 issuer announcement; not the executed financing or lease agreement.",
-      "publication_note": "One building, not the entire site. Direct funding, delivery and collections are distinct checkpoints.",
-      "highlights": [
-        {
-          "title": "Terms priced, cash not yet confirmed",
-          "observation": "At 95.607% of par, gross issue proceeds are about $1.425bn before fees if the deal closes.",
-          "implication": "Do not treat the face amount as net construction funding.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
-          "source_date": "2026-12-08",
-          "claim_type": "Issuer figures with multiplication."
-        },
-        {
-          "title": "Lease is not operating revenue",
-          "observation": "The SEC filing identifies a Meta subsidiary as lessee and 150 MW as the building’s critical IT load.",
-          "implication": "Neither phrase verifies delivery, power made available or paid use.",
-          "source_url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-055548/form8-k.htm",
-          "source_date": "2026-12-07",
-          "claim_type": "SEC filed project scope."
-        },
-        {
-          "title": "Who covers a construction shortfall",
-          "observation": "The issuer says Applied Digital will provide a completion guarantee.",
-          "implication": "Project-level collateral does not eliminate all construction risk for the parent.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
-          "source_date": "2026-12-08",
-          "claim_type": "Issuer summarized guarantee."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Pricing advances financing, not operation. A lease helps underwrite the build, but only successful delivery and rent commencement turn it into operating cash flow.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the underlying milestones to distinguish confirmed terms from future execution.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-09T13:58:05.452724+00:00",
-        "content_hash": "f52eaf86051d841195b2f06d7332f9fbafd38c9cf6e7df773d7084be2a22ba4c"
       }
     },
     {
@@ -4180,6 +4186,48 @@
       ],
       "role": "primary",
       "quality_note": "Prior issuer disclosure distinguished signed JV transaction documents from a non-binding tenant letter and conditional closing."
+    },
+    {
+      "id": "apld-delta-forge-1-close-8k-20261214",
+      "name": "Applied Digital · Dec. 14 Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-14T13:20:24.700480+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 14 public filing accepted at 12:30:26 UTC, confirming a Dec. 11 transaction. Read closing, discounted issue price, escrow funding requirement and completion-guarantee description."
+    },
+    {
+      "id": "apld-delta-forge-1-close-indenture-20261214",
+      "name": "Applied Digital · Indenture, Article 15 (SEC Exhibit 4.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-14T13:20:24.700621+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Executed Dec. 11, filed Dec. 14. Article 15 specifies required in-force Louisiana approvals, certificate, no-default condition and special mandatory redemption mechanism."
+    },
+    {
+      "id": "lpsc-cleco-delta-forge-procedure-20260916",
+      "name": "Louisiana PSC · September hearing transcript, docket U-38035",
+      "url": "https://lpsc.louisiana.gov/docs/transcripts/September-16-2026-BE.pdf#page=71",
+      "source_date": "2026-09-16",
+      "reviewed_at": "2026-12-14T13:20:24.700623+00:00",
+      "kind": "agency_report",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     }
   ],
   "ledger": [
@@ -7419,15 +7467,15 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-13T13:20:12.742063+00:00",
+    "reviewed_at": "2026-12-14T13:20:24.700725+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "soluna-apld-dorothy3-close-20261211",
-        "what_changed": "Soluna and Applied Digital closed Dorothy 3. ChronoScale signed a 10-year lease worth about $1.05B in base rent for 52.8 MW of planned capacity.",
-        "why_it_matters": "This moves beyond a nonbinding letter. Applied Digital majority-owns the tenant, so the lease is not proof of independent demand or cash collected.",
-        "watch_next": "Look for energized capacity, rent starting, and disclosed contract terms or payments from an independent end customer.",
-        "evidence_hash": "06229b695b57d7e1da99b03fc519dd28ffe5dc3f27dcc2c92a19ebb5ac3e5f64"
+        "article_id": "apld-delta-forge-1-note-pricing-20261208",
+        "what_changed": "Applied Digital confirmed its $1.49B Louisiana notes closed Dec. 11. The Dec. 14 filing says $989M of proceeds must go into escrow.",
+        "why_it_matters": "The debt sale is complete, but the escrowed portion isn’t free to spend. Escrow release depends on effective regulatory approval of Cleco’s power agreement.",
+        "watch_next": "Check for Louisiana power approval and an escrow-release filing by June 30, 2027. Verify power delivery, tenant acceptance and rent separately.",
+        "evidence_hash": "5f840b36cd337b7926ef260c8435913ec781eb91ae549d26e195edf6978e7bef"
       }
     ]
   }
