@@ -1,13 +1,195 @@
 {
-  "reviewed_at": "2026-12-14T13:20:24.700725+00:00",
-  "headline": "Applied Digital closed its Louisiana notes; the power approval still gates $989M",
+  "reviewed_at": "2026-12-15T13:26:57.069716+00:00",
+  "headline": "Oracle’s cloud growth outruns cash generation as new capacity moves through contracts and milestones",
   "bullets": [
-    "The Dec. 14 filing confirms a Dec. 11 closing on the same $1.49B notes priced Dec. 8, not a new tranche.",
-    "$989M of gross proceeds is designated for escrow tied to power approvals. This is not freely available capex or a cash receipt.",
-    "Watch Louisiana docket U-38035 for effective approvals and a subsequent release certificate. New operating capacity and rent remain separate milestones."
+    "Oracle reported $10.0B of IaaS sales and –$24.418B Q2 free cash flow.",
+    "CoreWeave closed its previously announced $4.347B project facility; the otherwise expected customer advance remains unverified.",
+    "Anthropic signed a 55 MW Sydney lease, with first billings expected June 2027."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "oracle-fy27q2-cash-conversion-20261214",
+      "source_id": "oracle-fy27q2-release-20261214",
+      "source_name": "Oracle · Fiscal Q2 2027 results",
+      "source_role": "primary",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "reviewed_at": "2026-12-15T13:26:57.069598+00:00",
+      "published_at": "2026-12-14",
+      "event_date": "2026-12-14",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Oracle cloud sales surge, but quarterly free cash flow falls to –$24.4B",
+      "rank": 99,
+      "entities": [
+        "Oracle",
+        "Oracle Cloud Infrastructure"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure",
+        "models"
+      ],
+      "observation": "Oracle reported fiscal Q2 IaaS revenue of $10.0B, up 146% year over year. Reported free cash flow was –$24.418B, down from –$5.396B in Q1.",
+      "summary": "Q2 operating cash flow of $6.407B less gross capital spending of $30.825B makes up reported FCF. Customer advances were $0.504B in Q2 versus $11.363B in Q1.",
+      "implication": "The sales growth is realized, but it did not fund the quarter’s build. At unchanged gross capital spending, stripping only advances still leaves Q2 at –$24.922B versus Q1 –$16.759B.",
+      "counterevidence": "Management says some spending moved earlier and sees roughly –$5B FCF for the full fiscal second half. That is guidance, not realized cash. Customer hardware and vendor financing are not cash collected from customers.",
+      "confirms": "Compare actual Q3 and Q4 operating cash and gross capex against second-half FCF guidance; separate collected customer advances and the timing of supplier financing.",
+      "refutes": "Slower actual cash collection or gross capex staying elevated would undermine the expected second-half FCF improvement, even if IaaS grows.",
+      "uncertainty": "The advance-only comparison is a partial sensitivity, not normalized FCF. No separate causality attributed to a specific customer and no full-year debt funding conclusion inferred.",
+      "report_period": "Fiscal Q2 2027 ended November 30, 2026; December 14 earnings release.",
+      "highlights": [
+        {
+          "title": "The actual cash result",
+          "observation": "Reported operating cash flow was $6.407B and gross capex $30.825B.",
+          "implication": "Do not mix a net cash-outlay capex figure with operating cash that already includes customer advances.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "SEC cash flow tables; reported FCF is non-GAAP."
+        },
+        {
+          "title": "The forward test",
+          "observation": "Oracle expects approximately –$5B FCF for the entire second half of FY27.",
+          "implication": "Compare the actual cash flows and their composition, not just cloud backlog growth.",
+          "source_url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+          "source_date": "2026-12-14",
+          "claim_type": "Company guidance, not an actual result."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The sales growth is realized, but it did not fund the quarter’s build. At unchanged gross capital spending, stripping only advances still leaves Q2 at –$24.922B versus Q1 –$16.759B.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read realized IaaS revenue beside quarterly cash generation and advance timing, before deciding whether rapid deliveries can fund capital spending.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-15T13:26:57.069598+00:00",
+        "content_hash": "08bf44fa2ff4b3d6a46ce772a89d148419aea818c42912e5603d24165e84ffb1"
+      }
+    },
+    {
+      "id": "crwv-2027-backlog-financing-20261207",
+      "source_id": "crwv-ddtl45-close-20261214",
+      "source_name": "CoreWeave · closing of DDTL 4.5 (8-K)",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+      "reviewed_at": "2026-12-15T13:26:57.069639+00:00",
+      "published_at": "2026-12-14",
+      "event_date": "2026-12-11",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "CoreWeave closes the same $4.347B project facility; access to cash is conditional",
+      "rank": 96,
+      "entities": [
+        "CoreWeave"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "CoreWeave’s subsidiary signed the $4.347B DDTL 4.5 agreement Dec. 11, disclosed Dec. 14. The floating rate is SOFR plus 3.00 percentage points on SOFR loans.",
+      "summary": "This is the previously announced $4.3B rounded facility, not another financing on top. Its agreement allows eligible direct close-date proceeds; the remainder goes to escrow, where later withdrawals are conditional.",
+      "implication": "A closed facility improves financing visibility, but the agreement does not make $4.347B unrestricted parent cash. Confirm the actual amount and use separately.",
+      "counterevidence": "The equity/warrant sale closed separately at about $2.96B net. The facility is not that equity or evidence the separately expected customer prepayment above $1.5B was received.",
+      "confirms": "Look for quantified close-date deployment and escrow releases against project conditions, then delivered capacity and separately disclosed advance collections.",
+      "refutes": "Delayed releases or project milestones, or a missing advance, weaken evidence the package is funding contracted deployment on time.",
+      "uncertainty": "Actual direct versus escrow split and independently received customer prepayment not verified. No new unrestricted cash total inferred.",
+      "report_period": "December 11 facility close publicly disclosed December 14; December 9 prior equity close is separate.",
+      "publication_note": "Updated existing finance-package story; not additive to its previously discussed debt, equity or advance.",
+      "highlights": [
+        {
+          "title": "The facility actually closed",
+          "observation": "The filing gives $4.347B and SOFR plus 3 points for SOFR loans.",
+          "implication": "This is floating-rate project debt, not a fixed coupon or second loan.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "Issuer Form 8-K."
+        },
+        {
+          "title": "The money has different paths",
+          "observation": "Eligible close-date amounts can fund directly while the remaining borrowing funds escrow under the agreement.",
+          "implication": "Verify the direct split and certified later withdrawals independently; don’t read escrow as freely spendable cash.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "Executed credit agreement Sections 4.01–4.02."
+        },
+        {
+          "title": "The earlier equity remains a separate fact",
+          "observation": "The previously disclosed equity/warrant close was about $2.96B net.",
+          "implication": "Neither this equity nor the loan confirms a separate customer advance was received.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+          "source_date": "2026-12-09",
+          "claim_type": "Prior issuer closing disclosure."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A closed facility improves financing visibility, but the agreement does not make $4.347B unrestricted parent cash. Confirm the actual amount and use separately.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The facility’s execution and restricted use are separate from parent equity, customer advances or delivered capacity.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-15T13:26:57.069639+00:00",
+        "content_hash": "e4798a62f41e56330136ec22185ae8f09754e471462b1ae31e5523dbb320a760"
+      }
+    },
+    {
+      "id": "macquarie-anthropic-ic3sw-lease-20261215",
+      "source_id": "maq-anthropic-lease-asx-20261215",
+      "source_name": "Macquarie Technology Group · ASX announcement",
+      "source_role": "primary",
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1",
+      "reviewed_at": "2026-12-15T13:26:57.069680+00:00",
+      "published_at": "2026-12-15",
+      "event_date": "2026-12-15",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Anthropic leases 55 MW in Sydney; first billing is expected in June 2027",
+      "rank": 95,
+      "entities": [
+        "Macquarie Technology Group",
+        "Anthropic"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure",
+        "models"
+      ],
+      "observation": "Macquarie Technology Group disclosed a 15-year lease for 55 MW at Sydney’s IC3 SuperWest with an Anthropic subsidiary as sole tenant. Capacity is to be delivered across three phases.",
+      "summary": "The owner reports energized grid connection and an initial 7 MW fit-out completed in September. The full 55 MW was not shown operating or billing; 73 MW refers to the wider campus.",
+      "implication": "A signed lease and energized grid connection establish more than a capacity proposal, but tenant billings still depend on staged delivery.",
+      "counterevidence": "Management projects approximately A$230M annual straight-line accounting EBITDA once fully operational compared with roughly A$190M base cash rent billings over the first fully billed year. Both are forecasts and different measures.",
+      "confirms": "Watch corporate facilities reaching financial close, first billings expected June 2027 and reported phase delivery and collections thereafter.",
+      "refutes": "A slipping first invoice, missed subsequent phases or lower realized billings would weaken the current earnings and cash case.",
+      "uncertainty": "A$950M in total amended corporate facilities is subject to customary conditions to financial close. A$1.1B build cost is not lease value; no tenant cash received confirmed.",
+      "report_period": "December 15 Sydney ASX announcement.",
+      "highlights": [
+        {
+          "title": "Contracted capacity, different delivered capacity",
+          "observation": "The 55 MW lease covers one building; an initial 7 MW fit-out is complete according to the operator.",
+          "implication": "Watch commissioning and billing for the planned phases, not just contracted MW.",
+          "source_url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1",
+          "source_date": "2026-12-15",
+          "claim_type": "ASX disclosure."
+        },
+        {
+          "title": "The accounting figure is not first-year cash",
+          "observation": "A$230M projected annual accounting EBITDA and A$190M projected base cash rent billings are different measures.",
+          "implication": "Billing is not collection, and the first fully billed year comes after staged delivery.",
+          "source_url": "https://www.macquarietechnologygroup.com/wp-content/uploads/2026/12/MAQ-IC3SW-Investor-Presentation-.pdf#page=4",
+          "source_date": "2026-12-15",
+          "claim_type": "Issuer investor deck."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A signed lease and energized grid connection establish more than a capacity proposal, but tenant billings still depend on staged delivery.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Use the actual phase schedule and billings forecast, rather than treating the straight-line earnings projection as received cash.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-15T13:26:57.069680+00:00",
+        "content_hash": "e6bd320c472eeacd73e1a6848714eba4f1467d679ab8c34b5944b864f26596d6"
+      }
+    },
     {
       "id": "apld-delta-forge-1-note-pricing-20261208",
       "source_id": "apld-delta-forge-1-close-8k-20261214",
@@ -760,73 +942,6 @@
       }
     },
     {
-      "id": "crwv-2027-backlog-financing-20261207",
-      "relevance": "material",
-      "source_id": "crwv-offering-close-20261209",
-      "source_name": "CoreWeave · offering-close 8-K, Item 8.01",
-      "source_role": "primary",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "published_at": "2026-12-09",
-      "event_date": "2026-12-07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
-      "reviewed_at": "2026-12-10T13:19:56.815215+00:00",
-      "rank": 89,
-      "entities": [
-        "CoreWeave",
-        "Jane Street"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "title": "CoreWeave closes the equity leg; loan funding and deposits are separate",
-      "observation": "The Dec. 9 8-K says its previously priced equity and warrant offering closed with approximately $2.9604bn net after underwriting discounts and estimated expenses.",
-      "summary": "This verifies one more funding leg for the existing backlog. The separate $4.3bn loan and over $1.5bn expected customer prepayment were not verified as received here.",
-      "implication": "Settlement reduces near-term equity execution risk. It does not confirm 2027 funding sufficiency, unrestricted project liquidity, healthy utilization or returns.",
-      "counterevidence": "The $2.9604bn is the same previously priced $3bn gross equity package, not incremental on top of it. Warrants still carry dilution risk and do not assure further cash.",
-      "confirms": "An executed loan with funded and accessible proceeds, disclosed cash collection of customer prepayment, then delivered and billed capacity.",
-      "refutes": "Delayed loan financing or customer cash, slower deployment and weaker billings would undermine the cash-readiness thesis.",
-      "uncertainty": "Loan availability, lender escrow rules and incoming customer cash are not established by the equity closing filing.",
-      "report_period": "Dec. 7 pricing and Dec. 9 equity closing.",
-      "source_date_note": "Original story and deal began Dec. 7; this version uses the Dec. 9 close as the source date of a verified material update.",
-      "publication_note": "Existing story ID preserved; equity proceeds not counted twice.",
-      "highlights": [
-        {
-          "title": "One leg settled",
-          "observation": "The issuer states closing on Dec. 9 and estimates $2.9604bn net of underwriting and estimated offering expenses.",
-          "implication": "Separate closed equity from pricing and from a future credit draw.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Filed completed closing and net figure."
-        },
-        {
-          "title": "Loan pricing does not eliminate loan restrictions",
-          "observation": "Management announced SOFR plus 300 basis points on the planned $4.3bn facility; the prospectus describes part of the anticipated funding going to escrow.",
-          "implication": "Asset financing is not all unrestricted liquidity or evidence of paid usage.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
-          "source_date": "2026-12-07",
-          "claim_type": "Loan description in prospectus and issuer release."
-        },
-        {
-          "title": "Deposits are not sales",
-          "observation": "The company expects more than $1.5bn from a new customer on top of previously announced amounts.",
-          "implication": "Verify cash collection, then delivery and recognized revenue separately.",
-          "source_url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
-          "source_date": "2026-12-07",
-          "claim_type": "Management expectation."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Settlement reduces near-term equity execution risk. It does not confirm 2027 funding sufficiency, unrestricted project liquidity, healthy utilization or returns.",
-        "worth_reading": "dig_deeper",
-        "rationale": "This is the same equity deal as the Dec. 7 pricing. Read the filed close to see what is actually settled.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-10T13:19:56.815215+00:00",
-        "content_hash": "b81f5a192bdeec93b1db3b88cb09e844083ced4dd8ec4341601d989a22303f11"
-      }
-    },
-    {
       "id": "ciena-q4-optical-outlook-20261210",
       "relevance": "material",
       "source_id": "ciena-fy26-q4-release-20261210",
@@ -1317,143 +1432,6 @@
       }
     },
     {
-      "id": "shirudo-runtime-security-20261123",
-      "title": "Shirudo targets the patching gap; production economics remain unproven",
-      "url": "https://openai.com/index/introducing-shirudo/",
-      "published_at": "2026-11-23",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-24T13:17:47.222361+00:00",
-      "source_id": "openai-shirudo-20261123",
-      "source_name": "OpenAI and Cisco · Shirudo",
-      "source_role": "primary",
-      "lens": "applications",
-      "relevance": "material",
-      "rank": 28,
-      "entities": [
-        "OpenAI",
-        "Cisco"
-      ],
-      "ai_layers": [
-        "infrastructure",
-        "models",
-        "applications"
-      ],
-      "observation": "OpenAI and Cisco released an open-source runtime for temporary Linux protections while permanent patches are prepared.",
-      "summary": "The November23 launch adds inspectable defensive tooling. A controlled demonstration is not evidence of broad deployment or commercial adoption.",
-      "implication": "Reducing the vulnerable patching window could help operators preserve uptime, but production reliability and customer savings must be measured before inferring security revenue.",
-      "beneficiaries": "Operators and application teams if validated protections reduce disruption; commercial benefit to Cisco or OpenAI is unquantified.",
-      "risks": "Compatibility work, ineffective protections or application regressions could offset the intended operational benefit.",
-      "counterevidence": "The official README describes a pre-release requiring modified Linux kernels and TPM2.0 on production targets; this is not a generally deployable fleet solution.",
-      "confirms": "Independent tests, production references, measured incident reduction, deployment costs and durable paid adoption would strengthen the case.",
-      "refutes": "Frequent regressions, narrow compatibility or deployment costs exceeding avoided losses would weaken the case.",
-      "uncertainty": "The reviewed sources disclose no customer count, production fleet size, revenue, pricing or quantified return on investment.",
-      "highlights": [
-        {
-          "title": "Operator approval remains central",
-          "observation": "The launch describes testing proposed protections before authorized deployment.",
-          "implication": "Automation does not remove operational accountability or replace permanent patching.",
-          "claim_type": "issuer_design_description; implication is analysis",
-          "source_url": "https://openai.com/index/introducing-shirudo/",
-          "source_date": "2026-11-23"
-        },
-        {
-          "title": "A demonstration, not fleet evidence",
-          "observation": "Cisco reports a Codex-generated mitigation blocking a Java4Shell attempt against running Elasticsearch in a controlled test.",
-          "implication": "A successful example does not establish universal protection, production stability or customer uptake.",
-          "claim_type": "vendor_controlled_demonstration_not_independently_reproduced",
-          "source_url": "https://isovalent.com/blog/post/cisco-openai-shirudo/",
-          "source_date": "2026-11-23"
-        }
-      ],
-      "event_date": "2026-11-23",
-      "report_period": "Product announcement; no financial reporting period",
-      "source_date_note": "OpenAI and Cisco announcements November23; reviewed November24. README inspected November24; its publication date is unknown.",
-      "access_note": "Three complete public originals read and hashed; no software, exploit, lab, webinar or video was executed or reviewed. README: https://raw.githubusercontent.com/shirudo-dev/shirudo/main/README.md",
-      "claim_type": "Public code release and attributed design/test claims; commercial implications are inference.",
-      "publication_note": "New security-tooling development; not a repeat of the older PHP2Shell incident or Cisco earnings. No finance-map payment or revenue edge is established.",
-      "reading_review": {
-        "key_takeaway": "Reducing the vulnerable patching window could help operators preserve uptime, but production reliability and customer savings must be measured before inferring security revenue.",
-        "worth_reading": "skim",
-        "rationale": "Useful defensive tooling to monitor; adoption and financial evidence remain absent.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-24T13:17:47.222361+00:00",
-        "content_hash": "66ce902ca55d248b82c8472e203f59680177856976dea6efb19af947e3c04ef3"
-      }
-    },
-    {
-      "id": "applied-digital-hyperscaler-lease-20261123",
-      "title": "Applied Digital signs a $5.4bn lease; capacity arrives from 2028 if milestones hold",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
-      "source_id": "applied-digital-lease-20261123",
-      "source_name": "Applied Digital · November 23 lease announcement",
-      "source_role": "primary",
-      "published_at": "2026-11-23T13:00:00Z",
-      "event_date": "2026-11-23",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "reviewed_at": "2026-11-24T13:21:11.923714+00:00",
-      "entities": [
-        "Applied Digital",
-        "Macquarie"
-      ],
-      "ai_layers": [
-        "infrastructure",
-        "energy"
-      ],
-      "lens": "demand",
-      "relevance": "material",
-      "rank": 55,
-      "observation": "Applied Digital announces an 18-year lease for 150MW of critical IT capacity with an unnamed investment-grade hyperscaler, worth approximately $5.4bn over its base term.",
-      "summary": "Signed customer commitment, with conditional future delivery.",
-      "implication": "A creditworthy tenant can support financing, but the developer still bears construction, power and funding risk before rent becomes cash.",
-      "claim_type": "Issuer-disclosed agreement and forward delivery/financing plans; implications are analysis",
-      "beneficiaries": "Applied Digital and construction suppliers if execution converts the lease into operating revenue.",
-      "risks": "Utility arrangements, approvals, financing and timely customer delivery.",
-      "counterevidence": "A signed long-term lease and funded initial equity offer stronger support than an unleased project.",
-      "confirms": "Closed project financing, completed utility milestones, accepted capacity and collected rent.",
-      "refutes": "Financing delays, missed delivery conditions or impaired collections.",
-      "uncertainty": "Tenant identity, full lease conditions, project-specific draw amounts and utilization are not disclosed in this release.",
-      "report_period": "November 23 lease announcement; expected delivery from H1 2028; 18-year base term",
-      "source_date_note": "Issuer release: November 23, 08:00 EST / 13:00 UTC. Reviewed November 24; not a new November 24 announcement.",
-      "access_note": "Full issuer release and risk statements read through ordinary public HTTP200; raw/text hashes retained privately. Full lease and new SEC exhibit not reviewed.",
-      "publication_note": "New source-backed story; no named-tenant financing edge or network-wide dollar total.",
-      "highlights": [
-        {
-          "title": "Renewals are optional",
-          "observation": "Approximately $12.7bn assumes every renewal over 33 years; it is not additional to the $5.4bn base term.",
-          "implication": "Do not book optional future rent as current revenue.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer contract summary; options conditional"
-        },
-        {
-          "title": "Delivery remains conditional",
-          "observation": "Capacity delivery is expected from H1 2028, subject to development, utilities and regulatory milestones.",
-          "implication": "150MW contracted is not 150MW operating or utilized.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
-          "source_date": "2026-11-23",
-          "claim_type": "Management forecast"
-        },
-        {
-          "title": "Initial equity is not complete financing",
-          "observation": "Management cites funded first-in balance-sheet equity, its existing $5bn Macquarie equity program, then project financing.",
-          "implication": "The program is not a new $5bn payment or proof this build is fully funded.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer financing description and plan"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A creditworthy tenant can support financing, but the developer still bears construction, power and funding risk before rent becomes cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Useful concrete example of contracted demand preceding financing completion and capacity delivery.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-24T13:21:11.923714+00:00",
-        "content_hash": "5e93740e4fc7e8deccbcf3ee7fad1ca329b768a4851c7c6912d4d1797fe2d9d6"
-      }
-    },
-    {
       "id": "dell-q3-fy27-20261124",
       "title": "Dell’s AI server sales rise; $132bn backlog still needs delivery and cash",
       "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
@@ -1565,85 +1543,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-11-26T13:25:11.957781+00:00",
         "content_hash": "e4dbb8e7df64e7cbfd57afec4b67010827ab1753e49eec7533c89f36cb0db90f"
-      }
-    },
-    {
-      "id": "applied-digital-delivery-bridge-20261124",
-      "title": "Applied Digital: 25 MW ready; $300m bridge still has draw conditions",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
-      "source_id": "applied-digital-harwood-rfs-20261124",
-      "source_name": "Applied Digital · delivery and financing releases",
-      "source_role": "primary",
-      "published_at": "2026-11-24T13:00:00Z",
-      "event_date": "2026-11-24",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "reviewed_at": "2026-11-25T13:10:31.722486+00:00",
-      "entities": [
-        "Applied Digital"
-      ],
-      "ai_layers": [
-        "infrastructure",
-        "energy"
-      ],
-      "lens": "capacity",
-      "relevance": "material",
-      "rank": 55,
-      "observation": "Applied Digital reports its first 25 MW ready for service at Polaris Forge 2 in Harwood. A separate $300m bridge facility supports Delta Forge 1 construction in Louisiana.",
-      "summary": "Separate delivery and credit milestones; usage and cash remain unproven.",
-      "implication": "Commissioning reduces delivery risk, while conditional credit supports construction. Customer acceptance, rent collection and completion financing remain the tests.",
-      "claim_type": "Issuer-reported milestones and financing terms; implications are analysis",
-      "beneficiaries": "Applied Digital and construction suppliers if remaining delivery and funding milestones convert into collected rent.",
-      "risks": "Construction execution, electricity-rate approvals, covenant compliance and refinancing before a 364-day bridge matures.",
-      "counterevidence": "The issuer reports a finished 25 MW hall and a closed secured facility, stronger support than unleased plans; both campuses have long-term hyperscaler leases.",
-      "confirms": "Accepted customer capacity, collected rent, actual loan draws and closed longer-term construction funding.",
-      "refutes": "Fit-out delays, unmet draw conditions, financing gaps or weak collections.",
-      "uncertainty": "No actual bridge draw, utilization, customer acceptance, rent collections or complete construction-funding amount is disclosed in these releases. Lender and tenants are unnamed.",
-      "report_period": "November 24 Polaris Forge 2 milestone; November 23 Delta Forge 1 bridge announcement",
-      "source_date_note": "Harwood release: November 24, 08:00 EST / 13:00 UTC. Bridge: November 23, 07:45 EST / 12:45 UTC. Newly reviewed November 25; both predate the prior refresh. Exact achievement/closing dates beyond these announcements are not separately established.",
-      "access_note": "Full issuer releases and risk statements read by ordinary HTTP200, with private raw/text hashes. Loan and lease agreements, draw notices and independent site/customer verification were not reviewed.",
-      "publication_note": "Newly verified coverage, not a new November 25 event. Prior November 23 150 MW lease story remains unchanged; no assumed common tenant or financing edge.",
-      "highlights": [
-        {
-          "title": "25 MW ready is a narrower milestone than 75 MW commissioned",
-          "observation": "The first 75 MW base-build phase passed commissioning; only its first 25 MW hall completed integrated fit-out and reached ready-for-service status. The other 50 MW still needs fit-out and delivery.",
-          "implication": "Count the customer-ready milestone separately from building infrastructure and actual paid compute usage.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
-          "source_date": "2026-11-24",
-          "claim_type": "Issuer-reported delivery stage"
-        },
-        {
-          "title": "Closed credit has conditions before cash can be drawn",
-          "observation": "Delta Forge 1 has a $300m delayed-draw, 364-day loan at SOFR plus 300 basis points, secured by project assets. Draws require construction milestones, approvals including electrical rates, lender consent and covenants; more completion financing is needed.",
-          "implication": "Conditional liquidity helps construction but creates execution, floating-rate and refinancing exposure; the full $300m cannot be counted as received cash.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/164/applied-digital-announces-300-million-senior-secured",
-          "source_date": "2026-11-23",
-          "claim_type": "Issuer-disclosed facility terms; actual draws unknown"
-        },
-        {
-          "title": "The new milestone is at Harwood",
-          "observation": "Harwood is Polaris Forge 2. The issuer separately cites the already delivered 250 MW at Polaris Forge 1 in Ellendale.",
-          "implication": "Historical Ellendale capacity is not new Harwood delivery; neither establishes end-customer utilization.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
-          "source_date": "2026-11-24",
-          "claim_type": "Issuer-reported project comparison"
-        },
-        {
-          "title": "The separate lease is not this bridge",
-          "observation": "The November 23 announcement of a new 150 MW, $5.4bn base-term lease did not assign that contract to the Delta Forge 1 bridge.",
-          "implication": "Keep yesterday’s lease separate; do not attach its rent or capacity to this $300m facility without supporting project terms.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
-          "source_date": "2026-11-23",
-          "claim_type": "Cross-release comparison; no shared project or counterparty inferred"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Commissioning reduces delivery risk, while conditional credit supports construction. Customer acceptance, rent collection and completion financing remain the tests.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Concrete comparison of completed construction, conditional credit and remaining cash-conversion risks across distinct campuses.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-25T13:10:31.722486+00:00",
-        "content_hash": "ae9741922efe30832ae104479ba6ed35585b83b015d48ec88b27373987f24eb5"
       }
     },
     {
@@ -3395,69 +3294,6 @@
       "access_note": "Full filing text read through public web reader. Earliest report dateNovember 18; filing/signatureNovember 23. Reader receipt and hash retained; no original-byte download claimed."
     },
     {
-      "id": "openai-shirudo-20261123",
-      "name": "OpenAI · Shirudo launch",
-      "url": "https://openai.com/index/introducing-shirudo/",
-      "source_date": "2026-11-23",
-      "reviewed_at": "2026-11-24T13:17:47.222361+00:00",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "applications",
-        "models",
-        "infrastructure"
-      ],
-      "quality_note": "Issuer launch and controlled-test claims; no disclosed production adoption or commercial returns.",
-      "access_note": "Complete public announcement read; ordinary HTTP200 body and extracted-text hashes retained privately."
-    },
-    {
-      "id": "cisco-shirudo-20261123",
-      "name": "Cisco Isovalent · Shirudo demonstration",
-      "url": "https://isovalent.com/blog/post/cisco-openai-shirudo/",
-      "source_date": "2026-11-23",
-      "reviewed_at": "2026-11-24T13:17:47.222361+00:00",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "applications",
-        "infrastructure"
-      ],
-      "quality_note": "Vendor demonstration, not independent efficacy or customer-scale evidence.",
-      "access_note": "Complete public technical explanation read; no exploit executed or software installed."
-    },
-    {
-      "id": "shirudo-readme-reviewed-20261124",
-      "name": "Shirudo · official project README",
-      "url": "https://raw.githubusercontent.com/shirudo-dev/shirudo/main/README.md",
-      "source_date": null,
-      "reviewed_at": "2026-11-24T13:17:47.222361+00:00",
-      "role": "primary",
-      "kind": "project_documentation",
-      "topics": [
-        "applications",
-        "infrastructure"
-      ],
-      "quality_note": "Development-branch state inspected November24; publication date unestablished. Pre-release status and production prerequisites limit availability claims.",
-      "publication_note": "November24 is inspection time, not an invented README publication date.",
-      "access_note": "Complete linked project README read through ordinary public raw-file access; bytes and hash retained privately."
-    },
-    {
-      "id": "applied-digital-lease-20261123",
-      "name": "Applied Digital · new hyperscaler lease",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/165/applied-digital-secures-new-150-mw-18-year-lease-with",
-      "source_date": "2026-11-23",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-24T13:21:11.923714+00:00",
-      "topics": [
-        "demand",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Issuer summary establishes announced signing; tenant unnamed. Renewal revenue, financing and delivery remain conditional, not collected cash or measured utilization.",
-      "access_note": "Complete ordinary public HTTP200 release and risk statements read; full contract and SEC exhibit not reviewed."
-    },
-    {
       "id": "dell-q3-release-20261124",
       "name": "Dell · Q3 FY27 earnings release",
       "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
@@ -3507,36 +3343,6 @@
       ],
       "quality_note": "Issuer operational, financing and forward-margin claims. Prepared remarks end before Q&A.",
       "access_note": "All17pages read; no claim to have reviewed Q&A or webcast footage."
-    },
-    {
-      "id": "applied-digital-harwood-rfs-20261124",
-      "name": "Applied Digital · Polaris Forge 2 ready-for-service milestone",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
-      "source_date": "2026-11-24",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-25T13:10:31.722486+00:00",
-      "topics": [
-        "capacity",
-        "demand"
-      ],
-      "quality_note": "Issuer reports first 25 MW ready for service within a 75 MW base-build phase; no utilization, acceptance or collected-rent metrics. Polaris Forge 1 history is distinct.",
-      "access_note": "Complete ordinary public HTTP200 release and risk statements read; no independent site or customer verification."
-    },
-    {
-      "id": "applied-digital-delta-bridge-20261123",
-      "name": "Applied Digital · Delta Forge 1 secured bridge",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/164/applied-digital-announces-300-million-senior-secured",
-      "source_date": "2026-11-23",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-25T13:10:31.722486+00:00",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "quality_note": "Closed $300m facility with conditional delayed draws; actual draw unspecified, 364-day maturity, SOFR plus 300 basis points and additional construction financing required. Not assigned to the separate 150 MW lease.",
-      "access_note": "Complete ordinary public HTTP200 release and risk statements read; underlying credit agreement and draw notices not reviewed."
     },
     {
       "id": "dell-q3-full-transcript-20261124",
@@ -4228,6 +4034,90 @@
       ],
       "role": "primary",
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
+    },
+    {
+      "id": "oracle-fy27q2-release-20261214",
+      "name": "Oracle · Fiscal Q2 2027 results",
+      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-15T13:26:57.069467+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issued after the December 14 US close; reported IaaS, gross capital outlays and operating cash distinctly from future management guidance."
+    },
+    {
+      "id": "oracle-fy27q2-sec-tables-20261214",
+      "name": "Oracle · SEC Exhibit 99.1, cash flow tables",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-15T13:26:57.069588+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted 21:15:02 UTC. The quarterly FCF and customer-prepayment tables use USD millions; do not deduct prepaid capex twice."
+    },
+    {
+      "id": "crwv-ddtl45-close-20261214",
+      "name": "CoreWeave · closing of DDTL 4.5 (8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-15T13:26:57.069589+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Filed December 14 at 21:04:34 UTC. Confirms December 11 credit agreement; the $4.347B facility is the previously announced $4.3B rounded."
+    },
+    {
+      "id": "crwv-ddtl45-agreement-20261214",
+      "name": "CoreWeave · credit agreement, Sections 4.01–4.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-15T13:26:57.069591+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Read eligible direct close-date funding and escrow routing/withdrawal conditions; separately verify direct dollar amounts and customer receipts."
+    },
+    {
+      "id": "maq-anthropic-lease-asx-20261215",
+      "name": "Macquarie Technology Group · ASX announcement",
+      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-15T13:26:57.069592+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 15 Sydney-dated ASX release: contracted facility and base-rent billings forecast, not proof of collection."
+    },
+    {
+      "id": "maq-anthropic-inv-deck-20261215",
+      "name": "Macquarie Technology Group · IC3 SuperWest investor deck",
+      "url": "https://www.macquarietechnologygroup.com/wp-content/uploads/2026/12/MAQ-IC3SW-Investor-Presentation-.pdf#page=4",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-15T13:26:57.069593+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer deck separates 55 MW building from 73 MW campus and straight-line accounting contribution from first full-year billings."
     }
   ],
   "ledger": [
@@ -7467,15 +7357,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-14T13:20:24.700725+00:00",
+    "reviewed_at": "2026-12-15T13:26:57.069716+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "apld-delta-forge-1-note-pricing-20261208",
-        "what_changed": "Applied Digital confirmed its $1.49B Louisiana notes closed Dec. 11. The Dec. 14 filing says $989M of proceeds must go into escrow.",
-        "why_it_matters": "The debt sale is complete, but the escrowed portion isn’t free to spend. Escrow release depends on effective regulatory approval of Cleco’s power agreement.",
-        "watch_next": "Check for Louisiana power approval and an escrow-release filing by June 30, 2027. Verify power delivery, tenant acceptance and rent separately.",
-        "evidence_hash": "5f840b36cd337b7926ef260c8435913ec781eb91ae549d26e195edf6978e7bef"
+        "article_id": "oracle-fy27q2-cash-conversion-20261214",
+        "what_changed": "Oracle’s cloud infrastructure sales hit $10B, up 146% year over year. Quarterly free cash flow fell to –$24.4B from –$5.4B in Q1.",
+        "why_it_matters": "Sales growth is real, but didn’t cover the build. Customer advances dropped to $0.5B from $11.4B, and cash flow still worsened without them.",
+        "watch_next": "Compare actual operating cash and capex against management’s roughly –$5B free cash flow forecast for the full fiscal second half.",
+        "evidence_hash": "08bf44fa2ff4b3d6a46ce772a89d148419aea818c42912e5603d24165e84ffb1"
+      },
+      {
+        "article_id": "crwv-2027-backlog-financing-20261207",
+        "what_changed": "CoreWeave closed its previously announced $4.347B project loan. It is not another loan on top of the earlier financing package.",
+        "why_it_matters": "Eligible funds can go directly to the project; the rest goes to escrow. That is not unrestricted cash or a verified customer advance.",
+        "watch_next": "Check disclosed amounts used directly or released from escrow. Separately look for the expected customer prepayment above $1.5B.",
+        "evidence_hash": "e4798a62f41e56330136ec22185ae8f09754e471462b1ae31e5523dbb320a760"
+      },
+      {
+        "article_id": "macquarie-anthropic-ic3sw-lease-20261215",
+        "what_changed": "Anthropic signed a 15-year lease for 55 MW at Macquarie Technology Group’s Sydney facility. The first 7 MW fit-out is complete.",
+        "why_it_matters": "The lease is signed, but full capacity is not billing. Projected A$230M accounting EBITDA is not the same as A$190M in forecast base-rent billings.",
+        "watch_next": "Check the formal financing close and first invoices targeted for June 2027, then actual receipts as the other phases start.",
+        "evidence_hash": "e6bd320c472eeacd73e1a6848714eba4f1467d679ab8c34b5944b864f26596d6"
       }
     ]
   }
