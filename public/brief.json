@@ -1,26 +1,26 @@
 {
-  "reviewed_at": "2026-12-15T13:26:57.069716+00:00",
-  "headline": "Oracle’s cloud growth outruns cash generation as new capacity moves through contracts and milestones",
+  "reviewed_at": "2026-12-16T13:59:17.976158+00:00",
+  "headline": "Oracle details supplier financing, AWS adds a laser supply deal, and AIB reports first release of prepaid rent",
   "bullets": [
-    "Oracle reported $10.0B of IaaS sales and –$24.418B Q2 free cash flow.",
-    "CoreWeave closed its previously announced $4.347B project facility; the otherwise expected customer advance remains unverified.",
-    "Anthropic signed a 55 MW Sydney lease, with first billings expected June 2027."
+    "Oracle detailed a $15.7B supplier credit option with nothing outstanding on Nov. 30.",
+    "STMicroelectronics disclosed a second AWS commercial engagement for optical lasers.",
+    "AIB reports an initial Nebius prepaid-rent escrow release, amount undisclosed."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
     {
       "id": "oracle-fy27q2-cash-conversion-20261214",
-      "source_id": "oracle-fy27q2-release-20261214",
-      "source_name": "Oracle · Fiscal Q2 2027 results",
+      "source_id": "oracle-fy27q2-10q-financing-20261215",
+      "source_name": "Oracle · Form 10-Q, Note 4",
       "source_role": "primary",
-      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
-      "reviewed_at": "2026-12-15T13:26:57.069598+00:00",
-      "published_at": "2026-12-14",
-      "event_date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "reviewed_at": "2026-12-16T13:59:17.976026+00:00",
+      "published_at": "2026-12-15",
+      "event_date": "2026-12-15",
       "date_kind": "publication_date",
       "date_precision": "day",
       "relevance": "material",
-      "title": "Oracle cloud sales surge, but quarterly free cash flow falls to –$24.4B",
+      "title": "Oracle details a $15.7B supplier facility; no quarter-end balance",
       "rank": 99,
       "entities": [
         "Oracle",
@@ -28,18 +28,26 @@
       ],
       "lens": "funding",
       "ai_layers": [
-        "infrastructure",
-        "models"
+        "infrastructure"
       ],
-      "observation": "Oracle reported fiscal Q2 IaaS revenue of $10.0B, up 146% year over year. Reported free cash flow was –$24.418B, down from –$5.396B in Q1.",
-      "summary": "Q2 operating cash flow of $6.407B less gross capital spending of $30.825B makes up reported FCF. Customer advances were $0.504B in Q2 versus $11.363B in Q1.",
-      "implication": "The sales growth is realized, but it did not fund the quarter’s build. At unchanged gross capital spending, stripping only advances still leaves Q2 at –$24.922B versus Q1 –$16.759B.",
-      "counterevidence": "Management says some spending moved earlier and sees roughly –$5B FCF for the full fiscal second half. That is guidance, not realized cash. Customer hardware and vendor financing are not cash collected from customers.",
-      "confirms": "Compare actual Q3 and Q4 operating cash and gross capex against second-half FCF guidance; separate collected customer advances and the timing of supplier financing.",
-      "refutes": "Slower actual cash collection or gross capex staying elevated would undermine the expected second-half FCF improvement, even if IaaS grows.",
-      "uncertainty": "The advance-only comparison is a partial sensitivity, not normalized FCF. No separate causality attributed to a specific customer and no full-year debt funding conclusion inferred.",
-      "report_period": "Fiscal Q2 2027 ended November 30, 2026; December 14 earnings release.",
+      "observation": "Oracle’s Dec. 15 10-Q identified up to $15.7B of equipment-secured supplier financing at 5.5% fixed. No borrowing was outstanding under that agreement on November 30.",
+      "summary": "This delayed-draw loan can finance approved equipment purchases and related transaction costs. Tranches may be drawn through March 29, 2029 subject to conditions; the filing does not identify the supplier.",
+      "implication": "The option can change the timing of qualifying equipment payments, not erase cash burn. Do not add it to broader vendor-financing guidance or infer received cash or a new customer payment.",
+      "counterevidence": "Yesterday’s $24.418B Q2 negative FCF came from $6.407B operating cash less $30.825B gross capex. The new filing terms do not change those reported cash flows or prove today’s funded balance.",
+      "confirms": "A subsequent filing identifies actual equipment-financing draws and terms and shows the net effect of proceeds, repayments, gross capex and customer advances.",
+      "refutes": "No or slow draws, unavailable eligible equipment or rising net repayments would weaken the view that the facility relieves near-term cash pressure.",
+      "uncertainty": "Zero loan balance is as of November 30 only. The amount actually drawn since then, supplier identity, and relationship to previously guided aggregate vendor financing are unverified.",
+      "report_period": "Fiscal Q2 ended November 30, 2026; reported results December 14; separately detailed facility in December 15 10-Q.",
+      "publication_note": "Updates the stable prior Q2 cash-conversion card; no new earnings quarter or double count.",
       "highlights": [
+        {
+          "title": "Terms are available, cash receipt is not established",
+          "observation": "The ceiling is $15.7B at 5.5% on eligible equipment financing, with zero outstanding Nov. 30.",
+          "implication": "Treat it as conditional purchasing capacity, not cash received or unrestricted funding.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/R13.htm",
+          "source_date": "2026-12-15",
+          "claim_type": "SEC detailed debt note."
+        },
         {
           "title": "The actual cash result",
           "observation": "Reported operating cash flow was $6.407B and gross capex $30.825B.",
@@ -58,12 +66,242 @@
         }
       ],
       "reading_review": {
-        "key_takeaway": "The sales growth is realized, but it did not fund the quarter’s build. At unchanged gross capital spending, stripping only advances still leaves Q2 at –$24.922B versus Q1 –$16.759B.",
+        "key_takeaway": "The option can change the timing of qualifying equipment payments, not erase cash burn. Do not add it to broader vendor-financing guidance or infer received cash or a new customer payment.",
         "worth_reading": "dig_deeper",
-        "rationale": "Read realized IaaS revenue beside quarterly cash generation and advance timing, before deciding whether rapid deliveries can fund capital spending.",
+        "rationale": "Note 4 puts concrete terms on a financing option; read whether it was used and how it connects to realized cash flow.",
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-15T13:26:57.069598+00:00",
-        "content_hash": "08bf44fa2ff4b3d6a46ce772a89d148419aea818c42912e5603d24165e84ffb1"
+        "reviewed_at": "2026-12-16T13:59:17.976026+00:00",
+        "content_hash": "17759ed67ff27334baf7945244848251c7625e3c92f77f9b48457f7d844a9b25"
+      }
+    },
+    {
+      "id": "stm-aws-optical-lasers-20261216",
+      "source_id": "stm-aws-laser-agreement-20261216",
+      "source_name": "STMicroelectronics · AWS optical laser supply announcement",
+      "source_role": "primary",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "reviewed_at": "2026-12-16T13:59:17.976060+00:00",
+      "published_at": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "STMicroelectronics adds a second AWS deal, this time for optical lasers",
+      "rank": 97,
+      "entities": [
+        "STMicroelectronics",
+        "Amazon Web Services"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "ST announced a second multi-year, multi-billion-dollar commercial engagement with AWS to develop and supply indium phosphide laser products for cloud optical links.",
+      "summary": "The new laser agreement is distinct from the February multi-category engagement. ST says AWS warrants cover up to 13.6M shares, with vesting substantially tied to payments for laser products.",
+      "implication": "It is a clearer signal of demand for optical components, but the investor test is qualified volume shipments, actual paid product and the warrant effect.",
+      "counterevidence": "The separate Almae laser capability acquisition and Lumiere launch concern manufacturing capability. They are not another AWS purchase, recognized laser revenue or exercised warrants.",
+      "confirms": "Product qualifications, volume shipments, reported revenue and collections attributable to the agreement; evidence of vesting or exercise if material.",
+      "refutes": "Late qualification, weak volumes or lack of disclosed collections would weaken the inference that the agreement translates promptly into reported sales.",
+      "uncertainty": "No exact agreement value, annual schedule, committed volumes, realized yield, margin, revenue or cash received was disclosed.",
+      "report_period": "ST issuer release dated December 16, 2026; prior separately disclosed February agreement linked.",
+      "highlights": [
+        {
+          "title": "The new demand signal is for lasers",
+          "observation": "ST describes a second multiyear AWS engagement dedicated to optical laser products.",
+          "implication": "Products still need to qualify, ship and be paid for; size language is not booked sales.",
+          "source_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+          "source_date": "2026-12-16",
+          "claim_type": "ST dated issuer release."
+        },
+        {
+          "title": "The February deal was separate",
+          "observation": "ST had disclosed an earlier agreement covering multiple product categories.",
+          "implication": "Do not recycle that announcement into a second optical event or sum undisclosed totals.",
+          "source_url": "https://newsroom.st.com/media-center/press-item.html/c3385.html",
+          "source_date": "2026-02-09",
+          "claim_type": "ST prior release."
+        },
+        {
+          "title": "Almae is capacity and capability",
+          "observation": "ST separately disclosed laser capabilities acquired from Almae and a new platform.",
+          "implication": "No additional AWS sale is established by this platform or manufacturing announcement.",
+          "source_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+          "source_date": "2026-12-16",
+          "claim_type": "ST separate same-day release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "It is a clearer signal of demand for optical components, but the investor test is qualified volume shipments, actual paid product and the warrant effect.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read the distinct supply agreement beside its procurement-linked warrants; do not count milestones or potential shares as current shipments or income.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-16T13:59:17.976060+00:00",
+        "content_hash": "8130e91e5b5e68dcb910f47b07161ddd4f122cf3a9087ae75af774c0ffe83ad7"
+      }
+    },
+    {
+      "id": "aib-nebius-clt1-prepaid-rent-release-20261215",
+      "source_id": "aib-clt1-nebius-release-20261215",
+      "source_name": "AIB Data Centers · SEC Exhibit 99.1, CLT1 update",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
+      "reviewed_at": "2026-12-16T13:59:17.976082+00:00",
+      "published_at": "2026-12-15",
+      "event_date": "2026-12-15",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "AIB reports its first release of Nebius prepaid rent for CLT1",
+      "rank": 96,
+      "entities": [
+        "AIB Data Centers",
+        "Nebius"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "AIB says it received its first, undisclosed draw on Nebius prepaid rent from escrow for the South Carolina CLT1 project.",
+      "summary": "A grading permit was issued; the building permit was approved, with issuance still expected after administrative steps. The construction work order and guaranteed maximum price were not finalized.",
+      "implication": "Reported cash release lowers some upfront funding needs, but is not full financing, completed space or recurring operating rent.",
+      "counterevidence": "AIB says senior debt and preferred equity remain in negotiations. 65 MW is contracted utility service in effect since October 1, not 50 MW of commissioned IT.",
+      "confirms": "Confirm final permit issuance, work order and debt/preferred equity closing, then targeted first hall service in Q4 2027 and second in Q1 2028 with rent starting by hall.",
+      "refutes": "Financing or work order slips, deferred commissioning, or lack of subsequent rent would weaken evidence the project is on the stated delivery path.",
+      "uncertainty": "No amount/independent receipt for first draw, committed funding sizes, or achieved operating IT capacity was disclosed.",
+      "report_period": "December 15 AIB release furnished with 8-K; first draw timing within the reported period not specified.",
+      "highlights": [
+        {
+          "title": "Prepayment left escrow",
+          "observation": "AIB reports a first release of already prepaid customer rent, amount not disclosed.",
+          "implication": "This is not a newly announced full prepayment, debt financing or rent earned from operating capacity.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
+          "source_date": "2026-12-15",
+          "claim_type": "Issuer Exhibit 99.1."
+        },
+        {
+          "title": "Power service is not leased IT delivery",
+          "observation": "Utility power service began previously; the two 25 MW IT halls have future delivery targets.",
+          "implication": "Watch actual customer-ready halls and rent start separately from utility service.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
+          "source_date": "2026-12-15",
+          "claim_type": "Issuer development milestones."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Reported cash release lowers some upfront funding needs, but is not full financing, completed space or recurring operating rent.",
+        "worth_reading": "dig_deeper",
+        "rationale": "AIB reports an actual release of prepaid rent, not just a pledge. The amount and full financing remain unverified.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-16T13:59:17.976082+00:00",
+        "content_hash": "5c8dd864621e19fccab2277f432e57cf8f98645a0d96200637d7c609535e9a95"
+      }
+    },
+    {
+      "id": "jabil-fy27q1-ai-manufacturing-results-20261216",
+      "source_id": "jabil-fy27q1-sec-results-20261216",
+      "source_name": "Jabil · SEC Exhibit 99.1, fiscal Q1 results",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+      "reviewed_at": "2026-12-16T13:59:17.976115+00:00",
+      "published_at": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Jabil lifts FY2027 sales outlook to $50.4B after a stronger quarter",
+      "rank": 91,
+      "entities": [
+        "Jabil"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Jabil reported $12.55B preliminary fiscal Q1 revenue versus $8.31B a year earlier and raised its FY2027 sales guide from $44.5B to $50.4B.",
+      "summary": "It now projects about $27.6B of AI-related FY2027 revenue, up 92%, and $1.8B-plus adjusted FCF. Actual quarter U.S. GAAP operating cash was $609M against $185M gross capex; issuer-adjusted FCF was $428M.",
+      "implication": "The upgrade and higher reported operating cash provide a useful supplier-side demand check. The AI sales projection and adjusted cash target are not booked results.",
+      "counterevidence": "The results are preliminary and Jabil says seven of eight end markets grew. Do not assign all company sales growth or operating cash to AI customers.",
+      "confirms": "Continued growth tied to deployed capacity and reported margin, operating cash and collections in subsequent quarters.",
+      "refutes": "A gap between guided and realized AI revenue, slowing cash conversion or rising net capex would weaken the read-through to sustained supply-chain returns.",
+      "uncertainty": "No verified customer-specific purchase, split of operating cash by end market, or result for the rest of the fiscal year.",
+      "report_period": "Fiscal Q1 ended November 30, 2026; preliminary results and revised forecast released December 16.",
+      "highlights": [
+        {
+          "title": "Separate quarter cash from a full-year target",
+          "observation": "Quarter operating cash was $609M; gross capex was $185M; issuer-adjusted FCF was $428M.",
+          "implication": "The $1.8B-plus full-year adjusted figure remains guidance.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+          "source_date": "2026-12-16",
+          "claim_type": "Issuer quarter release and cash reconciliation."
+        },
+        {
+          "title": "The prior guide was $44.5B",
+          "observation": "Jabil previously projected $44.5B of fiscal 2027 sales and about $1.6B adjusted FCF.",
+          "implication": "Measure the latest change against the old guide, not against an undisclosed consensus.",
+          "source_url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx",
+          "source_date": "2026-09-30",
+          "claim_type": "Issuer previous outlook."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The upgrade and higher reported operating cash provide a useful supplier-side demand check. The AI sales projection and adjusted cash target are not booked results.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Separate reported operating cash from adjusted free cash flow and the raised future AI revenue estimate.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-16T13:59:17.976115+00:00",
+        "content_hash": "d378524b0eb274a069531feaf414e688ff5c98380fcd28ad561f714f57caa177"
+      }
+    },
+    {
+      "id": "us-producer-prices-nov2026-20261215",
+      "source_id": "bls-ppi-november2026-20261215",
+      "source_name": "BLS · archived Producer Price Index release",
+      "source_role": "primary",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "reviewed_at": "2026-12-16T13:59:17.976099+00:00",
+      "published_at": "2026-12-15",
+      "event_date": "2026-12-15",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "U.S. producer prices fell 0.1%, but the exclusion measure rose 0.4%",
+      "rank": 84,
+      "entities": [
+        "U.S. Bureau of Labor Statistics",
+        "Federal Reserve"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy"
+      ],
+      "observation": "November’s final-demand PPI fell 0.1% on a seasonally adjusted monthly basis. Excluding food, energy and trade services, the index rose 0.4%, matching October.",
+      "summary": "Final-demand goods fell 1.4% and energy 6.8%, but services increased 0.5%. The exclusion measure rose 4.9% year over year unadjusted.",
+      "implication": "Cheaper energy softened the headline, without showing a broad decline in prices received by domestic producers.",
+      "counterevidence": "PPI is not the CPI or PCE measure. A single print does not establish a Fed decision, overall rate path or equipment financing cost.",
+      "confirms": "Look at the next producer, consumer and PCE releases, and watch whether the discrepancy persists beyond the energy move.",
+      "refutes": "Broad weakness across services and the PPI exclusion measure would weaken the view the headline drop is narrowly driven.",
+      "uncertainty": "Seasonally adjusted monthly and unadjusted annual data are distinct; no causal rate or trade call.",
+      "report_period": "November 2026 PPI, released December 15 at 08:30 ET.",
+      "highlights": [
+        {
+          "title": "Energy pulled in one direction, services in another",
+          "observation": "Headline PPI fell despite increases in services and the exclusion measure.",
+          "implication": "This does not independently establish broad inflation cooling.",
+          "source_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+          "source_date": "2026-12-15",
+          "claim_type": "BLS official release and Table A."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Cheaper energy softened the headline, without showing a broad decline in prices received by domestic producers.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The all-items drop and the exclusion measure answer different questions. Group them rather than treating a gasoline move as broad disinflation.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-16T13:59:17.976099+00:00",
+        "content_hash": "3033f5082fb280760a89c2fde45fd8855291d71a29daf3be53490b4661fb465b"
       }
     },
     {
@@ -1429,207 +1667,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
         "content_hash": "cb527a95524289606e4e22165dbf79f560a474236550587f7566cf46b6473c5e"
-      }
-    },
-    {
-      "id": "dell-q3-fy27-20261124",
-      "title": "Dell’s AI server sales rise; $132bn backlog still needs delivery and cash",
-      "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
-      "source_id": "dell-q3-release-20261124",
-      "source_name": "Dell · Q3 FY27 release, deck and full call transcript",
-      "source_role": "primary",
-      "published_at": "2026-11-24T21:05:00Z",
-      "event_date": "2026-11-24",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "reviewed_at": "2026-11-26T13:25:11.957781+00:00",
-      "entities": [
-        "Dell",
-        "NVIDIA",
-        "AMD"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "applications"
-      ],
-      "lens": "earnings",
-      "relevance": "material",
-      "rank": 57,
-      "observation": "Dell reported $22.031bn of AI-server revenue for the quarter ended October 30, up 34.3% from Q2. Orders were $60.2bn and ending backlog $132.3bn.",
-      "summary": "More hardware revenue is realized; future orders still carry delivery and credit risk.",
-      "implication": "Dell is monetizing the buildout, but its sales and backlog do not establish that customers have powered capacity, paid Dell in cash or earned attractive AI returns.",
-      "claim_type": "Reported financial results; management order, operational and outlook claims; implications are analysis",
-      "beneficiaries": "Dell and its component and integration suppliers as accepted systems convert orders into revenue.",
-      "risks": "Customer funding, power readiness, component constraints, collections and a less favorable geographic sales mix.",
-      "counterevidence": "Recognized AI revenue, higher ISG operating margin and positive consolidated operating cash flow show realized supplier economics, beyond planned capex alone.",
-      "confirms": "Backlog converts to recognized revenue and collections; customer-financing credit quality holds; deployed systems support paying workloads.",
-      "refutes": "Delivery deferrals, deteriorating receivables or credit losses, weaker margins, or unprofitable customer workloads despite hardware purchases.",
-      "uncertainty": "AI-only collections and customer concentration remain unquantified. Management describes AI-server business margins as mid-single digits without a precise reconciliation. No independent utilization or customer ROI verification; no Q3 10-Q review or disclosed contract-level allocation of site-delay risk.",
-      "report_period": "Q3 FY27: three months ended October 30, 2026; Q2 comparison ended July 31; FY27 guidance ends January 29, 2027",
-      "source_date_note": "Results and call: November 24; quarter ended October 30. Release at 21:05 UTC, call at 21:30 UTC. Q2 comparator: September 1. Initial review November 25; official full-call transcript newly accessed November 26. Its posting time is unverified; this is not a new earnings event.",
-      "access_note": "Initial November 25 release, prepared-remarks and targeted deck review preserved. On November 26, read all 12 pages of the issuer transcript, including all nine analyst Q&A exchanges and operator close. Release/deck/prepared figures remain unchanged in current issuer retrievals. No webcast-footage or Q3 10-Q review claimed.",
-      "publication_note": "Same November 24 earnings story, carried from the unpublished November 25 candidate. November 26 adds source-verified call context on delivery and credit screening, and revenue versus server units; original publication and reporting dates remain unchanged.",
-      "highlights": [
-        {
-          "title": "Revenue grows faster than fresh orders",
-          "observation": "Q2 had $16.401bn AI revenue, $60.9bn orders and $95bn backlog; Q3 shows $22.031bn, $60.2bn and $132.3bn. Calculated sequential changes: +34.3%, -1.1% and +39.3%.",
-          "implication": "Higher recognized sales are tangible progress; a bigger backlog is neither collected cash nor proof every customer can deploy.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/performance_review/Q3_FY27_Performance_Review_.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Reported Q2/Q3 figures; current deck page11 and release tables; calculated comparisons"
-        },
-        {
-          "title": "The outlook rises, but remains an outlook",
-          "observation": "FY27 AI-server revenue guidance rises from $74bn to $78bn. Q4 assumes approximately $23.5bn; these are management forecasts, not completed sales.",
-          "implication": "Further conversion is expected, while supply and customer-readiness risks remain.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/performance_review/Q3_FY27_Performance_Review_.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Management guidance; deck page7 and current release prior/updated table"
-        },
-        {
-          "title": "Cash measures are different",
-          "observation": "Q3 consolidated CFO is $4.459bn. After $0.985bn net capex/software spend, FCF is $3.474bn. Adjusted FCF of $4.288bn adds $0.661bn financing-receivable and $0.153bn lease adjustments.",
-          "implication": "These company-wide measures are neither AI-server collections nor customers’ returns.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/performance_review/Q3_FY27_Performance_Review_.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Reported consolidated cash flow and company non-GAAP reconciliation; deck page37"
-        },
-        {
-          "title": "Customer financing remains part of the chain",
-          "observation": "Management says it checks credit and end-user contracts at order and pre-production, with selective short-term DFS financing bridging purchase orders to cluster go-live.",
-          "implication": "Screening reduces exposure; supplier credit and customer capital, power and acceptance still matter.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/prepared_remarks/Q3_FY27_Prepared_Remarks.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Management process description; prepared remarks pages6 and12–13"
-        },
-        {
-          "title": "Strong margins have a mix caveat",
-          "observation": "ISG operating margin is 17.0%, versus Q2’s 15.0%. Management expects sequential moderation as the favorable North America sales mix normalizes. ISG includes traditional servers and storage.",
-          "implication": "Do not use ISG’s margin as an AI-only margin or assume Q3 is a permanent run rate.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/prepared_remarks/Q3_FY27_Prepared_Remarks.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Reported segment result and management outlook; prepared remarks pages13–14; Q2 release comparator"
-        },
-        {
-          "title": "A supplier’s deployment claims are not customer ROI",
-          "observation": "Management cites 7,500-plus AI Factory customers and rapid rack deployment, while saying most enterprise customers remain in proof-of-concept or tool adoption.",
-          "implication": "Hardware traction can precede broad paid application returns; operational claims are not independent utilization measurements.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/prepared_remarks/Q3_FY27_Prepared_Remarks.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Management claims; prepared remarks pages4–6"
-        },
-        {
-          "title": "No rescheduling reported, but site readiness still gates delivery",
-          "observation": "In Q&A, management says no customers had rescheduled and backlog spans nearly 100 sites. Dell checks power and cooling readiness; credit review includes unredacted end-user contracts and weekly forward cash collections, with reassessment before production.",
-          "implication": "These are stronger underwriting controls, not collected customer cash or a guarantee against delays. The call does not establish who contractually bears each site’s inventory or repricing losses.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Management operational and credit-process claims; official transcript pages 8–9; implications are analysis"
-        },
-        {
-          "title": "More revenue does not mean more server units",
-          "observation": "Management says traditional-server unit shipments fell while cores shipped and memory/storage content per server rose. It expects memory inflation to persist into 2027 and describes AI-server business margins as mid-single digits.",
-          "implication": "Richer configurations and pricing help supplier revenue, while raising buyers’ budgets. ISG’s 17% margin is not the AI-server margin, and sales growth is not equivalent to workload growth.",
-          "source_url": "https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
-          "source_date": "2026-11-24",
-          "claim_type": "Management Q&A claims and outlook; official transcript pages 9–11; no precise AI-only margin reconciliation"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Dell’s new call detail strengthens the delivery and credit-screening explanation, but neither backlog nor richer server pricing proves customers have earned or collected cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the new Q&A highlights for the link between site readiness, end-user contracts and cash risk; the November 24 reported results are carried forward unchanged.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-26T13:25:11.957781+00:00",
-        "content_hash": "e4dbb8e7df64e7cbfd57afec4b67010827ab1753e49eec7533c89f36cb0db90f"
-      }
-    },
-    {
-      "id": "gds-q3-payment-timing-20261125",
-      "title": "GDS occupancy rises; lower cash capex shifts supplier-payment timing",
-      "url": "https://investors.gds-services.com/news-releases/news-release-details/gds-holdings-limited-reports-third-quarter-2026-results",
-      "source_id": "gds-q3-release-20261125",
-      "source_name": "GDS · Q3 results, deck and company transcript",
-      "source_role": "primary",
-      "published_at": "2026-11-25",
-      "event_date": "2026-11-25",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-26T13:30:44.455685+00:00",
-      "entities": [
-        "GDS"
-      ],
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "lens": "earnings",
-      "relevance": "material",
-      "rank": 59,
-      "observation": "Q3 revenue rose 10.1% year over year to RMB3.180bn; September floor-space utilization reached 81.2%, from 79.2% in June.",
-      "summary": "More occupied space and revenue coexist with supplier-payment deferrals and pressure on margins.",
-      "implication": "The capex cut does not establish weaker demand. GDS says it is paying suppliers later; customer billing, power costs and eventual cash payments still determine returns.",
-      "claim_type": "Unaudited reported results; management explanations and forecasts; implications are analysis",
-      "beneficiaries": "GDS as contracted space becomes billable; suppliers when payments arrive.",
-      "risks": "Utility costs, customer concentration, collections, supplier payables and refinancing.",
-      "counterevidence": "Higher occupancy and revenue show operational progress, while Q3 operating cash remained below investment spending.",
-      "confirms": "Move-ins produce collections; margins stabilize; supplier payments and debt maturities remain funded.",
-      "refutes": "Delayed move-ins, weaker collections, margin compression or funding shortfalls undermine management’s delivery assumptions.",
-      "uncertainty": "Space occupancy is not GPU activity, AI-only revenue or customer ROI. Funding sufficiency and unchanged delivery are management claims.",
-      "report_period": "Q3 and nine months ended September 30, 2026; FY26 outlook; June quarter comparator",
-      "source_date_note": "Release, deck and company transcript dated November 25; reviewed November 26. Exact release time not established.",
-      "access_note": "Issuer release financial/operating sections and tables read; all six company transcript pages including three Q&A exchanges through close read; targeted deck tables reviewed as extracted text. No webcast footage or complete visual deck review. SEC direct fetch returned403; issuer HTML200; PDF text accessible through public web extraction after direct-download timeouts.",
-      "publication_note": "New reviewed disclosure versus the November24 public snapshot and November25 full research candidate; no prior GDS story found.",
-      "highlights": [
-        {
-          "title": "Occupancy is stronger; margins are softer",
-          "observation": "Utilized area was 560,957 sqm versus 690,529 sqm in service. Q 3 adjusted EBITDA margin fell to 43.4% from 46.5% a year earlier, chiefly on higher utility costs.",
-          "implication": "More occupied space does not guarantee expanding profit per unit.",
-          "source_url": "https://investors.gds-services.com/news-releases/news-release-details/gds-holdings-limited-reports-third-quarter-2026-results",
-          "source_date": "2026-11-25",
-          "claim_type": "Reported operating metric and non-GAAP margin; issuer cost attribution"
-        },
-        {
-          "title": "Cash capex and incurred capex diverge",
-          "observation": "FY 26 cash-capex guidance falls from RMB 10bn to 8.5bn; management still expects about RMB 12bn incurred. The CFO attributes the difference to supplier payables, with delivery plans unchanged.",
-          "implication": "Deferring payment preserves near-term cash but leaves obligations; it is not proof of cancellations.",
-          "source_url": "https://investors.gds-services.com/static-files/b16fbba9-8d4a-4f2a-89e1-9f14414f7acf",
-          "source_date": "2026-11-25",
-          "claim_type": "Management explanation and guidance; transcript pages3–4"
-        },
-        {
-          "title": "Quarterly operating cash does not cover expansion",
-          "observation": "Q 3 CFO was RMB 536.764m versus RMB 2,299.007m net PP&E/land-rights purchases: a calculated RMB 1,762.243m gap before acquisitions and financing. Nine-month CFO was separately RMB 2,400.715m.",
-          "implication": "Rising revenue still requires capital beyond current operations.",
-          "source_url": "https://investors.gds-services.com/news-releases/news-release-details/gds-holdings-limited-reports-third-quarter-2026-results",
-          "source_date": "2026-11-25",
-          "claim_type": "Reported cash-flow table; calculation is not company-defined FCF"
-        },
-        {
-          "title": "Liquidity has buffers and obligations",
-          "observation": "September cash was RMB 17.818bn; gross debt including leases was RMB 47.268bn. The deck shows 5.3× net debt/LQA adjusted EBITDA, or 5.1× after time deposits.",
-          "implication": "Deposit-adjusted leverage is a different measure; future financing remains a condition for growth.",
-          "source_url": "https://investors.gds-services.com/static-files/8fba6d82-1d18-4bfe-952d-b982bab83946",
-          "source_date": "2026-11-25",
-          "claim_type": "Reported balance sheet and company leverage measures; deck slide18"
-        },
-        {
-          "title": "Take-or-pay protects billing, not application economics",
-          "observation": "Management says contracts are take-or-pay with average 12-month move-ins; over 80% of new business is with China’s top three internet/cloud customers.",
-          "implication": "Contract protection coexists with concentration and does not verify customers’ compute usage or profits.",
-          "source_url": "https://investors.gds-services.com/static-files/b16fbba9-8d4a-4f2a-89e1-9f14414f7acf",
-          "source_date": "2026-11-25",
-          "claim_type": "Management claims; transcript pages2 and5"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The capex cut does not establish weaker demand. GDS says it is paying suppliers later; customer billing, power costs and eventual cash payments still determine returns.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Distinguishes actual occupancy, supplier-payment timing and cash funding needs using issuer results and Q&A.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-26T13:30:44.455685+00:00",
-        "content_hash": "3778b2d04041906ce6db4c81b4c828b102a052a2c417cdd5d2d2aea43bf86148"
       }
     }
   ],
@@ -3294,123 +3331,6 @@
       "access_note": "Full filing text read through public web reader. Earliest report dateNovember 18; filing/signatureNovember 23. Reader receipt and hash retained; no original-byte download claimed."
     },
     {
-      "id": "dell-q3-release-20261124",
-      "name": "Dell · Q3 FY27 earnings release",
-      "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
-      "source_date": "2026-11-24",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-25T13:12:48.931258+00:00",
-      "topics": [
-        "earnings",
-        "demand",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Reported unaudited results; orders/backlog and forecasts attributed to management. Consolidated cash is not AI-only collections.",
-      "access_note": "Full release, financial tables and risk statements read; public HTTP200."
-    },
-    {
-      "id": "dell-q3-deck-20261124",
-      "name": "Dell · Q3 FY27 performance review",
-      "url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/performance_review/Q3_FY27_Performance_Review_.pdf",
-      "source_date": "2026-11-24",
-      "role": "primary",
-      "kind": "presentation",
-      "reviewed_at": "2026-11-25T13:12:48.931258+00:00",
-      "topics": [
-        "earnings",
-        "demand",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Guidance, quarterly charts and company-defined cash reconciliation; not a full call transcript.",
-      "access_note": "Targeted pages1–13,28–29,36–38,47–48 text reviewed; AI chart page11 and cash page37 visually checked. Original50-page PDF retained privately."
-    },
-    {
-      "id": "dell-q3-prepared-20261124",
-      "name": "Dell · Q3 FY27 prepared remarks",
-      "url": "https://investors.delltechnologies.com/_assets/_270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/prepared_remarks/Q3_FY27_Prepared_Remarks.pdf",
-      "source_date": "2026-11-24",
-      "role": "primary",
-      "kind": "prepared_remarks",
-      "reviewed_at": "2026-11-25T13:12:48.931258+00:00",
-      "topics": [
-        "earnings",
-        "demand",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Issuer operational, financing and forward-margin claims. Prepared remarks end before Q&A.",
-      "access_note": "All17pages read; no claim to have reviewed Q&A or webcast footage."
-    },
-    {
-      "id": "dell-q3-full-transcript-20261124",
-      "name": "Dell · Q3 FY27 official full earnings-call transcript",
-      "url": "https://investors.delltechnologies.com/_assets/_4168568ad3b2a99ca990b00268d4e269/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
-      "source_date": "2026-11-24",
-      "role": "primary",
-      "kind": "earnings_transcript",
-      "reviewed_at": "2026-11-26T13:25:11.957781+00:00",
-      "topics": [
-        "earnings",
-        "demand",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Company-hosted transcript including prepared remarks and nine analyst Q&A exchanges. Operational, credit-process and outlook statements remain management claims, not independent verification.",
-      "access_note": "All 12 pages read through operator close from the public issuer PDF. No video or audio review claimed. Newly accessed November 26; raw and extracted-text hashes retained privately.",
-      "publication_note": "Call held November 24 at 21:30 UTC. Transcript link absent from the November 25 captured issuer results page and present November 26; precise posting time not established."
-    },
-    {
-      "id": "gds-q3-release-20261125",
-      "name": "GDS · Q3 2026 results",
-      "url": "https://investors.gds-services.com/news-releases/news-release-details/gds-holdings-limited-reports-third-quarter-2026-results",
-      "source_date": "2026-11-25",
-      "role": "primary",
-      "kind": "company_release",
-      "reviewed_at": "2026-11-26T13:30:44.455685+00:00",
-      "topics": [
-        "earnings",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Unaudited Q3 and nine-month figures; area utilization is not GPU utilization.",
-      "access_note": "Ordinary issuer HTTP200 HTML; operating/financial sections and relevant tables reviewed."
-    },
-    {
-      "id": "gds-q3-deck-20261125",
-      "name": "GDS · Q3 2026 earnings presentation",
-      "url": "https://investors.gds-services.com/static-files/8fba6d82-1d18-4bfe-952d-b982bab83946",
-      "source_date": "2026-11-25",
-      "role": "primary",
-      "kind": "company_presentation",
-      "reviewed_at": "2026-11-26T13:30:44.455685+00:00",
-      "topics": [
-        "earnings",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Targeted cash-flow, leverage, guidance and occupancy tables; projections remain guidance.",
-      "access_note": "Public PDF text extraction; targeted slides14–20 and24–26. No complete visual deck review; direct download timed out."
-    },
-    {
-      "id": "gds-q3-transcript-20261125",
-      "name": "GDS · Q3 2026 company transcript",
-      "url": "https://investors.gds-services.com/static-files/b16fbba9-8d4a-4f2a-89e1-9f14414f7acf",
-      "source_date": "2026-11-25",
-      "role": "primary",
-      "kind": "company_transcript",
-      "reviewed_at": "2026-11-26T13:30:44.455685+00:00",
-      "topics": [
-        "earnings",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Management payment-timing, take-or-pay, delivery and funding claims; not independent verification.",
-      "access_note": "All six pages of issuer-hosted transcript read through operator close, including all three Q&A exchanges. Public PDF text extraction; not video review."
-    },
-    {
       "id": "aws-quick-tools-20261130",
       "name": "Amazon · AWS Quick productivity tools",
       "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
@@ -4118,6 +4038,132 @@
       ],
       "role": "primary",
       "quality_note": "Issuer deck separates 55 MW building from 73 MW campus and straight-line accounting contribution from first full-year billings."
+    },
+    {
+      "id": "oracle-fy27q2-10q-financing-20261215",
+      "name": "Oracle · Form 10-Q, Note 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-16T13:59:17.975880+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "EDGAR accepted Dec. 15 at 21:10:12 UTC; Note 4 specifies conditional financing with an unnamed equipment supplier and the Nov. 30 funded balance."
+    },
+    {
+      "id": "oracle-fy27q2-10q-debt-note-20261215",
+      "name": "Oracle · SEC detailed borrowings disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/R13.htm",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-16T13:59:17.976012+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Debt-note table confirms allowed use, collateral, eligible tranches and zero borrowings outstanding as of the quarter end."
+    },
+    {
+      "id": "stm-aws-laser-agreement-20261216",
+      "name": "STMicroelectronics · AWS optical laser supply announcement",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-16T13:59:17.976014+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Official ST announcement. States second multiyear commercial engagement and payment-linked warrants; not realized revenue or exercised warrants."
+    },
+    {
+      "id": "stm-aws-prior-multicategory-20260209",
+      "name": "STMicroelectronics · February AWS collaboration",
+      "url": "https://newsroom.st.com/media-center/press-item.html/c3385.html",
+      "source_date": "2026-02-09",
+      "reviewed_at": "2026-12-16T13:59:17.976015+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Earlier separately described AWS multicategory arrangement; no sum or payment assumed."
+    },
+    {
+      "id": "stm-almae-lumiere-20261216",
+      "name": "STMicroelectronics · Almae capabilities and Lumiere announcement",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-16T13:59:17.976017+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Separate capabilities acquisition and platform announcement, not an additional AWS supply contract or sales."
+    },
+    {
+      "id": "aib-clt1-nebius-release-20261215",
+      "name": "AIB Data Centers · SEC Exhibit 99.1, CLT1 update",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-16T13:59:17.976018+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer release accepted by EDGAR Dec. 15 at 13:11:48 UTC. Distinguishes first prepaid-rent draw from debt/equity negotiations and future service billing."
+    },
+    {
+      "id": "bls-ppi-november2026-20261215",
+      "name": "BLS · archived Producer Price Index release",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-16T13:59:17.976019+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "November 2026 original release, 08:30 ET Dec. 15. Year-over-year and monthly measures use different adjustment conventions."
+    },
+    {
+      "id": "jabil-fy27q1-sec-results-20261216",
+      "name": "Jabil · SEC Exhibit 99.1, fiscal Q1 results",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-16T13:59:17.976020+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer preliminary results and raised FY27 outlook. EDGAR accepted at 12:33:12 UTC. Cash-flow reconciliation shows $609M operating cash and $185M gross capex."
+    },
+    {
+      "id": "jabil-fy26q4-ir-prior-fy27-guide-20260930",
+      "name": "Jabil · prior FY2027 outlook",
+      "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx",
+      "source_date": "2026-09-30",
+      "reviewed_at": "2026-12-16T13:59:17.976021+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior full-year guidance and Q4 report; old source supports the comparison and is not a new event."
     }
   ],
   "ledger": [
@@ -7357,29 +7403,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-15T13:26:57.069716+00:00",
+    "reviewed_at": "2026-12-16T13:59:17.976158+00:00",
     "status": "selected",
     "picks": [
       {
         "article_id": "oracle-fy27q2-cash-conversion-20261214",
-        "what_changed": "Oracle’s cloud infrastructure sales hit $10B, up 146% year over year. Quarterly free cash flow fell to –$24.4B from –$5.4B in Q1.",
-        "why_it_matters": "Sales growth is real, but didn’t cover the build. Customer advances dropped to $0.5B from $11.4B, and cash flow still worsened without them.",
-        "watch_next": "Compare actual operating cash and capex against management’s roughly –$5B free cash flow forecast for the full fiscal second half.",
-        "evidence_hash": "08bf44fa2ff4b3d6a46ce772a89d148419aea818c42912e5603d24165e84ffb1"
+        "what_changed": "Oracle’s filing details up to $15.7B in supplier financing at 5.5%. No loans were outstanding under it as of Nov. 30.",
+        "why_it_matters": "It funds approved equipment if drawn. It is not cash received and should not be added to Oracle’s broader vendor-financing forecast.",
+        "watch_next": "Check actual draws and repayments, then compare gross spending and operating cash against Oracle’s fiscal second-half cash-flow forecast.",
+        "evidence_hash": "17759ed67ff27334baf7945244848251c7625e3c92f77f9b48457f7d844a9b25"
       },
       {
-        "article_id": "crwv-2027-backlog-financing-20261207",
-        "what_changed": "CoreWeave closed its previously announced $4.347B project loan. It is not another loan on top of the earlier financing package.",
-        "why_it_matters": "Eligible funds can go directly to the project; the rest goes to escrow. That is not unrestricted cash or a verified customer advance.",
-        "watch_next": "Check disclosed amounts used directly or released from escrow. Separately look for the expected customer prepayment above $1.5B.",
-        "evidence_hash": "e4798a62f41e56330136ec22185ae8f09754e471462b1ae31e5523dbb320a760"
+        "article_id": "stm-aws-optical-lasers-20261216",
+        "what_changed": "STMicroelectronics announced a second multiyear, multibillion-dollar AWS deal, this one for optical lasers.",
+        "why_it_matters": "It signals demand for optical links. Payment-linked warrants do not establish recognized revenue, cash or any ordinary shares issued on exercise.",
+        "watch_next": "Look for product qualification, volume shipments and collections. Track warrant vesting separately from the announced supply deal.",
+        "evidence_hash": "8130e91e5b5e68dcb910f47b07161ddd4f122cf3a9087ae75af774c0ffe83ad7"
       },
       {
-        "article_id": "macquarie-anthropic-ic3sw-lease-20261215",
-        "what_changed": "Anthropic signed a 15-year lease for 55 MW at Macquarie Technology Group’s Sydney facility. The first 7 MW fit-out is complete.",
-        "why_it_matters": "The lease is signed, but full capacity is not billing. Projected A$230M accounting EBITDA is not the same as A$190M in forecast base-rent billings.",
-        "watch_next": "Check the formal financing close and first invoices targeted for June 2027, then actual receipts as the other phases start.",
-        "evidence_hash": "e6bd320c472eeacd73e1a6848714eba4f1467d679ab8c34b5944b864f26596d6"
+        "article_id": "aib-nebius-clt1-prepaid-rent-release-20261215",
+        "what_changed": "AIB says it received its first draw on Nebius’s prepaid rent held in escrow for CLT1. It did not disclose the amount.",
+        "why_it_matters": "That is a reported cash release, not completed financing or operating rent. Debt and preferred equity are still being negotiated.",
+        "watch_next": "Check for the financing close and final work order, then service and rent starting separately for each 25 MW hall.",
+        "evidence_hash": "5c8dd864621e19fccab2277f432e57cf8f98645a0d96200637d7c609535e9a95"
       }
     ]
   }

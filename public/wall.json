@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T13:25:10Z",
+  "updated_at": "2026-12-16T13:54:23Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 10
     },
     {
@@ -30,8 +30,8 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 10
     },
     {
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
-      "item_count": 5
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
+      "item_count": 9
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 8
     },
     {
@@ -131,8 +131,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 3
     },
     {
@@ -149,8 +149,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 1
     },
     {
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 3
     },
     {
@@ -183,8 +183,8 @@
       ],
       "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 3
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-15T13:25:10Z",
-      "last_success_at": "2026-12-15T13:25:10Z",
+      "last_attempt_at": "2026-12-16T13:54:23Z",
+      "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 0
     },
     {
@@ -355,6 +355,464 @@
     }
   ],
   "items": [
+    {
+      "id": "wall-22335587e49c62cc3310b218",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Stocks rise before the bell; Jabil up 12.8% after raising its outlook",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-jabil-heico-nordson-2026-12-16/",
+      "published_at": "2026-12-16T12:48:27Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Jabil was up 12.8% in Unusual Whales’ 7:45 a.m. ET Dec. 16 premarket brief after raising its fiscal 2027 outlook.",
+        "text": "The article puts the price move above the roughly 6.9% move priced into options. Jabil’s raised outlook included $50.4 billion in revenue and about $27.6 billion in AI-related revenue. Those figures are management forecasts, not recognized sales.",
+        "basis": "Read the full Unusual Whales brief. The price and options estimates are publisher snapshots, not live or independently checked quotes.",
+        "rationale": "The move is worth reading alongside the updated annual guidance, not as a substitute for it.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "2070ee19b4470f562fc7ef5eb8b877164e5f5691ba2613833bce2ea769ce7564",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-jabil-heico-nordson-2026-12-16/"
+        ],
+        "reviewed_at": "2026-12-16T13:59:01Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-jabil-heico-nordson-2026-12-16/",
+            "published_at": "2026-12-16T12:48:27Z",
+            "retrieved_at": "2026-12-16T13:57:32Z",
+            "content_hash": "93222fb344a237dc3f63ca91dd9613f136eb09996a9a72731168ac64fb487663",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "2070ee19b4470f562fc7ef5eb8b877164e5f5691ba2613833bce2ea769ce7564"
+    },
+    {
+      "id": "wall-6df28135b6ed4a7360683b07",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Traders price a 6% chance Anthropic announces a Millennium Prize solution this year",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-millennium-prize-odds-fall-2026-12-16/",
+      "published_at": "2026-12-16T12:45:07Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reports that the Kalshi midpoint for an Anthropic Millennium Prize solution announcement fell to 6% from 69% the prior day.",
+        "text": "The contract concerns a qualifying announcement, not whether a mathematical claim is correct, accepted by independent experts or eligible for a prize. The article describes a researcher’s claim and continued scrutiny, not a confirmed result.",
+        "basis": "Read the full published article, including its contract-pricing note. The trade data, settlement rules and claimed proof were not independently checked.",
+        "rationale": "Skim for the announcement distinction; one dated contract quote is not a research result.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "7e63f746937d39983d8807f5f09f0632212170f39f0c63e313bced7c40b81773",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-millennium-prize-odds-fall-2026-12-16/"
+        ],
+        "reviewed_at": "2026-12-16T13:59:01Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-millennium-prize-odds-fall-2026-12-16/",
+            "published_at": "2026-12-16T12:45:07Z",
+            "retrieved_at": "2026-12-16T13:57:34Z",
+            "content_hash": "169911682fa8a375d99b290bc71bd494a5b5ca898c9a4ced5830e3bc6d1f6dc1",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "7e63f746937d39983d8807f5f09f0632212170f39f0c63e313bced7c40b81773"
+    },
+    {
+      "id": "wall-a92a4e1b23248cda11b3f9c6",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Jabil raises fiscal 2027 outlook to $50.4 billion in revenue; stock up 13.1% premarket",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/jabil-8-k-first-quarter-results-raises-fiscal-2027-outlook-2026-12-16/",
+      "published_at": "2026-12-16T12:44:48Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "The article reports about $27.6B of expected AI-related sales, more than half the full-year revenue outlook. Higher sales alone do not establish cash conversion; the reported cash-flow target is for adjusted free cash flow.",
+        "basis": "Read the full Dec. 16 Unusual Whales article based on Jabil’s furnished earnings release. This clip review does not independently verify the company’s filing or treat the cited premarket move as a live price.",
+        "reviewed_at": "2026-12-16T13:57:22Z",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/jabil-8-k-first-quarter-results-raises-fiscal-2027-outlook-2026-12-16/"
+        ],
+        "key_takeaway": "Jabil’s preliminary fiscal Q1 revenue was reported at $12.5B, separate from the raised $50.4B full-year revenue outlook.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Compare the full-year operating margin and cash-flow outlook with reported results as Jabil ramps new capacity.",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "377dcac30a4bd7bbf2e6a55d714071cf04c5d4001b4483b1c37ce1d38912dbc8",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/jabil-8-k-first-quarter-results-raises-fiscal-2027-outlook-2026-12-16/",
+            "published_at": "2026-12-16T12:44:48Z",
+            "retrieved_at": "2026-12-16T13:57:22Z",
+            "content_hash": "a9bfdab158f1018239a4988a9abe705a71c31702fdd7f6a0c4f5873e1d6fb9fa",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "377dcac30a4bd7bbf2e6a55d714071cf04c5d4001b4483b1c37ce1d38912dbc8"
+    },
+    {
+      "id": "wall-9a3719cef4c9bf7a110193f7",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "UnitedHealth sees 2027 Optum revenue above $260B, plans about $5B in buybacks",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16/",
+      "published_at": "2026-12-16T11:47:48Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "The reported guidance separates Optum operating earnings above $15.2B from the insurance cost ratio. The roughly $5B buyback figure is a plan, not the cash the company has already spent.",
+        "basis": "Read the full Dec. 16 Unusual Whales article. It says the guidance was relayed by news wires; the issuer’s original disclosure and latest market prices were not independently reviewed here.",
+        "reviewed_at": "2026-12-16T13:57:22Z",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16/"
+        ],
+        "key_takeaway": "The article reports 2027 Optum revenue guidance above $260B and a group medical care ratio outlook of 86.9%–87.9%. Neither is an actual result.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Read the issuer’s materials to see whether actual medical costs and Optum profits track the outlook. The buyback plan is a separate capital-allocation question.",
+        "scope": "full_text",
+        "confidence": "low",
+        "content_hash": "6313148427ae7ac8029e9f99329e7f0d0646f563b225b8ccb2768bb779822827",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/unitedhealth-2027-guidance-optum-revenue-buybacks-2026-12-16/",
+            "published_at": "2026-12-16T11:47:48Z",
+            "retrieved_at": "2026-12-16T13:57:22Z",
+            "content_hash": "764ace355078f2c40dd08419781e4fc919843cb5387ce2ccbc552bfabe2c5a17",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "6313148427ae7ac8029e9f99329e7f0d0646f563b225b8ccb2768bb779822827"
+    },
+    {
+      "id": "wall-72f547597ad48c3879d6b333",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Traders price a 56% chance ChatGPT ends 2026 as the top Arena AI",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/chatgpt-best-ai-arena-odds-jump-2026-12-16/",
+      "published_at": "2026-12-16T07:46:42Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales reported a 56% Kalshi midpoint and a 39% Polymarket quote for OpenAI finishing 2026 atop Arena. These are dated quotes, not results.",
+        "text": "The article separates reported standings on the Text and Frontend Development leaderboards from the overall standing. A category lead is not necessarily the result a year-end contract requires or a measure of performance on every task.",
+        "basis": "Read the full Unusual Whales article and its pricing note. The leaderboard scores and exact contract settlement criteria were not independently checked.",
+        "rationale": "Check the leaderboard category and rules before comparing the quotes; don’t treat either as a live probability.",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "fd880686013263e041b0f4fab9233d8a4f7cfcb2ea324e16e5450af78024b08b",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/chatgpt-best-ai-arena-odds-jump-2026-12-16/"
+        ],
+        "reviewed_at": "2026-12-16T13:59:01Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/chatgpt-best-ai-arena-odds-jump-2026-12-16/",
+            "published_at": "2026-12-16T07:46:42Z",
+            "retrieved_at": "2026-12-16T13:57:34Z",
+            "content_hash": "489e3bfea126bf9c3f3ba8620b940be45f81a422132a9b11f947396775d47751",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "fd880686013263e041b0f4fab9233d8a4f7cfcb2ea324e16e5450af78024b08b"
+    },
+    {
+      "id": "wall-d1f9c7188c4a0eca3b3ec642",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Traders price a 99.5% chance OpenAI has a top-ranked AI model this year",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-top-ranked-ai-model-odds-gpt-astra-2026-12-16/",
+      "published_at": "2026-12-16T05:13:36Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "Unusual Whales says the quote rose sharply from 6% and notes differing results across coding, agent and text leaderboards. Its odds are a bid–offer midpoint at publication; they are not a verified outcome or a current quote.",
+        "basis": "Read the full Dec. 16 Unusual Whales article. It cites multiple benchmark summaries and a market-data quote; official rankings, vote counts and exact settlement terms were not independently reviewed here.",
+        "reviewed_at": "2026-12-16T13:57:22Z",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/openai-top-ranked-ai-model-odds-gpt-astra-2026-12-16/"
+        ],
+        "key_takeaway": "The reported 99.5% Kalshi quote and the model rankings are separate signals. An early lead on a coding board does not establish a lead on other tasks.",
+        "worth_reading": "skim",
+        "rationale": "Skim for the distinction between a market quote and a benchmark. A stable ranking after more votes would carry more weight than a debut snapshot.",
+        "scope": "full_text",
+        "confidence": "low",
+        "content_hash": "0f0acccbea9ebb15dcff95b99cb964a92d01159b421545f7a6b69c10a470db05",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-top-ranked-ai-model-odds-gpt-astra-2026-12-16/",
+            "published_at": "2026-12-16T05:13:36Z",
+            "retrieved_at": "2026-12-16T13:57:22Z",
+            "content_hash": "66d902a4e6a0be6416853d9c5e656c87101e9a51557438ef7934b776acab000b",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "0f0acccbea9ebb15dcff95b99cb964a92d01159b421545f7a6b69c10a470db05"
+    },
+    {
+      "id": "wall-bb60490ad7b60950da639d1d",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "A $20,012 Spider-Man position leads the day's biggest prediction-market bets",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/biggest-prediction-bets-spider-man-ai-bubble-jensen-huang-2026-12-15/",
+      "published_at": "2026-12-16T00:33:30Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "The roundup lists positions in selected wallets, not single trades or a representative sample of participants. The article says securities-price thresholds are among the resolution triggers. Its quotes are dated and are not current odds or an independent forecast.",
+        "basis": "Read the full Dec. 16 Unusual Whales roundup. The article discloses a marketing partnership with Polymarket. No contracts, live odds or resolution outcomes were independently verified.",
+        "reviewed_at": "2026-12-16T13:57:22Z",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/biggest-prediction-bets-spider-man-ai-bubble-jensen-huang-2026-12-15/"
+        ],
+        "key_takeaway": "The AI-bubble contract in this roundup concerns specified market-price triggers, not a broad verdict on AI demand.",
+        "worth_reading": "skip",
+        "rationale": "Skip the wallet leaderboard for investing. Its most useful lesson is to read the resolution rules before interpreting a contract price.",
+        "scope": "full_text",
+        "confidence": "low",
+        "content_hash": "28905802b13d4877d7a106c0a2cd14e8354a32736db2654cc4e0e2fc274c9828",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/biggest-prediction-bets-spider-man-ai-bubble-jensen-huang-2026-12-15/",
+            "published_at": "2026-12-16T00:33:30Z",
+            "retrieved_at": "2026-12-16T13:57:22Z",
+            "content_hash": "d09a8bba21f4ce20e420830f1ca5d9a87988351f5e1bbde360faaa3e7d601c48",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "28905802b13d4877d7a106c0a2cd14e8354a32736db2654cc4e0e2fc274c9828"
+    },
+    {
+      "id": "wall-f17d95c706e855f57628068d",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Trump Says He Wanted Huang Back at Nvidia to Avoid a Lehman Moment: \"I Don't Want to Be Herbert Hoover\"",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-huang-nvidia-lehman-herbert-hoover-board/",
+      "published_at": "2026-12-16T00:31:34Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "text": "The article contrasts that account with a November comment in which Trump claimed credit. His stated preference does not establish the board’s decision-making or what would have happened to markets without the reinstatement.",
+        "basis": "Read the full Dec. 16 Unusual Whales article, which relays Reuters reporting and references an Nvidia filing. The press conference, filing and attributed claims were not independently verified for this card.",
+        "reviewed_at": "2026-12-16T13:57:22Z",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/trump-huang-nvidia-lehman-herbert-hoover-board/"
+        ],
+        "key_takeaway": "Unusual Whales reports Trump framed Huang’s return as a market-stability issue, while attributing the decision itself to Nvidia’s board.",
+        "worth_reading": "skim",
+        "rationale": "Skim for why governance is drawing policy attention; use board disclosures and official testimony to evaluate actual decisions or policy changes.",
+        "scope": "full_text",
+        "confidence": "low",
+        "content_hash": "694028ff730e4dfd6fc0820098eafba7e57c65be6181884d5a028020ab6ffa2c",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-huang-nvidia-lehman-herbert-hoover-board/",
+            "published_at": "2026-12-16T00:31:34Z",
+            "retrieved_at": "2026-12-16T13:57:22Z",
+            "content_hash": "58a9e42c56d7d425053890adc1b8e23837b865fcd1aafb30c29e84b41924a4e3",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "694028ff730e4dfd6fc0820098eafba7e57c65be6181884d5a028020ab6ffa2c"
+    },
+    {
+      "id": "wall-321eddc73fa26fc08cf9e1cc",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Nvidia Shipped Amazon Billions in GPUs It Could Not Power, Then Gave It a Year to Pay, Semafor Reports",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-amazon-364-days-pay-gpus-semafor/",
+      "published_at": "2026-12-16T00:28:55Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:54:23Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Unusual Whales, citing the Financial Times and Semafor, reports that Nvidia gave Amazon nearly a year to pay for some GPUs while equipment deployment lagged deliveries.",
+        "text": "Nvidia’s 10-Q confirms it has extended payment terms of 90 days to one year for some investment-grade customers but does not name Amazon in that disclosure. Its net receivables rose from $38.5 billion in January to $81.0 billion in October. That does not identify Amazon’s balance or confirm the reported deal terms.",
+        "basis": "Read the full Unusual Whales article and checked the payment-terms note and balance sheet in Nvidia’s Dec. 9 10-Q. The reported 364-day Amazon term, power delays and customer-level balances were not confirmed by those filings.",
+        "rationale": "Delivery, revenue recognition and cash collection are distinct. The Amazon report is not about the separate Oracle equipment facility.",
+        "worth_reading": "dig_deeper",
+        "scope": "full_text",
+        "confidence": "medium",
+        "content_hash": "4bab08d24571cd69d745f612f1eb875ee790eee9acfbac0dd56ffa389aad294b",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-amazon-364-days-pay-gpus-semafor/",
+          "https://s201.q4cdn.com/141608511/files/content_files/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf"
+        ],
+        "reviewed_at": "2026-12-16T13:59:01Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-amazon-364-days-pay-gpus-semafor/",
+            "published_at": "2026-12-16T00:28:55Z",
+            "retrieved_at": "2026-12-16T13:57:32Z",
+            "content_hash": "d428ec0f43d9079d1da1709761d5fbf52239d034d77fb1aa33152d38aabc3a45",
+            "scope": "full_text"
+          },
+          {
+            "url": "https://s201.q4cdn.com/141608511/files/content_files/5ee35d28-005e-4c9f-81b8-f84d23cec374.pdf",
+            "published_at": "2026-12-09T21:41:29Z",
+            "retrieved_at": "2026-12-16T13:58:20Z",
+            "content_hash": "da7d1dd9853586dc7645891be3e9834ba712a660755a67428c474fcfb8084e06",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "2dda844d38a7abafc8899f30ef08bc5ad5131c346f28b2bf7a65cf11f6d5b0f4",
+      "content_hash": "4bab08d24571cd69d745f612f1eb875ee790eee9acfbac0dd56ffa389aad294b"
+    },
+    {
+      "id": "wall-4dfa5019c208d4c2a96a63d2",
+      "section": "sports",
+      "source_id": "f1-official",
+      "title": "Red Bull names Verstappen’s 2027 race engineer as Lambiase heads to McLaren",
+      "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+      "published_at": "2026-12-15T16:09:51.181Z",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:59:37Z",
+      "format": "article",
+      "topics": [
+        "F1"
+      ],
+      "summary": "Red Bull announced the 2027 race-engineering change and confirmed Tom McCullough as Head of Racing. McLaren’s hiring was already known; the July start is the new development.",
+      "analysis": {
+        "key_takeaway": "Red Bull named Tom Hart as Max Verstappen’s 2027 race engineer. Gianpiero Lambiase starts at McLaren on July 1, 2027, earlier than his previously expected 2028 move.",
+        "text": "Red Bull named Tom Hart as Max Verstappen’s 2027 race engineer. Gianpiero Lambiase starts at McLaren on July 1, 2027, earlier than his previously expected 2028 move.",
+        "basis": "Read the exact official Formula 1 article and two teams’ published statements; the two bound sources show the change in role and timing.",
+        "rationale": "The January handover and July move update a known 2028 plan; there is no evidence yet about effect on race execution.",
+        "reviewed_at": "2026-12-16T13:59:37.429477+00:00",
+        "scope": "full_text",
+        "confidence": "high",
+        "worth_reading": "skim",
+        "content_hash": "533f6815fb3daeefa5f96144dd00f452dce3ebb3f12157bee310abc026d9ef97",
+        "source_urls": [
+          "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+          "https://www.redbullracing.com/int-en/oracle-red-bull-racing-new-racing-structure-2027"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+            "published_at": "2026-12-15T16:09:51.181Z",
+            "retrieved_at": "2026-12-16T13:54:12Z",
+            "content_hash": "e1a335f400eed028c15f56ba7ebdac16bd50d67afaf4bc0f3ae9fd4d1faf7f2e",
+            "scope": "full_text"
+          },
+          {
+            "url": "https://www.redbullracing.com/int-en/oracle-red-bull-racing-new-racing-structure-2027",
+            "published_at": "2026-12-15T16:10:48Z",
+            "retrieved_at": "2026-12-16T13:54:13Z",
+            "content_hash": "57fe865e1b5c144d4a2cbabf0b51367b548c5ae3f9e8417867832492b42c3d00",
+            "scope": "full_text"
+          }
+        ]
+      },
+      "provenance_hash": "e1a335f400eed028c15f56ba7ebdac16bd50d67afaf4bc0f3ae9fd4d1faf7f2e",
+      "content_hash": "533f6815fb3daeefa5f96144dd00f452dce3ebb3f12157bee310abc026d9ef97"
+    },
+    {
+      "id": "wall-d3498eac301577eda202cef7",
+      "section": "markets",
+      "source_id": "tevis-investing",
+      "title": "SoFi Investors Are WRONG About 2027... (10 Predictions)",
+      "url": "https://www.youtube.com/watch?v=aDEAG_FFHhw",
+      "published_at": "2026-12-15T07:30:25-08:00",
+      "first_seen_at": "2026-12-16T13:54:23Z",
+      "updated_at": "2026-12-16T13:59:37Z",
+      "format": "video",
+      "topics": [
+        "Markets",
+        "Company analysis"
+      ],
+      "summary": "Official publisher watch page. Date and duration are publisher metadata; footage is not assessed.",
+      "analysis": {
+        "key_takeaway": "Tevis’s 2027 SoFi predictions could not be assessed from the video.",
+        "text": "Tevis’s 2027 SoFi predictions could not be assessed from the video.",
+        "basis": "The exact public YouTube watch page matched Tevis’s SoFi title and video ID. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
+        "rationale": "The headline identifies SoFi and the year but does not establish the individual forecasts or the evidence behind them.",
+        "reviewed_at": "2026-12-16T13:57:54Z",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "2459160ba09d6a98927745a407da5518f08c1a2a592c05a7f68330cfdaea34e3",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=aDEAG_FFHhw"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=aDEAG_FFHhw",
+            "published_at": "2026-12-15T07:30:25-08:00",
+            "retrieved_at": "2026-12-16T13:57:27Z",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "2b3a988c670f3b0ebc96994e044816f6362387a59057851fa9f24612d8f4aa53",
+      "content_hash": "2459160ba09d6a98927745a407da5518f08c1a2a592c05a7f68330cfdaea34e3",
+      "duration": 742
+    },
     {
       "id": "wall-370d39bb9b2562fc6cbffa93",
       "section": "markets",
@@ -701,7 +1159,7 @@
       "url": "https://www.youtube.com/watch?v=L4IqgdV7wDc",
       "published_at": "2026-12-14T08:00:07-08:00",
       "first_seen_at": "2026-12-15T13:25:10Z",
-      "updated_at": "2026-12-15T13:28:00Z",
+      "updated_at": "2026-12-16T13:59:37Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -713,7 +1171,7 @@
         "text": "The creator’s review of his Nebius predictions could not be assessed from the video.",
         "basis": "The exact public YouTube watch page matched Tevis’s Nebius retrospective. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
         "rationale": "The headline does not identify which predictions changed or show how the creator evaluated them.",
-        "reviewed_at": "2026-12-15T13:28:00.443066+00:00",
+        "reviewed_at": "2026-12-16T13:57:54Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -725,13 +1183,13 @@
           {
             "url": "https://www.youtube.com/watch?v=L4IqgdV7wDc",
             "published_at": "2026-12-14T08:00:07-08:00",
-            "retrieved_at": "2026-12-15T13:25:48Z",
+            "retrieved_at": "2026-12-16T13:57:31Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "9e11960d0b1ac539a9f11a75e6122e7da52d89c94f36e0a0c7dec5727c317993",
+      "provenance_hash": "67f41be49425093de31010cbaa76900956b32e51c6c9e7e5b9d9c56d2d154c33",
       "content_hash": "3530cd2452d31261337e68b67925621792825ddbc206637da9b0f1551fb01ee4",
       "duration": 822
     },
@@ -864,86 +1322,6 @@
       "content_hash": "7f4213e17ece6ba6956644510e496545032734ba9fbcbd9daba19dfb5b9a5abb"
     },
     {
-      "id": "wall-6fa6895925610593bbcfd191",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Fed's Waller on Trump Email Demanding Rate Cuts: \"I Read It and Deleted It\"",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-waller-deleted-trump-email-rate-cuts/",
-      "published_at": "2026-12-14T00:40:58Z",
-      "first_seen_at": "2026-12-14T13:18:03Z",
-      "updated_at": "2026-12-14T13:18:03Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reports that Fed Governor Christopher Waller dismissed a White House appeal for rate cuts; the committee raised rates instead.",
-        "text": "Waller said the email repeated arguments he had already heard. He argued that cutting too early could worsen inflation and raise long-term borrowing costs. That is his stated view, not a finding about what influenced every policymaker.",
-        "basis": "Read the full Unusual Whales article. The event recording, email and official vote were not independently reviewed.",
-        "rationale": "Skim for the difference between the White House’s request and Waller’s reasoning.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "989957cc1f54cf1a170abf283e27b372e55f4891bc19164e11074c53cbfd2fbd",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/fed-waller-deleted-trump-email-rate-cuts/"
-        ],
-        "reviewed_at": "2026-12-14T13:18:42Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-waller-deleted-trump-email-rate-cuts/",
-            "published_at": "2026-12-14T00:40:58Z",
-            "retrieved_at": "2026-12-14T13:18:27Z",
-            "content_hash": "174f1a19db2bfb4e14142414aa16c392b33715c2b57150d176a948b7f3c9d9f7",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "79b1ea54f15f4a07f9a124d5d552f7386bef5bef435fdd4d6fc29f15391a3450",
-      "content_hash": "989957cc1f54cf1a170abf283e27b372e55f4891bc19164e11074c53cbfd2fbd"
-    },
-    {
-      "id": "wall-8b1d2ca98a8fe212bddea9be",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "November PPI lands Tuesday as Polymarket prices a January Fed hike at 77%",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13/",
-      "published_at": "2026-12-13T21:03:08Z",
-      "first_seen_at": "2026-12-14T13:18:03Z",
-      "updated_at": "2026-12-14T13:18:03Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales’ Dec. 13 preview lists producer prices Tuesday and retail sales Wednesday. Its reported 77% January hike figure was a Sunday Polymarket snapshot.",
-        "text": "Wholesale inflation and consumer demand are separate releases. The article’s figures are forecasts, not results. The reported level comes from one contract’s last trade, not an official Fed outlook or a live market reading.",
-        "basis": "Read the full preview, including its odds methodology and disclosed Polymarket marketing partnership. The calendars and market prices were not independently checked.",
-        "rationale": "Skim for the release sequence and which forecasts the data will test, not for a trading signal.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "4c30e4606b11aad8c8607ed90efec12c579337d0705b67b2bc0b18c0804f2772",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13/"
-        ],
-        "reviewed_at": "2026-12-14T13:18:42Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13/",
-            "published_at": "2026-12-13T21:03:08Z",
-            "retrieved_at": "2026-12-14T13:18:27Z",
-            "content_hash": "29367868b36cdb0059e20774ec3e7bc38d0c88d9ef5f7848a4aa1df6a7dd6b60",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "79b1ea54f15f4a07f9a124d5d552f7386bef5bef435fdd4d6fc29f15391a3450",
-      "content_hash": "4c30e4606b11aad8c8607ed90efec12c579337d0705b67b2bc0b18c0804f2772"
-    },
-    {
       "id": "wall-035fd57e9d40639cda32a978",
       "section": "markets",
       "source_id": "tevis-investing",
@@ -951,7 +1329,7 @@
       "url": "https://www.youtube.com/watch?v=EqgCa806tx4",
       "published_at": "2026-12-13T08:00:17-08:00",
       "first_seen_at": "2026-12-14T13:18:03Z",
-      "updated_at": "2026-12-15T13:28:00Z",
+      "updated_at": "2026-12-16T13:59:37Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -963,7 +1341,7 @@
         "text": "The reported stock move and its explanation could not be checked against the video.",
         "basis": "The exact public YouTube watch page matched Tevis’s title and video ID. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
         "rationale": "The headline alone does not verify the quoted percentage, period, company or cause.",
-        "reviewed_at": "2026-12-15T13:28:00.443055+00:00",
+        "reviewed_at": "2026-12-16T13:57:54Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -975,13 +1353,13 @@
           {
             "url": "https://www.youtube.com/watch?v=EqgCa806tx4",
             "published_at": "2026-12-13T08:00:17-08:00",
-            "retrieved_at": "2026-12-15T13:25:47Z",
+            "retrieved_at": "2026-12-16T13:57:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "0e9abdbea68d34a3d96e99fa909dd90fd55be9a0d2b46d2999121ecf203c977b",
+      "provenance_hash": "9b11feb3154cdb3fa44c30886d2c30557a96694d543264bc431338433aef08e8",
       "content_hash": "59f19726ac5ee6d3559d4a79d6c3ae02c0c0a4493a7487c76a1ed1274d3d1d5a",
       "duration": 687
     },
@@ -1131,7 +1509,7 @@
       "url": "https://www.youtube.com/watch?v=xmqsoUFfQcU",
       "published_at": "2026-12-12T15:36:25-08:00",
       "first_seen_at": "2026-12-13T13:18:17Z",
-      "updated_at": "2026-12-15T13:28:00Z",
+      "updated_at": "2026-12-16T13:59:37Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -1143,7 +1521,7 @@
         "text": "Tevis’s disagreement with Wall Street could not be evaluated from the video.",
         "basis": "The exact public YouTube watch page matched Tevis’s title and video ID. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
         "rationale": "The headline does not identify the stock or give the consensus estimate or reasoning needed to evaluate the claim.",
-        "reviewed_at": "2026-12-15T13:28:00.443032+00:00",
+        "reviewed_at": "2026-12-16T13:57:54Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1155,175 +1533,15 @@
           {
             "url": "https://www.youtube.com/watch?v=xmqsoUFfQcU",
             "published_at": "2026-12-12T15:36:25-08:00",
-            "retrieved_at": "2026-12-15T13:25:47Z",
+            "retrieved_at": "2026-12-16T13:57:26Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "59b45b5e8ef3c32e827c04a1c9d90115d1fb877c6c69f1292d5d7f746091cbb9",
+      "provenance_hash": "1127c47fc7e1bacce0708246d5fffb4d4f6ad58b4c9386efa0818b79a86e801d",
       "content_hash": "abdc0a2ec0e59068d143654f6316bae646002625ee69787d4672ad8f3bb13c7d",
       "duration": 627
-    },
-    {
-      "id": "wall-9f571ff58278b6b3b805400d",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Odds OpenAI announces another Millennium Prize solution in 2026 jump to 98%",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-openai-another-millennium-prize-solution-odds-2026-12-12/",
-      "published_at": "2026-12-12T21:33:22Z",
-      "first_seen_at": "2026-12-13T13:18:17Z",
-      "updated_at": "2026-12-13T13:18:17Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales’ later Dec. 12 account reports 98% on Polymarket for a qualifying OpenAI Millennium Prize solution announcement by year-end.",
-        "text": "This is an update to the earlier snapshot of the same announcement question. As reported, the contract filters which problems and announcements count. Its price does not establish that a proof exists, has been independently accepted, or has won a prize.",
-        "basis": "Read the full Unusual Whales report, including its contract explanation and Polymarket marketing-partnership disclosure. Did not independently verify the trades, rules or research.",
-        "rationale": "Use this account for the updated historical snapshot and its scope rather than counting the earlier price as a separate development.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "5aeb0e72d7a85ec71f04fc6defd009273050dff175aafab1c0a8a953fb943aef",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-openai-another-millennium-prize-solution-odds-2026-12-12/"
-        ],
-        "reviewed_at": "2026-12-13T13:19:04Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/polymarket-openai-another-millennium-prize-solution-odds-2026-12-12/",
-            "published_at": "2026-12-12T21:33:22Z",
-            "retrieved_at": "2026-12-13T13:18:51Z",
-            "content_hash": "7ac19763bf24f271728f0dc0cc930279af54be5dd2e3dee2780d1ddc2d0bb88b",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
-      "content_hash": "5aeb0e72d7a85ec71f04fc6defd009273050dff175aafab1c0a8a953fb943aef"
-    },
-    {
-      "id": "wall-06dc0de6519bf0a92e1828e1",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Traders price a 93% chance OpenAI announces another Millennium Prize solution",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-millennium-prize-solution-odds-jump-2026-12-12/",
-      "published_at": "2026-12-12T18:14:46Z",
-      "first_seen_at": "2026-12-13T13:18:17Z",
-      "updated_at": "2026-12-13T13:18:17Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales’ earlier Dec. 12 report put the Kalshi midpoint at 93% for another OpenAI Millennium Prize solution announcement by year-end, up from 7% a day earlier.",
-        "text": "The same report gave 94% on Polymarket, using its latest trade rather than a midpoint. A later report of 98% covers the same question. These are two snapshots of one story, not two research developments.",
-        "basis": "Read the full Unusual Whales article and price-method note; did not independently check either contract or verify any mathematical claim.",
-        "rationale": "Skim for the repricing. The contract concerns an announcement, not independent acceptance or a prize award.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "c8d80864f2c6ef670d33fe3488d4506c9592548a23be3bccab911f8919975ac9",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/openai-millennium-prize-solution-odds-jump-2026-12-12/"
-        ],
-        "reviewed_at": "2026-12-13T13:19:04Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-millennium-prize-solution-odds-jump-2026-12-12/",
-            "published_at": "2026-12-12T18:14:46Z",
-            "retrieved_at": "2026-12-13T13:18:51Z",
-            "content_hash": "e5bfdbaeed288849e22b036b7f19b73613b2cab3d5fd02c6925fe108a700a8cd",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
-      "content_hash": "c8d80864f2c6ef670d33fe3488d4506c9592548a23be3bccab911f8919975ac9"
-    },
-    {
-      "id": "wall-7271b128bf1bd63c59f9a8a7",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Traders price a 74% chance of a quarter-point Fed hike in January",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hike-odds-rise-2026-12-12/",
-      "published_at": "2026-12-12T15:54:09Z",
-      "first_seen_at": "2026-12-13T13:18:17Z",
-      "updated_at": "2026-12-13T13:18:17Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reported that separate Kalshi and Polymarket contracts both showed 74% for a quarter-point hike at the January Fed meeting.",
-        "text": "That is a specific hike outcome, not the inverse of every no-change quote. Another article from the same date reported a much higher Polymarket no-change price. Without matched timestamps, quote methods and rules, the two posts do not form a consistent probability breakdown.",
-        "basis": "Read the full Unusual Whales article, including the publisher’s Kalshi pricing note. The contract rules, market depth and prices were not independently verified.",
-        "rationale": "Skim for what the contract asks, not for a reliable probability of the decision.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "1e723ec6e51c412400de1ad38aa9eaa6e3187cf32ac7237fff85c29c96a3c74d",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hike-odds-rise-2026-12-12/"
-        ],
-        "reviewed_at": "2026-12-13T13:19:04Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hike-odds-rise-2026-12-12/",
-            "published_at": "2026-12-12T15:54:09Z",
-            "retrieved_at": "2026-12-13T13:18:51Z",
-            "content_hash": "20278ae5053b876e94900f75ed8f862ae153789e4a1045f3eb5189ed0556e5c6",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
-      "content_hash": "1e723ec6e51c412400de1ad38aa9eaa6e3187cf32ac7237fff85c29c96a3c74d"
-    },
-    {
-      "id": "wall-ef73e5cd82a48ca3677edf60",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Kalshi prices a 24% chance the Fed holds in January; Polymarket shows 77%",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hold-odds-fall-kalshi-2026-12-12/",
-      "published_at": "2026-12-12T14:36:35Z",
-      "first_seen_at": "2026-12-13T13:18:17Z",
-      "updated_at": "2026-12-13T13:18:17Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reported very different Dec. 12 prices for no January Fed move: a 24% Kalshi midpoint and a 77% Polymarket last trade.",
-        "text": "One is the midpoint of bid and ask, the other is a transaction that could have occurred earlier. The article does not establish that exact rules, liquidity and quote times match. These prices should not be averaged or combined with the separate hike-contract story.",
-        "basis": "Read the full Unusual Whales report and the description of how each price was obtained; did not independently check the order books, contracts or Fed releases.",
-        "rationale": "The disagreement is more informative than either number taken as a stand-alone forecast.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "180f5b7f437e3f356e8a90fdd9eff1b95082f38dca2b439cd22beeee8c69bd05",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hold-odds-fall-kalshi-2026-12-12/"
-        ],
-        "reviewed_at": "2026-12-13T13:19:04Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/fed-january-hold-odds-fall-kalshi-2026-12-12/",
-            "published_at": "2026-12-12T14:36:35Z",
-            "retrieved_at": "2026-12-13T13:18:51Z",
-            "content_hash": "19f6587fbbf6eadcdb4e426aceec8fbbcc7659ddf5395dd21919d0086a0ee880",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "668c0e3704713cd0080d24dfb65332c05ea3f1d777b2f2d0be908fabb7256167",
-      "content_hash": "180f5b7f437e3f356e8a90fdd9eff1b95082f38dca2b439cd22beeee8c69bd05"
     },
     {
       "id": "wall-145e4f4e7d813e39fed1c67b",
@@ -1365,126 +1583,6 @@
       },
       "provenance_hash": "092c532daafea6dcfaf48b854d4a347ee215f3c453f90fb8c7f96b450363d3c7",
       "content_hash": "4503faa37451247fe123effec1cb13603ffa5a03be4b651571e88aa1f46fdac1"
-    },
-    {
-      "id": "wall-3381d654420a0286748bd5e8",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Galaxy Digital CEO Michael Novogratz bought $6M of stock, leading executive purchases",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/insider-buying-galaxy-digital-cleveland-cliffs-ceos-week-2026-12-11/",
-      "published_at": "2026-12-11T23:15:04Z",
-      "first_seen_at": "2026-12-12T13:20:30Z",
-      "updated_at": "2026-12-12T13:20:30Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Galaxy Digital’s CEO made the largest open-market purchase in Unusual Whales’ weekly executive roundup, at about $6 million.",
-        "text": "The publisher selected large purchases reported outside prearranged plans. Its separate, broader sample of officer and director trades still showed far more dollars sold than bought; the roundup is not representative of all insider activity.",
-        "basis": "Read the full report and its Form 4 selection rules; did not independently check individual filings or prices.",
-        "rationale": "Skim for the filter and the contrast with broader selling, not for a signal about future returns.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "8ca013f7c4c0d278e84e2bb07edf74d3a9dabea19cbe079d33f05d5d8d5ef8b2",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/insider-buying-galaxy-digital-cleveland-cliffs-ceos-week-2026-12-11/"
-        ],
-        "reviewed_at": "2026-12-12T13:21:56Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/insider-buying-galaxy-digital-cleveland-cliffs-ceos-week-2026-12-11/",
-            "published_at": "2026-12-11T23:15:04Z",
-            "retrieved_at": "2026-12-12T13:21:29Z",
-            "content_hash": "0cb4670fca4d4815faca9c59dac936f668abc5215a1d04f8daaa304d0f38191c",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "3cba90f37ce4d95f27b03d28ca877d7a8d05b966826c8d2198dac371aa4f66e0",
-      "content_hash": "8ca013f7c4c0d278e84e2bb07edf74d3a9dabea19cbe079d33f05d5d8d5ef8b2"
-    },
-    {
-      "id": "wall-b53b6d49ee18d143832b44c8",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "House members disclosed 26 stock trades this week, 16 from Rep. María Elvira Salazar",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/congress-stock-trades-this-week-2026-12-11/",
-      "published_at": "2026-12-11T22:19:15Z",
-      "first_seen_at": "2026-12-12T13:20:30Z",
-      "updated_at": "2026-12-12T13:20:30Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales counted 26 trades disclosed by House members in the Dec. 5–11 reporting window, including 16 in one member’s filings.",
-        "text": "Disclosure date is not trade date, and the reported value ranges do not reveal exact amounts. The paper trail often does not specify who owned the account, so the counts do not show who personally placed a trade or why.",
-        "basis": "Read the full roundup and the publisher’s reporting methodology; the underlying House filings and roll call were not independently checked.",
-        "rationale": "Skim for how reporting lags and broad value ranges limit the signal.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "1da06f02d0c9b5cd21ddb7e84c20e9481d7c599e67ad2491495e95ff510c66b5",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/congress-stock-trades-this-week-2026-12-11/"
-        ],
-        "reviewed_at": "2026-12-12T13:21:56Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/congress-stock-trades-this-week-2026-12-11/",
-            "published_at": "2026-12-11T22:19:15Z",
-            "retrieved_at": "2026-12-12T13:21:29Z",
-            "content_hash": "00f7bc22259b2b57fe58b02fd1b0a2e100ffff2253d0ccd8acddaa54c053dd56",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "3cba90f37ce4d95f27b03d28ca877d7a8d05b966826c8d2198dac371aa4f66e0",
-      "content_hash": "1da06f02d0c9b5cd21ddb7e84c20e9481d7c599e67ad2491495e95ff510c66b5"
-    },
-    {
-      "id": "wall-9965195ce9ee383d9ce52a1c",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Market Tide flips to $334.9M toward calls as tech stocks rally",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/market-tide-flips-toward-calls-as-tech-stocks-rally-2026-12-11/",
-      "published_at": "2026-12-11T22:05:27Z",
-      "first_seen_at": "2026-12-12T13:20:30Z",
-      "updated_at": "2026-12-12T13:20:30Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales’ options-flow gauge swung toward calls at the Dec. 11 close as tech shares rebounded from the prior selloff.",
-        "text": "The publisher’s measure compares premiums traded at the bid and ask, not net cash entering the market or a guarantee about direction. It reports Meta led its ticker-level measure while Nasdaq still finished the week lower.",
-        "basis": "Read the full dated close recap and its calculation notes; the options flow and prices were not independently reconstructed.",
-        "rationale": "Useful as a recap of the shift in the publisher’s gauge, not as a live reading or a directional forecast.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "970a05edcfb5694f13ab4c3f7af6e3fdfef66365707a11caf65499dfd67a4cdb",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/market-tide-flips-toward-calls-as-tech-stocks-rally-2026-12-11/"
-        ],
-        "reviewed_at": "2026-12-12T13:21:56Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/market-tide-flips-toward-calls-as-tech-stocks-rally-2026-12-11/",
-            "published_at": "2026-12-11T22:05:27Z",
-            "retrieved_at": "2026-12-12T13:21:29Z",
-            "content_hash": "9884f6231e6a90029496b6a1093ffd1e16ccada0c7f1c710fed2867a7fc5e3ef",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "3cba90f37ce4d95f27b03d28ca877d7a8d05b966826c8d2198dac371aa4f66e0",
-      "content_hash": "970a05edcfb5694f13ab4c3f7af6e3fdfef66365707a11caf65499dfd67a4cdb"
     },
     {
       "id": "wall-12032cd94b4fd158caa641ee",
@@ -1750,7 +1848,7 @@
       "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
       "published_at": "2026-12-08T10:30:32-08:00",
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-15T13:28:00Z",
+      "updated_at": "2026-12-16T13:59:37Z",
       "format": "video",
       "topics": [
         "F1",
@@ -1763,7 +1861,7 @@
         "text": "The overtaking analysis could not be assessed from the video.",
         "basis": "The exact Formula 1 watch page confirmed the Palmer analysis of Verstappen’s Abu Dhabi overtakes. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
         "rationale": "The title does not establish the analyst’s interpretation, a race result or a stewards’ decision.",
-        "reviewed_at": "2026-12-15T13:28:00.443018+00:00",
+        "reviewed_at": "2026-12-16T13:57:54Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1775,13 +1873,13 @@
           {
             "url": "https://www.youtube.com/watch?v=h_ftejhIp1M",
             "published_at": "2026-12-08T10:30:32-08:00",
-            "retrieved_at": "2026-12-15T13:25:47Z",
+            "retrieved_at": "2026-12-16T13:57:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "041e320f74f9846215d8b34090e4f0120cfb781ba588f37c19ac51e5608f4cca",
+      "provenance_hash": "fb8792efd45ac005abb98ab366821c86b119895847c635d41c381b603b59683b",
       "duration": 836,
       "content_hash": "7db4ac54a0d443527f0768f4be63260be340706f846185a9f01d74ae142840b9"
     },
@@ -1833,7 +1931,7 @@
       "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
       "published_at": "2026-12-06T07:27:19-08:00",
       "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-15T13:28:00Z",
+      "updated_at": "2026-12-16T13:59:37Z",
       "format": "video",
       "topics": [
         "F1",
@@ -1846,7 +1944,7 @@
         "text": "The official Abu Dhabi race-highlight cut was not viewed.",
         "basis": "The exact Formula 1 watch page confirmed the race highlights and video identity. The advertised English automatic caption track returned HTTP 200 with zero bytes. No usable public exact-video transcript was located. No footage or timed speech was reviewed.",
         "rationale": "The event is identified, but the title does not establish the incidents shown in this edit.",
-        "reviewed_at": "2026-12-15T13:28:00.443044+00:00",
+        "reviewed_at": "2026-12-16T13:57:54Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1858,13 +1956,13 @@
           {
             "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
             "published_at": "2026-12-06T07:27:19-08:00",
-            "retrieved_at": "2026-12-15T13:25:47Z",
+            "retrieved_at": "2026-12-16T13:57:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "c34c4873309200934a9825db12cdebd3140ed8ad0879f802f7d254f51d55db79",
+      "provenance_hash": "d29160a85ef08b0d2cfa79331a483ff44e6adf591dac5969b7445cb144ad4dde",
       "duration": 491,
       "content_hash": "c2fe09de4fd69b86fcb0dadf075cc53acad2471280a70b891ef5fbe935d95c5e"
     },
@@ -2039,46 +2137,6 @@
       "content_hash": "d205e172c3c1688b6ebab4115356cad513613884f75eff288c71abd0a8509ab0"
     },
     {
-      "id": "wall-c2755e4a5d8a255099b52be8",
-      "section": "markets",
-      "source_id": "polymarket-news",
-      "title": "Could Democrats use their newfound power to reshape the U.S. political system? A conversation with political scientist David Faris",
-      "url": "https://news.polymarket.com/p/fight-dirty",
-      "published_at": "2026-12-02T14:57:16Z",
-      "first_seen_at": "2026-12-09T13:53:16Z",
-      "updated_at": "2026-12-09T13:53:16Z",
-      "format": "article",
-      "topics": [
-        "Prediction markets"
-      ],
-      "summary": "Polymarket newsletter: FIGHT DIRTY. Publisher commentary; forecasts are attributed claims, not verified probabilities.",
-      "analysis": {
-        "key_takeaway": "The open portion of Polymarket's interview outlines David Faris's case for institutional reforms; it does not show which proposals he thinks can pass.",
-        "text": "Faris frames Senate representation and election rules as structural disadvantages for Democrats and discusses changes he would pursue through ordinary legislation. These are his views, not an announced party agenda.",
-        "basis": "Read the unrestricted opening of the original interview. The answer about what is viable after the midterms starts before the subscription prompt but is cut off.",
-        "rationale": "The preview is enough to identify the guest's argument, but not to assess the political feasibility of his proposals.",
-        "worth_reading": "skim",
-        "scope": "excerpt",
-        "confidence": "low",
-        "content_hash": "c932f316e6f05d7b130ebca860c9d4213c904d06366e9acfa093b76aaf22a9f3",
-        "source_urls": [
-          "https://news.polymarket.com/p/fight-dirty"
-        ],
-        "reviewed_at": "2026-12-09T13:54:51Z",
-        "evidence": [
-          {
-            "url": "https://news.polymarket.com/p/fight-dirty",
-            "published_at": null,
-            "retrieved_at": "2026-12-09T13:54:04Z",
-            "content_hash": "fdaf416d8a0b3a5173d1bdb9c851af51ca6aa4743ebe474a562115dee277c8ae",
-            "scope": "excerpt"
-          }
-        ]
-      },
-      "provenance_hash": "e9f39d37517d85b1cc07a42c6b6c92df40218eab16223dfc5a7ea614f90d0fde",
-      "content_hash": "c932f316e6f05d7b130ebca860c9d4213c904d06366e9acfa093b76aaf22a9f3"
-    },
-    {
       "id": "wall-4a115e8e8b75797975cb6413",
       "section": "sports",
       "source_id": "thinking-basketball",
@@ -2138,72 +2196,6 @@
       "provenance_hash": "df31529b9d6eb903e012ebdf3922f78968a77897eeeccff89b382503e9e7ee56",
       "duration": "9:39",
       "content_hash": "ed00aee7491ce4e6a014e71fbd70064be7591f13b8a90ec1f6bf85d021a3736a"
-    },
-    {
-      "id": "wall-72962291d53fe516b82b0a93",
-      "section": "sports",
-      "source_id": "sixers-highlights",
-      "title": "Game Highlights: Sixers Beat The Grizzlies in First Night of a Back-to-Back",
-      "url": "https://www.youtube.com/watch?v=dtvg4LBNhP4",
-      "published_at": "2026-12-02T03:02:27Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "video",
-      "topics": [
-        "NBA",
-        "Sixers",
-        "Highlights"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The sampled team-highlight captions describe short playing stints, a LeBron touch pass and a late Maxey takeaway. They provide moments to inspect, not enough evidence for a full-game tactical assessment or independently verified box score.",
-        "key_takeaway": "The selected commentary points to passing and transition sequences in the Sixers recap. Highlights and six caption segments cannot establish whether those patterns held across the full game.",
-        "rationale": "Skim the cited sequences if following the Sixers. The score, complete game flow and quality of the footage were not independently reviewed.",
-        "worth_reading": "skim",
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "video_citations": [
-          {
-            "start_seconds": 3,
-            "end_seconds": 13,
-            "note": "Commentary discusses short substitution stints as LeBron starts scoring. This excerpt does not establish a full rotation pattern."
-          },
-          {
-            "start_seconds": 282,
-            "end_seconds": 290,
-            "note": "The call describes a LeBron touch pass ahead to Barlow. The visual execution was not reviewed."
-          },
-          {
-            "start_seconds": 544,
-            "end_seconds": 562,
-            "note": "Commentary describes late defensive adjustment and a Maxey takeaway into a foot race. Auto-captions garble names; no final score is inferred."
-          }
-        ],
-        "basis": "Partial English auto-caption review using the exact original YouTube transcript control. Six of 94 available segments: 0:03–0:13, 4:42–4:50 and 9:04–9:22 of 9:58. Eighty-eight segments were not read. The original date is December 2 UTC; no game-date or final-score inference comes from that timestamp. No footage or audio reviewed. Auto-captions misrender names and terminology. Raw transcript text was not retained; hashes cover the selected text only. Creator claims are attributed, not independently verified research.",
-        "reviewed_at": "2026-12-02T13:29:05.316993+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=dtvg4LBNhP4"
-        ],
-        "content_hash": "1937671554b260ef25248bf65d10bd8d09b1f083b745952dbd257ca257b4764b",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=dtvg4LBNhP4",
-            "published_at": "2026-12-02T03:02:27Z",
-            "retrieved_at": "2026-12-02T13:25:18.829Z",
-            "content_hash": "d7986fc61f674d39d961464b77edfa4d5a7ba5b05ac393c5e85e3ddaf8e4eec3",
-            "scope": "partial_transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=dtvg4LBNhP4",
-            "published_at": "2026-12-02T03:02:27Z",
-            "retrieved_at": "2026-12-02T13:25:17.355Z",
-            "content_hash": "7edacf6b8a15558b5e309d16f3f6093e21e3100624ca1bedb77d13936ba122b6",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "0ae10521d22da102514d48ad579ae987887e6f7f303353787105a724c877872e",
-      "content_hash": "1937671554b260ef25248bf65d10bd8d09b1f083b745952dbd257ca257b4764b"
     },
     {
       "id": "wall-4c5d7f3f8fdc0b74e2bd8659",
@@ -3350,71 +3342,6 @@
       },
       "provenance_hash": "6c00d557269a730d04df2e13f9911b634f89cbf3680dacced6128e1dfc54d305",
       "content_hash": "0864265a8fa2c86346c0fda1b8cb901467c29a5b0e530336a0e471592dcbf9c5"
-    },
-    {
-      "id": "wall-8c6f3d64a957d3e81a657799",
-      "section": "markets",
-      "source_id": "tevis-investing",
-      "title": "Jensen Huang's NVIDIA COMEBACK Just Got WAY More COMPLICATED...",
-      "url": "https://www.youtube.com/watch?v=QkL3QHYWgHI",
-      "published_at": "2026-11-16T15:37:50-08:00",
-      "first_seen_at": "2026-11-17T13:11:13Z",
-      "updated_at": "2026-11-17T13:11:13Z",
-      "format": "video",
-      "topics": [
-        "Markets",
-        "Company analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "Tevis argues that governance and export-control uncertainty could affect supplier financing and GPU allocation for smaller AI builders. These are attributed scenarios and reported claims, not independently established financing cuts, order cancellations or NVIDIA earnings results.",
-        "key_takeaway": "Tevis’s useful question is whether more cautious supplier financing would constrain neocloud expansion. The video offers a scenario, not evidence that funding or GPU orders have actually been cut.",
-        "rationale": "Skim the financing and governance sections for risks to test against filings and the coming earnings call. Personal allegations, forecast revisions and sentiment claims are not independent financial evidence.",
-        "basis": "Full available English auto-caption transcript read through the original YouTube transcript control: 124 segments, 0:00–16:04 of 16:10. November 16 pre-earnings commentary, not a review of November 17 results. Names and numbers may be mistranscribed; claims, allegations and forecasts were not independently verified. No footage reviewed. Sponsored trading segment 13:34–14:20 is not recommended or acted on.",
-        "video_citations": [
-          {
-            "start_seconds": 418,
-            "end_seconds": 440,
-            "note": "Tevis distinguishes a shareholder pressure campaign from board authority to appoint a CEO; the legal claim was not independently checked."
-          },
-          {
-            "start_seconds": 493,
-            "end_seconds": 583,
-            "note": "The creator explains a possible supplier-financing and GPU-allocation constraint for neoclouds; no actual funding withdrawal is established here."
-          },
-          {
-            "start_seconds": 860,
-            "end_seconds": 892,
-            "note": "Tevis discusses a reported accelerator-spending forecast reduction; a forecast revision is not measured customer spending."
-          }
-        ],
-        "worth_reading": "skim",
-        "scope": "transcript",
-        "confidence": "medium",
-        "reviewed_at": "2026-11-17T13:15:30.434828+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=QkL3QHYWgHI"
-        ],
-        "content_hash": "87097026914d225f9de703af57c67ecd3b3ca0e03c4593b19d410beb21ef7dee",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=QkL3QHYWgHI",
-            "published_at": "2026-11-16T15:37:50-08:00",
-            "retrieved_at": "2026-11-17T13:13:20.611Z",
-            "content_hash": "d2392894369a7eb502d7c6569ce8fb2d3ca47109dbc02750309a834d83b1f080",
-            "scope": "transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=QkL3QHYWgHI",
-            "published_at": "2026-11-16T15:37:50-08:00",
-            "retrieved_at": "2026-11-17T13:13:16.773Z",
-            "content_hash": "4a08dee7a5863cc899deb51df2a8754cb9a4f4ebda5f445f0b2a2fa3143a4c39",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "ef873798b07fe4e978d914fe9d5bbad9a68d0069f7038e3283f7a33439c23921",
-      "content_hash": "87097026914d225f9de703af57c67ecd3b3ca0e03c4593b19d410beb21ef7dee"
     },
     {
       "id": "wall-5980ba4051079c26c03370c3",
