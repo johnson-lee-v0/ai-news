@@ -1,13 +1,244 @@
 {
-  "reviewed_at": "2026-12-16T13:59:17.976158+00:00",
-  "headline": "Oracle details supplier financing, AWS adds a laser supply deal, and AIB reports first release of prepaid rent",
+  "reviewed_at": "2026-12-17T13:40:46.920582+00:00",
+  "headline": "TeraWulf prices Kentucky notes and starts contracted New York rent",
   "bullets": [
-    "Oracle detailed a $15.7B supplier credit option with nothing outstanding on Nov. 30.",
-    "STMicroelectronics disclosed a second AWS commercial engagement for optical lasers.",
-    "AIB reports an initial Nebius prepaid-rent escrow release, amount undisclosed."
+    "Kentucky’s $5.25B face-value notes priced at 10.25%; the offering has not been confirmed closed.",
+    "TeraWulf says 168 MW is in commercial service in New York and now earns contracted rent.",
+    "Accenture’s bookings rose while actual quarterly cash fell; the Bank of England held at 4%."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "terawulf-raylan-secured-notes-pricing-20261216",
+      "source_id": "terawulf-raylan-sec-pricing-20261216",
+      "source_name": "TeraWulf · SEC Exhibit 99.1, Raylan pricing",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
+      "reviewed_at": "2026-12-17T13:40:46.920457+00:00",
+      "published_at": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "TeraWulf prices $5.25B of Kentucky notes at 10.25%",
+      "rank": 99,
+      "entities": [
+        "TeraWulf",
+        "Raylan Finance",
+        "Anthropic"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure",
+        "energy"
+      ],
+      "observation": "Raylan priced $5.25B face amount of 2031 secured notes at a 10.25% coupon and 97.5 issue price. The December 28 close remains conditional.",
+      "summary": "A signed letter allocates 8.5625 percentage points of annual interest to TeraWulf and 1.6875 to Anthropic, the campus tenant. This allocation does not reduce the stated coupon or prove payments already made.",
+      "implication": "The financing now has a measurable cost and a tenant sharing mechanism. The issue discount adds to cost; net proceeds, uses and delivery still matter.",
+      "counterevidence": "S&P’s preliminary BB-minus analysis describes a 401 MW computing campus and conditional Google support that is separate from New York. It does not remove the cost of completion or establish funded cash.",
+      "confirms": "Check issuer or indenture confirmation of closing, actual proceeds, restricted uses or escrow release, then certifications for tenant rent and effective credit support.",
+      "refutes": "A delayed close, higher cash needs or delivery delay would weaken the case that the issuance covers the planned build.",
+      "uncertainty": "The disclosed interest allocation is not the entire financing cost. No financial close, cash receipt, commissioned Kentucky megawatts or paid rent was verified at cutoff.",
+      "report_period": "Dec. 16 pricing filing (22:06:54 UTC), prior same-size Dec. 14 plan. Expected close Dec. 28 is conditional.",
+      "highlights": [
+        {
+          "title": "The same face amount now has a price",
+          "observation": "Raylan priced the $5.25B notes with a 10.25% coupon at 97.5.",
+          "implication": "Do not count this as closed or add the size to the prior proposed issue.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
+          "source_date": "2026-12-16",
+          "claim_type": "SEC Exhibit 99.1, pricing."
+        },
+        {
+          "title": "Dec. 14 was a proposal",
+          "observation": "The launch already named the amount and the 20-year Anthropic lease.",
+          "implication": "Do not treat pricing as a second independent financing.",
+          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-078720/tectonic-exx993pressrelease.htm",
+          "source_date": "2026-12-14",
+          "claim_type": "Original issuer filing."
+        },
+        {
+          "title": "Credit support is conditional",
+          "observation": "S&P’s preliminary analysis distinguishes project completion from future tenant-default support.",
+          "implication": "New York operations do not activate the Kentucky support.",
+          "source_url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3678177",
+          "source_date": "2026-12-16",
+          "claim_type": "Independent preliminary credit analysis."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The financing now has a measurable cost and a tenant sharing mechanism. The issue discount adds to cost; net proceeds, uses and delivery still matter.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The filed pricing evidence is decisive; the earlier launch repeated the same face amount but left cost and conditions open.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-17T13:40:46.920457+00:00",
+        "content_hash": "7b50431ef59005adc4d39e02e81fb941f1b659465aa4a12cbc051a7ffae8f5a2"
+      }
+    },
+    {
+      "id": "terawulf-lake-mariner-cb4-delivery-20261216",
+      "source_id": "terawulf-lake-mcb4-issuer-20261216",
+      "source_name": "TeraWulf · Lake Mariner CB-4 commercial delivery",
+      "source_role": "primary",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
+      "reviewed_at": "2026-12-17T13:40:46.920494+00:00",
+      "published_at": "2026-12-16",
+      "event_date": "2026-12-16",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "TeraWulf puts 168 MW into commercial service at Lake Mariner",
+      "rank": 98,
+      "entities": [
+        "TeraWulf",
+        "Fluidstack",
+        "Anthropic",
+        "Google"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "infrastructure",
+        "energy"
+      ],
+      "observation": "TeraWulf says all four 42 MW CB-4 halls in New York entered commercial service and started earning contracted rent, taking revenue-generating capacity at Lake Mariner to 270 MW.",
+      "summary": "TeraWulf says the milestone made an additional $1.2B of Google credit support effective, about $1.8B total at Lake Mariner. CB-4 supports Anthropic workloads under a Fluidstack lease.",
+      "implication": "This is delivered infrastructure and lease commencement, not merely signed capacity. The roughly $500M is average annual contracted lease revenue across the campus’s operating halls, not reported collections.",
+      "counterevidence": "The 438 MW and approximately $700M targeted after CB-5 are future expectations. Google support is a credit enhancement, not new cash or protection for the separate Kentucky offering.",
+      "confirms": "In the next filing, check recognized rental revenue and operating cash, and whether CB-5 reaches service by the issuer’s Q1 2027 target.",
+      "refutes": "Weak conversion from contracted rent into actual operating cash or a CB-5 delay would temper the read-through to other sites.",
+      "uncertainty": "Rack utilization, realized collections, independent operating records and performance at other sites are not established by this release.",
+      "report_period": "Issuer announcement of December 16, 2026; reference design demonstrated at Lake Mariner rather than Kentucky.",
+      "highlights": [
+        {
+          "title": "Four halls are in commercial service",
+          "observation": "CB-4 adds 168 MW of critical IT capacity and commenced rent.",
+          "implication": "This is actual delivery evidence, not a booking or future projection.",
+          "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
+          "source_date": "2026-12-16",
+          "claim_type": "Issuer release."
+        },
+        {
+          "title": "Support is not cash",
+          "observation": "An extra $1.2B of Lake Mariner credit support became effective.",
+          "implication": "Keep it separate from collected rent, realized collateral changes and conditional Kentucky support.",
+          "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
+          "source_date": "2026-12-16",
+          "claim_type": "Issuer release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "This is delivered infrastructure and lease commencement, not merely signed capacity. The roughly $500M is average annual contracted lease revenue across the campus’s operating halls, not reported collections.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Separate in-service contracted IT capacity from the issuer’s average lease run-rate and credit support.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-17T13:40:46.920494+00:00",
+        "content_hash": "9851ac1c6f380694b3d4b779cf2a0481b25c66c3187529d90f3fc5b84fc68835"
+      }
+    },
+    {
+      "id": "accenture-fy27q1-bookings-cash-20261217",
+      "source_id": "accenture-fy27q1-sec-20261217",
+      "source_name": "Accenture · SEC fiscal Q1 earnings exhibit",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "reviewed_at": "2026-12-17T13:40:46.920518+00:00",
+      "published_at": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Accenture grows bookings and sales, but quarterly free cash flow falls",
+      "rank": 91,
+      "entities": [
+        "Accenture"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "applications"
+      ],
+      "observation": "Accenture reported $19.44B of fiscal Q1 revenue (+5% in local currency) and $21.45B of bookings (+4% local currency). Free cash flow was $0.78B versus $1.51B.",
+      "summary": "Revenue remained within its previous $18.95B–$19.60B range. GAAP margin was 17.2%, up 190 basis points reported but only 20 against the prior adjusted comparison.",
+      "implication": "This shows client services demand and modest adjusted margin progress, not a measured contribution from AI or a matching increase in cash.",
+      "counterevidence": "Full-year local-currency revenue growth of 3–6% and FCF of $11–$11.8B were unchanged. The reported EPS guidance adjustment reflects currencies, not a reduction to the ex-FX guide.",
+      "confirms": "Check conversion of bookings to recognized sales, repeat AI work with separately disclosed outcomes if available, and recovery of realized cash.",
+      "refutes": "Continued cash shortfalls alongside bookings or weak services conversion would undercut the strongest reading of demand.",
+      "uncertainty": "This release does not isolate realized AI-specific revenue or cash; quarterly cash differences may not describe the full-year trend.",
+      "report_period": "Fiscal first quarter ended Nov. 30; original release Dec. 17.",
+      "highlights": [
+        {
+          "title": "Bookings and cash moved differently",
+          "observation": "Local-currency bookings grew while free cash flow fell.",
+          "implication": "Do not interpret orders as cash or as AI-specific deployment.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+          "source_date": "2026-12-17",
+          "claim_type": "Issuer SEC release."
+        },
+        {
+          "title": "Compare with the issuer’s previous guide",
+          "observation": "Quarter revenue landed inside the prior company range.",
+          "implication": "Market reaction is separate from performance versus the company’s assumptions.",
+          "source_url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/accentures-fourth-quarter-fiscal-2026-earnings-release.pdf",
+          "source_date": "2026-10-01",
+          "claim_type": "Prior issuer release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "This shows client services demand and modest adjusted margin progress, not a measured contribution from AI or a matching increase in cash.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Quarter bookings, growth and operating margin are aggregate; compare them with achieved cash and unchanged guidance.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-17T13:40:46.920518+00:00",
+        "content_hash": "6b1d590ef9198c669cf0728cd849bfc88ed8ce7768dba3933a5fee08516de56a"
+      }
+    },
+    {
+      "id": "uk-boe-dec2026-hold-20261217",
+      "source_id": "boe-dec2026-bank-rate-decision-20261217",
+      "source_name": "Bank of England · December decision and minutes",
+      "source_role": "primary",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "reviewed_at": "2026-12-17T13:40:46.920536+00:00",
+      "published_at": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Bank of England holds at 4% in a 5–4 vote",
+      "rank": 83,
+      "entities": [
+        "Bank of England"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy"
+      ],
+      "observation": "The committee held Bank Rate at 4%; four members preferred a 25-basis-point increase. Bank staff’s expected mid-2027 UK CPI peak fell to about 4% from about 5%.",
+      "summary": "November headline UK CPI was 3.6%; services CPI was 3.7%. The committee said another hike in February remained possible.",
+      "implication": "The softer inflation projection may ease some pressure, but the split and persistent services inflation do not establish an easing turn.",
+      "counterevidence": "Staff’s mid-2027 inflation projection is not the interest-rate forecast. The median market-participant survey indicated a 4.5% Bank Rate peak before the meeting.",
+      "confirms": "Watch actual energy-price transmission, services inflation and pay data, as well as the next decision.",
+      "refutes": "Persistent services strength or renewed energy pressure could reverse the improvement in the projection.",
+      "uncertainty": "Neither Bank staff estimates nor market surveys establish a future policy decision.",
+      "report_period": "December committee meeting ended Dec. 16; original publication Dec. 17.",
+      "highlights": [
+        {
+          "title": "Hold does not rule out a hike",
+          "observation": "Four members supported a rate increase and the minutes keep February open.",
+          "implication": "Keep 4% policy and the separate projected 4% CPI peak distinct.",
+          "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "source_date": "2026-12-17",
+          "claim_type": "Central bank minutes."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The softer inflation projection may ease some pressure, but the split and persistent services inflation do not establish an easing turn.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The actual vote, CPI projection and survey-based future rate path are different inputs.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-17T13:40:46.920536+00:00",
+        "content_hash": "d3f1421bab3215e1ddb4837870444dd8b60a5a0a784ead16a197967439908744"
+      }
+    },
     {
       "id": "oracle-fy27q2-cash-conversion-20261214",
       "source_id": "oracle-fy27q2-10q-financing-20261215",
@@ -1387,119 +1618,6 @@
       }
     },
     {
-      "id": "aws-rubin-ga-20261201",
-      "title": "NVIDIA says Rubin is generally available on AWS; paid use is the next test",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "published_at": "2026-12-01",
-      "event_date": "2026-12-01",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
-      "source_id": "nvidia-aws-rubin-ga-20261201",
-      "source_name": "NVIDIA · AWS Rubin availability",
-      "source_role": "primary",
-      "lens": "capacity",
-      "relevance": "material",
-      "rank": 65,
-      "entities": [
-        "NVIDIA",
-        "Amazon"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "observation": "NVIDIA says EC2 P7-VeraRubin UltraServers and P7-Rubin instances became generally available December 1. AWS lists these product configurations on its public site.",
-      "summary": "A stated customer-access milestone, not a disclosed utilization or cash result.",
-      "implication": "Broader cloud access can turn shipped systems into billable workloads. Customer usage, availability by region and cash returns remain separate tests.",
-      "beneficiaries": "NVIDIA and AWS if customers use the new systems profitably; model developers if realized performance lowers task costs.",
-      "risks": "Limited regional capacity, migration costs and weak paid utilization could prevent hardware availability from producing attractive returns.",
-      "counterevidence": "AWS publishes specific P7 configurations and reservation/get-started paths; this is stronger evidence of a product rollout than an undated roadmap alone.",
-      "confirms": "Verified regional availability, paying workloads and disclosed utilization, pricing or collections.",
-      "refutes": "Access delays, poor workload economics or weak repeat usage.",
-      "uncertainty": "No account or reservation test was performed. Regions, deployed fleet size, occupancy, paid usage and revenue were not verified. Performance figures are vendor claims and are not needed for this conclusion.",
-      "claim_type": "NVIDIA general-availability statement, corroborating AWS product documentation; financial implications are analysis.",
-      "report_period": "December 1 rollout announcement; distinct August 26 expansion plan for 2027–28.",
-      "source_date_note": "NVIDIA article is dated December 1. The AWS product page is undated, accessed December 2; no publication date is invented for it.",
-      "access_note": "Full public NVIDIA article and historical expansion release read. AWS product descriptions/tables reviewed at https://aws.amazon.com/ec2/instance-types/p7/ without signing in, reserving capacity or testing a workload.",
-      "highlights": [
-        {
-          "title": "The two-million-GPU plan is older and still prospective",
-          "observation": "The August 26 release planned two million additional GPUs across AWS in 2027–28.",
-          "implication": "Do not count it as a new December commitment or as GPUs already delivered.",
-          "source_url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-          "source_date": "2026-08-26",
-          "claim_type": "Historical issuer plan, not completed deployment."
-        }
-      ],
-      "publication_note": "Separate from Azure preview and prior AWS earnings/Quick coverage. Hardware access does not establish downstream model profitability.",
-      "reading_review": {
-        "key_takeaway": "Broader cloud access can turn shipped systems into billable workloads. Customer usage, availability by region and cash returns remain separate tests.",
-        "worth_reading": "skim",
-        "rationale": "A dated cloud-access milestone is useful; utilization and financial returns are still undisclosed.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
-        "content_hash": "4d6f15319723f9872d8230ab6737261ff41ff2adbf86b3f5cb55b4419fff0f2a"
-      }
-    },
-    {
-      "id": "core-scientific-bridge-draw-20261130",
-      "title": "Core Scientific draws $925m; the bridge still needs a longer funding solution",
-      "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
-      "published_at": "2026-11-30",
-      "event_date": "2026-11-23",
-      "date_kind": "filing_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-      "source_id": "core-scientific-bridge-8k-20261130",
-      "source_name": "Core Scientific · financing filing",
-      "source_role": "primary",
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 63,
-      "entities": [
-        "Core Scientific",
-        "Morgan Stanley"
-      ],
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The filing confirms $925m borrowed November 23 under a $1.125bn bridge; the remaining $200m is conditional.",
-      "summary": "Actual financing cash, with a 364-day maturity; not revenue or completed capacity.",
-      "implication": "The draw can support construction before tenant cash arrives. Refinancing and accepted delivery still determine whether the funding gap closes.",
-      "beneficiaries": "Core Scientific and project suppliers if the borrowed funds support timely completion.",
-      "risks": "The initial SOFR-plus-3.5% margin rises over time. Parent/subsidiary guarantees and first-priority liens on substantially all borrower/guarantor assets, subject to exceptions, leave risk beyond an isolated project.",
-      "counterevidence": "A disclosed draw is stronger than an undrawn commitment. Management still expects project bonds in early 2027; those bonds are not yet completed financing.",
-      "confirms": "Completed longer-term funding, accepted facilities and collected customer revenue.",
-      "refutes": "Refinancing delays, covenant pressure or construction delays despite new borrowing.",
-      "uncertainty": "No new customer utilization or amount actually spent is established. Further draws require specified conditions, including a $3bn market-capitalization threshold.",
-      "claim_type": "Filed financing terms and issuer draw confirmation; implications are analysis.",
-      "report_period": "November 23 financing event; November 30 filing and release.",
-      "source_date_note": "December 1 discovery does not change the November 23 event or November 30 publication date.",
-      "access_note": "Complete 8-K summary read on the issuer-hosted public filing. Underlying Exhibit 10.1 agreement not reviewed; ordinary HTTP200 source response hashed without retaining raw text.",
-      "highlights": [
-        {
-          "title": "Borrowed cash is not permanent funding",
-          "observation": "The November 30 release says project bonds are expected in early 2027.",
-          "implication": "Watch completed refinancing before treating this short bridge as a durable capital solution.",
-          "source_url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/novemberfinancingfacilit.htm",
-          "source_date": "2026-11-30",
-          "claim_type": "Management financing expectation; not a closed bond issue."
-        }
-      ],
-      "publication_note": "Distinct primary financing update; no duplicate of Applied Digital or CoreWeave financing and no model of customer profitability.",
-      "reading_review": {
-        "key_takeaway": "The draw can support construction before tenant cash arrives. Refinancing and accepted delivery still determine whether the funding gap closes.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Concrete financing and delivery distinctions; remaining evidence gaps are explicit.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-        "content_hash": "29efd0146481b24cccc6bacee4ffe54ceaf9c8c986be6e1400044f483a8eb8a6"
-      }
-    },
-    {
       "id": "hut8-ai-lease-20261201",
       "title": "Hut 8 signs an AI lease; energized power still needs the compute buildout",
       "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
@@ -1553,120 +1671,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
         "content_hash": "373ac4263fd590ef6d3ce9f3f2a70744409472e169bd587d2906933babd23f15"
-      }
-    },
-    {
-      "id": "aws-quick-productivity-20261130",
-      "title": "AWS announces office tools; paid customer adoption remains the test",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "published_at": "2026-11-30",
-      "event_date": "2026-11-30",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-      "source_id": "aws-quick-tools-20261130",
-      "source_name": "Amazon · AWS Quick",
-      "source_role": "primary",
-      "lens": "demand",
-      "relevance": "material",
-      "rank": 61,
-      "entities": [
-        "Amazon",
-        "Microsoft",
-        "Google",
-        "HP"
-      ],
-      "ai_layers": [
-        "models",
-        "applications"
-      ],
-      "observation": "Amazon announced Quick Docs, Sheets and Slides. Docs customer preview starts in December 2026; Sheets and Slides follow in January 2027.",
-      "summary": "A new application offering, not broad availability or proven paid demand.",
-      "implication": "Embedding agents in everyday files could expand usage; subscriptions, retention and cost per completed task determine whether that becomes durable revenue.",
-      "beneficiaries": "AWS and business users if adoption and measurable savings follow.",
-      "risks": "Reliability, governance, switching costs and inference spending.",
-      "counterevidence": "Amazon reports over 150,000 internal monthly users of the technology behind Docs; internal use is not paid external adoption.",
-      "confirms": "Preview delivery, paying cohorts, renewals and independently measured productivity.",
-      "refutes": "Delayed access, weak repeat use or costs exceeding productivity gains.",
-      "uncertainty": "No new paid-seat, incremental-revenue or margin metric is established by these announcements.",
-      "claim_type": "Issuer product roadmap and internal-use claim; commercial implications are analysis.",
-      "report_period": "Product announcements; no new financial reporting period.",
-      "source_date_note": "Docs notice November 29; broader announcement November 30. Registration does not mean access has begun for every applicant.",
-      "access_note": "Relevant primary indexed excerpts read; not a complete article review. Direct HTTP200 response hashed; web-reader open failed and a separate normal browser locator timed out. No complete article or product demonstration review claimed.",
-      "highlights": [
-        {
-          "title": "Preview access is conditional",
-          "observation": "The November 29 Docs notice invites administrators to register; accepted applicants receive access starting in December.",
-          "implication": "Track actual access and paid conversion before inferring general availability.",
-          "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
-          "source_date": "2026-11-29",
-          "claim_type": "Issuer preview-access terms; implication is analysis."
-        }
-      ],
-      "publication_note": "New source-backed application roadmap; no replacement of prior Amazon earnings or inference of infrastructure utilization.",
-      "reading_review": {
-        "key_takeaway": "Embedding agents in everyday files could expand usage; subscriptions, retention and cost per completed task determine whether that becomes durable revenue.",
-        "worth_reading": "skim",
-        "rationale": "Useful dated operating milestone to track; financing and paid-return evidence remain incomplete.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-        "content_hash": "78c9e61be49c89af9f9c7b6570df0e02d18b75c8d25f5ecc441a51859c5c4a6e"
-      }
-    },
-    {
-      "id": "microchip-pmcs-plan-20261129",
-      "title": "Microchip plans a data-center carve-out; financing remains ahead",
-      "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
-      "published_at": "2026-11-29",
-      "event_date": "2026-11-29",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-      "source_id": "microchip-pmcs-plan-20261129",
-      "source_name": "Microchip · DCS separation plan",
-      "source_role": "primary",
-      "lens": "funding",
-      "relevance": "material",
-      "rank": 62,
-      "entities": [
-        "Microchip",
-        "PMC Solutions"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "Microchip plans standalone PMC Solutions operations from April 1, 2027 and a conditional IPO within 12–18 months, retaining at least 80%.",
-      "summary": "A proposed capital-market route, not completed funding.",
-      "implication": "Separate reporting could clarify data-center economics; an IPO may fund growth but its proceeds, valuation and execution remain unknown.",
-      "beneficiaries": "PMCS and Microchip if greater focus and capital access improve operating returns.",
-      "risks": "Market conditions, separation costs, customer retention and order cancellations.",
-      "counterevidence": "Microchip improved its consolidated December-quarter sales outlook, but this is guidance rather than reported unit cash generation.",
-      "confirms": "Standalone operations, disclosed unit margins/cash, an IPO filing and completed financing.",
-      "refutes": "Delayed separation, weak orders or expensive funding undermine the plan.",
-      "uncertainty": "No IPO amount or unit financials disclosed. The November 30 call was not reviewed.",
-      "claim_type": "Issuer plan and financial guidance; implications are analysis.",
-      "report_period": "Fiscal Q3 ending December 31, 2026 guidance; prospective standalone operations.",
-      "source_date_note": "Issuer release dated November 29; November 30 media coverage does not reset that date.",
-      "access_note": "Complete issuer release read through public web reader and normal HTTP200 response hashed. November 30 conference call and SEC filings not reviewed.",
-      "highlights": [
-        {
-          "title": "Forecast improves, cash remains unreported",
-          "observation": "December-quarter net-sales guidance is now down 1% to up 1% sequentially, the upper half of the prior range.",
-          "implication": "A firmer company-wide forecast does not isolate AI demand or prove PMCS self-funding.",
-          "source_url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
-          "source_date": "2026-11-29",
-          "claim_type": "Management guidance; no realized revenue or cash claim."
-        }
-      ],
-      "publication_note": "New planned corporate action versus the preserved archive; no funded debt, equity or revenue edge added.",
-      "reading_review": {
-        "key_takeaway": "Separate reporting could clarify data-center economics; an IPO may fund growth but its proceeds, valuation and execution remain unknown.",
-        "worth_reading": "skim",
-        "rationale": "Useful dated operating milestone to track; financing and paid-return evidence remain incomplete.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-        "content_hash": "cb527a95524289606e4e22165dbf79f560a474236550587f7566cf46b6473c5e"
       }
     }
   ],
@@ -3331,76 +3335,6 @@
       "access_note": "Full filing text read through public web reader. Earliest report dateNovember 18; filing/signatureNovember 23. Reader receipt and hash retained; no original-byte download claimed."
     },
     {
-      "id": "aws-quick-tools-20261130",
-      "name": "Amazon · AWS Quick productivity tools",
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "role": "primary",
-      "source_date": "2026-11-30",
-      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-      "topics": [
-        "applications",
-        "models"
-      ],
-      "quality_note": "Issuer product claims and roadmap; no paid-adoption or return metric established.",
-      "access_note": "Relevant primary indexed excerpts read; not a complete article review. Direct HTTP200 response hashed; web-reader open failed and a separate normal browser locator timed out. No complete article or product demonstration review claimed."
-    },
-    {
-      "id": "aws-quick-docs-preview-20261129",
-      "name": "AWS · Quick Docs preview access",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
-      "role": "primary",
-      "source_date": "2026-11-29",
-      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-      "topics": [
-        "applications"
-      ],
-      "quality_note": "Preview registration and planned access, not general availability.",
-      "access_note": "Short official news-item text read through public indexed source; direct HTTP200 response hashed. No product login or trial."
-    },
-    {
-      "id": "microchip-pmcs-plan-20261129",
-      "name": "Microchip · proposed DCS separation and guidance",
-      "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
-      "role": "primary",
-      "source_date": "2026-11-29",
-      "reviewed_at": "2026-11-30T13:32:12.257006+00:00",
-      "topics": [
-        "chips",
-        "funding",
-        "earnings"
-      ],
-      "quality_note": "Issuer intention and forecast; no completed separation or IPO.",
-      "access_note": "Complete issuer release read through public web reader and normal HTTP200 response hashed. November 30 conference call and SEC filings not reviewed."
-    },
-    {
-      "id": "core-scientific-bridge-8k-20261130",
-      "name": "Core Scientific · November 30 financing 8-K",
-      "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/core-20261123.htm",
-      "role": "primary",
-      "source_date": "2026-11-30",
-      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-      "topics": [
-        "funding",
-        "infrastructure"
-      ],
-      "quality_note": "Filed facility terms and actual initial borrowing; development spending and customer collections are distinct.",
-      "access_note": "Complete 8-K summary read on the issuer-hosted public filing. Underlying Exhibit 10.1 agreement not reviewed; ordinary HTTP200 source response hashed without retaining raw text."
-    },
-    {
-      "id": "core-scientific-bridge-release-20261130",
-      "name": "Core Scientific · bridge financing release",
-      "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000033/novemberfinancingfacilit.htm",
-      "role": "primary",
-      "source_date": "2026-11-30",
-      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-      "topics": [
-        "funding",
-        "infrastructure"
-      ],
-      "quality_note": "Issuer confirms draw; planned project bonds remain forward-looking.",
-      "access_note": "Complete issuer-hosted Exhibit 99.1 read, including risk statement; ordinary HTTP200 response hashed without retaining raw text."
-    },
-    {
       "id": "hut8-ai-lease-header-20261201",
       "name": "Hut 8 · December 1 lease announcement",
       "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
@@ -3494,48 +3428,6 @@
       ],
       "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
       "access_note": "Selected financial and strategic sections, printed pages 11–20, reviewed; full deck and call not reviewed."
-    },
-    {
-      "id": "nvidia-aws-rubin-ga-20261201",
-      "name": "NVIDIA · December 1 Rubin on AWS availability",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "role": "primary",
-      "source_date": "2026-12-01",
-      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
-      "topics": [
-        "chips",
-        "infrastructure"
-      ],
-      "quality_note": "Issuer availability statement, not independently measured fleet utilization or cash.",
-      "access_note": "Full public article read in public web reader."
-    },
-    {
-      "id": "aws-p7-product-undated",
-      "name": "AWS · P7 product specifications",
-      "url": "https://aws.amazon.com/ec2/instance-types/p7/",
-      "role": "primary",
-      "source_date": null,
-      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
-      "topics": [
-        "chips",
-        "infrastructure"
-      ],
-      "quality_note": "Undated public product configurations corroborate the rollout; no regional access, account or workload test.",
-      "access_note": "Full visible public product content reviewed from Why through product tables and getting-started sections; no account, reservation, console or workload test."
-    },
-    {
-      "id": "nvidia-aws-expansion-20260826",
-      "name": "NVIDIA · August 26 AWS expansion plan",
-      "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
-      "role": "primary",
-      "source_date": "2026-08-26",
-      "reviewed_at": "2026-12-02T13:31:14.207536+00:00",
-      "topics": [
-        "chips",
-        "infrastructure"
-      ],
-      "quality_note": "Historical two-million-GPU plan for 2027–28; not new December delivery or funded end demand.",
-      "access_note": "Full public release through forward-looking statements read in public web reader; historical expansion plan."
     },
     {
       "id": "crwv-financing-strategy-20261207",
@@ -4164,6 +4056,104 @@
       ],
       "role": "primary",
       "quality_note": "Prior full-year guidance and Q4 report; old source supports the comparison and is not a new event."
+    },
+    {
+      "id": "terawulf-raylan-sec-pricing-20261216",
+      "name": "TeraWulf · SEC Exhibit 99.1, Raylan pricing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T13:40:46.920333+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original issuer pricing statement in 8-K accepted Dec. 16 at 22:06:54 UTC. Pricing is not a funding close."
+    },
+    {
+      "id": "terawulf-raylan-sec-original-proposal-20261214",
+      "name": "TeraWulf · earlier Raylan intended offering",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-078720/tectonic-exx993pressrelease.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-17T13:40:46.920445+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior intended offering stated the same $5.25B face amount. The coupon, discount and tenant allocation are the change."
+    },
+    {
+      "id": "raylan-sp-preliminary-rating-20261216",
+      "name": "S&P Global Ratings · preliminary Raylan rating",
+      "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3678177",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T13:40:46.920447+00:00",
+      "kind": "ratings_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Preliminary BB-minus credit analysis discusses completion risk and separately conditional Google support, not Kentucky cash or current rent."
+    },
+    {
+      "id": "terawulf-lake-mcb4-issuer-20261216",
+      "name": "TeraWulf · Lake Mariner CB-4 commercial delivery",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T13:40:46.920448+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer reported commercial delivery in New York and differentiated actual operating capacity, hired support and future targets."
+    },
+    {
+      "id": "accenture-fy27q1-sec-20261217",
+      "name": "Accenture · SEC fiscal Q1 earnings exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-17T13:40:46.920449+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Exact Q1 issuer release accepted 11:41:25 UTC. Bookings are not realized revenue and none of these totals measure AI alone."
+    },
+    {
+      "id": "accenture-fy26q4-prior-guide-20261001",
+      "name": "Accenture · prior company guide, fiscal Q4 2026",
+      "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/accentures-fourth-quarter-fiscal-2026-earnings-release.pdf",
+      "source_date": "2026-10-01",
+      "reviewed_at": "2026-12-17T13:40:46.920450+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Previous report gives the range against which to compare quarter revenue; not a current second release."
+    },
+    {
+      "id": "boe-dec2026-bank-rate-decision-20261217",
+      "name": "Bank of England · December decision and minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-17T13:40:46.920451+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Committee decision released Dec. 17 after Dec. 16 meeting. Committee policy rate is not the staff inflation projection."
     }
   ],
   "ledger": [
@@ -7403,29 +7393,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-16T13:59:17.976158+00:00",
+    "reviewed_at": "2026-12-17T13:40:46.920582+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "oracle-fy27q2-cash-conversion-20261214",
-        "what_changed": "Oracle’s filing details up to $15.7B in supplier financing at 5.5%. No loans were outstanding under it as of Nov. 30.",
-        "why_it_matters": "It funds approved equipment if drawn. It is not cash received and should not be added to Oracle’s broader vendor-financing forecast.",
-        "watch_next": "Check actual draws and repayments, then compare gross spending and operating cash against Oracle’s fiscal second-half cash-flow forecast.",
-        "evidence_hash": "17759ed67ff27334baf7945244848251c7625e3c92f77f9b48457f7d844a9b25"
+        "article_id": "terawulf-raylan-secured-notes-pricing-20261216",
+        "what_changed": "TeraWulf priced $5.25B of Kentucky notes at 10.25% and 97.5 cents on the dollar. Closing is expected Dec. 28, not confirmed.",
+        "why_it_matters": "Anthropic agreed to bear 1.6875 points of the annual interest. That shares a cost, not proof of cash received or a finished campus.",
+        "watch_next": "Check the closing, net proceeds and how much cash is restricted. Watch for Kentucky delivery before counting rent or effective Google support.",
+        "evidence_hash": "7b50431ef59005adc4d39e02e81fb941f1b659465aa4a12cbc051a7ffae8f5a2"
       },
       {
-        "article_id": "stm-aws-optical-lasers-20261216",
-        "what_changed": "STMicroelectronics announced a second multiyear, multibillion-dollar AWS deal, this one for optical lasers.",
-        "why_it_matters": "It signals demand for optical links. Payment-linked warrants do not establish recognized revenue, cash or any ordinary shares issued on exercise.",
-        "watch_next": "Look for product qualification, volume shipments and collections. Track warrant vesting separately from the announced supply deal.",
-        "evidence_hash": "8130e91e5b5e68dcb910f47b07161ddd4f122cf3a9087ae75af774c0ffe83ad7"
-      },
-      {
-        "article_id": "aib-nebius-clt1-prepaid-rent-release-20261215",
-        "what_changed": "AIB says it received its first draw on Nebius’s prepaid rent held in escrow for CLT1. It did not disclose the amount.",
-        "why_it_matters": "That is a reported cash release, not completed financing or operating rent. Debt and preferred equity are still being negotiated.",
-        "watch_next": "Check for the financing close and final work order, then service and rent starting separately for each 25 MW hall.",
-        "evidence_hash": "5c8dd864621e19fccab2277f432e57cf8f98645a0d96200637d7c609535e9a95"
+        "article_id": "terawulf-lake-mariner-cb4-delivery-20261216",
+        "what_changed": "TeraWulf says all four New York CB-4 halls, totaling 168 MW, are in commercial service and earning contracted rent.",
+        "why_it_matters": "Delivered capacity is stronger evidence than a lease announcement. The campus’s $500M annual contracted run rate is not cash collected.",
+        "watch_next": "Check reported rental revenue and operating cash, then whether CB-5 enters service by the end of Q1 2027.",
+        "evidence_hash": "9851ac1c6f380694b3d4b779cf2a0481b25c66c3187529d90f3fc5b84fc68835"
       }
     ]
   }
