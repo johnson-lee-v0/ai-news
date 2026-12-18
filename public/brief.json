@@ -1,13 +1,203 @@
 {
-  "reviewed_at": "2026-12-17T13:40:46.920582+00:00",
-  "headline": "TeraWulf prices Kentucky notes and starts contracted New York rent",
+  "reviewed_at": "2026-12-18T14:01:17.474734+00:00",
+  "headline": "Micron’s cash after gross capex rises, and Project Jupiter clears a federal pipeline gate",
   "bullets": [
-    "Kentucky’s $5.25B face-value notes priced at 10.25%; the offering has not been confirmed closed.",
-    "TeraWulf says 168 MW is in commercial service in New York and now earns contracted rent.",
-    "Accenture’s bookings rose while actual quarterly cash fell; the Bank of England held at 4%."
+    "Micron generated $35.0B after gross capital spending, with deposits outside operating cash.",
+    "FERC’s conditional authorization applies to the gas line, not the state microgrid permit or delivered compute.",
+    "The Bank of Japan voted 7–2 to raise the overnight guideline to about 1.5%."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "micron-fy27q1-cash-after-capex-20261217",
+      "source_id": "micron-fy27q1-sec-cash-20261217",
+      "source_name": "Micron · fiscal Q1 SEC earnings exhibit",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "reviewed_at": "2026-12-18T14:01:17.474632+00:00",
+      "published_at": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Micron’s cash after gross capex rises to $35.0B, excluding customer deposits",
+      "rank": 99,
+      "entities": [
+        "Micron"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Micron reported $48.248B of operating cash and $13.210B of gross property and equipment spend: $35.038B after gross capex, up from $32.863B last quarter.",
+      "summary": "Its $13.655B of customer deposits on the cash-flow statement are financing, not included in that measure. The issuer’s $36.515B adjusted free cash flow also includes $1.446B of incentives and $31M of asset sales.",
+      "implication": "Memory operations produced more cash after gross spending without relying on that financing inflow. The 10-Q says nearly all the deposits are scheduled to be returned in 2028–33 when minimum purchases are met.",
+      "counterevidence": "Operating cash at current pricing is not a through-cycle baseline. Management reported roughly 10% sequential DRAM pricing growth and low-20s NAND price growth while NAND bits declined low single digits, alongside higher expected second-half net capex and consumer/export/regulatory risks.",
+      "confirms": "Check operating cash minus gross spend again as memory prices, bits, and mix change. Track customer-deposit repayments separately from operating cash.",
+      "refutes": "Weaker pricing or heavier gross spend that reverses this cash improvement would undermine the positive read-through to recurring earnings.",
+      "uncertainty": "The 10-Q reports $26.69B total customer contract liabilities, distinct from the $26.551B noncurrent balance and the separate $13.78B deposit note figure. The $172B priced obligations are staged and not additive to deposits or guaranteed sales.",
+      "report_period": "Quarter ended December 3, 2026. Earnings December 17 21:01 UTC; 10-Q accepted December 18 00:07:14 UTC.",
+      "highlights": [
+        {
+          "title": "Cash without double-counting the deposits",
+          "observation": "Operating cash less gross capex was $35.038B vs $32.863B. The $13.655B deposit line is financing.",
+          "implication": "Do not subtract deposits again or mix adjusted FCF with simple after-capex cash.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+          "source_date": "2026-12-17",
+          "claim_type": "Issuer SEC cash-flow statement."
+        },
+        {
+          "title": "Nearly all deposits scheduled for return",
+          "observation": "Note 13 says deposits are returned if minimum purchases are met, with nearly all scheduled for 2028–33.",
+          "implication": "The cash supports liquidity today, not permanent margin or unrestricted surplus.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+          "source_date": "2026-12-18",
+          "claim_type": "Filed revenue note."
+        },
+        {
+          "title": "Sustainability depends on pricing and capital spend",
+          "observation": "Management reports much stronger selling prices and expects higher second-half net capex.",
+          "implication": "Recheck operating cash if price gains cool or larger capacity investments arrive.",
+          "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+          "source_date": "2026-12-17",
+          "claim_type": "Issuer prepared remarks."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Memory operations produced more cash after gross spending without relying on that financing inflow. The 10-Q says nearly all the deposits are scheduled to be returned in 2028–33 when minimum purchases are met.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The cash-flow statement makes the deposit classification testable, and Note 13 explains why the separate liquidity advance is not earned cash.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-18T14:01:17.474632+00:00",
+        "content_hash": "c9bda6a36a803047b65fe632dc210820e6ec10a61f8f7db37c2ddb6c5b901497"
+      }
+    },
+    {
+      "id": "ferc-project-jupiter-green-chile-approval-20261217",
+      "source_id": "ferc-green-chile-order-cp26-80-20261217",
+      "source_name": "FERC · Green Chile certificate, CP26-80-000",
+      "source_role": "primary",
+      "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+      "reviewed_at": "2026-12-18T14:01:17.474668+00:00",
+      "published_at": "2026-12-17",
+      "event_date": "2026-12-17",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "FERC clears Project Jupiter’s gas pipeline, not the power plant",
+      "rank": 97,
+      "entities": [
+        "FERC",
+        "Transwestern Pipeline",
+        "Green Chile Ventures",
+        "Oracle",
+        "New Mexico Environment Department"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "FERC granted conditional authority to construct and operate Transwestern’s Green Chile lateral in New Mexico, designed for up to 400,000 dekatherms of gas per day for Project Jupiter.",
+      "summary": "The order identifies Oracle as sponsor of the data center campus. The gas capacity is pipeline design and contracted transport, not delivered gas, power generation or customer-ready computing.",
+      "implication": "The campus’s intended fuel route cleared a federal permit gate. The separate state application for the YGI microgrid was still under review when checked.",
+      "counterevidence": "Certificate conditions and project construction remain. The state draft and its public status are not a final generation permit. This is not Oracle’s already-delivered Abilene capacity.",
+      "confirms": "Check pipeline notices to proceed, New Mexico permit 10883, and later confirmed fuel flow, generation and customer-ready deployment.",
+      "refutes": "Delayed permits, limits on commissioning or lack of qualifying gas transport would weaken evidence of on-schedule compute delivery.",
+      "uncertainty": "No verified operating date, delivered power or paid customer utilization follows from the federal certificate itself.",
+      "report_period": "FERC order and summary Dec. 17, 2026; New Mexico review status checked Dec. 18.",
+      "highlights": [
+        {
+          "title": "Federal lateral, not the microgrid",
+          "observation": "The certificate applies to up to 400,000 Dth/day of gas transport for the named campus.",
+          "implication": "It is one supply-chain gate, not generated electricity.",
+          "source_url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+          "source_date": "2026-12-17",
+          "claim_type": "FERC final certificate."
+        },
+        {
+          "title": "The agency describes intended service",
+          "observation": "FERC says the lateral would supply gas for campus power.",
+          "implication": "This is not a new confirmation of actual flow or a commissioned facility.",
+          "source_url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs",
+          "source_date": "2026-12-17",
+          "claim_type": "FERC dated release."
+        },
+        {
+          "title": "State air authorization is separate",
+          "observation": "Application 10883 for the YGI Microgrid was listed under review.",
+          "implication": "Check final authorization and plant service separately.",
+          "source_url": "https://aqb-cpaur.env.nm.gov/",
+          "source_date": "2026-12-18",
+          "claim_type": "State permitting status."
+        },
+        {
+          "title": "Draft permit is not approval",
+          "observation": "The project notice links a draft permit.",
+          "implication": "Treat draft terms as provisional.",
+          "source_url": "https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/",
+          "source_date": "2026-07-29",
+          "claim_type": "State public notice and draft record."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The campus’s intended fuel route cleared a federal permit gate. The separate state application for the YGI microgrid was still under review when checked.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The certificate and live state docket separate real progress on fuel transport from the approvals and operating milestones that remain.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-18T14:01:17.474668+00:00",
+        "content_hash": "867f53a86358e659335154d420ab209a189e99067fafffbd32649e2204e8e143"
+      }
+    },
+    {
+      "id": "boj-dec2026-hike-20261218",
+      "source_id": "boj-dec2026-policy-statement-20261218",
+      "source_name": "Bank of Japan · monetary policy statement",
+      "source_role": "primary",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "reviewed_at": "2026-12-18T14:01:17.474692+00:00",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Bank of Japan raises its overnight rate guideline to about 1.5%",
+      "rank": 86,
+      "entities": [
+        "Bank of Japan"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "The Bank of Japan voted 7–2 to guide the uncollateralized overnight call rate to about 1.5%, up from about 1.25%.",
+      "summary": "The complementary deposit facility becomes 1.5%, and the basic loan rate 1.75%, effective December 21.",
+      "implication": "Japanese short-term funding policy has tightened; realized borrowing costs, currency movements and positioning are separate questions.",
+      "counterevidence": "A 25-basis-point policy move does not establish forced selling, currency direction or spillovers into AI shares.",
+      "confirms": "Check actual overnight rates, funding spreads and the next official guidance rather than attributing any one stock move to the decision.",
+      "refutes": "Contained spreads or stable funding despite the hike would temper a broader tightening inference.",
+      "uncertainty": "No inference about carry-trade size, FX momentum or market exposure from the policy statement alone.",
+      "report_period": "Dec. 17–18 Policy Board meeting and Dec. 18 original statement.",
+      "highlights": [
+        {
+          "title": "The overnight guideline increased 25 basis points",
+          "observation": "A 7–2 vote set the overnight rate guideline around 1.5%.",
+          "implication": "Subsequent market or currency moves need independent dated evidence.",
+          "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "source_date": "2026-12-18",
+          "claim_type": "Central bank policy statement."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Japanese short-term funding policy has tightened; realized borrowing costs, currency movements and positioning are separate questions.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The policy rate changed; exchange rate and financing moves require separate evidence.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-18T14:01:17.474692+00:00",
+        "content_hash": "ec34c3b7b3c50cc8acdbbb6b81a948080e6d38bdf0702affa717fbb496e66303"
+      }
+    },
     {
       "id": "terawulf-raylan-secured-notes-pricing-20261216",
       "source_id": "terawulf-raylan-sec-pricing-20261216",
@@ -1465,212 +1655,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-10T13:19:56.815251+00:00",
         "content_hash": "986802815ab51ecf91f02981c22575765e8ad9c86cdb818571603d0637600d2c"
-      }
-    },
-    {
-      "id": "amzn-convert-actual-close-20261204",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
-      "source_id": "amzn-convert-close-8k-20261204",
-      "source_name": "Amazon · convertible issuance closing 8-K",
-      "source_role": "primary",
-      "published_at": "2026-12-04",
-      "event_date": "2026-12-04",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-12-09T13:58:05.549792+00:00",
-      "relevance": "material",
-      "title": "Amazon reports closing $13bn convertible; proceeds are not earmarked for AI",
-      "rank": 65,
-      "lens": "funding",
-      "entities": [
-        "Amazon"
-      ],
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "Amazon reported completion on Dec. 4 of a $13bn 0.75% convertible note issuance due 2030. It estimated $12.96bn net after purchaser discounts but before its own offering expenses.",
-      "summary": "The filed pricing release contemplates capped-call costs and broad corporate uses for the remainder. It does not allocate proceeds to a specific AWS, chip, or power project.",
-      "implication": "Unlike a priced offering that has yet to close, this adds real financing flexibility. The low coupon still comes with conversion exposure and does not prove incremental AI spending or returns.",
-      "beneficiaries": "Amazon gains flexibility to fund eligible corporate uses; no specific AWS supplier award follows from the financing.",
-      "risks": "The convert trades a lower coupon for equity-linked exposure; capped-call cost reduces remaining funds. Actual deployment can differ from the stated broad uses.",
-      "counterevidence": "The filing establishes closing, not proceeds earmarked for AWS, booked AI revenue, actual spending or utilization.",
-      "confirms": "Separate disclosed AI allocation, accepted capacity, and paid workload growth would establish an AI-specific link.",
-      "refutes": "Allocation to debt repayment or unrelated corporate uses, or utilization lag, would undermine any claim of immediate AI acceleration.",
-      "uncertainty": "No allocation or exercise of the extra option was verified; the filing’s net figure is an estimate before issuer expenses.",
-      "claim_type": "Issuer’s SEC-filed closing and estimated proceeds; implications are analysis.",
-      "report_period": "Dec. 1 pricing, Dec. 4 closing.",
-      "source_date_note": "Closed Dec. 4 as filed; not a Dec. 9 financing or fresh operational metric.",
-      "access_note": "Read public SEC filing (Item 8.01) and the filed pricing exhibit; no bank records or program-level spending reviewed.",
-      "publication_note": "Corporate convert, not a project loan, GPU commitment, or investment recommendation.",
-      "highlights": [
-        {
-          "title": "Closing versus use of funds",
-          "observation": "Amazon reported the completed $13bn issue, rather than a target date or pricing alone.",
-          "implication": "Do not assume corporate funding equals cash spent on AI or AI revenue.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
-          "source_date": "2026-12-04",
-          "claim_type": "Issuer filed completed financing and estimated net proceeds."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Unlike a priced offering that has yet to close, this adds real financing flexibility. The low coupon still comes with conversion exposure and does not prove incremental AI spending or returns.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the underlying milestones to distinguish confirmed terms from future execution.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-09T13:58:05.549792+00:00",
-        "content_hash": "077526e71a1a6facdfc86854f5121129790c73d8028db7f4fdbd56a076af3ecb"
-      }
-    },
-    {
-      "id": "marvell-q3-fy27-20261201",
-      "title": "Marvell’s data-center sales accelerate; future orders still carry risk",
-      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
-      "published_at": "2026-12-01",
-      "event_date": "2026-12-01",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-      "source_id": "marvell-q3-release-20261201",
-      "source_name": "Marvell · fiscal Q3 2027 results",
-      "source_role": "primary",
-      "lens": "demand",
-      "relevance": "material",
-      "rank": 65,
-      "entities": [
-        "Marvell",
-        "Google"
-      ],
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "Q3 revenue reached $3.1552bn, only $5.2m above the prior $3.15bn midpoint; data-center sales rose 75% year over year to $2.6504bn.",
-      "summary": "Quarterly operating cash flow was $775.5m. The $3.9bn Q4 midpoint remains a forecast.",
-      "implication": "Revenue and company-wide cash generation support the supplier business. Marvell still bears conversion risk: supplier commitments are different from Google’s optional purchase milestones.",
-      "beneficiaries": "Marvell and manufacturing partners as orders become shipped products and collected cash.",
-      "risks": "Demand may fall short of reserved supply. Cancellation can cost money, and customer concentration amplifies changes in spending.",
-      "counterevidence": "Q3 landed near the old midpoint. Non-GAAP gross margin fell to 58.4% from 58.9% sequentially and 59.7% a year earlier, despite revenue growth.",
-      "confirms": "Guidance converted into delivered sales and cash, with inventory and receivables controlled; firm customer orders support supplier spending.",
-      "refutes": "Shipment delays, cancellations, rising inventory or weaker cash conversion would undermine the expected ramp.",
-      "uncertainty": "Data-center revenue includes non-AI products. Consolidated cash flow does not establish AI-only returns or customers’ utilization and profitability. The earnings call remains unreviewed.",
-      "claim_type": "Issuer-reported financial results and contract summaries; guidance and strategic outlook are management expectations; implications are analysis.",
-      "report_period": "Fiscal Q3 2027, three months ended October 31, 2026; Q4 guidance for the quarter ending January 30, 2027.",
-      "source_date_note": "Results published December 1 and reviewed December 2. Prior guide remains dated August 27; Google filing August 19 describes July 29 commercial terms and an August 18 warrant, not new December purchase commitments.",
-      "access_note": "Results and relevant tables, prior guide, selected deck pages and targeted contract summaries reviewed. Official webcast stopped at registration requiring personal details; no audio, prepared remarks or Q&A reviewed. Google excerpt hash and later direct-access failure are distinguished in the evidence receipt.",
-      "highlights": [
-        {
-          "title": "Growth is real; the beat was small",
-          "observation": "Actual revenue was about 0.17% above the prior midpoint and inside the $3.15bn ±5% range.",
-          "implication": "Strong year-over-year growth is different from a large surprise against management’s own forecast.",
-          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm",
-          "source_date": "2026-08-27",
-          "claim_type": "Calculation using reported actual and historical issuer guidance."
-        },
-        {
-          "title": "The next acceleration is still guidance",
-          "observation": "Q4 revenue guidance is $3.9bn ±5%, approximately 23.6% above Q3 at the midpoint.",
-          "implication": "Watch shipments and collections against this dated target; it is not earned revenue.",
-          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
-          "source_date": "2026-12-01",
-          "claim_type": "Management forecast; sequential comparison calculated."
-        },
-        {
-          "title": "Cash generation has a defined scope",
-          "observation": "Q3 operating cash flow of $775.5m less $181.5m PP&E purchases equals $594.0m.",
-          "implication": "This is a consolidated calculation, not company-defined free cash flow or an AI-only cash measure.",
-          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
-          "source_date": "2026-12-01",
-          "claim_type": "Reported quarterly cash-flow rows and arithmetic."
-        },
-        {
-          "title": "Supplier obligations are not customer backlog",
-          "observation": "At October 31, future supplier purchase commitments were $12.0912bn, plus $1.1062bn of technology-service/license fees.",
-          "implication": "These are multiyear payments Marvell expects to make. Order cancellation can require incurred costs and extra fees, so demand risk remains.",
-          "source_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
-          "source_date": "2026-12-01",
-          "claim_type": "Targeted Note 9 commitment disclosure; not cash already paid."
-        },
-        {
-          "title": "Google milestones do not guarantee purchases",
-          "observation": "The August warrant links most share vesting to expressly discretionary Google purchases and revenue milestones.",
-          "implication": "An equity incentive can align interests without creating minimum orders, cash receipts or guaranteed backlog.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
-          "source_date": "2026-08-19",
-          "claim_type": "Historical primary contractual summary; not a new December order."
-        },
-        {
-          "title": "Margin evidence tempers the growth story",
-          "observation": "The results deck reports 58.4% non-GAAP gross margin, lower sequentially and year over year.",
-          "implication": "Track price, mix and cash conversion alongside growth rather than assuming every additional sale improves economics.",
-          "source_url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
-          "source_date": "2026-12-01",
-          "claim_type": "Issuer-reported non-GAAP metric; interpretation is analysis."
-        }
-      ],
-      "publication_note": "New earnings event, distinct from the dated November 2 Lumentum transaction story. No stock reaction, consensus beat, valuation or trading recommendation inferred.",
-      "reading_review": {
-        "key_takeaway": "Revenue and company-wide cash generation support the supplier business. Marvell still bears conversion risk: supplier commitments are different from Google’s optional purchase milestones.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Reported revenue and cash provide evidence; supplier obligations and optional customer milestones reveal who bears conversion risk.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-        "content_hash": "14fc0a255a428b0eaa8d6a94bc659b88da07f4de8995a6775ae1714a62abf332"
-      }
-    },
-    {
-      "id": "hut8-ai-lease-20261201",
-      "title": "Hut 8 signs an AI lease; energized power still needs the compute buildout",
-      "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
-      "published_at": "2026-12-01",
-      "event_date": "2026-12-01",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-      "source_id": "hut8-ai-lease-header-20261201",
-      "source_name": "Hut 8 · lease announcement",
-      "source_role": "primary",
-      "lens": "capacity",
-      "relevance": "material",
-      "rank": 64,
-      "entities": [
-        "Hut 8"
-      ],
-      "ai_layers": [
-        "energy",
-        "infrastructure",
-        "models"
-      ],
-      "observation": "Hut 8 announces an 18-year, $7.2bn lease with an unnamed frontier-model developer and approximately 200MW of energized, interconnected utility capacity.",
-      "summary": "The company targets Q2 2027 completion of its first in-house AI buildout.",
-      "implication": "Existing power and a signed lease reduce two development uncertainties. They do not establish completed AI halls, active customer workloads or collected rent.",
-      "beneficiaries": "Hut 8 and construction suppliers if the promised buildout reaches accepted service.",
-      "risks": "Construction execution, financing and tenant credit remain material.",
-      "counterevidence": "The issuer describes energized power rather than only a grid application; the AI conversion remains ahead.",
-      "confirms": "Completed facilities, tenant acceptance, rent collections and disclosed financing terms.",
-      "refutes": "Missed construction targets, funding gaps or weak collections.",
-      "uncertainty": "Only introductory primary text reviewed. Tenant identity, guarantees, commencement and termination terms, prepayments, funding completion, IT load and actual usage were not verified.",
-      "claim_type": "Issuer announcement and construction target; implications are analysis.",
-      "report_period": "December 1 announcement; prospective Q2 2027 buildout.",
-      "source_date_note": "December 1 is the announcement date; exact lease execution date was not established from the accessible primary text.",
-      "access_note": "Only official release heading, date and introductory bullets were available through the public reader. Full release, presentation and lease agreement not reviewed. Identified December 1 SEC 8-K could not be opened; ordinary HTTP request returned403 and that route was stopped. HTTP200 release-page hash retained; no raw content saved.",
-      "highlights": [
-        {
-          "title": "Power is ahead of compute",
-          "observation": "Hut 8 describes approximately 200MW of energized utility capacity and a Q2 2027 AI-buildout target.",
-          "implication": "Track accepted compute delivery separately from power availability.",
-          "source_url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
-          "source_date": "2026-12-01",
-          "claim_type": "Issuer capacity statement and construction target."
-        }
-      ],
-      "publication_note": "Narrow primary-supported addition. The 18-year contract headline is neither current revenue nor received cash. No identity or backing is borrowed from other Hut 8 projects.",
-      "reading_review": {
-        "key_takeaway": "Existing power and a signed lease reduce two development uncertainties. They do not establish completed AI halls, active customer workloads or collected rent.",
-        "worth_reading": "skim",
-        "rationale": "Concrete financing and delivery distinctions; remaining evidence gaps are explicit.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-        "content_hash": "373ac4263fd590ef6d3ce9f3f2a70744409472e169bd587d2906933babd23f15"
       }
     }
   ],
@@ -3335,101 +3319,6 @@
       "access_note": "Full filing text read through public web reader. Earliest report dateNovember 18; filing/signatureNovember 23. Reader receipt and hash retained; no original-byte download claimed."
     },
     {
-      "id": "hut8-ai-lease-header-20261201",
-      "name": "Hut 8 · December 1 lease announcement",
-      "url": "https://www.hut8.com/news-insights/press-releases/hut-8-signs-18-year-usd7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its",
-      "role": "primary",
-      "source_date": "2026-12-01",
-      "reviewed_at": "2026-12-01T14:08:38.194713+00:00",
-      "topics": [
-        "infrastructure",
-        "energy",
-        "funding"
-      ],
-      "quality_note": "Issuer headline and three introductory bullets only; signed lease value and existing utility capacity do not establish delivered AI compute.",
-      "access_note": "Only official release heading, date and introductory bullets were available through the public reader. Full release, presentation and lease agreement not reviewed. Identified December 1 SEC 8-K could not be opened; ordinary HTTP request returned403 and that route was stopped. HTTP200 release-page hash retained; no raw content saved."
-    },
-    {
-      "id": "marvell-q3-release-20261201",
-      "name": "Marvell · fiscal Q3 2027 results",
-      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
-      "source_date": "2026-12-01",
-      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "chips",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
-      "access_note": "Reported results, cash-flow rows, Q4 guidance and end-market table reviewed; not every reconciliation or boilerplate section. No call audio, prepared remarks or Q&A reviewed."
-    },
-    {
-      "id": "marvell-q2-guide-20260827",
-      "name": "Marvell · prior Q3 outlook",
-      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm",
-      "source_date": "2026-08-27",
-      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "chips",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
-      "access_note": "Prior Q3 outlook and introductory results section reviewed; comparison source, not new December news."
-    },
-    {
-      "id": "marvell-q3-10q-20261201",
-      "name": "Marvell · supplier commitments",
-      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
-      "source_date": "2026-12-01",
-      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "chips",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
-      "access_note": "Targeted Note 9, printed pages 20–21, reviewed. Full filing and underlying supplier contracts not reviewed."
-    },
-    {
-      "id": "marvell-google-warrant-20260819",
-      "name": "Marvell · Google warrant terms",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm",
-      "source_date": "2026-08-19",
-      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "chips",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
-      "access_note": "Selected Item 1.01 public-reader excerpt reviewed before a later direct HTTP 403; no retry. Hash covers transformed reader lines, not raw filing bytes. Full warrant/commercial contract not reviewed."
-    },
-    {
-      "id": "marvell-q3-deck-20261201",
-      "name": "Marvell · fiscal Q3 results presentation",
-      "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
-      "source_date": "2026-12-01",
-      "reviewed_at": "2026-12-02T13:30:34.282893+00:00",
-      "role": "primary",
-      "kind": "investor_presentation",
-      "topics": [
-        "chips",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Reported financial figures, contractual terms and management forecasts are identified separately.",
-      "access_note": "Selected financial and strategic sections, printed pages 11–20, reviewed; full deck and call not reviewed."
-    },
-    {
       "id": "crwv-financing-strategy-20261207",
       "name": "CoreWeave · financing strategy",
       "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
@@ -3490,20 +3379,6 @@
       ],
       "quality_note": "Issuer disclosure, not independent verification of execution.",
       "access_note": "Read Item 8.01 scope and Meta-subsidiary lease reference; no amounts or commencement inferred."
-    },
-    {
-      "id": "amzn-convert-close-8k-20261204",
-      "name": "Amazon · convertible issuance closing 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
-      "source_date": "2026-12-04",
-      "reviewed_at": "2026-12-09T13:58:05.549779+00:00",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "quality_note": "Issuer disclosure, not independent verification of execution.",
-      "access_note": "Read Item 8.01 and reviewed its filed pricing exhibit for intended proceeds uses."
     },
     {
       "id": "nvda-q3-10q-20261209",
@@ -4154,6 +4029,118 @@
       ],
       "role": "primary",
       "quality_note": "Committee decision released Dec. 17 after Dec. 16 meeting. Committee policy rate is not the staff inflation projection."
+    },
+    {
+      "id": "micron-fy27q1-sec-cash-20261217",
+      "name": "Micron · fiscal Q1 SEC earnings exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-18T14:01:17.474506+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer released at 21:01 UTC; SEC accepted at 21:02 UTC. Statement places customer deposits in financing; comparison uses identical gross spend treatment."
+    },
+    {
+      "id": "micron-fy27q1-10q-deposits-20261218",
+      "name": "Micron · Form 10-Q Note 13, revenue and customer deposits",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-18T14:01:17.474621+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "EDGAR acceptance 00:07:14 UTC Dec. 18 (evening Dec. 17 Eastern); Note 13 deposit disclosure differs from cash-flow classification line and explains conditional returns."
+    },
+    {
+      "id": "micron-fy27q1-prepared-remarks-20261217",
+      "name": "Micron · fiscal Q1 prepared remarks",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-18T14:01:17.474623+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Management’s pricing and volume mix and higher second-half net-capex guide are context, not achieved future results."
+    },
+    {
+      "id": "ferc-green-chile-order-cp26-80-20261217",
+      "name": "FERC · Green Chile certificate, CP26-80-000",
+      "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-18T14:01:17.474624+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "FERC order dated Dec. 17, specific to the lateral. Certificate conditions remain; does not authorize the power plant or show delivery."
+    },
+    {
+      "id": "ferc-green-chile-release-20261217",
+      "name": "FERC · federal pipeline decision summary",
+      "url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-18T14:01:17.474625+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Contemporaneous regulator summary corroborates capacity and intended gas use, not achieved gas or electricity delivery."
+    },
+    {
+      "id": "nmed-microgrid-active-permit-20261218",
+      "name": "New Mexico Environment Department · permitting status for YGI 10883",
+      "url": "https://aqb-cpaur.env.nm.gov/",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-18T14:01:17.474626+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "State public status as checked Dec. 18; YGI Microgrid application 10883 listed under review, no final permit established."
+    },
+    {
+      "id": "nmed-jupiter-microgrid-draft-2026",
+      "name": "New Mexico Environment Department · draft Project Jupiter microgrid permit",
+      "url": "https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/",
+      "source_date": "2026-07-29",
+      "reviewed_at": "2026-12-18T14:01:17.474627+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Separate state draft explicitly dated July 29; not a new approval or necessarily the latest procedural update."
+    },
+    {
+      "id": "boj-dec2026-policy-statement-20261218",
+      "name": "Bank of Japan · monetary policy statement",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-18T14:01:17.474629+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Official majority vote and new overnight guideline. Supplementary facility rates have separate effective date; no market causality inferred."
     }
   ],
   "ledger": [
@@ -7393,22 +7380,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-17T13:40:46.920582+00:00",
+    "reviewed_at": "2026-12-18T14:01:17.474734+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "terawulf-raylan-secured-notes-pricing-20261216",
-        "what_changed": "TeraWulf priced $5.25B of Kentucky notes at 10.25% and 97.5 cents on the dollar. Closing is expected Dec. 28, not confirmed.",
-        "why_it_matters": "Anthropic agreed to bear 1.6875 points of the annual interest. That shares a cost, not proof of cash received or a finished campus.",
-        "watch_next": "Check the closing, net proceeds and how much cash is restricted. Watch for Kentucky delivery before counting rent or effective Google support.",
-        "evidence_hash": "7b50431ef59005adc4d39e02e81fb941f1b659465aa4a12cbc051a7ffae8f5a2"
+        "article_id": "micron-fy27q1-cash-after-capex-20261217",
+        "what_changed": "Micron generated $35.0B after gross capex, up from $32.9B last quarter. The $13.7B of customer deposits were separate financing cash.",
+        "why_it_matters": "Operations covered the spending without those deposits. Most deposits are scheduled for return in 2028–33 if customers meet their purchase commitments.",
+        "watch_next": "Watch whether cash holds if memory pricing slows and second-half capex rises. Track deposit repayments separately.",
+        "evidence_hash": "c9bda6a36a803047b65fe632dc210820e6ec10a61f8f7db37c2ddb6c5b901497"
       },
       {
-        "article_id": "terawulf-lake-mariner-cb4-delivery-20261216",
-        "what_changed": "TeraWulf says all four New York CB-4 halls, totaling 168 MW, are in commercial service and earning contracted rent.",
-        "why_it_matters": "Delivered capacity is stronger evidence than a lease announcement. The campus’s $500M annual contracted run rate is not cash collected.",
-        "watch_next": "Check reported rental revenue and operating cash, then whether CB-5 enters service by the end of Q1 2027.",
-        "evidence_hash": "9851ac1c6f380694b3d4b779cf2a0481b25c66c3187529d90f3fc5b84fc68835"
+        "article_id": "ferc-project-jupiter-green-chile-approval-20261217",
+        "what_changed": "FERC conditionally authorized the gas pipeline for Project Jupiter in New Mexico, designed for up to 400,000 dekatherms per day.",
+        "why_it_matters": "It clears one fuel-supply hurdle, not the state air permit for the power plant, delivery of gas or computing capacity.",
+        "watch_next": "Watch the federal notices to proceed, New Mexico permit 10883, then actual gas service and customer-ready power.",
+        "evidence_hash": "867f53a86358e659335154d420ab209a189e99067fafffbd32649e2204e8e143"
       }
     ]
   }
