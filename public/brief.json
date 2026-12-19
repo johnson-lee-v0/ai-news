@@ -1,13 +1,155 @@
 {
-  "reviewed_at": "2026-12-18T14:01:17.474734+00:00",
-  "headline": "Micron’s cash after gross capex rises, and Project Jupiter clears a federal pipeline gate",
+  "reviewed_at": "2026-12-19T13:35:29.771580+00:00",
+  "headline": "ERCOT updates supply but still lacks its five-year demand forecast",
   "bullets": [
-    "Micron generated $35.0B after gross capital spending, with deposits outside operating cash.",
-    "FERC’s conditional authorization applies to the gas line, not the state microgrid permit or delivered compute.",
-    "The Bank of Japan voted 7–2 to raise the overnight guideline to about 1.5%."
+    "December’s new ERCOT dataset is generation only; the full demand and reserves report was not produced.",
+    "The finalized load forecast is expected early in 2027; study-group requests and the read-only portal are not evidence of delivered capacity.",
+    "Hyperscale Data reported a Michigan building permit, not 20 MW of new operating capacity."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "ercot-batch-zero-verification-20261210",
+      "source_id": "ercot-gen-only-notice-20261218",
+      "source_name": "ERCOT · December 18 generation resource notice",
+      "source_role": "primary",
+      "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+      "reviewed_at": "2026-12-19T13:35:29.771490+00:00",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "ERCOT posts a generation forecast but defers its five-year demand picture",
+      "rank": 99,
+      "entities": [
+        "ERCOT",
+        "Public Utility Commission of Texas"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "ERCOT released its December generation workbook after Texas regulators approved skipping the full December capacity, demand and reserves report. Finalized five-year load data are not expected until early 2027.",
+      "summary": "The workbook is a supply-side update, not a new reserve margin. The December 17 briefing distinguishes checklist-cleared Base Loads resuming processing from 136 study-group requests totaling 107.296 GW that still need study and allocation.",
+      "implication": "There is fresh evidence on the supply forecast’s publication, not enough comparable evidence to conclude whether Texas has caught up with new large-load demand or whether any named data center can connect.",
+      "counterevidence": "The 107.296 GW is requested load, not allocated or energized capacity. The new read-only portal is limited to eligible participants, not a public project-by-project authorization list.",
+      "confirms": "When ERCOT publishes the finalized early-2027 load outlook, compare it with matching-vintage generation and the stated reserve methodology. Follow actual project allocation and energization separately.",
+      "refutes": "An unchanged, delayed or revised public load forecast would counter claims that the new generation workbook alone established a smaller shortfall.",
+      "uncertainty": "No new five-year demand or reserve figure, individual project timetable, official replacement full-report date or achieved capacity inferred.",
+      "report_period": "Dec. 18 official generation-only notice; Dec. 17 commission/briefing; Dec. 10 audit retained as original dated context.",
+      "publication_note": "Updates the stable Texas large-load review card with the distinct December 18 publication and preserves earlier audit evidence.",
+      "highlights": [
+        {
+          "title": "A supply workbook is not an adequacy report",
+          "observation": "ERCOT published available generator information, not a finalized load forecast or full December CDR.",
+          "implication": "Do not pair unmatched vintages to infer a new official reserve margin.",
+          "source_url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+          "source_date": "2026-12-18",
+          "claim_type": "Official market notice."
+        },
+        {
+          "title": "New official workbook is supply-side",
+          "observation": "The files explicitly identify the December generation forecast.",
+          "implication": "No claim is derived from individual workbook cells here.",
+          "source_url": "https://www.ercot.com/files/MarketNotice/2026/12/375241/Generation_Resource_Forecast_December2026.xlsx",
+          "source_date": "2026-12-18",
+          "claim_type": "Public workbook linked by ERCOT."
+        },
+        {
+          "title": "Study-group requests are not allocations",
+          "observation": "The briefing identifies 136 study-group large loads totaling 107.296 GW requested and conditions on process dates.",
+          "implication": "Do not use the number as approved or energized demand.",
+          "source_url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf#page=7",
+          "source_date": "2026-12-17",
+          "claim_type": "Earlier commission briefing."
+        },
+        {
+          "title": "A new portal does not make the queue public",
+          "observation": "ERCOT opened a scoped read-only pilot for interconnecting entities and service providers.",
+          "implication": "It is no evidence of a public project-level data release or faster energization.",
+          "source_url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
+          "source_date": "2026-12-18",
+          "claim_type": "Separate ERCOT operations notice."
+        },
+        {
+          "title": "The clearly comparable cut",
+          "observation": "18 disqualified requests add to 11,237 MW across advancing and studied categories.",
+          "implication": "This is requested load removed from this batch, not physically delivered electricity lost.",
+          "source_url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
+          "source_date": "2026-12-10",
+          "claim_type": "ERCOT official report, verification table."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "There is fresh evidence on the supply forecast’s publication, not enough comparable evidence to conclude whether Texas has caught up with new large-load demand or whether any named data center can connect.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The newest release covers generation, not demand. The dated notice makes it clear when an apples-to-apples grid adequacy comparison can be tested.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-19T13:35:29.771490+00:00",
+        "content_hash": "201cd58ef13b99b19a0bd4dfa112afb2b84588518d9dd70dabc808cb84027b6a"
+      }
+    },
+    {
+      "id": "gpus-dowagiac-20mw-building-permit-20261218",
+      "source_id": "gpus-dowagiac-permit-sec-20261218",
+      "source_name": "Hyperscale Data · Dowagiac permit, SEC Exhibit 99.2",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm",
+      "reviewed_at": "2026-12-19T13:35:29.771530+00:00",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Hyperscale Data reports city permit for its first 20 MW in Michigan",
+      "rank": 89,
+      "entities": [
+        "Hyperscale Data",
+        "Alliance Cloud Services",
+        "City of Dowagiac"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Hyperscale Data says Dowagiac approved a building permit that allows its subsidiary to complete the first 20 MW compute build-out. The company now targets all 20 MW in operation in Q2 2027.",
+      "summary": "The November report targeted its first 10 MW in December 2026 and the next 10 MW by the end of March 2027. The latest release does not confirm operation of the first tranche.",
+      "implication": "A permitting milestone gives vendors room to proceed with installation and staged energization, but it is not customer-ready service, paid usage or realized revenue.",
+      "counterevidence": "The neocloud customer agreement predates the permit. The earlier longer-term value assumes both 5-year extensions and company performance, and another 32 MW remains optional/planned.",
+      "confirms": "Look for actual equipment commissioning, customer acceptance and reported contracted service/rent, starting with the first tranche.",
+      "refutes": "A missed energization milestone or no reported customer service and collections would undermine the read-through from permit to revenue.",
+      "uncertainty": "No independently verified evidence of delivered compute, a funded 32 MW expansion or operation at publication.",
+      "report_period": "Dec. 18 issuer SEC exhibit; November 19 earlier guidance used only for comparison.",
+      "highlights": [
+        {
+          "title": "Permit approved; output not verified",
+          "observation": "The issuer says the city approved the building permit and vendor work can begin.",
+          "implication": "The new Q2 target is not operational MW.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm",
+          "source_date": "2026-12-18",
+          "claim_type": "Original issuer 8-K exhibit."
+        },
+        {
+          "title": "Earlier targets were earlier than the full-build timing now discussed",
+          "observation": "The November exhibit targeted December for the first 10 MW and March 2027 for the next 10 MW.",
+          "implication": "Do not assume December commissioning happened unless separately confirmed.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014587/ex99_1.htm",
+          "source_date": "2026-11-19",
+          "claim_type": "November issuer exhibit."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A permitting milestone gives vendors room to proceed with installation and staged energization, but it is not customer-ready service, paid usage or realized revenue.",
+        "worth_reading": "dig_deeper",
+        "rationale": "This is a testable permitting milestone. Compare the newer phased timetable with the older 10 MW claim, and look for actual energization and service.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-19T13:35:29.771530+00:00",
+        "content_hash": "249144a7e9b9c55bf75696a9dab009f674cb61eacbd1bbef9abb4ca2de040dff"
+      }
+    },
     {
       "id": "micron-fy27q1-cash-after-capex-20261217",
       "source_id": "micron-fy27q1-sec-cash-20261217",
@@ -1168,64 +1310,6 @@
       }
     },
     {
-      "id": "ercot-batch-zero-verification-20261210",
-      "source_id": "ercot-batch-zero-audit-20261210",
-      "source_name": "ERCOT · Batch Zero eligibility audit",
-      "source_role": "primary",
-      "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
-      "reviewed_at": "2026-12-11T13:11:18.798735+00:00",
-      "published_at": "2026-12-10",
-      "event_date": "2026-12-10",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Texas screens out 11.2 GW of large-load requests; grid studies come next",
-      "rank": 97,
-      "entities": [
-        "ERCOT",
-        "PUCT"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "ERCOT’s Dec. 10 Batch Zero report disqualified 18 large-load requests representing 11,237 MW. Twelve advancing loads account for 7,589 MW and six studied loads for 3,648 MW.",
-      "summary": "The audit checked eligibility for a group of large-load requests. The requests do not all represent data centers. Neither exclusion nor eligibility measures lost or delivered power.",
-      "implication": "Count financing-ready sites and interconnection milestones rather than treating all queued megawatts as buildable. Even a qualifying studied load still needs study and an allocation.",
-      "counterevidence": "This is one administrative screening step, not a statewide shutdown. The audit does not establish cancellation; disqualified requests can pursue future processes.",
-      "confirms": "ERCOT files a dated proposed study schedule and PUCT shows the next concrete steps and timing; project-specific allocation and energization evidence follow.",
-      "refutes": "A changed schedule, unresolved challenges or materially delayed allocations would weaken the idea that cleared requests translate quickly into powered sites.",
-      "uncertainty": "Unknown project-level names, timing and commercial economics; qualification is not connection approval or delivered power.",
-      "report_period": "Batch Zero eligibility verification as of Dec. 10; proposed schedule expected Dec. 15, with Dec. 17 PUCT review.",
-      "highlights": [
-        {
-          "title": "The clearly comparable cut",
-          "observation": "18 disqualified requests add to 11,237 MW across advancing and studied categories.",
-          "implication": "This is requested load removed from this batch, not physically delivered electricity lost.",
-          "source_url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
-          "source_date": "2026-12-10",
-          "claim_type": "ERCOT official report, verification table."
-        },
-        {
-          "title": "The next step is a study schedule",
-          "observation": "The filing letter says ERCOT plans to submit its proposed schedule by Dec. 15 for the Dec. 17 open meeting.",
-          "implication": "Watch the commission response; separately verify project-specific allocation and energy milestones.",
-          "source_url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf#page=3",
-          "source_date": "2026-12-10",
-          "claim_type": "ERCOT filing letter; agency procedural target."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Count financing-ready sites and interconnection milestones rather than treating all queued megawatts as buildable. Even a qualifying studied load still needs study and an allocation.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the verified exclusions rather than equating an interconnection request, study or eligibility with energized capacity.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-11T13:11:18.798735+00:00",
-        "content_hash": "c530d17cad06e7afed43356efccfa15f9c92dfffd3779e315dd09b059da2d4fc"
-      }
-    },
-    {
       "id": "broadwing-power-fid-20261209",
       "source_id": "mhi-broadwing-construction-20261210",
       "source_name": "Mitsubishi Heavy Industries · Broadwing equipment and groundbreaking",
@@ -1341,263 +1425,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-11T13:11:18.798802+00:00",
         "content_hash": "9b5555561237c82b4d52a027467f174543b7671226fdde834b3229d873ef6943"
-      }
-    },
-    {
-      "id": "nscale-credit-talks-20261030",
-      "source_id": "nscale-monarch-statement-via-wsaz-20261209",
-      "source_name": "Nscale statement reproduced by WSAZ",
-      "source_role": "secondary",
-      "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
-      "reviewed_at": "2026-12-11T13:11:18.798874+00:00",
-      "published_at": "2026-12-09",
-      "event_date": "2026-12-09",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Nscale says it is winding down work at Monarch until it secures financing",
-      "rank": 88,
-      "entities": [
-        "Nscale",
-        "Anthropic"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure",
-        "models"
-      ],
-      "observation": "In a Dec. 9 statement carried by WSAZ, Nscale said it was beginning a staged reduction in work and expected a temporary pause while arranging financing for its West Virginia Monarch campus.",
-      "summary": "Nscale said it expects a first-quarter 2027 financing close and work to resume afterward. Neither a close, restart nor accepted capacity was verified.",
-      "implication": "A signed compute contract is not proof a project is financed; the disclosed Anthropic fees require delivered and accepted capacity.",
-      "counterevidence": "Nscale says it has already invested in Monarch. The statement says temporary pause, not cancellation; earlier SEC documents describe separate financing and contract terms.",
-      "confirms": "Binding financing closes with disclosed terms, construction restarts, capacity is accepted, and billing begins.",
-      "refutes": "Financing fails to close, work does not restart or Anthropic’s delivery/acceptance slips.",
-      "uncertainty": "Developer statement reproduced by a broadcaster; no independent on-site confirmation, new payment, financing agreement, or restart documented.",
-      "source_date_note": "Dec. 9 operational update; prior Oct. 26/Nov. 12 filed contract facts retain their dates below.",
-      "publication_note": "Reuses the existing stable Nscale financing story; not a second contract or duplicate exposure.",
-      "highlights": [
-        {
-          "title": "An actual construction-stage change, according to the developer",
-          "observation": "The company described a work ramp-down pending project financing and a target of Q1 2027 to close.",
-          "implication": "No basis to treat target closing, work resumption or customer billing as accomplished.",
-          "source_url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
-          "source_date": "2026-12-09",
-          "claim_type": "Developer statement reproduced by WSAZ, not independently verified."
-        },
-        {
-          "title": "Fees depend on accepted capacity",
-          "observation": "Anthropic’s October 26 S-1 describes August Nscale agreements for up to $44.6bn through 2033. Fees accrue only when capacity is delivered and accepted; Nscale must pursue qualifying financing. Delivery and service failures are among the limited exit grounds.",
-          "implication": "The existing map already records this contract ceiling. It is not an unconditional cash balance, and no new guarantee or speculative second contract should be added to it.",
-          "claim_type": "filed historical contract terms; implication is analysis",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
-          "source_date": "2026-10-26"
-        },
-        {
-          "title": "Earlier financing has a different instrument and date",
-          "observation": "Nscale’s September 25 announcement described $3.36bn of convertible financing: $2.36bn at initial closing and a $1bn NVIDIA commitment expected in mid-November. Conversion is tied to an IPO.",
-          "implication": "Convertible funding and a contingent guarantee carry different economics. Neither proves the full construction budget is available or a factory is delivering paid compute.",
-          "claim_type": "historical issuer announcement; future tranche timing is a plan",
-          "source_url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
-          "source_date": "2026-09-25"
-        },
-        {
-          "title": "Customer commitments still require financing",
-          "observation": "The up-to-$44.6bn Anthropic agreements lack binding financing commitments; delivery and sustained uptime failures permit termination.",
-          "implication": "Contract value is not financed capacity or cash.",
-          "claim_type": "filed contract and financing status",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-          "source_date": "2026-11-12"
-        },
-        {
-          "title": "One power-linked contract was terminated",
-          "observation": "The $3.22bn Loughton statement of work ended after its connection date and power allocation were withdrawn; other Microsoft statements were unaffected.",
-          "implication": "This is a site-specific delivery failure, not evidence of a general demand collapse.",
-          "claim_type": "company disclosure; termination date unspecified",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-          "source_date": "2026-11-12"
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A signed compute contract is not proof a project is financed; the disclosed Anthropic fees require delivered and accepted capacity.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The statement is a timely operating milestone but company-reported via a secondary publisher. Read the prior SEC disclosures for the actual contract conditions.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-11T13:11:18.798874+00:00",
-        "content_hash": "698cda5d558701fe065b8e26f6f438b4a264ae1f7d3bbb0f958df8eb17f7d013"
-      }
-    },
-    {
-      "id": "nvda-q3-10q-export-risk-20261209",
-      "relevance": "material",
-      "source_id": "nvda-q3-10q-20261209",
-      "source_name": "NVIDIA · Q3 Form 10-Q, Note 10 and Item 4",
-      "source_role": "primary",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "published_at": "2026-12-09",
-      "event_date": "2026-12-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "reviewed_at": "2026-12-10T13:19:56.815117+00:00",
-      "rank": 87,
-      "entities": [
-        "NVIDIA"
-      ],
-      "lens": "risk",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "title": "NVIDIA files its delayed 10-Q and details a possible export penalty",
-      "observation": "NVIDIA’s Dec. 9 filing says a review of certain Taiwan deliveries for one customer could lead to fines or penalties it considers reasonably possible and potentially material. It cannot estimate a loss range.",
-      "summary": "The Dec. 4 late-filing notice had already warned about material weaknesses and prior control assessments. The December 9 filing provides the current-quarter conclusion and a more specific export contingency.",
-      "implication": "The new evidence is a defined but unquantified compliance exposure, not a finding of a violation, an assessed fine, or proof of inaccurate sales.",
-      "counterevidence": "The issuer says the material control weaknesses did not cause a historical or current-quarter financial statement misstatement. The $118bn guarantee ceiling was previously disclosed.",
-      "confirms": "An amended disclosure identifies whether a violation occurred, a range becomes estimable, or formal enforcement is disclosed.",
-      "refutes": "A documented clearance or favorable resolution with no material penalty would weaken the unquantified-risk read.",
-      "uncertainty": "No violation, fine amount, or final agency outcome established; do not infer an independent finding from issuer disclosure.",
-      "report_period": "Fiscal Q3 2027 ended Oct. 25, 2026; Form 10-Q filed Dec. 9 at 4:41 p.m. Eastern time.",
-      "source_date_note": "Dec. 9 Note 10 is new detail. Dec. 4 late notice had already withdrawn certain control-effectiveness conclusions; do not reset its date.",
-      "publication_note": "New filed regulatory-risk detail, separate from November 17 earnings and earlier guarantee disclosures.",
-      "highlights": [
-        {
-          "title": "New detail, not a fine",
-          "observation": "The issuer describes potential Taiwan-related penalties as reasonably possible and potentially material; no loss range is estimable.",
-          "implication": "A contingent legal outcome is not a recognized charge or an adjudicated violation.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Issuer Form 10-Q Note 10."
-        },
-        {
-          "title": "Limit the novelty claim",
-          "observation": "The Dec. 4 notice had already withdrawn several prior control-effectiveness conclusions and said the weaknesses did not cause a misstatement.",
-          "implication": "The Dec. 9 filing adds the current-quarter detail but does not make prior disclosed weaknesses new.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-          "source_date": "2026-12-04",
-          "claim_type": "Issuer late-filing notice; prior disclosure."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The new evidence is a defined but unquantified compliance exposure, not a finding of a violation, an assessed fine, or proof of inaccurate sales.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read Note 10 for the material but unquantified export matter; distinguish that from control weaknesses already disclosed Dec. 4.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-10T13:19:56.815117+00:00",
-        "content_hash": "76ef302d60e194acef2f26f435f66808367f5fc5b65df04caced3435b3280e20"
-      }
-    },
-    {
-      "id": "fomc-rate-path-20261209",
-      "relevance": "material",
-      "source_id": "fomc-statement-20261209",
-      "source_name": "Federal Reserve · Dec. 9 policy statement",
-      "source_role": "primary",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "published_at": "2026-12-09",
-      "event_date": "2026-12-09",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "reviewed_at": "2026-12-10T13:19:56.815152+00:00",
-      "rank": 94,
-      "entities": [
-        "Federal Reserve"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "title": "The Fed hikes, and officials’ 2027 rate projection moves higher",
-      "observation": "The FOMC raised its target by 25 basis points to 4.00%–4.25%. Officials’ December median year-end 2027 policy rate rose to 4.6% from 4.1% in September.",
-      "summary": "Fed participants also lifted median 2027 core PCE inflation to 2.7% from 2.5%. The target range is an actual policy decision; projections are not promises.",
-      "implication": "A higher expected rate path can make floating-rate financing more expensive for marginal build-outs. It is not an observed move in credit spreads or each borrower’s cost.",
-      "counterevidence": "Stronger growth can support demand; realized deal yields depend on spreads, collateral, fixed vs floating exposure and hedging. The rate projections can shift.",
-      "confirms": "Inflation remains firm and actual financing quotes or benchmark yields stay high; asset-level lenders pass those costs through.",
-      "refutes": "Sustained disinflation or lower benchmark yields and cheaper new borrowing would weaken the read-through.",
-      "uncertainty": "No market pricing or realized financing-cost change inferred. CPI is separate from PCE; the new scheduled CPI release is not included in this reviewed evidence set.",
-      "report_period": "Dec. 8–9 FOMC meeting and December Summary of Economic Projections.",
-      "highlights": [
-        {
-          "title": "Actual decision",
-          "observation": "The Dec. 9 statement reports a unanimous 25bp increase to 4.00%–4.25%.",
-          "implication": "This does not directly specify any given credit instrument’s yield.",
-          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Primary monetary policy decision."
-        },
-        {
-          "title": "Projection, not a promise",
-          "observation": "The 2027 year-end rate median rose from 4.1% to 4.6%; the 2027 core PCE median rose from 2.5% to 2.7%.",
-          "implication": "Treat the path as scenario evidence, not policy already enacted.",
-          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Fed projections compared with the same table’s September medians."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A higher expected rate path can make floating-rate financing more expensive for marginal build-outs. It is not an observed move in credit spreads or each borrower’s cost.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The gap between the action and the path is more useful than the rate-hike headline alone.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-10T13:19:56.815152+00:00",
-        "content_hash": "1a0659c0c54df6da17623d488fbff5d768b8da60ccacb4147656ebe89a31f506"
-      }
-    },
-    {
-      "id": "avgo-q4-fy26-cash-conversion-20261209",
-      "relevance": "material",
-      "source_id": "broadcom-q4-fy26-ex99-20261209",
-      "source_name": "Broadcom · FY26 Q4 results exhibit",
-      "source_role": "primary",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "published_at": "2026-12-09",
-      "event_date": "2026-12-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-      "reviewed_at": "2026-12-10T13:19:56.815174+00:00",
-      "rank": 92,
-      "entities": [
-        "Broadcom"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "title": "Broadcom reports $22.3B in AI chip sales, but cash growth did not keep up",
-      "observation": "Q4 AI semiconductor sales were $22.3bn, up 245% year over year. Consolidated Q4 FCF was $13.344bn versus $13.665bn in Q3 despite higher consolidated revenue.",
-      "summary": "Quarterly trade receivables used $6.199bn in operating cash, versus $2.859bn in Q3. AI chip revenue of $26bn is Q1 guidance, not reported Q1 sales.",
-      "implication": "Real supplier sales are growing, but the weaker cash conversion makes collections worth tracking. Consolidated cash flow cannot isolate AI economics.",
-      "counterevidence": "Consolidated quarterly cash from operations was $14.289bn, up 85% versus last year. Timing and a higher revenue base can grow receivables without proving bad debts.",
-      "confirms": "Reported Q1 AI sales approach guidance and the cash use from receivables eases as cash-flow margin stabilizes or improves.",
-      "refutes": "AI sales miss, receivables consume more cash, or consolidated cash conversion weakens further.",
-      "uncertainty": "No Q1 cash forecast, AI-only free cash flow or days-to-collection for AI customers verified; the call was not reviewed.",
-      "report_period": "Reported FY2026 Q4 ended Nov. 1; comparison is to Q3 FY2026 from the same exhibit.",
-      "highlights": [
-        {
-          "title": "Revenue realized; guide is future",
-          "observation": "Q4 AI semiconductor sales reached $22.3bn; $26bn is Q1 guidance.",
-          "implication": "Do not give forecast sales the same weight as reported transactions.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Issuer release and management guidance."
-        },
-        {
-          "title": "Cash margin compressed sequentially",
-          "observation": "FCF of $13.344bn on $35.442bn sales is about 37.7%, versus about 46.2% in Q3.",
-          "implication": "The receivables movement is company-wide and is a question for collections, not proof of an AI-specific problem.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Company-defined FCF and consolidated revenue; calculated margins."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Real supplier sales are growing, but the weaker cash conversion makes collections worth tracking. Consolidated cash flow cannot isolate AI economics.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the cash-flow bridge alongside reported AI growth; do not use the Q1 sales forecast as cash evidence.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-10T13:19:56.815174+00:00",
-        "content_hash": "f738b48fd44b9a3ffeb5f78866ce67cae00d3f75c212940a8a6a8c2dd3a630e4"
       }
     },
     {
@@ -2616,20 +2443,6 @@
       "access_note": "Indexed Reuters article text reviewed. Direct origin HTTP 401; web open unavailable. No original-byte hash or independent confirmation of negotiations."
     },
     {
-      "id": "nscale-convertible-20260925",
-      "name": "Nscale · September convertible financing",
-      "url": "https://www.nscale.com/press-releases/pre-ipo-convertible-financing",
-      "source_date": "2026-09-25",
-      "role": "primary",
-      "kind": "company_disclosure",
-      "reviewed_at": "2026-10-30T12:19:36+00:00",
-      "quality_note": "Historical financing announcement; initial tranche and future NVIDIA commitment remain separate.",
-      "topics": [
-        "funding"
-      ],
-      "access_note": "Original issuer HTML retrieved with HTTP 200; financing and future-tranche paragraphs reviewed and SHA256 retained privately."
-    },
-    {
       "id": "microsoft-debt-pricing-20261030",
       "name": "Microsoft · priced debt terms",
       "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526439794/d799291dfwp.htm",
@@ -3381,65 +3194,6 @@
       "access_note": "Read Item 8.01 scope and Meta-subsidiary lease reference; no amounts or commencement inferred."
     },
     {
-      "id": "nvda-q3-10q-20261209",
-      "name": "NVIDIA · Q3 Form 10-Q, Note 10 and Item 4",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-      "source_date": "2026-12-09",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "chips",
-        "funding"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Reviewed Item 4, selected working-capital and Note 10 guarantee language. EDGAR index shows Dec. 9, 16:41 ET acceptance. This is not a full-filing or audit review.",
-      "reviewed_at": "2026-12-10T13:19:56.814983+00:00"
-    },
-    {
-      "id": "fomc-statement-20261209",
-      "name": "Federal Reserve · Dec. 9 policy statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source_date": "2026-12-09",
-      "role": "primary",
-      "kind": "agency_release",
-      "topics": [
-        "funding"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Reviewed primary policy action and released statement.",
-      "reviewed_at": "2026-12-10T13:19:56.815106+00:00"
-    },
-    {
-      "id": "fomc-projections-20261209",
-      "name": "Federal Reserve · December projections, Table 1",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
-      "source_date": "2026-12-09",
-      "role": "primary",
-      "kind": "agency_release",
-      "topics": [
-        "funding"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Reviewed Table 1 median summaries, comparing with September; horizons are year-end, not commitments.",
-      "reviewed_at": "2026-12-10T13:19:56.815108+00:00"
-    },
-    {
-      "id": "broadcom-q4-fy26-ex99-20261209",
-      "name": "Broadcom · FY26 Q4 results exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-      "source_date": "2026-12-09",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "chips",
-        "demand",
-        "funding"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Reviewed Q4 release, AI semiconductor statement and comparative consolidated quarterly cash-flow tables. Earnings call not reviewed.",
-      "reviewed_at": "2026-12-10T13:19:56.815110+00:00"
-    },
-    {
       "id": "crwv-offering-close-20261209",
       "name": "CoreWeave · offering-close 8-K, Item 8.01",
       "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
@@ -3484,21 +3238,6 @@
       "reviewed_at": "2026-12-10T13:19:56.815113+00:00"
     },
     {
-      "id": "nvda-delayed-10q-notice-20261204",
-      "name": "NVIDIA · Dec. 4 late-filing notice",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "source_date": "2026-12-04",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "chips",
-        "funding"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Read the prior notice for novelty comparison: previously known ineffective controls and no identified financial misstatement.",
-      "reviewed_at": "2026-12-10T13:19:56.815114+00:00"
-    },
-    {
       "id": "ercot-batch-zero-audit-20261210",
       "name": "ERCOT · Batch Zero eligibility audit",
       "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
@@ -3539,20 +3278,6 @@
       ],
       "role": "primary",
       "quality_note": "Official BLS release and Table A, distinguishing seasonally adjusted monthly changes and unadjusted 12-month readings."
-    },
-    {
-      "id": "nscale-monarch-statement-via-wsaz-20261209",
-      "name": "Nscale statement reproduced by WSAZ",
-      "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
-      "source_date": "2026-12-09",
-      "reviewed_at": "2026-12-11T13:11:18.798731+00:00",
-      "kind": "attributed_reporting",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "secondary",
-      "quality_note": "Read the developer statement reproduced by WSAZ. No independent construction or financing close verified. Prior SEC terms are linked separately."
     },
     {
       "id": "mhi-broadwing-construction-20261210",
@@ -4141,6 +3866,90 @@
       ],
       "role": "primary",
       "quality_note": "Official majority vote and new overnight guideline. Supplementary facility rates have separate effective date; no market causality inferred."
+    },
+    {
+      "id": "ercot-gen-only-notice-20261218",
+      "name": "ERCOT · December 18 generation resource notice",
+      "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-19T13:35:29.771355+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Official release confirms PUCT approved exception Dec. 17, newly provides available generation workbook, but no December five-year CDR or final load forecast yet."
+    },
+    {
+      "id": "ercot-dec2026-generation-workbook-20261218",
+      "name": "ERCOT · December Generation Resource Forecast workbook",
+      "url": "https://www.ercot.com/files/MarketNotice/2026/12/375241/Generation_Resource_Forecast_December2026.xlsx",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-19T13:35:29.771476+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Official published generation workbook linked to notice. Release/scope only; no spreadsheet-derived adequacy or plant timing claim."
+    },
+    {
+      "id": "ercot-batch-zero-verification-briefing-20261217",
+      "name": "ERCOT · December 17 Batch Zero briefing",
+      "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf#page=7",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-19T13:35:29.771478+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Qualifying Base Loads that cleared checklist can resume processing; 136 evaluated separately are requests pending study and allocation."
+    },
+    {
+      "id": "ercot-large-load-pilot-20261218",
+      "name": "ERCOT · read-only Large Load portal release",
+      "url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-19T13:35:29.771481+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Official release confirms participant-scoped read-only pilot. No public project-level dataset or new interconnection capacity."
+    },
+    {
+      "id": "gpus-dowagiac-permit-sec-20261218",
+      "name": "Hyperscale Data · Dowagiac permit, SEC Exhibit 99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-19T13:35:29.771482+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer reported local building permit, allowing completion and staged commissioning; not the city document or evidence capacity was energized."
+    },
+    {
+      "id": "gpus-prior-phase-guide-sec-20261119",
+      "name": "Hyperscale Data · Nov. 19 development targets",
+      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014587/ex99_1.htm",
+      "source_date": "2026-11-19",
+      "reviewed_at": "2026-12-19T13:35:29.771483+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior issuer exhibit targeted first 10 MW Dec. 2026 and second 10 MW by March 2027. Long agreement value conditional on extensions and obligations."
     }
   ],
   "ledger": [
@@ -7380,22 +7189,15 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-18T14:01:17.474734+00:00",
+    "reviewed_at": "2026-12-19T13:35:29.771580+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "micron-fy27q1-cash-after-capex-20261217",
-        "what_changed": "Micron generated $35.0B after gross capex, up from $32.9B last quarter. The $13.7B of customer deposits were separate financing cash.",
-        "why_it_matters": "Operations covered the spending without those deposits. Most deposits are scheduled for return in 2028–33 if customers meet their purchase commitments.",
-        "watch_next": "Watch whether cash holds if memory pricing slows and second-half capex rises. Track deposit repayments separately.",
-        "evidence_hash": "c9bda6a36a803047b65fe632dc210820e6ec10a61f8f7db37c2ddb6c5b901497"
-      },
-      {
-        "article_id": "ferc-project-jupiter-green-chile-approval-20261217",
-        "what_changed": "FERC conditionally authorized the gas pipeline for Project Jupiter in New Mexico, designed for up to 400,000 dekatherms per day.",
-        "why_it_matters": "It clears one fuel-supply hurdle, not the state air permit for the power plant, delivery of gas or computing capacity.",
-        "watch_next": "Watch the federal notices to proceed, New Mexico permit 10883, then actual gas service and customer-ready power.",
-        "evidence_hash": "867f53a86358e659335154d420ab209a189e99067fafffbd32649e2204e8e143"
+        "article_id": "ercot-batch-zero-verification-20261210",
+        "what_changed": "ERCOT published December’s generation workbook, not its full five-year supply, demand and reserves report.",
+        "why_it_matters": "New supply data alone do not show whether Texas has enough power for planned data centers. Requested load is not approved or connected demand.",
+        "watch_next": "Wait for the finalized load forecast, expected in early 2027. Compare it with generation data from the same forecast date.",
+        "evidence_hash": "201cd58ef13b99b19a0bd4dfa112afb2b84588518d9dd70dabc808cb84027b6a"
       }
     ]
   }
