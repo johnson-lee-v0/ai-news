@@ -1,13 +1,212 @@
 {
-  "reviewed_at": "2026-12-19T13:35:29.771580+00:00",
-  "headline": "ERCOT updates supply but still lacks its five-year demand forecast",
+  "reviewed_at": "2026-12-20T13:50:43.056614+00:00",
+  "headline": "Britain pauses a round of grid offers and Digi Power X signs an inference contract",
   "bullets": [
-    "December’s new ERCOT dataset is generation only; the full demand and reserves report was not produced.",
-    "The finalized load forecast is expected early in 2027; study-group requests and the read-only portal are not evidence of delivered capacity.",
-    "Hyperscale Data reported a Michigan building permit, not 20 MW of new operating capacity."
+    "The British pause applies only to Gate 2 Phase 2, not Phase 1 or operating sites.",
+    "Digi’s $171.6M inference agreement is signed; its deposits and June 2027 service are not verified receipts or activity.",
+    "IREN’s Texas grid classifications and operating B.C. handover are separate milestones."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "uk-gate2-phase2-connections-pause-20261218",
+      "source_id": "uk-gate2-phase2-reset-letter-20261218",
+      "source_name": "UK Department for Energy Security and Net Zero · Gate 2 Phase 2 reset",
+      "source_role": "primary",
+      "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
+      "reviewed_at": "2026-12-20T13:50:43.056516+00:00",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Britain pauses a specific round of long-dated electricity connection offers",
+      "rank": 99,
+      "entities": [
+        "UK Department for Energy Security and Net Zero",
+        "National Energy System Operator",
+        "Ofgem"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The UK government directed an immediate pause on developing or issuing Phase 2 offers under Gate 2 in England, Scotland and Wales. NESO confirmed the stop while regulators review the framework.",
+      "summary": "These are a subset of longer-dated connections, normally beyond 2030 through the mid-2030s, across generation, storage and demand. Phase 1 offers remain unaffected by this decision even where their connection dates extend beyond 2030.",
+      "implication": "A new procedural risk applies to those longer-dated queue positions. It does not remove live grid capacity, cancel all data-center projects or prove a named site was delayed.",
+      "counterevidence": "The operator says Phase 1 continues. Individual project impacts, a replacement offer schedule and a next application window were not confirmed.",
+      "confirms": "Look for a published 2027 reform timetable and revised offer rules, then verify individual confirmed connections rather than inferring cancellations from the policy.",
+      "refutes": "A clear restart or transition allowing these applicants to retain actionable schedules would limit how much the decision delays delivery.",
+      "uncertainty": "No project-by-project outcomes, firm restart date, change in actual supply or proof of market impact.",
+      "report_period": "Ministerial letter and operator timeline update issued Dec. 18, 2026.",
+      "highlights": [
+        {
+          "title": "Only Gate 2 Phase 2 is paused",
+          "observation": "Ministers requested an immediate stop on issuing Phase 2 offers.",
+          "implication": "Do not apply it to Phase 1 offers, including those with post-2030 dates.",
+          "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
+          "source_date": "2026-12-18",
+          "claim_type": "Government open letter."
+        },
+        {
+          "title": "The operator confirmed implementation",
+          "observation": "NESO and networks say they will stop these offers while Ofgem clearance and the revised framework are addressed.",
+          "implication": "This is an actual pause in the process, not assumed loss of operating capacity.",
+          "source_url": "https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline",
+          "source_date": "2026-12-18",
+          "claim_type": "NESO Dec. 18 timeline update."
+        },
+        {
+          "title": "Dates and outcomes remain unresolved",
+          "observation": "Customer information repeats the distinction between phases and the planned 2027 timetable.",
+          "implication": "Watch revised offer rules and named updates before assigning project consequences.",
+          "source_url": "https://www.neso.energy/document/391731/download",
+          "source_date": "2026-12-18",
+          "claim_type": "NESO customer guidance."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A new procedural risk applies to those longer-dated queue positions. It does not remove live grid capacity, cancel all data-center projects or prove a named site was delayed.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The ministerial letter and operator’s implementation specify where the stop applies and which offers continue.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-20T13:50:43.056516+00:00",
+        "content_hash": "cfb07d862f357322c1531627e8050cd45dd836389b67695e5e0a0bfd2fc6be57"
+      }
+    },
+    {
+      "id": "digi-power-x-inference-contract-20261218",
+      "source_id": "digipowerx-inference-agreement-20261218",
+      "source_name": "Digi Power X · December 18 AI inference contract",
+      "source_role": "primary",
+      "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+      "reviewed_at": "2026-12-20T13:50:43.056549+00:00",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Digi Power X signs a $171.6M inference contract, with deposits expected",
+      "rank": 97,
+      "entities": [
+        "Digi Power X"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure",
+        "applications"
+      ],
+      "observation": "Digi Power X announced a five-year $171.6M inference agreement with an unnamed customer. It targets June 2027 service from 1.6 MW of IT load at an existing power site.",
+      "summary": "The issuer says $45M in customer deposits is expected to fund more than half of the GPU acquisition cost. It expects to cover remaining hardware and infrastructure with company resources or additional financing.",
+      "implication": "The agreement adds a named revenue model and a customer-financing mechanism. Contract value is not recognized revenue, and a described deposit structure does not verify cash received.",
+      "counterevidence": "The separate December 15 Alabama early-access announcement concerns colocation commissioning. It is not proof of this inference deployment, paid service or funding close.",
+      "confirms": "Look for dated receipt and restrictions on deposits, balance financing, GPU deployment and customer acceptance or initial billing.",
+      "refutes": "Missing deposits or funding, a commissioning delay or no service commencement would weaken the path from contract to realized cash.",
+      "uncertainty": "Customer name, actual receipt or terms of the deposits, full capital needs, margins, utilization and recognized revenue were not confirmed.",
+      "report_period": "Dec. 18 issuer release; June 2027 service and remaining financing are prospective.",
+      "highlights": [
+        {
+          "title": "Agreement is signed; service is not live",
+          "observation": "The issuer disclosed a $171.6M five-year inference deal and a 1.6 MW initial deployment target.",
+          "implication": "Do not convert the full contract value into present revenue or cash.",
+          "source_url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+          "source_date": "2026-12-18",
+          "claim_type": "Original company release."
+        },
+        {
+          "title": "Expected deposits cover only part of costs",
+          "observation": "The company cites $45M expected for more than half of GPU acquisition cost.",
+          "implication": "Require actual deposit receipt/terms and separate remaining funding.",
+          "source_url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+          "source_date": "2026-12-18",
+          "claim_type": "Original company release."
+        },
+        {
+          "title": "Alabama is separate colocation",
+          "observation": "The earlier release disclosed tenant early access and commissioning at an Alabama site.",
+          "implication": "No inference deployment, financing or rent claim follows from that event.",
+          "source_url": "https://www.digipowerx.com/press-releases/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center-gcgmgibyc4ft75is0gtiq1n5",
+          "source_date": "2026-12-15",
+          "claim_type": "Prior separate issuer release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The agreement adds a named revenue model and a customer-financing mechanism. Contract value is not recognized revenue, and a described deposit structure does not verify cash received.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The release confirms a signed commercial agreement while separating scheduled service, expected deposits and the remaining funding need.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-20T13:50:43.056549+00:00",
+        "content_hash": "b3eb131a92039083a3bd0014cf060d1152dbef62dd1b36437cc1d95cb1f9db8b"
+      }
+    },
+    {
+      "id": "iren-texas-eligibility-mackenzie-handover-20261218",
+      "source_id": "iren-ercot-base-load-projects-20261218",
+      "source_name": "IREN · Texas Batch Zero utility confirmations",
+      "source_role": "primary",
+      "url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354",
+      "reviewed_at": "2026-12-20T13:50:43.056570+00:00",
+      "published_at": "2026-12-18",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "IREN confirms Texas grid eligibility and a separate customer handover in B.C.",
+      "rank": 91,
+      "entities": [
+        "IREN",
+        "ERCOT"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "IREN says utility confirmations put 3.2 GW across four projects in ERCOT Batch Zero Base Load, including the prior 2 GW Sweetwater campus, existing 0.6 GW Childress and new named 0.6 GW Roscoe.",
+      "summary": "The earlier 2 GW Sweetwater classification was conditional. The new 3.2 GW aggregate includes existing power and does not include another unresolved 0.15 GW at Childress.",
+      "implication": "Texas is evidence of projects advancing in the queue, not new grid power delivered. Separately, IREN says its first managed cluster is online and handed over at Mackenzie, British Columbia.",
+      "counterevidence": "No newly energized Texas capacity, Mackenzie MW, recognized service revenue or utilization was disclosed. The two updates describe different sites and different proof.",
+      "confirms": "For Texas, track actual connections and energized MW; for Mackenzie, check paid use, revenue and repeat deliveries.",
+      "refutes": "Weak customer uptake or delayed Texas connections would temper the evidence from the issuer milestones.",
+      "uncertainty": "No operational capacity uplift can be calculated from the Texas classification total, and managed-service revenue from Mackenzie was not quantified.",
+      "report_period": "Issuer releases Dec. 18 (Texas) and Dec. 17 (B.C.); earlier conditional Sweetwater note Sept. 8.",
+      "highlights": [
+        {
+          "title": "Texas classification is not grid delivery",
+          "observation": "Four projects were confirmed for Base Load, including sites with existing or previously disclosed capacity.",
+          "implication": "Do not count 3.2 GW of newly energized power.",
+          "source_url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354",
+          "source_date": "2026-12-18",
+          "claim_type": "Issuer Texas update."
+        },
+        {
+          "title": "Sweetwater had already been disclosed conditionally",
+          "observation": "The earlier 2 GW hub was conditionally included.",
+          "implication": "The confirmation is new; the entire project size is not.",
+          "source_url": "https://iren.gcs-web.com/news-releases/news-release-details/irens-2gw-sweetwater-hub-included-base-load-ercot-batch-zero",
+          "source_date": "2026-09-08",
+          "claim_type": "Prior issuer announcement."
+        },
+        {
+          "title": "Mackenzie is actual handover, not Texas",
+          "observation": "IREN reports a customer handover of its first managed services deployment in British Columbia.",
+          "implication": "Watch separately for revenue, usage and repeat delivery.",
+          "source_url": "https://iren.gcs-web.com/static-files/0922babf-29d0-4330-b38b-34935fe66ec5",
+          "source_date": "2026-12-17",
+          "claim_type": "Issuer Mackenzie release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Texas is evidence of projects advancing in the queue, not new grid power delivered. Separately, IREN says its first managed cluster is online and handed over at Mackenzie, British Columbia.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The releases let readers distinguish one online customer handover from geographically separate Texas connections milestones.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-20T13:50:43.056570+00:00",
+        "content_hash": "dc5a2ec510324a348ea76b2d2fb5e090092c826ea2ac5e43d29cf0b2200634a3"
+      }
+    },
     {
       "id": "ercot-batch-zero-verification-20261210",
       "source_id": "ercot-gen-only-notice-20261218",
@@ -1137,129 +1336,6 @@
       }
     },
     {
-      "id": "sea-jurong-40mw-20261210",
-      "source_id": "sea-jurong-island-20261210",
-      "source_name": "Sea Limited · Jurong Island release via JTC",
-      "source_role": "primary",
-      "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
-      "reviewed_at": "2026-12-12T13:29:19.554017+00:00",
-      "published_at": "2026-12-10",
-      "event_date": "2026-12-10",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Sea gets approval for a 40 MW AI data center in Singapore",
-      "rank": 98,
-      "entities": [
-        "Sea Limited",
-        "Sea Cloud",
-        "Shopee",
-        "Garena",
-        "Monee"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure",
-        "applications"
-      ],
-      "observation": "Sea announced approval to develop 40 MW of IT capacity on Jurong Island, committing more than S$1.2 billion over ten years. It targets groundbreaking in early 2027 and operations by 2029.",
-      "summary": "This is Sea’s first center it will design and develop itself. Sea Cloud, announced in October, could use it to serve customers that need their workloads to stay in Singapore.",
-      "implication": "Sea is committing capital to owning infrastructure for its applications and enterprise cloud. This sets a tangible timeline to test whether utilization or internal savings justify the investment.",
-      "counterevidence": "Sea already uses a network of data centers and has internal workloads. The company describes third-party and sovereign use cases as opportunities, not booked customers.",
-      "confirms": "Groundbreaking, disclosed spending and capacity milestones, and evidence of either internal yield or paying Sea Cloud customers.",
-      "refutes": "A delayed opening, higher spending without utilization, or no evidence of third-party customers or internal savings would weaken the case.",
-      "uncertainty": "No independently confirmed spend to date, energized IT capacity, customer commitments, utilization or return estimates.",
-      "report_period": "Dec. 10 project announcement from Sea; development targets for 2027–2029.",
-      "highlights": [
-        {
-          "title": "Approval marks the start, not 40 MW in service",
-          "observation": "Sea committed more than S$1.2 billion over a decade and plans to begin operating by 2029.",
-          "implication": "Watch use of the approved site and capacity, not just the promised build.",
-          "source_url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
-          "source_date": "2026-12-10",
-          "claim_type": "Issuer release hosted by the park developer."
-        },
-        {
-          "title": "Sea Cloud already existed",
-          "observation": "The October enterprise platform builds on in-house tools already used by Shopee, Garena and Monee.",
-          "implication": "New dedicated capacity could serve local workloads; no paid external demand is confirmed.",
-          "source_url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
-          "source_date": "2026-12-10",
-          "claim_type": "Issuer describes an opportunity, not a customer disclosure."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Sea is committing capital to owning infrastructure for its applications and enterprise cloud. This sets a tangible timeline to test whether utilization or internal savings justify the investment.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The project approval and spend horizon are decision-relevant; paid third-party demand is still a separate test.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-12T13:29:19.554017+00:00",
-        "content_hash": "968a4bb53c8956f0148a4d53063f809d02218407b1de9a81baaf7c3c2bf6614c"
-      }
-    },
-    {
-      "id": "nasdaq100-coreweave-removal-20261211",
-      "source_id": "nasdaq-reconstitution-20261211",
-      "source_name": "Nasdaq · Dec. 11 annual reconstitution",
-      "source_role": "primary",
-      "url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
-      "reviewed_at": "2026-12-12T13:29:19.554051+00:00",
-      "published_at": "2026-12-11",
-      "event_date": "2026-12-11",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Nasdaq-100 to drop CoreWeave and Microchip on Dec. 21",
-      "rank": 96,
-      "entities": [
-        "Nasdaq",
-        "CoreWeave",
-        "Microchip Technology",
-        "Anthropic"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure",
-        "chips",
-        "models"
-      ],
-      "observation": "Nasdaq announced Dec. 11 that CoreWeave and Microchip are two of five removals effective before the Dec. 21 open. It already announced Anthropic’s inclusion on Dec. 3.",
-      "summary": "The annual reconstitution changes index exposure. Index-tracking funds may need to rebalance; actual trades, volumes and price direction are not established by this release.",
-      "implication": "Separate benchmark-driven trading around the change from operating developments. CoreWeave’s term loan and anticipated prepayment remain independent evidence checks.",
-      "counterevidence": "The announcement does not change customer contracts, credit terms or financing receipts. The signed or funded status of separate facilities cannot be inferred from an index change.",
-      "confirms": "Published Dec. 21 constituent list and actual holdings or closing volumes around the changes. Separately look for filed loan execution or funding and a reported customer payment.",
-      "refutes": "If actual trading activity or fund holdings show limited adjustments, the near-term liquidity effect would be smaller than anticipated.",
-      "uncertainty": "No estimate of passive flows, timing of individual fund trades, price direction, or causal read on balance-sheet liquidity.",
-      "report_period": "Annual reconstitution announced Dec. 11; effective before the Dec. 21 opening.",
-      "highlights": [
-        {
-          "title": "What was disclosed Friday",
-          "observation": "CoreWeave and Microchip are among the five removals.",
-          "implication": "Benchmark exposure changes; credit, revenue and received cash are separate.",
-          "source_url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
-          "source_date": "2026-12-11",
-          "claim_type": "Nasdaq original release."
-        },
-        {
-          "title": "What was not new",
-          "observation": "Nasdaq announced Anthropic’s inclusion on Dec. 3.",
-          "implication": "Do not count confirmation of the same addition as a new independent event.",
-          "source_url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
-          "source_date": "2026-12-03",
-          "claim_type": "Nasdaq’s dated advance release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Separate benchmark-driven trading around the change from operating developments. CoreWeave’s term loan and anticipated prepayment remain independent evidence checks.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The primary release confirms the removals and timing. This affects benchmark mechanics, not proof of deteriorating operating cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-12T13:29:19.554051+00:00",
-        "content_hash": "ff10eee405eccdb157927b75fb6c512d1ec1d1799d22263ecc020bbebe4ae599"
-      }
-    },
-    {
       "id": "openai-gpt63-astra-release-20261211",
       "source_id": "openai-astra-63-20261211",
       "source_name": "OpenAI · GPT-6.3 Astra release",
@@ -1307,181 +1383,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-12T13:29:19.554072+00:00",
         "content_hash": "1542a57c8099ef21646cdb2e0c0447be9bf3543080b0d2b98a6972561a8f8a48"
-      }
-    },
-    {
-      "id": "broadwing-power-fid-20261209",
-      "source_id": "mhi-broadwing-construction-20261210",
-      "source_name": "Mitsubishi Heavy Industries · Broadwing equipment and groundbreaking",
-      "source_role": "primary",
-      "url": "https://www.mhi.com/news/261210.html",
-      "reviewed_at": "2026-12-11T13:11:18.798829+00:00",
-      "published_at": "2026-12-10",
-      "event_date": "2026-12-09",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Google-linked Illinois power project advances from contract to construction",
-      "rank": 95,
-      "entities": [
-        "Google",
-        "ADM",
-        "Low Carbon Infrastructure",
-        "Mitsubishi Heavy Industries"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "LCI and I Squared announced a final investment decision Dec. 9, reporting completed financing and permits; MHI confirmed groundbreaking and its equipment role in a Dec. 10 release.",
-      "summary": "The plant is designed to supply about 400 MW total to Google and ADM, plus industrial steam for ADM. The developer targets commercial operation in 2030; no party’s allocation was quantified here.",
-      "implication": "A reported funded, permitted build is further along than a power request. Treat this as a delivery milestone, not current power consumption, project returns or realized carbon capture.",
-      "counterevidence": "The underlying Google offtake was signed in 2025, per the developer. No current electricity delivery or measured capture was verified; this is a shared supply project.",
-      "confirms": "Equipment installation, commissioning, start of commercial operation, and independently measured delivered electricity and capture.",
-      "refutes": "Build or commissioning slips, reductions in delivered output, or unachieved capture levels would weaken the promised economics.",
-      "uncertainty": "Reported financing completion is company-sourced; no loan agreements, allocation split, electricity prices or measured operating data reviewed.",
-      "report_period": "Dec. 9 investment decision and Dec. 10 supplier disclosure.",
-      "source_date_note": "The underlying customer agreement dates to 2025. December changes are the decision to build and reported groundbreaking, not a new customer contract.",
-      "highlights": [
-        {
-          "title": "Investment decision, not just application",
-          "observation": "The developer reported financing and permits complete and major equipment procured.",
-          "implication": "This reduces some development risk but does not establish generated electricity or cash collections.",
-          "source_url": "https://www.prnewswire.com/news-releases/low-carbon-infrastructure-and-i-squared-capital-declare-final-investment-decision-and-commit-to-build-broadwing-energy-a-landmark-carbon-capture-power-plant-in-illinois-302961023.html",
-          "source_date": "2026-12-09",
-          "claim_type": "Developer-issued report of project stage."
-        },
-        {
-          "title": "Supplier corroborates construction start",
-          "observation": "MHI says groundbreaking has occurred and it will provide power and carbon-capture equipment.",
-          "implication": "Watch installation and commissioning rather than adding nominal MW to current supply.",
-          "source_url": "https://www.mhi.com/news/261210.html",
-          "source_date": "2026-12-10",
-          "claim_type": "Original supplier disclosure."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A reported funded, permitted build is further along than a power request. Treat this as a delivery milestone, not current power consumption, project returns or realized carbon capture.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Unlike a queue request, this has a reported build decision and equipment supplier. Check commercial operation separately.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-11T13:11:18.798829+00:00",
-        "content_hash": "ab3f0f47b47a5f97945a9dc590a654b2fcdca77d6a22227b8a8b84ffacadd1d3"
-      }
-    },
-    {
-      "id": "us-cpi-november-20261210",
-      "source_id": "bls-cpi-nov-20261210",
-      "source_name": "BLS · November 2026 CPI (Dec. 10 release)",
-      "source_role": "primary",
-      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-      "reviewed_at": "2026-12-11T13:11:18.798802+00:00",
-      "published_at": "2026-12-10",
-      "event_date": "2026-12-10",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "November U.S. inflation eases, but gasoline drives the headline drop",
-      "rank": 94,
-      "entities": [
-        "Bureau of Labor Statistics",
-        "Federal Reserve"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "November headline CPI fell 0.1% month over month and rose 3.7% year over year. Core CPI rose 0.2% monthly after three 0.3% readings, and 2.9% annually.",
-      "summary": "Gasoline fell 8.6% on the month, the largest downward contributor. Shelter still rose 0.4% monthly. The Dec. 10 release followed the Dec. 9 rate decision.",
-      "implication": "Core cooling is worth tracking but the energy-led headline decline alone does not establish a durable lower rate path or cheaper project funding.",
-      "counterevidence": "A softer core month is not just gasoline, but shelter increased. The Fed’s PCE projections use a different inflation measure.",
-      "confirms": "The next CPI print, scheduled Jan. 13, and later core PCE show repeated cooling; market funding costs are checked separately.",
-      "refutes": "Reaccelerating core or shelter inflation, or no easing in realized borrowing costs, would limit this print’s financing significance.",
-      "uncertainty": "One release; no inference on realized credit spreads, an upcoming rate vote or returns.",
-      "report_period": "November 2026 CPI, released Dec. 10 at 8:30 a.m. Eastern time.",
-      "highlights": [
-        {
-          "title": "What declined",
-          "observation": "Headline CPI fell 0.1% from October after seasonal adjustment; gasoline fell 8.6% and led the decline.",
-          "implication": "Headline relief may not carry across other price categories.",
-          "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-          "source_date": "2026-12-10",
-          "claim_type": "BLS national CPI-U and Table A."
-        },
-        {
-          "title": "What still rose",
-          "observation": "Core rose 0.2% from October and 2.9% from a year earlier; shelter rose 0.4% monthly.",
-          "implication": "Repeated core cooling and separate PCE data matter more than one gasoline-led move.",
-          "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-          "source_date": "2026-12-10",
-          "claim_type": "BLS core and shelter indexes."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Core cooling is worth tracking but the energy-led headline decline alone does not establish a durable lower rate path or cheaper project funding.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The headline drop and slower core both matter, but gasoline and shelter explain why one CPI print is not a new Fed path.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-11T13:11:18.798802+00:00",
-        "content_hash": "9b5555561237c82b4d52a027467f174543b7671226fdde834b3229d873ef6943"
-      }
-    },
-    {
-      "id": "ciena-q4-optical-outlook-20261210",
-      "relevance": "material",
-      "source_id": "ciena-fy26-q4-release-20261210",
-      "source_name": "Ciena · FY26 Q4 earnings release",
-      "source_role": "primary",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "published_at": "2026-12-10",
-      "event_date": "2026-12-10",
-      "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
-      "reviewed_at": "2026-12-10T13:19:56.815251+00:00",
-      "rank": 85,
-      "entities": [
-        "Ciena"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "title": "Ciena’s sales grow as an inventory charge weighs on margin",
-      "observation": "Ciena reported fiscal Q4 revenue of $1.798bn (+33%) and Q4 adjusted gross margin of 41.5%. Its outlook for FY27 is $8.6bn ± $0.2bn, not booked revenue.",
-      "summary": "The issuer attributed a roughly 3.4-point Q4 gross-margin headwind chiefly to excess and obsolete inventory. The new $5bn buyback is an authorization, not spending.",
-      "implication": "Supplier sales show real volume, but forecast expansion and margins recovering are separate tests of the optical opportunity.",
-      "counterevidence": "Q4 sales were near the high end of the previous company range, but adjusted margin was below its earlier 45% ± 0.5-point guidance. September’s $8.3–$8.4bn concept was a preliminary floor, not a fixed range.",
-      "confirms": "Q1 revenue remains in the company’s $1.85bn ± $50m range and Q1 adjusted gross margin recovers to the stated 44%–45%.",
-      "refutes": "Another inventory charge or gross margin below the stated range would challenge early recovery.",
-      "uncertainty": "No AI-only Ciena revenue mix or recurring charge-free profitability verified. No purchase recommendation.",
-      "report_period": "Fiscal Q4 and full FY2026 results; company outlook for FY27.",
-      "highlights": [
-        {
-          "title": "Actual vs outlook",
-          "observation": "Q4 reported sales rose 33%; the formal FY27 $8.6bn midpoint is approximately 33% above FY26 actual.",
-          "implication": "Do not treat projected shipments as paid demand.",
-          "source_url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
-          "source_date": "2026-12-10",
-          "claim_type": "Issuer results and forecast."
-        },
-        {
-          "title": "Prior reference point",
-          "observation": "The September call discussed a preliminary $8.3–$8.4bn floor with possible supply upside.",
-          "implication": "December’s formal range is not an exact like-for-like guidance increase.",
-          "source_url": "https://s25.q4cdn.com/550667411/files/doc_financials/2026/q3/Ciena-Fiscal-Q3-2026-Financial-Results-Call_Transcript.pdf#page=7",
-          "source_date": "2026-09-03",
-          "claim_type": "Issuer-hosted prior CFO call transcript, page 7."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Supplier sales show real volume, but forecast expansion and margins recovering are separate tests of the optical opportunity.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Actual optical-adjacent supplier growth is useful, but Q1 gross margin provides a better near-term check than authorization or the annual guide.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-10T13:19:56.815251+00:00",
-        "content_hash": "986802815ab51ecf91f02981c22575765e8ad9c86cdb818571603d0637600d2c"
       }
     }
   ],
@@ -3208,36 +3109,6 @@
       "reviewed_at": "2026-12-10T13:19:56.815111+00:00"
     },
     {
-      "id": "ciena-fy26-q4-release-20261210",
-      "name": "Ciena · FY26 Q4 earnings release",
-      "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
-      "source_date": "2026-12-10",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "chips",
-        "demand"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Reviewed release and financial tables. Q4 and year results are actuals; FY27 outlook and gross-margin ranges are forecasts.",
-      "reviewed_at": "2026-12-10T13:19:56.815112+00:00"
-    },
-    {
-      "id": "ciena-fy26-q3-call-20260903",
-      "name": "Ciena · September Q3 call, CFO outlook",
-      "url": "https://s25.q4cdn.com/550667411/files/doc_financials/2026/q3/Ciena-Fiscal-Q3-2026-Financial-Results-Call_Transcript.pdf#page=7",
-      "source_date": "2026-09-03",
-      "role": "primary",
-      "kind": "issuer_transcript",
-      "topics": [
-        "chips",
-        "demand"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Read page 7 of Ciena-hosted transcript, not the full call; preliminary floor is not a formal outlook range.",
-      "reviewed_at": "2026-12-10T13:19:56.815113+00:00"
-    },
-    {
       "id": "ercot-batch-zero-audit-20261210",
       "name": "ERCOT · Batch Zero eligibility audit",
       "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
@@ -3264,90 +3135,6 @@
       ],
       "role": "primary",
       "quality_note": "Primary filing letter. Proposed study schedule and planned Dec. 17 discussion, not an approved schedule."
-    },
-    {
-      "id": "bls-cpi-nov-20261210",
-      "name": "BLS · November 2026 CPI (Dec. 10 release)",
-      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-      "source_date": "2026-12-10",
-      "reviewed_at": "2026-12-11T13:11:18.798730+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "funding",
-        "macro"
-      ],
-      "role": "primary",
-      "quality_note": "Official BLS release and Table A, distinguishing seasonally adjusted monthly changes and unadjusted 12-month readings."
-    },
-    {
-      "id": "mhi-broadwing-construction-20261210",
-      "name": "Mitsubishi Heavy Industries · Broadwing equipment and groundbreaking",
-      "url": "https://www.mhi.com/news/261210.html",
-      "source_date": "2026-12-10",
-      "reviewed_at": "2026-12-11T13:11:18.798824+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Supplier’s original release reports groundbreaking and equipment scope; future output and carbon capture are not independently verified."
-    },
-    {
-      "id": "lci-broadwing-fid-20261209",
-      "name": "LCI and I Squared · Broadwing investment decision",
-      "url": "https://www.prnewswire.com/news-releases/low-carbon-infrastructure-and-i-squared-capital-declare-final-investment-decision-and-commit-to-build-broadwing-energy-a-landmark-carbon-capture-power-plant-in-illinois-302961023.html",
-      "source_date": "2026-12-09",
-      "reviewed_at": "2026-12-11T13:11:18.798826+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Company-issued release distributed by PR Newswire; reviewed investment decision, reported financing and permits, expected commissioning, and joint customer allocations."
-    },
-    {
-      "id": "sea-jurong-island-20261210",
-      "name": "Sea Limited · Jurong Island release via JTC",
-      "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
-      "source_date": "2026-12-10",
-      "reviewed_at": "2026-12-12T13:29:19.553897+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Original Sea Limited press release hosted by JTC; confirms development approval, planned IT capacity, multiyear commitment and stated targets, not actual cash spent, operation, or contracted demand."
-    },
-    {
-      "id": "nasdaq-reconstitution-20261211",
-      "name": "Nasdaq · Dec. 11 annual reconstitution",
-      "url": "https://nasdaqinc.gcs-web.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr",
-      "source_date": "2026-12-11",
-      "reviewed_at": "2026-12-12T13:29:19.554010+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Original index-provider release; read five added and five removed constituents and effective date, not order flow or a credit event."
-    },
-    {
-      "id": "nasdaq-anthropic-add-20261203",
-      "name": "Nasdaq · Dec. 3 Anthropic inclusion",
-      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
-      "source_date": "2026-12-03",
-      "reviewed_at": "2026-12-12T13:29:19.554012+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "The advance announcement establishes that Anthropic’s addition was already disclosed; not a Dec. 11 surprise."
     },
     {
       "id": "openai-astra-63-20261211",
@@ -3950,6 +3737,118 @@
       ],
       "role": "primary",
       "quality_note": "Prior issuer exhibit targeted first 10 MW Dec. 2026 and second 10 MW by March 2027. Long agreement value conditional on extensions and obligations."
+    },
+    {
+      "id": "uk-gate2-phase2-reset-letter-20261218",
+      "name": "UK Department for Energy Security and Net Zero · Gate 2 Phase 2 reset",
+      "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-20T13:50:43.056384+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Dated ministerial letter requests immediate Phase 2 stop in England, Scotland and Wales; Phase 1 unaffected even where beyond 2030."
+    },
+    {
+      "id": "neso-gate2-phase2-stop-20261218",
+      "name": "NESO · December 18 connections timeline implementation update",
+      "url": "https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-20T13:50:43.056505+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Operator confirms compliance with request and no offers during Ofgem assurance interval. Live timeline, relevant section dated Dec. 18."
+    },
+    {
+      "id": "neso-phase2-customer-facts-20261218",
+      "name": "NESO · Phase 2 information for customers",
+      "url": "https://www.neso.energy/document/391731/download",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-20T13:50:43.056507+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Customer guidance separates Phase 1 from reset and explicitly does not establish dates or outcomes for affected customers."
+    },
+    {
+      "id": "digipowerx-inference-agreement-20261218",
+      "name": "Digi Power X · December 18 AI inference contract",
+      "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-20T13:50:43.056508+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer says it entered a distinct inference contract. Describes expected deposits for hardware and a planned service date, neither realized cash nor already-operating capacity."
+    },
+    {
+      "id": "digipowerx-alabama-early-access-20261215",
+      "name": "Digi Power X · separate Alabama early-access announcement",
+      "url": "https://www.digipowerx.com/press-releases/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center-gcgmgibyc4ft75is0gtiq1n5",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-20T13:50:43.056509+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior colocation milestone; early access and commissioning not the inference contract or earned cash."
+    },
+    {
+      "id": "iren-ercot-base-load-projects-20261218",
+      "name": "IREN · Texas Batch Zero utility confirmations",
+      "url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-20T13:50:43.056510+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer release states four named projects classified and separates existing Childress, pending additional 0.15 GW and other Studied Load projects."
+    },
+    {
+      "id": "iren-sweetwater-conditional-20260908",
+      "name": "IREN · September conditional Sweetwater classification",
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/irens-2gw-sweetwater-hub-included-base-load-ercot-batch-zero",
+      "source_date": "2026-09-08",
+      "reviewed_at": "2026-12-20T13:50:43.056511+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Earlier 2 GW Sweetwater confirmation was conditional, not newly-energized capacity."
+    },
+    {
+      "id": "iren-mackenzie-managed-services-20261217",
+      "name": "IREN · first Mackenzie managed services handover",
+      "url": "https://iren.gcs-web.com/static-files/0922babf-29d0-4330-b38b-34935fe66ec5",
+      "source_date": "2026-12-17",
+      "reviewed_at": "2026-12-20T13:50:43.056512+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Separate issuer-reported actual customer handover in British Columbia, without disclosed capacity scale, revenue or utilization."
     }
   ],
   "ledger": [
@@ -7189,15 +7088,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-19T13:35:29.771580+00:00",
+    "reviewed_at": "2026-12-20T13:50:43.056614+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "ercot-batch-zero-verification-20261210",
-        "what_changed": "ERCOT published December’s generation workbook, not its full five-year supply, demand and reserves report.",
-        "why_it_matters": "New supply data alone do not show whether Texas has enough power for planned data centers. Requested load is not approved or connected demand.",
-        "watch_next": "Wait for the finalized load forecast, expected in early 2027. Compare it with generation data from the same forecast date.",
-        "evidence_hash": "201cd58ef13b99b19a0bd4dfa112afb2b84588518d9dd70dabc808cb84027b6a"
+        "article_id": "uk-gate2-phase2-connections-pause-20261218",
+        "what_changed": "Britain stopped issuing Gate 2 Phase 2 grid offers, which generally cover longer-term connections after 2030. Phase 1 is unaffected.",
+        "why_it_matters": "It adds uncertainty for projects in that round, but does not cancel all grid offers, remove operating capacity or identify delayed sites.",
+        "watch_next": "Look for the revised 2027 timetable and rules, then check which named projects receive firm offers.",
+        "evidence_hash": "cfb07d862f357322c1531627e8050cd45dd836389b67695e5e0a0bfd2fc6be57"
+      },
+      {
+        "article_id": "digi-power-x-inference-contract-20261218",
+        "what_changed": "Digi Power X signed a five-year $171.6M inference contract, targeting service from 1.6 MW of IT load in June 2027.",
+        "why_it_matters": "The deal includes $45M in expected deposits for GPUs, not verified cash received. More hardware and infrastructure funding is still needed.",
+        "watch_next": "Watch actual deposit receipt, remaining financing and when the customer accepts service and billing starts.",
+        "evidence_hash": "b3eb131a92039083a3bd0014cf060d1152dbef62dd1b36437cc1d95cb1f9db8b"
       }
     ]
   }
