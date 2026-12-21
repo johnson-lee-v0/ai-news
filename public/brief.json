@@ -1,13 +1,255 @@
 {
-  "reviewed_at": "2026-12-20T13:50:43.056614+00:00",
-  "headline": "Britain pauses a round of grid offers and Digi Power X signs an inference contract",
+  "reviewed_at": "2026-12-21T13:53:12.028961+00:00",
+  "headline": "Amazon contracts existing nuclear power and closes a separate data-centre property venture",
   "bullets": [
-    "The British pause applies only to Gate 2 Phase 2, not Phase 1 or operating sites.",
-    "Digi’s $171.6M inference agreement is signed; its deposits and June 2027 service are not verified receipts or activity.",
-    "IREN’s Texas grid classifications and operating B.C. handover are separate milestones."
+    "Vistra’s 1,872 MW existing-plant agreement is separate from a prospective 960 MW build.",
+    "An Amazon affiliate received $4.3B at the BXDC property JV close, not cash from operating AWS services.",
+    "The Senate passed chip-control legislation, which is not yet in effect."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "vistra-amazon-beaver-valley-contract-20261221",
+      "source_id": "vistra-amazon-beaver-valley-sec-20261221",
+      "source_name": "Vistra · Form 8-K, Beaver Valley agreements",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "reviewed_at": "2026-12-21T13:53:12.028822+00:00",
+      "published_at": "2026-12-21",
+      "event_date": "2026-12-21",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Amazon signs for 1,872 MW from Vistra’s existing Beaver Valley plant",
+      "rank": 99,
+      "entities": [
+        "Amazon",
+        "Vistra",
+        "X-energy",
+        "PJM"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Vistra disclosed a 20-year agreement for 1,872 MW of energy, capacity and associated attributes from its existing Beaver Valley nuclear plant. It starts January 1, 2027 and is scheduled to be fully ramped January 1, 2029.",
+      "summary": "At the same site Vistra signed a separate funding and development plan to assess the feasibility of 960 MW of new capacity. That effort is not at a final investment decision.",
+      "implication": "Amazon secured a contractual supply commitment from existing generation. Neither the contractual amount nor the feasibility proposal is new electricity delivered at the time of the filing.",
+      "counterevidence": "The plant already operates, the new offtake starts later, and feasibility has no confirmed new commissioning date. These details cannot be added to Amazon’s separately monetized data-center properties.",
+      "confirms": "Check 2027 delivery or billing under the existing-plant deal. For expansion, require a final investment decision and dated approvals or commissioning separately.",
+      "refutes": "A revised ramp or no development decision would undermine counting the full contract or expansion as near-term incremental supply.",
+      "uncertainty": "Contract economics, customer workload mix, actual delivered energy through the contract, and the proposed expansion decision are unverified.",
+      "report_period": "Dec. 21 disclosures, SEC accepted 11:01:38 UTC; start Jan. 1, 2027 and planned full ramp Jan. 1, 2029.",
+      "highlights": [
+        {
+          "title": "A 20-year obligation from an existing plant",
+          "observation": "Amazon contracted for energy, capacity and attributes associated with 1,872 MW.",
+          "implication": "Do not count it as new generation or as immediate fulfillment.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "SEC Form 8-K."
+        },
+        {
+          "title": "Expansion is a separate feasibility program",
+          "observation": "The partners agreed to assess a possible 960 MW build at the site.",
+          "implication": "Do not count new generation or use it to change the existing deal’s ramp.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "Issuer exhibit."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Amazon secured a contractual supply commitment from existing generation. Neither the contractual amount nor the feasibility proposal is new electricity delivered at the time of the filing.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The main disclosure distinguishes contracted energy from regional existing assets and the separate feasibility agreement.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-21T13:53:12.028822+00:00",
+        "content_hash": "0c9cb23dc4dd6209fda5e2ff168beae17bb0393dbadf550512b24fc38dade96f"
+      }
+    },
+    {
+      "id": "bxdc-amazon-aws-campus-jv-close-20261218",
+      "source_id": "bxdc-amazon-campus-jv-sec-20261221",
+      "source_name": "Blackstone Digital Infrastructure Trust · SEC JV closing filing",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+      "reviewed_at": "2026-12-21T13:53:12.028858+00:00",
+      "published_at": "2026-12-21",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Amazon receives $4.3B as the Blackstone data-center venture closes",
+      "rank": 98,
+      "entities": [
+        "Amazon",
+        "Amazon Data Services",
+        "Blackstone Digital Infrastructure Trust"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "The previously announced $5B gross-property joint venture closed December 18. An Amazon affiliate contributed two data-center campuses and received a $4.3B cash distribution while retaining a 24.9% noncontrolling ownership stake.",
+      "summary": "BXDC used $1.9B of IPO cash and the venture used roughly $2.5B of net nonrecourse mortgage proceeds, both reported as rounded amounts. The portfolio contains 13 buildings with 647 MW of IT power capacity.",
+      "implication": "This is realized asset monetization for Amazon paired with future lease obligations, not AWS customer receipts, operating cash generation or new compute coming online.",
+      "counterevidence": "The two campuses are fully leased to an Amazon tenant under parent guarantees and a 12-year weighted initial term. That establishes tenancy and contract support, not workloads, utilization or earnings.",
+      "confirms": "Look for the affiliate’s disclosure of how it records the cash/leases, then the venture’s subsequent actual net rent, debt service and cash distribution.",
+      "refutes": "Weak rent conversion or heavier financing/lease burden would temper any inference from one closing to sustainable free cash generation.",
+      "uncertainty": "Cash proceeds are affiliated-party closing distributions, not a disclosed incremental net AWS FCF figure. Asset utilization and cash return over time are not disclosed.",
+      "report_period": "Dec. 18 transaction close; first dated Dec. 21 disclosure, SEC accepted 12:07:09 UTC.",
+      "highlights": [
+        {
+          "title": "The JV actually closed",
+          "observation": "Amazon’s affiliate got a $4.3B distribution and kept a 24.9% stake.",
+          "implication": "Do not treat the result as another $5B cash inflow or cloud operating receipts.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "Exact SEC filing."
+        },
+        {
+          "title": "The debt and lease remain separate",
+          "observation": "Asset-level mortgages helped finance the cash distribution; Amazon guarantees the tenant lease.",
+          "implication": "Borrowing, cash received and recurring lease costs have different effects.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "SEC financing and lease disclosure."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "This is realized asset monetization for Amazon paired with future lease obligations, not AWS customer receipts, operating cash generation or new compute coming online.",
+        "worth_reading": "dig_deeper",
+        "rationale": "New information is an actual property transaction closing and cash distribution; gross asset value, tenant lease and source of financing are distinct.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-21T13:53:12.028858+00:00",
+        "content_hash": "6ac0cb5681ecec4bff6523878e4d9b997bfb387cdaff62b033a0df72ca68e28c"
+      }
+    },
+    {
+      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
+      "source_id": "senate-banks-overwatch-passage-20261220",
+      "source_name": "Senator Jim Banks · Dec. 20 Senate passage statement",
+      "source_role": "primary",
+      "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+      "reviewed_at": "2026-12-21T13:53:12.028896+00:00",
+      "published_at": "2026-12-20",
+      "event_date": "2026-12-20",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Senate advances AI chip export controls; proposals are not law",
+      "rank": 95,
+      "entities": [
+        "U.S. Senate",
+        "U.S. House of Representatives",
+        "U.S. Department of Commerce"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips"
+      ],
+      "observation": "The U.S. Senate passed an export-control package that includes the Export Controls Modernization Act and chip-licensing provisions. The Senate record shows passage, not enactment.",
+      "summary": "The bill sponsor’s Dec. 20 statement dates the passage; the official Senate floor record labels the related session the Dec. 19 legislative day.",
+      "implication": "A formal vote raises the chance of tighter export licensing. It does not immediately change an approved license, quantify supplier exposure or verify a potential prediction-market outcome.",
+      "counterevidence": "House action and a final law have not been established at the review cutoff. Effective dates and implementation may differ from the Senate text.",
+      "confirms": "Follow official House actions and any enacted text, then verify Commerce rules, actual licenses and company disclosure of sales exposure.",
+      "refutes": "No House passage, revised legislation or no final implementation would weaken the read-through to near-term sales.",
+      "uncertainty": "Do not infer shipment cancellations, lost sales or changes to licenses from Senate passage.",
+      "report_period": "Senate Dec. 19 legislative day; Dec. 20 calendar-date sponsor and committee announcements.",
+      "highlights": [
+        {
+          "title": "The Senate text is a proposal",
+          "observation": "The published engrossed text records the version agreed by the Senate.",
+          "implication": "Check that any later House or enacted language matches before treating it as binding.",
+          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+          "source_date": "2026-12-20",
+          "claim_type": "Engrossed Senate text."
+        },
+        {
+          "title": "The Senate passed S.6088",
+          "observation": "Official floor record reports passage by unanimous consent.",
+          "implication": "A single chamber’s passage is not an effective legal change.",
+          "source_url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
+          "source_date": "2026-12-19",
+          "claim_type": "Senate floor record."
+        },
+        {
+          "title": "The milestone is formal, not a market quote",
+          "observation": "The sponsor identifies Overwatch provisions in the Senate export-control legislation.",
+          "implication": "Do not substitute prediction odds for House or executive action.",
+          "source_url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+          "source_date": "2026-12-20",
+          "claim_type": "Sponsor publication."
+        },
+        {
+          "title": "Several proposals advanced",
+          "observation": "Senate committee statement distinguishes the set of related bills.",
+          "implication": "Watch each bill’s enacted text and timing rather than treating them as one immediate rule.",
+          "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+          "source_date": "2026-12-20",
+          "claim_type": "Senate committee source."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A formal vote raises the chance of tighter export licensing. It does not immediately change an approved license, quantify supplier exposure or verify a potential prediction-market outcome.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The primary floor record and Senate publication identify a legislative milestone, not effective legal terms.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-21T13:53:12.028896+00:00",
+        "content_hash": "a20ad48b172d76c807d17ba69febf303e1e3ba87418afd0142cfdb617ae24fec"
+      }
+    },
+    {
+      "id": "trane-baltimore-aircoil-definitive-agreement-20261221",
+      "source_id": "trane-baltimore-aircoil-sec-agreement-20261221",
+      "source_name": "Trane Technologies · SEC Baltimore Aircoil agreement exhibit",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "reviewed_at": "2026-12-21T13:53:12.028918+00:00",
+      "published_at": "2026-12-21",
+      "event_date": "2026-12-21",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Trane signs $6.75B Baltimore Aircoil cooling acquisition",
+      "rank": 89,
+      "entities": [
+        "Trane Technologies",
+        "Baltimore Aircoil Company",
+        "Amsted Industries"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "Trane signed a definitive agreement to buy Baltimore Aircoil for $6.75B, or an estimated $6.23B net of tax benefits.",
+      "summary": "Trane expects to fund the acquisition with a mix of cash and debt. Closing is expected late in the second quarter of 2027, subject to customary conditions and regulatory approvals.",
+      "implication": "It expands heat-rejection and thermal management exposure, but data centres are one of several business verticals, not the whole purchase.",
+      "counterevidence": "Trane’s 16.3× ratio uses estimated fiscal 2027 adjusted EBITDA and the net price, not realized earnings or an AI-only valuation. Expected accretion is prospective.",
+      "confirms": "Verify approvals and completion, actual financing and whether relevant cooling orders add to growth after close.",
+      "refutes": "A delayed close, weaker bookings or higher financing costs would temper the stated earnings case.",
+      "uncertainty": "Not closed at disclosure and does not establish new cooling deliveries or recognized data-center sales.",
+      "report_period": "Dec. 21 definitive agreement disclosure; late Q2 2027 close expected.",
+      "highlights": [
+        {
+          "title": "Cooling portfolio acquisition, not a shipment",
+          "observation": "Trane agreed to buy the supplier for $6.75B before estimated tax benefits.",
+          "implication": "Keep expected closing and expected earnings effects separate.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "Original SEC issuer exhibit."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "It expands heat-rejection and thermal management exposure, but data centres are one of several business verticals, not the whole purchase.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The closing terms and cooling mix are supported while the benefits are forecast and the business spans other end markets.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-21T13:53:12.028918+00:00",
+        "content_hash": "48a7868ef178b97d2996a252245857ce741688999dee5fb47bf75eac1264fec4"
+      }
+    },
     {
       "id": "uk-gate2-phase2-connections-pause-20261218",
       "source_id": "uk-gate2-phase2-reset-letter-20261218",
@@ -1188,201 +1430,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-15T13:26:57.069680+00:00",
         "content_hash": "e6bd320c472eeacd73e1a6848714eba4f1467d679ab8c34b5944b864f26596d6"
-      }
-    },
-    {
-      "id": "apld-delta-forge-1-note-pricing-20261208",
-      "source_id": "apld-delta-forge-1-close-8k-20261214",
-      "source_name": "Applied Digital · Dec. 14 Form 8-K",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
-      "reviewed_at": "2026-12-14T13:20:24.700638+00:00",
-      "published_at": "2026-12-14",
-      "event_date": "2026-12-11",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Applied Digital’s Louisiana notes closed, but $989M is earmarked for escrow",
-      "rank": 99,
-      "entities": [
-        "Applied Digital",
-        "Meta Platforms",
-        "Cleco Power",
-        "Louisiana Public Service Commission"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The Dec. 14 filing confirms Applied Digital’s subsidiary closed the $1.49B face-value issue on Dec. 11. The notes carry an 8.5% coupon and sold at 95.607% of face. It is the same financing priced Dec. 8.",
-      "summary": "The issue covers a planned 150 MW critical IT building at Delta Forge 1 in Boyce, Louisiana, leased to a Meta subsidiary. The filing requires $989M of gross proceeds to go to segregated escrow; no bank receipt or release was verified.",
-      "implication": "The offering closed, but most gross proceeds are not freely available for construction. The key next milestone is power-contract approval and evidence the escrow conditions were met.",
-      "counterevidence": "The escrow needs effective, unstayed Louisiana approvals for Cleco service without materially adverse changes, an officer’s certificate by June 30, 2027 and satisfaction of a specified no-default condition. If unmet or terminated early, the indenture requires special mandatory redemption.",
-      "confirms": "Louisiana PSC docket U-38035 shows effective approval; a filing confirms the release certificate and money moving into project accounts. Confirm energization, acceptance and rent start separately.",
-      "refutes": "A stayed approval, missed condition or termination notice could lead to special mandatory redemption instead of releasing the funds to the project. No delay or termination assumed.",
-      "uncertainty": "No freely deployable cash figure, actual escrow receipt, power delivery, tenant acceptance or collected rent was established. This is distinct from the Texas Dorothy 3 affiliate lease.",
-      "publication_note": "Updates the same Dec. 8 pricing record rather than adding a second tranche or relabeling the Texas deal.",
-      "source_date_note": "Notes closed Dec. 11; EDGAR accepted the confirming 8-K Dec. 14 at 12:30:26 UTC. June 30, 2027 is an escrow deadline, not a regulatory decision date.",
-      "report_period": "Dec. 11 financing close, publicly confirmed Dec. 14.",
-      "highlights": [
-        {
-          "title": "Pricing became a closed issuance",
-          "observation": "The Dec. 14 filing confirms the Dec. 11 sale of the notes previously priced Dec. 8.",
-          "implication": "Face value differs from actual net proceeds. The filing does not report accepted compute or paid rent.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "Issuer 8-K, Item 1.01."
-        },
-        {
-          "title": "The cash is subject to an electricity milestone",
-          "observation": "The indenture requires effective, unstayed Louisiana authorizations and a qualifying release certificate.",
-          "implication": "If the June 30, 2027 deadline is missed or the condition is terminated, special mandatory redemption applies rather than release to project accounts.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "Executed indenture, Sections 15.02 and 15.04."
-        },
-        {
-          "title": "Previously priced, not additional capital",
-          "observation": "The Dec. 8 pricing release set the same face amount, coupon and issue discount.",
-          "implication": "The Dec. 14 filing confirms the previously priced deal and does not add another borrowing.",
-          "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
-          "source_date": "2026-12-08",
-          "claim_type": "Original issuer pricing release."
-        },
-        {
-          "title": "Who covers a construction shortfall",
-          "observation": "The filing states that Applied Digital provided a completion guarantee if available project funds are insufficient.",
-          "implication": "Project-level debt and collateral do not remove all construction risk from the parent.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "Issuer 8-K, completion guarantee."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The offering closed, but most gross proceeds are not freely available for construction. The key next milestone is power-contract approval and evidence the escrow conditions were met.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The actual close resolves the earlier condition about whether the offering would complete. The filed escrow terms explain why the debt sale is not equivalent to unrestricted construction cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-14T13:20:24.700638+00:00",
-        "content_hash": "5f840b36cd337b7926ef260c8435913ec781eb91ae549d26e195edf6978e7bef"
-      }
-    },
-    {
-      "id": "soluna-apld-dorothy3-close-20261211",
-      "source_id": "soluna-dorothy3-close-original-20261211",
-      "source_name": "Soluna · issuer-hosted Dorothy 3 announcement",
-      "source_role": "primary",
-      "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
-      "reviewed_at": "2026-12-13T13:20:12.742011+00:00",
-      "published_at": "2026-12-11",
-      "event_date": "2026-12-11",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Applied Digital and Soluna close Dorothy 3 venture; affiliated tenant signs lease",
-      "rank": 98,
-      "entities": [
-        "Applied Digital",
-        "Soluna",
-        "ChronoScale"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "Soluna reported the Dorothy 3 venture closed and a ChronoScale subsidiary signed its 10-year lease for 52.8 MW of planned critical IT load. The issuer estimates about $1.053B in base rent over the initial term.",
-      "summary": "Applied Digital owns 51% of the venture and is also ChronoScale’s majority owner. Soluna owns the other 49%. This replaces October’s non-binding lease intent. Soluna said the first building shell was nearly complete, not that the facility was serving workloads.",
-      "implication": "A closed venture and signed lease are more concrete than an announced plan. Because the tenant is affiliated, proof of independent demand still depends on an end customer and realized billing.",
-      "counterevidence": "Soluna expects ChronoScale to serve a U.S. hyperscaler, but this release does not identify it, publish end-customer contract terms or confirm payments. It does not show rent started or verify an electrical connection.",
-      "confirms": "Commissioning, independently verified energization, rent commencement and disclosed binding terms or payments from an independent end customer.",
-      "refutes": "Power or construction delays, no rent commencement, or a failure to show independent customer demand despite the related-party lease.",
-      "uncertainty": "Base rent is contract value over a decade, not received or consolidated revenue. This is a Texas venture, not confirmation of Applied Digital’s separate Louisiana note offering.",
-      "report_period": "Dec. 11, 2026 closing and lease announcement, newly reviewed Dec. 13; prior October terms retain their own date.",
-      "highlights": [
-        {
-          "title": "The prior intent became a lease",
-          "observation": "The 51%-Applied Digital venture signed an approximately $1.053B, ten-year base-rent lease for 52.8 MW of planned IT load with a ChronoScale subsidiary.",
-          "implication": "That is a project milestone, not cash collected or 52.8 MW in service.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
-          "source_date": "2026-12-11",
-          "claim_type": "Soluna release furnished with a current report."
-        },
-        {
-          "title": "Read both sides of the ownership",
-          "observation": "Applied Digital majority-owns the tenant’s parent, which Soluna expects will serve a U.S. hyperscaler.",
-          "implication": "The signed affiliate lease is not proof of an independent customer’s binding payment.",
-          "source_url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
-          "source_date": "2026-12-11",
-          "claim_type": "Original issuer announcement; expected end use, not verified demand."
-        },
-        {
-          "title": "October was an earlier stage",
-          "observation": "The prior disclosure described a non-binding tenant letter while a close was still conditional.",
-          "implication": "The signed lease is the change; count deployment and collection only when they happen.",
-          "source_url": "https://www.solunacomputing.com/news/soluna-applied-digital-chronoscale/",
-          "source_date": "2026-10-21",
-          "claim_type": "Soluna October release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A closed venture and signed lease are more concrete than an announced plan. Because the tenant is affiliated, proof of independent demand still depends on an end customer and realized billing.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The signed lease and closed venture are real milestones. Read the ownership and operating caveats before counting external customer demand.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-13T13:20:12.742011+00:00",
-        "content_hash": "06229b695b57d7e1da99b03fc519dd28ffe5dc3f27dcc2c92a19ebb5ac3e5f64"
-      }
-    },
-    {
-      "id": "openai-gpt63-astra-release-20261211",
-      "source_id": "openai-astra-63-20261211",
-      "source_name": "OpenAI · GPT-6.3 Astra release",
-      "source_role": "primary",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "reviewed_at": "2026-12-12T13:29:19.554072+00:00",
-      "published_at": "2026-12-11",
-      "event_date": "2026-12-11",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "OpenAI rolls out GPT-6.3 Astra at unchanged standard API token rates",
-      "rank": 92,
-      "entities": [
-        "OpenAI",
-        "GPT-6.3 Astra"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "models",
-        "applications"
-      ],
-      "observation": "OpenAI began releasing GPT-6.3 Astra for ChatGPT, Codex and the API on Dec. 11, with audio and video understanding rolling out. It kept GPT-6.2 Astra’s standard API token rates.",
-      "summary": "Standard API rates per million tokens are US$8 input, US$0.40 cached input and US$40 output. The release describes a rollout, not access in every workspace.",
-      "implication": "The unit worth comparing is cost per acceptable completed task, including retries and review time, not token price or a vendor benchmark alone.",
-      "counterevidence": "Unchanged token prices do not establish lower end-to-end cost. Token use, retries, processing time and human review can move in different directions.",
-      "confirms": "Run a fixed, representative workload against both versions; record completion, input/output/cache use, human correction and cost per accepted result.",
-      "refutes": "If savings vanish with quality held constant or retry/review effort rises, the unchanged pricing does not improve task economics.",
-      "uncertainty": "No independently verified adoption, production cost savings, revenue, broad availability or publisher-access change.",
-      "report_period": "OpenAI release dated Dec. 11; availability by product and workspace can follow rollout.",
-      "highlights": [
-        {
-          "title": "Same standard rates, different capability",
-          "observation": "OpenAI reports unchanged standard API token pricing versus 6.2 Astra and a rollout of audio/video understanding.",
-          "implication": "Test equivalent accepted outputs with real cost and correction time rather than assuming a benefit.",
-          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "source_date": "2026-12-11",
-          "claim_type": "OpenAI first-party pricing and availability."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The unit worth comparing is cost per acceptable completed task, including retries and review time, not token price or a vendor benchmark alone.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Same standard token rates make comparable workflow evaluation cleaner; vendor benchmarks are not an invoice or acceptance test.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-12T13:29:19.554072+00:00",
-        "content_hash": "1542a57c8099ef21646cdb2e0c0447be9bf3543080b0d2b98a6972561a8f8a48"
       }
     }
   ],
@@ -3063,22 +3110,6 @@
       "access_note": "Read offering table, settlement, loan documentation and escrow sections in the SEC-hosted prospectus."
     },
     {
-      "id": "apld-delta-forge-pricing-20261208",
-      "name": "Applied Digital · Delta Forge 1 note pricing",
-      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/168/applied-digital-announces-pricing-of-1-49-billion-of",
-      "source_date": "2026-12-08",
-      "reviewed_at": "2026-12-09T13:58:05.227187+00:00",
-      "role": "primary",
-      "kind": "issuer_release",
-      "topics": [
-        "power",
-        "capacity",
-        "funding"
-      ],
-      "quality_note": "Issuer disclosure, not independent verification of execution.",
-      "access_note": "Read terms, intended uses, conditional expected closing, collateral and parent completion guarantee."
-    },
-    {
       "id": "apld-delta-forge-8k-20261207",
       "name": "Applied Digital · Delta Forge 1 offering 8-K",
       "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-055548/form8-k.htm",
@@ -3135,90 +3166,6 @@
       ],
       "role": "primary",
       "quality_note": "Primary filing letter. Proposed study schedule and planned Dec. 17 discussion, not an approved schedule."
-    },
-    {
-      "id": "openai-astra-63-20261211",
-      "name": "OpenAI · GPT-6.3 Astra release",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source_date": "2026-12-11",
-      "reviewed_at": "2026-12-12T13:29:19.554013+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Read official rollout and standard API pricing. Real-world adoption, workloads, cost per acceptable task and publisher video access are unverified."
-    },
-    {
-      "id": "soluna-dorothy3-final-20261211",
-      "name": "Soluna · Dorothy 3 close and lease (SEC Exhibit 99.1)",
-      "url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
-      "source_date": "2026-12-11",
-      "reviewed_at": "2026-12-13T13:20:12.741887+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Read the issuer press release furnished by Soluna with its Dec. 11 Form 8-K. The close and lease signature do not establish funding proceeds, external cash, or operating capacity."
-    },
-    {
-      "id": "soluna-dorothy3-close-original-20261211",
-      "name": "Soluna · issuer-hosted Dorothy 3 announcement",
-      "url": "https://www.solunacomputing.com/news/soluna-and-applied-digital-dorothy-3-joint-venture/",
-      "source_date": "2026-12-11",
-      "reviewed_at": "2026-12-13T13:20:12.742006+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Original company announcement of joint venture close, ownership, related-party tenant, project power plan and construction stage."
-    },
-    {
-      "id": "soluna-dorothy3-intent-20261021",
-      "name": "Soluna · October venture announcement and lease intent",
-      "url": "https://www.solunacomputing.com/news/soluna-applied-digital-chronoscale/",
-      "source_date": "2026-10-21",
-      "reviewed_at": "2026-12-13T13:20:12.742007+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Prior issuer disclosure distinguished signed JV transaction documents from a non-binding tenant letter and conditional closing."
-    },
-    {
-      "id": "apld-delta-forge-1-close-8k-20261214",
-      "name": "Applied Digital · Dec. 14 Form 8-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-14T13:20:24.700480+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 14 public filing accepted at 12:30:26 UTC, confirming a Dec. 11 transaction. Read closing, discounted issue price, escrow funding requirement and completion-guarantee description."
-    },
-    {
-      "id": "apld-delta-forge-1-close-indenture-20261214",
-      "name": "Applied Digital · Indenture, Article 15 (SEC Exhibit 4.1)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-14T13:20:24.700621+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Executed Dec. 11, filed Dec. 14. Article 15 specifies required in-force Louisiana approvals, certificate, no-default condition and special mandatory redemption mechanism."
     },
     {
       "id": "lpsc-cleco-delta-forge-procedure-20260916",
@@ -3849,6 +3796,118 @@
       ],
       "role": "primary",
       "quality_note": "Separate issuer-reported actual customer handover in British Columbia, without disclosed capacity scale, revenue or utilization."
+    },
+    {
+      "id": "vistra-amazon-beaver-valley-sec-20261221",
+      "name": "Vistra · Form 8-K, Beaver Valley agreements",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-21T13:53:12.028680+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted Dec. 21 at 11:01:38 UTC. The existing-plant power contract is separate from funding and development agreements for a possible expansion."
+    },
+    {
+      "id": "vistra-amazon-beaver-valley-exhibit-20261221",
+      "name": "Vistra · SEC Exhibit 99.1, separate development agreements",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-21T13:53:12.028808+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Joint issuer release confirms development to assess feasibility before a final investment decision, not new nuclear supply."
+    },
+    {
+      "id": "bxdc-amazon-campus-jv-sec-20261221",
+      "name": "Blackstone Digital Infrastructure Trust · SEC JV closing filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-21T13:53:12.028810+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Exact Dec. 21 12:07:09 UTC acceptance for Dec. 18 completion. Rounded capital sources and the $4.3B distribution are reported separately."
+    },
+    {
+      "id": "us-senate-export-modernization-floor-20261219",
+      "name": "U.S. Senate · official legislative floor record, S.6088",
+      "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
+      "source_date": "2026-12-19",
+      "reviewed_at": "2026-12-21T13:53:12.028811+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Senate floor log uses the Dec. 19 legislative day; lists S.6088 passed without amendment by unanimous consent."
+    },
+    {
+      "id": "senate-banks-overwatch-passage-20261220",
+      "name": "Senator Jim Banks · Dec. 20 Senate passage statement",
+      "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+      "source_date": "2026-12-20",
+      "reviewed_at": "2026-12-21T13:53:12.028814+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Sponsor reports Sunday morning passage as part of the Export Controls Modernization Act, not enactment."
+    },
+    {
+      "id": "govinfo-s6088-engrossed-20261220",
+      "name": "U.S. Government Publishing Office · engrossed S.6088 after Senate passage",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+      "source_date": "2026-12-20",
+      "reviewed_at": "2026-12-21T13:53:12.028816+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Engrossed Senate bill text, not an enacted law. Exact proposal is separate from effective rules."
+    },
+    {
+      "id": "senate-banking-export-control-votes-20261220",
+      "name": "Senate Banking Committee · Dec. 20 package statement",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "source_date": "2026-12-20",
+      "reviewed_at": "2026-12-21T13:53:12.028817+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Committee minority statement corroborates Senate action and the broader package. Policy details are not verified effective restrictions."
+    },
+    {
+      "id": "trane-baltimore-aircoil-sec-agreement-20261221",
+      "name": "Trane Technologies · SEC Baltimore Aircoil agreement exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-21T13:53:12.028818+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted 12:30:18 UTC. Definitive agreement subject to conditions; late Q2 2027 close expected; distinct gross consideration and estimate net of tax benefits."
     }
   ],
   "ledger": [
@@ -7088,22 +7147,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-20T13:50:43.056614+00:00",
+    "reviewed_at": "2026-12-21T13:53:12.028961+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "uk-gate2-phase2-connections-pause-20261218",
-        "what_changed": "Britain stopped issuing Gate 2 Phase 2 grid offers, which generally cover longer-term connections after 2030. Phase 1 is unaffected.",
-        "why_it_matters": "It adds uncertainty for projects in that round, but does not cancel all grid offers, remove operating capacity or identify delayed sites.",
-        "watch_next": "Look for the revised 2027 timetable and rules, then check which named projects receive firm offers.",
-        "evidence_hash": "cfb07d862f357322c1531627e8050cd45dd836389b67695e5e0a0bfd2fc6be57"
+        "article_id": "vistra-amazon-beaver-valley-contract-20261221",
+        "what_changed": "Amazon signed for 1,872 MW from Vistra’s existing Beaver Valley plant over 20 years. The separate 960 MW expansion is a feasibility plan.",
+        "why_it_matters": "It secures an existing source of power, not new generation. The contract starts in 2027 and is scheduled to ramp fully in 2029.",
+        "watch_next": "Check actual deliveries starting in 2027. For the new plant, look for a final investment decision and separate approvals.",
+        "evidence_hash": "0c9cb23dc4dd6209fda5e2ff168beae17bb0393dbadf550512b24fc38dade96f"
       },
       {
-        "article_id": "digi-power-x-inference-contract-20261218",
-        "what_changed": "Digi Power X signed a five-year $171.6M inference contract, targeting service from 1.6 MW of IT load in June 2027.",
-        "why_it_matters": "The deal includes $45M in expected deposits for GPUs, not verified cash received. More hardware and infrastructure funding is still needed.",
-        "watch_next": "Watch actual deposit receipt, remaining financing and when the customer accepts service and billing starts.",
-        "evidence_hash": "b3eb131a92039083a3bd0014cf060d1152dbef62dd1b36437cc1d95cb1f9db8b"
+        "article_id": "bxdc-amazon-aws-campus-jv-close-20261218",
+        "what_changed": "An Amazon affiliate received $4.3B when its data-centre property venture with Blackstone closed and kept a 24.9% stake.",
+        "why_it_matters": "Amazon turned property into cash while continuing to lease it. The distribution is not AWS operating cash or new computing capacity.",
+        "watch_next": "Check how Amazon accounts for the proceeds and lease, and how the venture’s rent covers debt service.",
+        "evidence_hash": "6ac0cb5681ecec4bff6523878e4d9b997bfb387cdaff62b033a0df72ca68e28c"
+      },
+      {
+        "article_id": "us-senate-ai-chip-export-licensing-passage-20261220",
+        "what_changed": "The U.S. Senate passed an AI chip export-control bill. Passage in one chamber does not make it law.",
+        "why_it_matters": "Tighter licenses are more plausible, but the vote alone does not change export permissions or company sales.",
+        "watch_next": "Check House action, any final law and Commerce’s implementation, then verified license or revenue changes.",
+        "evidence_hash": "a20ad48b172d76c807d17ba69febf303e1e3ba87418afd0142cfdb617ae24fec"
       }
     ]
   }
