@@ -1,13 +1,233 @@
 {
-  "reviewed_at": "2026-12-21T13:53:12.028961+00:00",
-  "headline": "Amazon contracts existing nuclear power and closes a separate data-centre property venture",
+  "reviewed_at": "2026-12-22T13:43:19.560646+00:00",
+  "headline": "U.S. House passes chip export bill and a distributor places an initial optics order",
   "bullets": [
-    "Vistra’s 1,872 MW existing-plant agreement is separate from a prospective 960 MW build.",
-    "An Amazon affiliate received $4.3B at the BXDC property JV close, not cash from operating AWS services.",
-    "The Senate passed chip-control legislation, which is not yet in effect."
+    "S.6088 passed both chambers; no change to export permissions is confirmed.",
+    "WT ordered $5.8M of lasers from Sivers; customer qualification and collections are separate milestones."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
+      "source_id": "us-house-export-modernization-roll382-20261221",
+      "source_name": "U.S. House Clerk · S.6088 roll call 382",
+      "source_role": "primary",
+      "url": "https://clerk.house.gov/Votes/2026382?Page=1",
+      "reviewed_at": "2026-12-22T13:43:19.560404+00:00",
+      "published_at": "2026-12-21T21:33:00Z",
+      "event_date": "2026-12-21",
+      "date_kind": "publication_date",
+      "date_precision": "second",
+      "relevance": "material",
+      "title": "U.S. House passes AI chip export-control bill 331–0",
+      "rank": 99,
+      "entities": [
+        "U.S. House of Representatives",
+        "U.S. Senate",
+        "U.S. Department of Commerce"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips"
+      ],
+      "observation": "The House passed S.6088 on Dec. 21, 331–0 among voting members. The Senate had already passed it, and the Government Publishing Office has issued the enrolled text.",
+      "summary": "If enacted, it directs the Bureau of Industry and Security to publish final rules for certain remote access to covered chips within 60 days. The applicable compute threshold is for the agency to set.",
+      "implication": "The bill cleared both chambers, but there was no confirmation of enactment or a change to permissions for a shipment or a cloud account as of this review.",
+      "counterevidence": "Enrollment is not presidential approval. The scope and threshold of later rules must still be verified; legislative passage does not quantify vendor sales exposure.",
+      "confirms": "Check presidential action and dated Commerce rules, then verify company disclosures of licenses, restrictions or affected revenue.",
+      "refutes": "No enactment, narrower rules or limited affected sales would temper the inference that today’s vote changes near-term revenue.",
+      "uncertainty": "No change in actual export licenses or remote access was established at the cutoff.",
+      "report_period": "Dec. 21 roll call at 4:33 p.m. Eastern (21:33 UTC); enrolled bill version dated Dec. 22.",
+      "highlights": [
+        {
+          "title": "The House vote is official",
+          "observation": "Roll call 382 passed S.6088, 331–0.",
+          "implication": "This is a new procedural milestone after the Senate vote, not a rule in force.",
+          "source_url": "https://clerk.house.gov/Votes/2026382?Page=1",
+          "source_date": "2026-12-21",
+          "claim_type": "Official House roll call."
+        },
+        {
+          "title": "Proposed remote-access rules still depend on enactment",
+          "observation": "The enrolled text calls for a 60-day rulemaking deadline after enactment and leaves an aggregate threshold to the agency.",
+          "implication": "Watch the final text and effective rules rather than inferring an immediate change to all chip or cloud sales.",
+          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "source_date": "2026-12-22",
+          "claim_type": "Official enrolled bill text."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The bill cleared both chambers, but there was no confirmation of enactment or a change to permissions for a shipment or a cloud account as of this review.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The roll call and enrolled text settle House passage and the status of the proposed remote-access licensing requirement.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-22T13:43:19.560404+00:00",
+        "content_hash": "f281208a79eb57ec884a9f8c8efd16ac31359c555d6a320aec1f8f19eac3d584"
+      }
+    },
+    {
+      "id": "sivers-wt-inp-laser-initial-po-20261222",
+      "source_id": "sivers-wt-optical-po-20261222",
+      "source_name": "Sivers Semiconductors · WT Microelectronics purchase order",
+      "source_role": "primary",
+      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+      "reviewed_at": "2026-12-22T13:43:19.560547+00:00",
+      "published_at": "2026-12-22",
+      "event_date": "2026-12-22",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Sivers reports a $5.8M initial laser order from distributor WT",
+      "rank": 97,
+      "entities": [
+        "Sivers Semiconductors",
+        "WT Microelectronics"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Sivers announced a $5.8M initial purchase order from its distributor WT Microelectronics after their November distribution agreement.",
+      "summary": "The lasers target 800G and 1.6T data-centre optical modules. The issuer points to customer qualification and possible production ramps through 2027.",
+      "implication": "The distributor moved from an agreement to an order, a more concrete demand signal. It is not confirmation of end-customer volume commitments, shipments, recognized revenue or cash.",
+      "counterevidence": "In its Q3 release Sivers reported SEK 30.8M sales and SEK 83.8M operating cash outflow. The new order is in a different currency and does not resolve cash conversion.",
+      "confirms": "Look for named customer qualification, shipments under the order, follow-on production volumes and receipts.",
+      "refutes": "Delayed qualification, no second orders or weaker cash collection would limit the signal from the initial distributor order.",
+      "uncertainty": "The issuer has not stated downstream volume commitments, exact delivery schedules or cash received for this order.",
+      "report_period": "Issuer announcement Dec. 22, 2026, after the November distribution agreement.",
+      "highlights": [
+        {
+          "title": "WT placed an initial $5.8M order",
+          "observation": "Sivers identified its distributor as the buyer, with sales efforts for 800G and 1.6T optical modules.",
+          "implication": "An initial distributor order does not establish broad volume production or hyperscaler purchases.",
+          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+          "source_date": "2026-12-22",
+          "claim_type": "Issuer release."
+        },
+        {
+          "title": "Historical cash is a separate test",
+          "observation": "Sivers reported negative operating cash flow in its Q3 results.",
+          "implication": "Look for conversion of the PO into shipments and cash instead of weighting it like revenue today.",
+          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-reports-q3-2026-results-and-reaffirms-q4-2026-revenue-inflection/",
+          "source_date": "2026-11-30",
+          "claim_type": "Issuer interim results."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The distributor moved from an agreement to an order, a more concrete demand signal. It is not confirmation of end-customer volume commitments, shipments, recognized revenue or cash.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The initial distributor PO is a concrete change from the November agreement. Qualification, production and realized cash remain separate tests.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-22T13:43:19.560547+00:00",
+        "content_hash": "3982cce19b98f597daf66c60711a1ee7e0e0f92c2defae7c29c8c2ab116dfab7"
+      }
+    },
+    {
+      "id": "core-scientific-full-bridge-draw-20261218",
+      "source_id": "core-scientific-bridge-full-draw-sec-20261221",
+      "source_name": "Core Scientific · SEC bridge borrowing disclosure",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
+      "reviewed_at": "2026-12-22T13:43:19.560568+00:00",
+      "published_at": "2026-12-21T12:03:12Z",
+      "event_date": "2026-12-18",
+      "date_kind": "publication_date",
+      "date_precision": "second",
+      "relevance": "material",
+      "title": "Core Scientific draws the last $200M of its existing bridge",
+      "rank": 87,
+      "entities": [
+        "Core Scientific"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "Core Scientific disclosed that its borrowers drew $200M on Dec. 18, taking the amount drawn to the full $1.125B previously committed.",
+      "summary": "The Dec. 21 filing was public before the prior edition’s cutoff. The Nov. 30 facilities filing specifies a 364-day loan from closing with a floating spread that steps up over time.",
+      "implication": "Borrowed cash is different from a new commitment or customer proceeds. Full utilization removes the remaining borrowing headroom on this facility and increases the importance of replacement financing.",
+      "counterevidence": "The loans can fund specified data-centre development purposes and fees; the filing does not verify spending, new delivery, operating cash or how refinancing will occur.",
+      "confirms": "Check actual long-term refinancing terms, completed construction and customer collections separately.",
+      "refutes": "Early refinancing on favorable terms could reduce bridge exposure; no refinancing or delayed completion would increase it.",
+      "uncertainty": "The filing does not establish project completion or customer receipts.",
+      "report_period": "Dec. 18 draw; SEC accepted the Dec. 21 filing at 12:03:12 UTC.",
+      "highlights": [
+        {
+          "title": "The final $200M was actually drawn",
+          "observation": "The disclosed $1.125B now fully drawn was already committed before this borrowing.",
+          "implication": "Do not count the full facility again as new capacity or operating cash.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "SEC borrowing disclosure."
+        },
+        {
+          "title": "This is short-duration bridge funding",
+          "observation": "The facility matures 364 days from closing and its SOFR spread rises at defined intervals.",
+          "implication": "Track replacement financing terms rather than assuming an enduring funding solution.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+          "source_date": "2026-11-30",
+          "claim_type": "Original SEC terms."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Borrowed cash is different from a new commitment or customer proceeds. Full utilization removes the remaining borrowing headroom on this facility and increases the importance of replacement financing.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Clear borrowing amount, use and short tenor. This Browse item was filed before the prior edition’s cutoff, not a newly published disclosure.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-22T13:43:19.560568+00:00",
+        "content_hash": "8ceb0092312ea8e983fa6ad4d69af76f763c9e71e52ec259100b20a6fb13cf01"
+      }
+    },
+    {
+      "id": "aib-clt1-cfo-financing-priority-20261221",
+      "source_id": "aib-clt1-cfo-transition-20261221",
+      "source_name": "AIB Data Centers · SEC CFO transition exhibit",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/ea031601901ex99-1.htm",
+      "reviewed_at": "2026-12-22T13:43:19.560587+00:00",
+      "published_at": "2026-12-21T21:38:38Z",
+      "event_date": "2026-12-21",
+      "date_kind": "publication_date",
+      "date_precision": "second",
+      "relevance": "material",
+      "title": "AIB names a new CFO, with CLT1 financing still a priority",
+      "rank": 85,
+      "entities": [
+        "AIB Data Centers",
+        "Nebius"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "AIB appointed former Getty Realty CFO Danion Fielding effective Jan. 1, replacing Jolienne Halisky after Dec. 31.",
+      "summary": "The incoming CFO identified CLT1 project financing as a priority. AIB did not report a funding close, new draw or construction contract in this filing.",
+      "implication": "The transition gives a specific follow-up on CLT1 financing, but does not advance the project’s funding status beyond the previously disclosed escrow release.",
+      "counterevidence": "Management’s stated priorities do not establish terms, external funding availability or a final construction work order.",
+      "confirms": "Look for signed debt or preferred equity terms, funded proceeds, and a finalized work order separately.",
+      "refutes": "Development or financing delays would diminish the significance of the leadership change for CLT1 readiness.",
+      "uncertainty": "The subsequent financing amount, cost, timing and capital mix are not verified.",
+      "report_period": "SEC accepted Dec. 21 at 21:38:38 UTC; appointment effective Jan. 1, 2027.",
+      "highlights": [
+        {
+          "title": "The company changed its CFO, not project financing",
+          "observation": "The incoming CFO described CLT1 financing as his immediate priority.",
+          "implication": "Do not count it as signed financing, a cash receipt or construction approval.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/ea031601901ex99-1.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "Issuer SEC exhibit."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The transition gives a specific follow-up on CLT1 financing, but does not advance the project’s funding status beyond the previously disclosed escrow release.",
+        "worth_reading": "dig_deeper",
+        "rationale": "A leadership transition is verified. Statements about priorities should not be treated as financing or construction milestones.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-22T13:43:19.560587+00:00",
+        "content_hash": "c879ab4cd134e5e58c7af25232e9d3ce8cd9c786dd93e65b9cd5ee3a58a7ecf8"
+      }
+    },
     {
       "id": "vistra-amazon-beaver-valley-contract-20261221",
       "source_id": "vistra-amazon-beaver-valley-sec-20261221",
@@ -124,80 +344,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-21T13:53:12.028858+00:00",
         "content_hash": "6ac0cb5681ecec4bff6523878e4d9b997bfb387cdaff62b033a0df72ca68e28c"
-      }
-    },
-    {
-      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
-      "source_id": "senate-banks-overwatch-passage-20261220",
-      "source_name": "Senator Jim Banks · Dec. 20 Senate passage statement",
-      "source_role": "primary",
-      "url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
-      "reviewed_at": "2026-12-21T13:53:12.028896+00:00",
-      "published_at": "2026-12-20",
-      "event_date": "2026-12-20",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Senate advances AI chip export controls; proposals are not law",
-      "rank": 95,
-      "entities": [
-        "U.S. Senate",
-        "U.S. House of Representatives",
-        "U.S. Department of Commerce"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips"
-      ],
-      "observation": "The U.S. Senate passed an export-control package that includes the Export Controls Modernization Act and chip-licensing provisions. The Senate record shows passage, not enactment.",
-      "summary": "The bill sponsor’s Dec. 20 statement dates the passage; the official Senate floor record labels the related session the Dec. 19 legislative day.",
-      "implication": "A formal vote raises the chance of tighter export licensing. It does not immediately change an approved license, quantify supplier exposure or verify a potential prediction-market outcome.",
-      "counterevidence": "House action and a final law have not been established at the review cutoff. Effective dates and implementation may differ from the Senate text.",
-      "confirms": "Follow official House actions and any enacted text, then verify Commerce rules, actual licenses and company disclosure of sales exposure.",
-      "refutes": "No House passage, revised legislation or no final implementation would weaken the read-through to near-term sales.",
-      "uncertainty": "Do not infer shipment cancellations, lost sales or changes to licenses from Senate passage.",
-      "report_period": "Senate Dec. 19 legislative day; Dec. 20 calendar-date sponsor and committee announcements.",
-      "highlights": [
-        {
-          "title": "The Senate text is a proposal",
-          "observation": "The published engrossed text records the version agreed by the Senate.",
-          "implication": "Check that any later House or enacted language matches before treating it as binding.",
-          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
-          "source_date": "2026-12-20",
-          "claim_type": "Engrossed Senate text."
-        },
-        {
-          "title": "The Senate passed S.6088",
-          "observation": "Official floor record reports passage by unanimous consent.",
-          "implication": "A single chamber’s passage is not an effective legal change.",
-          "source_url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
-          "source_date": "2026-12-19",
-          "claim_type": "Senate floor record."
-        },
-        {
-          "title": "The milestone is formal, not a market quote",
-          "observation": "The sponsor identifies Overwatch provisions in the Senate export-control legislation.",
-          "implication": "Do not substitute prediction odds for House or executive action.",
-          "source_url": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
-          "source_date": "2026-12-20",
-          "claim_type": "Sponsor publication."
-        },
-        {
-          "title": "Several proposals advanced",
-          "observation": "Senate committee statement distinguishes the set of related bills.",
-          "implication": "Watch each bill’s enacted text and timing rather than treating them as one immediate rule.",
-          "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
-          "source_date": "2026-12-20",
-          "claim_type": "Senate committee source."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A formal vote raises the chance of tighter export licensing. It does not immediately change an approved license, quantify supplier exposure or verify a potential prediction-market outcome.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The primary floor record and Senate publication identify a legislative milestone, not effective legal terms.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-21T13:53:12.028896+00:00",
-        "content_hash": "a20ad48b172d76c807d17ba69febf303e1e3ba87418afd0142cfdb617ae24fec"
       }
     },
     {
@@ -1013,72 +1159,6 @@
       }
     },
     {
-      "id": "oracle-fy27q2-cash-conversion-20261214",
-      "source_id": "oracle-fy27q2-10q-financing-20261215",
-      "source_name": "Oracle · Form 10-Q, Note 4",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "reviewed_at": "2026-12-16T13:59:17.976026+00:00",
-      "published_at": "2026-12-15",
-      "event_date": "2026-12-15",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Oracle details a $15.7B supplier facility; no quarter-end balance",
-      "rank": 99,
-      "entities": [
-        "Oracle",
-        "Oracle Cloud Infrastructure"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "Oracle’s Dec. 15 10-Q identified up to $15.7B of equipment-secured supplier financing at 5.5% fixed. No borrowing was outstanding under that agreement on November 30.",
-      "summary": "This delayed-draw loan can finance approved equipment purchases and related transaction costs. Tranches may be drawn through March 29, 2029 subject to conditions; the filing does not identify the supplier.",
-      "implication": "The option can change the timing of qualifying equipment payments, not erase cash burn. Do not add it to broader vendor-financing guidance or infer received cash or a new customer payment.",
-      "counterevidence": "Yesterday’s $24.418B Q2 negative FCF came from $6.407B operating cash less $30.825B gross capex. The new filing terms do not change those reported cash flows or prove today’s funded balance.",
-      "confirms": "A subsequent filing identifies actual equipment-financing draws and terms and shows the net effect of proceeds, repayments, gross capex and customer advances.",
-      "refutes": "No or slow draws, unavailable eligible equipment or rising net repayments would weaken the view that the facility relieves near-term cash pressure.",
-      "uncertainty": "Zero loan balance is as of November 30 only. The amount actually drawn since then, supplier identity, and relationship to previously guided aggregate vendor financing are unverified.",
-      "report_period": "Fiscal Q2 ended November 30, 2026; reported results December 14; separately detailed facility in December 15 10-Q.",
-      "publication_note": "Updates the stable prior Q2 cash-conversion card; no new earnings quarter or double count.",
-      "highlights": [
-        {
-          "title": "Terms are available, cash receipt is not established",
-          "observation": "The ceiling is $15.7B at 5.5% on eligible equipment financing, with zero outstanding Nov. 30.",
-          "implication": "Treat it as conditional purchasing capacity, not cash received or unrestricted funding.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/R13.htm",
-          "source_date": "2026-12-15",
-          "claim_type": "SEC detailed debt note."
-        },
-        {
-          "title": "The actual cash result",
-          "observation": "Reported operating cash flow was $6.407B and gross capex $30.825B.",
-          "implication": "Do not mix a net cash-outlay capex figure with operating cash that already includes customer advances.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "SEC cash flow tables; reported FCF is non-GAAP."
-        },
-        {
-          "title": "The forward test",
-          "observation": "Oracle expects approximately –$5B FCF for the entire second half of FY27.",
-          "implication": "Compare the actual cash flows and their composition, not just cloud backlog growth.",
-          "source_url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
-          "source_date": "2026-12-14",
-          "claim_type": "Company guidance, not an actual result."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The option can change the timing of qualifying equipment payments, not erase cash burn. Do not add it to broader vendor-financing guidance or infer received cash or a new customer payment.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Note 4 puts concrete terms on a financing option; read whether it was used and how it connects to realized cash flow.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-16T13:59:17.976026+00:00",
-        "content_hash": "17759ed67ff27334baf7945244848251c7625e3c92f77f9b48457f7d844a9b25"
-      }
-    },
-    {
       "id": "stm-aws-optical-lasers-20261216",
       "source_id": "stm-aws-laser-agreement-20261216",
       "source_name": "STMicroelectronics · AWS optical laser supply announcement",
@@ -1142,64 +1222,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-16T13:59:17.976060+00:00",
         "content_hash": "8130e91e5b5e68dcb910f47b07161ddd4f122cf3a9087ae75af774c0ffe83ad7"
-      }
-    },
-    {
-      "id": "aib-nebius-clt1-prepaid-rent-release-20261215",
-      "source_id": "aib-clt1-nebius-release-20261215",
-      "source_name": "AIB Data Centers · SEC Exhibit 99.1, CLT1 update",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
-      "reviewed_at": "2026-12-16T13:59:17.976082+00:00",
-      "published_at": "2026-12-15",
-      "event_date": "2026-12-15",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "AIB reports its first release of Nebius prepaid rent for CLT1",
-      "rank": 96,
-      "entities": [
-        "AIB Data Centers",
-        "Nebius"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "AIB says it received its first, undisclosed draw on Nebius prepaid rent from escrow for the South Carolina CLT1 project.",
-      "summary": "A grading permit was issued; the building permit was approved, with issuance still expected after administrative steps. The construction work order and guaranteed maximum price were not finalized.",
-      "implication": "Reported cash release lowers some upfront funding needs, but is not full financing, completed space or recurring operating rent.",
-      "counterevidence": "AIB says senior debt and preferred equity remain in negotiations. 65 MW is contracted utility service in effect since October 1, not 50 MW of commissioned IT.",
-      "confirms": "Confirm final permit issuance, work order and debt/preferred equity closing, then targeted first hall service in Q4 2027 and second in Q1 2028 with rent starting by hall.",
-      "refutes": "Financing or work order slips, deferred commissioning, or lack of subsequent rent would weaken evidence the project is on the stated delivery path.",
-      "uncertainty": "No amount/independent receipt for first draw, committed funding sizes, or achieved operating IT capacity was disclosed.",
-      "report_period": "December 15 AIB release furnished with 8-K; first draw timing within the reported period not specified.",
-      "highlights": [
-        {
-          "title": "Prepayment left escrow",
-          "observation": "AIB reports a first release of already prepaid customer rent, amount not disclosed.",
-          "implication": "This is not a newly announced full prepayment, debt financing or rent earned from operating capacity.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
-          "source_date": "2026-12-15",
-          "claim_type": "Issuer Exhibit 99.1."
-        },
-        {
-          "title": "Power service is not leased IT delivery",
-          "observation": "Utility power service began previously; the two 25 MW IT halls have future delivery targets.",
-          "implication": "Watch actual customer-ready halls and rent start separately from utility service.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
-          "source_date": "2026-12-15",
-          "claim_type": "Issuer development milestones."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Reported cash release lowers some upfront funding needs, but is not full financing, completed space or recurring operating rent.",
-        "worth_reading": "dig_deeper",
-        "rationale": "AIB reports an actual release of prepaid rent, not just a pledge. The amount and full financing remain unverified.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-16T13:59:17.976082+00:00",
-        "content_hash": "5c8dd864621e19fccab2277f432e57cf8f98645a0d96200637d7c609535e9a95"
       }
     },
     {
@@ -1306,130 +1328,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-16T13:59:17.976099+00:00",
         "content_hash": "3033f5082fb280760a89c2fde45fd8855291d71a29daf3be53490b4661fb465b"
-      }
-    },
-    {
-      "id": "crwv-2027-backlog-financing-20261207",
-      "source_id": "crwv-ddtl45-close-20261214",
-      "source_name": "CoreWeave · closing of DDTL 4.5 (8-K)",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
-      "reviewed_at": "2026-12-15T13:26:57.069639+00:00",
-      "published_at": "2026-12-14",
-      "event_date": "2026-12-11",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "CoreWeave closes the same $4.347B project facility; access to cash is conditional",
-      "rank": 96,
-      "entities": [
-        "CoreWeave"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "CoreWeave’s subsidiary signed the $4.347B DDTL 4.5 agreement Dec. 11, disclosed Dec. 14. The floating rate is SOFR plus 3.00 percentage points on SOFR loans.",
-      "summary": "This is the previously announced $4.3B rounded facility, not another financing on top. Its agreement allows eligible direct close-date proceeds; the remainder goes to escrow, where later withdrawals are conditional.",
-      "implication": "A closed facility improves financing visibility, but the agreement does not make $4.347B unrestricted parent cash. Confirm the actual amount and use separately.",
-      "counterevidence": "The equity/warrant sale closed separately at about $2.96B net. The facility is not that equity or evidence the separately expected customer prepayment above $1.5B was received.",
-      "confirms": "Look for quantified close-date deployment and escrow releases against project conditions, then delivered capacity and separately disclosed advance collections.",
-      "refutes": "Delayed releases or project milestones, or a missing advance, weaken evidence the package is funding contracted deployment on time.",
-      "uncertainty": "Actual direct versus escrow split and independently received customer prepayment not verified. No new unrestricted cash total inferred.",
-      "report_period": "December 11 facility close publicly disclosed December 14; December 9 prior equity close is separate.",
-      "publication_note": "Updated existing finance-package story; not additive to its previously discussed debt, equity or advance.",
-      "highlights": [
-        {
-          "title": "The facility actually closed",
-          "observation": "The filing gives $4.347B and SOFR plus 3 points for SOFR loans.",
-          "implication": "This is floating-rate project debt, not a fixed coupon or second loan.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "Issuer Form 8-K."
-        },
-        {
-          "title": "The money has different paths",
-          "observation": "Eligible close-date amounts can fund directly while the remaining borrowing funds escrow under the agreement.",
-          "implication": "Verify the direct split and certified later withdrawals independently; don’t read escrow as freely spendable cash.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "Executed credit agreement Sections 4.01–4.02."
-        },
-        {
-          "title": "The earlier equity remains a separate fact",
-          "observation": "The previously disclosed equity/warrant close was about $2.96B net.",
-          "implication": "Neither this equity nor the loan confirms a separate customer advance was received.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
-          "source_date": "2026-12-09",
-          "claim_type": "Prior issuer closing disclosure."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A closed facility improves financing visibility, but the agreement does not make $4.347B unrestricted parent cash. Confirm the actual amount and use separately.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The facility’s execution and restricted use are separate from parent equity, customer advances or delivered capacity.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-15T13:26:57.069639+00:00",
-        "content_hash": "e4798a62f41e56330136ec22185ae8f09754e471462b1ae31e5523dbb320a760"
-      }
-    },
-    {
-      "id": "macquarie-anthropic-ic3sw-lease-20261215",
-      "source_id": "maq-anthropic-lease-asx-20261215",
-      "source_name": "Macquarie Technology Group · ASX announcement",
-      "source_role": "primary",
-      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1",
-      "reviewed_at": "2026-12-15T13:26:57.069680+00:00",
-      "published_at": "2026-12-15",
-      "event_date": "2026-12-15",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Anthropic leases 55 MW in Sydney; first billing is expected in June 2027",
-      "rank": 95,
-      "entities": [
-        "Macquarie Technology Group",
-        "Anthropic"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure",
-        "models"
-      ],
-      "observation": "Macquarie Technology Group disclosed a 15-year lease for 55 MW at Sydney’s IC3 SuperWest with an Anthropic subsidiary as sole tenant. Capacity is to be delivered across three phases.",
-      "summary": "The owner reports energized grid connection and an initial 7 MW fit-out completed in September. The full 55 MW was not shown operating or billing; 73 MW refers to the wider campus.",
-      "implication": "A signed lease and energized grid connection establish more than a capacity proposal, but tenant billings still depend on staged delivery.",
-      "counterevidence": "Management projects approximately A$230M annual straight-line accounting EBITDA once fully operational compared with roughly A$190M base cash rent billings over the first fully billed year. Both are forecasts and different measures.",
-      "confirms": "Watch corporate facilities reaching financial close, first billings expected June 2027 and reported phase delivery and collections thereafter.",
-      "refutes": "A slipping first invoice, missed subsequent phases or lower realized billings would weaken the current earnings and cash case.",
-      "uncertainty": "A$950M in total amended corporate facilities is subject to customary conditions to financial close. A$1.1B build cost is not lease value; no tenant cash received confirmed.",
-      "report_period": "December 15 Sydney ASX announcement.",
-      "highlights": [
-        {
-          "title": "Contracted capacity, different delivered capacity",
-          "observation": "The 55 MW lease covers one building; an initial 7 MW fit-out is complete according to the operator.",
-          "implication": "Watch commissioning and billing for the planned phases, not just contracted MW.",
-          "source_url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1",
-          "source_date": "2026-12-15",
-          "claim_type": "ASX disclosure."
-        },
-        {
-          "title": "The accounting figure is not first-year cash",
-          "observation": "A$230M projected annual accounting EBITDA and A$190M projected base cash rent billings are different measures.",
-          "implication": "Billing is not collection, and the first fully billed year comes after staged delivery.",
-          "source_url": "https://www.macquarietechnologygroup.com/wp-content/uploads/2026/12/MAQ-IC3SW-Investor-Presentation-.pdf#page=4",
-          "source_date": "2026-12-15",
-          "claim_type": "Issuer investor deck."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A signed lease and energized grid connection establish more than a capacity proposal, but tenant billings still depend on staged delivery.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Use the actual phase schedule and billings forecast, rather than treating the straight-line earnings projection as received cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-15T13:26:57.069680+00:00",
-        "content_hash": "e6bd320c472eeacd73e1a6848714eba4f1467d679ab8c34b5944b864f26596d6"
       }
     }
   ],
@@ -3126,20 +3024,6 @@
       "access_note": "Read Item 8.01 scope and Meta-subsidiary lease reference; no amounts or commencement inferred."
     },
     {
-      "id": "crwv-offering-close-20261209",
-      "name": "CoreWeave · offering-close 8-K, Item 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
-      "source_date": "2026-12-09",
-      "role": "primary",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
-      "access_note": "Reviewed issuer-filed close and estimated expenses; neither loan funding nor new customer deposits are confirmed in this 8-K.",
-      "reviewed_at": "2026-12-10T13:19:56.815111+00:00"
-    },
-    {
       "id": "ercot-batch-zero-audit-20261210",
       "name": "ERCOT · Batch Zero eligibility audit",
       "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
@@ -3182,118 +3066,6 @@
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     },
     {
-      "id": "oracle-fy27q2-release-20261214",
-      "name": "Oracle · Fiscal Q2 2027 results",
-      "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-15T13:26:57.069467+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issued after the December 14 US close; reported IaaS, gross capital outlays and operating cash distinctly from future management guidance."
-    },
-    {
-      "id": "oracle-fy27q2-sec-tables-20261214",
-      "name": "Oracle · SEC Exhibit 99.1, cash flow tables",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-15T13:26:57.069588+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted 21:15:02 UTC. The quarterly FCF and customer-prepayment tables use USD millions; do not deduct prepaid capex twice."
-    },
-    {
-      "id": "crwv-ddtl45-close-20261214",
-      "name": "CoreWeave · closing of DDTL 4.5 (8-K)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-15T13:26:57.069589+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Filed December 14 at 21:04:34 UTC. Confirms December 11 credit agreement; the $4.347B facility is the previously announced $4.3B rounded."
-    },
-    {
-      "id": "crwv-ddtl45-agreement-20261214",
-      "name": "CoreWeave · credit agreement, Sections 4.01–4.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex101ca.htm",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-15T13:26:57.069591+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Read eligible direct close-date funding and escrow routing/withdrawal conditions; separately verify direct dollar amounts and customer receipts."
-    },
-    {
-      "id": "maq-anthropic-lease-asx-20261215",
-      "name": "Macquarie Technology Group · ASX announcement",
-      "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-15T13:26:57.069592+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 15 Sydney-dated ASX release: contracted facility and base-rent billings forecast, not proof of collection."
-    },
-    {
-      "id": "maq-anthropic-inv-deck-20261215",
-      "name": "Macquarie Technology Group · IC3 SuperWest investor deck",
-      "url": "https://www.macquarietechnologygroup.com/wp-content/uploads/2026/12/MAQ-IC3SW-Investor-Presentation-.pdf#page=4",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-15T13:26:57.069593+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer deck separates 55 MW building from 73 MW campus and straight-line accounting contribution from first full-year billings."
-    },
-    {
-      "id": "oracle-fy27q2-10q-financing-20261215",
-      "name": "Oracle · Form 10-Q, Note 4",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-16T13:59:17.975880+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "EDGAR accepted Dec. 15 at 21:10:12 UTC; Note 4 specifies conditional financing with an unnamed equipment supplier and the Nov. 30 funded balance."
-    },
-    {
-      "id": "oracle-fy27q2-10q-debt-note-20261215",
-      "name": "Oracle · SEC detailed borrowings disclosure",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/R13.htm",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-16T13:59:17.976012+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Debt-note table confirms allowed use, collateral, eligible tranches and zero borrowings outstanding as of the quarter end."
-    },
-    {
       "id": "stm-aws-laser-agreement-20261216",
       "name": "STMicroelectronics · AWS optical laser supply announcement",
       "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
@@ -3334,20 +3106,6 @@
       ],
       "role": "primary",
       "quality_note": "Separate capabilities acquisition and platform announcement, not an additional AWS supply contract or sales."
-    },
-    {
-      "id": "aib-clt1-nebius-release-20261215",
-      "name": "AIB Data Centers · SEC Exhibit 99.1, CLT1 update",
-      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026129481/ea031552901ex99-1.htm",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-16T13:59:17.976018+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer release accepted by EDGAR Dec. 15 at 13:11:48 UTC. Distinguishes first prepaid-rent draw from debt/equity negotiations and future service billing."
     },
     {
       "id": "bls-ppi-november2026-20261215",
@@ -3908,6 +3666,98 @@
       ],
       "role": "primary",
       "quality_note": "Accepted 12:30:18 UTC. Definitive agreement subject to conditions; late Q2 2027 close expected; distinct gross consideration and estimate net of tax benefits."
+    },
+    {
+      "id": "us-house-export-modernization-roll382-20261221",
+      "name": "U.S. House Clerk · S.6088 roll call 382",
+      "url": "https://clerk.house.gov/Votes/2026382?Page=1",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-22T13:42:03.869422+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "House passed the bill at 4:33 p.m. Eastern, 331–0 (101 not voting). Not an enacted law or operational licensing action."
+    },
+    {
+      "id": "govinfo-s6088-enrolled-20261222",
+      "name": "U.S. Government Publishing Office · enrolled S.6088",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "source_date": "2026-12-22",
+      "reviewed_at": "2026-12-22T13:42:03.869763+00:00",
+      "kind": "agency_release",
+      "topics": [
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Enrolled bill version dated Dec. 22 records both chambers’ agreement but does not prove presidential approval or rules in force."
+    },
+    {
+      "id": "sivers-wt-optical-po-20261222",
+      "name": "Sivers Semiconductors · WT Microelectronics purchase order",
+      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+      "source_date": "2026-12-22",
+      "reviewed_at": "2026-12-22T13:42:04.036325+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Reports a $5.8M initial distributor PO. The issuer discusses 2027 qualification and production ramps; it does not report downstream orders, shipments or cash."
+    },
+    {
+      "id": "sivers-q3-2026-issuer-sales-cash",
+      "name": "Sivers Semiconductors · Q3 interim results",
+      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-reports-q3-2026-results-and-reaffirms-q4-2026-revenue-inflection/",
+      "source_date": "2026-11-30",
+      "reviewed_at": "2026-12-22T13:42:04.047864+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "demand",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Reported Q3 sales of SEK 30.8M and operating cash outflow of SEK 83.8M. Different currency and accounting period from the December dollar purchase order."
+    },
+    {
+      "id": "core-scientific-bridge-full-draw-sec-20261221",
+      "name": "Core Scientific · SEC bridge borrowing disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-22T13:42:03.869914+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 18 actual borrowing, reported Dec. 21 at 12:03:12 UTC before the previous edition’s cutoff. Added to Browse, not a newly published filing."
+    },
+    {
+      "id": "core-scientific-bridge-terms-sec-20261130",
+      "name": "Core Scientific · original SEC bridge facility terms",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+      "source_date": "2026-11-30",
+      "reviewed_at": "2026-12-22T13:42:03.870049+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original up to $1.125B bridge financing, 364 days from closing at SOFR plus 3.50% before step-ups. Not operating receipts."
+    },
+    {
+      "id": "aib-clt1-cfo-transition-20261221",
+      "name": "AIB Data Centers · SEC CFO transition exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/ea031601901ex99-1.htm",
+      "source_date": "2026-12-21",
+      "reviewed_at": "2026-12-22T13:42:04.159678+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 21 21:38:38 UTC acceptance. The company described financing as a priority; this filing does not establish a funding close."
     }
   ],
   "ledger": [
@@ -7147,29 +6997,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-21T13:53:12.028961+00:00",
+    "reviewed_at": "2026-12-22T13:43:19.560646+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "vistra-amazon-beaver-valley-contract-20261221",
-        "what_changed": "Amazon signed for 1,872 MW from Vistra’s existing Beaver Valley plant over 20 years. The separate 960 MW expansion is a feasibility plan.",
-        "why_it_matters": "It secures an existing source of power, not new generation. The contract starts in 2027 and is scheduled to ramp fully in 2029.",
-        "watch_next": "Check actual deliveries starting in 2027. For the new plant, look for a final investment decision and separate approvals.",
-        "evidence_hash": "0c9cb23dc4dd6209fda5e2ff168beae17bb0393dbadf550512b24fc38dade96f"
-      },
-      {
-        "article_id": "bxdc-amazon-aws-campus-jv-close-20261218",
-        "what_changed": "An Amazon affiliate received $4.3B when its data-centre property venture with Blackstone closed and kept a 24.9% stake.",
-        "why_it_matters": "Amazon turned property into cash while continuing to lease it. The distribution is not AWS operating cash or new computing capacity.",
-        "watch_next": "Check how Amazon accounts for the proceeds and lease, and how the venture’s rent covers debt service.",
-        "evidence_hash": "6ac0cb5681ecec4bff6523878e4d9b997bfb387cdaff62b033a0df72ca68e28c"
-      },
-      {
         "article_id": "us-senate-ai-chip-export-licensing-passage-20261220",
-        "what_changed": "The U.S. Senate passed an AI chip export-control bill. Passage in one chamber does not make it law.",
-        "why_it_matters": "Tighter licenses are more plausible, but the vote alone does not change export permissions or company sales.",
-        "watch_next": "Check House action, any final law and Commerce’s implementation, then verified license or revenue changes.",
-        "evidence_hash": "a20ad48b172d76c807d17ba69febf303e1e3ba87418afd0142cfdb617ae24fec"
+        "what_changed": "The House passed S.6088 by 331–0 after Senate passage. The enrolled text is public; enactment wasn’t confirmed at the review cutoff.",
+        "why_it_matters": "The bill cleared Congress. If enacted, Commerce would still have to set rules for certain remote access to covered chips; permissions haven’t changed on this evidence.",
+        "watch_next": "Check presidential action and final Commerce rules, then actual licensing decisions or company disclosures of affected sales.",
+        "evidence_hash": "f281208a79eb57ec884a9f8c8efd16ac31359c555d6a320aec1f8f19eac3d584"
+      },
+      {
+        "article_id": "sivers-wt-inp-laser-initial-po-20261222",
+        "what_changed": "Sivers reported a $5.8M initial laser order from distributor WT Microelectronics after their November distribution agreement.",
+        "why_it_matters": "A distributor has placed an order. This isn’t proof of end-customer qualification, production shipments or cash collection.",
+        "watch_next": "Look for customer qualification, follow-on volume orders, shipments and receipts.",
+        "evidence_hash": "3982cce19b98f597daf66c60711a1ee7e0e0f92c2defae7c29c8c2ab116dfab7"
       }
     ]
   }
