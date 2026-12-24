@@ -1,12 +1,279 @@
 {
-  "reviewed_at": "2026-12-22T13:43:19.560646+00:00",
-  "headline": "U.S. House passes chip export bill and a distributor places an initial optics order",
+  "reviewed_at": "2026-12-24T13:28:39.663375+00:00",
+  "headline": "Cloud funding meets a contract reset; Texas powered land and PJM reserves show different delivery risks",
   "bullets": [
-    "S.6088 passed both chambers; no change to export permissions is confirmed.",
-    "WT ordered $5.8M of lasers from Sivers; customer qualification and collections are separate milestones."
+    "WhiteFiber lowered its cloud outlook even as its separate NC-1 colocation loan funded.",
+    "New Era signed a 180 MW lease, not a financing close or rent start.",
+    "PJM’s projected 2029/30 reserve gap more than doubled; results do not imply a current shortage."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "whitefiber-cloud-outlook-reset-20261223",
+      "source_id": "whitefiber-8k-cloud-reset-20261223",
+      "source_name": "WhiteFiber · Form 8-K, Cloud Services outlook",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+      "reviewed_at": "2026-12-24T13:28:39.663068+00:00",
+      "published_at": "2026-12-23T21:26:45Z",
+      "event_date": "2026-12-23",
+      "date_kind": "publication_date",
+      "date_precision": "second",
+      "relevance": "material",
+      "title": "WhiteFiber cuts its cloud revenue outlook despite funding NC-1",
+      "rank": 99,
+      "entities": [
+        "WhiteFiber",
+        "Stonepeak Credit",
+        "Bit Digital"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure",
+        "chips"
+      ],
+      "observation": "WhiteFiber expects materially lower contracted cloud value and substantially lower annualized cloud revenue at full deployment than previously guided. Its prior conditional target was $365M annualized, with no replacement figure disclosed.",
+      "summary": "Tighter credit and evolving requirements prompted an effort to shift dedicated compute agreements to managed services and unwind some deployments not yet started. Contract changes still require counterparties to agree.",
+      "implication": "Colocation can receive project debt while cloud growth is constrained. The separate $200M NC-1 loan receipt is not cloud customer cash or evidence that old contracts will deploy.",
+      "counterevidence": "Management expects lower unfunded capex, but conversion is not completed and deposits already spent on equipment could limit refund funding. The $200M ATM is included inside the $500M shelf, not capital already raised.",
+      "confirms": "Look for a quantified revised cloud outlook, signed conversions or terminations, and any customer refunds, equipment losses or new debt draws.",
+      "refutes": "If counterparties do not agree, the company may remain obligated under existing contracts and not achieve the proposed capex reduction.",
+      "uncertainty": "No replacement cloud forecast, finalized contract amendments, refund totals or industry-wide contract change verified.",
+      "report_period": "Dec. 23 SEC 8-K at 21:26:45 UTC; same-day S-3 earlier. Separate Dec. 22 loan receipt.",
+      "highlights": [
+        {
+          "title": "Full-deployment outlook revised down",
+          "observation": "The issuer lowered its expected cloud contract value and annualized revenue, without a new number.",
+          "implication": "A signed contract can fail to convert into deployed cloud capacity on its original terms.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+          "source_date": "2026-12-23",
+          "claim_type": "SEC filing."
+        },
+        {
+          "title": "Prior conditional target gives a baseline",
+          "observation": "The November release targeted $365M in annualized cloud revenue at full deployment.",
+          "implication": "This was a forward measure before the December reset, not actual revenue.",
+          "source_url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+          "source_date": "2026-11-10",
+          "claim_type": "Issuer release."
+        },
+        {
+          "title": "Colocation debt funded separately",
+          "observation": "WhiteFiber actually received an initial $200M for NC-1; the other $100M is undrawn.",
+          "implication": "Borrowed funds do not offset reduced cloud revenue expectations or prove customer receipts.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+          "source_date": "2026-12-22",
+          "claim_type": "SEC funding disclosure."
+        },
+        {
+          "title": "Customer deposits are not free cash",
+          "observation": "Existing customer prepayments were used for equipment; refund funding and redeployment depend on negotiated outcomes.",
+          "implication": "Track actual amendments, revised cash needs and signed funding rather than shelf size.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132489/ea0315966-s3_whitefiber.htm",
+          "source_date": "2026-12-23",
+          "claim_type": "SEC prospectus."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Colocation can receive project debt while cloud growth is constrained. The separate $200M NC-1 loan receipt is not cloud customer cash or evidence that old contracts will deploy.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The issuer filing separates the new outlook cut from previously committed, now funded NC-1 colocation debt.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-24T13:28:39.663068+00:00",
+        "content_hash": "9be33d0b9f69729bcf310ceb8c271bf446fa12f1cf04237d2d0017c28e98d31e"
+      }
+    },
+    {
+      "id": "new-era-ector-phase1-binding-lease-20261222",
+      "source_id": "new-era-lease-8k-20261223",
+      "source_name": "New Era Energy & Digital · SEC 8-K, Phase 1 lease",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm",
+      "reviewed_at": "2026-12-24T13:28:39.663249+00:00",
+      "published_at": "2026-12-23T13:02:05Z",
+      "event_date": "2026-12-22",
+      "date_kind": "publication_date",
+      "date_precision": "second",
+      "relevance": "material",
+      "title": "New Era signs a 180 MW powered-land lease; funding remains conditional",
+      "rank": 97,
+      "entities": [
+        "New Era Energy & Digital",
+        "Vistra",
+        "Luminant",
+        "Macquarie Equipment Capital"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "infrastructure",
+        "energy"
+      ],
+      "observation": "A New Era subsidiary signed a 15-year triple-net lease for 180 MW of critical IT capacity in Ector County, Texas, with an unnamed AI tenant. Initial-term rent is estimated at $5.2B including escalators.",
+      "summary": "The company targets September 2027 pad delivery, with rent beginning within 60 days of delivery. The existing Vistra affiliate contract is for up to 207 MW of firm power, not 207 MW of operational IT.",
+      "implication": "A signed lease is firmer than an announcement, but revenue depends on delivery. Landlord estimates about $360M of site work and up to $720M of tenant-module reimbursements.",
+      "counterevidence": "Module reimbursement depends on on-site modules and rent payment. The issuer expects nonrecourse project debt or tenant funding recovered through rent credits. The Macquarie option and restricted cash release are conditional.",
+      "confirms": "Check binding project funding or tenant reimbursement financing, delivery of pads, actual rent start and transfer of power-contract credit support.",
+      "refutes": "Delayed financing, fewer reimbursable modules or missed delivery deadlines would change receipts and timing even with a signed lease.",
+      "uncertainty": "Tenant identity, new financing proceeds and rent collection not verified. The guaranty in the lender consent is from the landlord side, not a tenant credit pledge.",
+      "report_period": "Signed Dec. 22; disclosed Dec. 23 at 13:02:05 UTC. Phase 1 only.",
+      "highlights": [
+        {
+          "title": "Signed lease, not delivered compute",
+          "observation": "15-year terms cover 180 MW IT. Initial $5.2B rent estimate includes escalators after commencement.",
+          "implication": "No rent collected or powered pads delivered at disclosure.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm",
+          "source_date": "2026-12-23",
+          "claim_type": "SEC filing."
+        },
+        {
+          "title": "Funding structure affects net collections",
+          "observation": "Reimbursement is expected to use project debt. The alternative recovers tenant funding through rent credits.",
+          "implication": "Check net rent after credits and debt service rather than gross contract total.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
+          "source_date": "2026-12-23",
+          "claim_type": "Issuer exhibit."
+        },
+        {
+          "title": "Lender consent is not a funding close",
+          "observation": "Consent references an unsecured landlord-side guaranty up to $940M and changes to existing obligations.",
+          "implication": "The cap is not money received or a tenant guarantee.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex10_1.htm",
+          "source_date": "2026-12-23",
+          "claim_type": "SEC credit consent."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A signed lease is firmer than an announcement, but revenue depends on delivery. Landlord estimates about $360M of site work and up to $720M of tenant-module reimbursements.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Contracted future rent is separate from project delivery, the reimbursement burden and any drawn capital.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-24T13:28:39.663249+00:00",
+        "content_hash": "aad625320a2aeeeae6abab5d4f7b765b42c0136c9a8ad5a99cb2a4e06bd95681"
+      }
+    },
+    {
+      "id": "pjm-capacity-auction-reserve-gap-2029-2030-20261222",
+      "source_id": "pjm-2029-30-bra-20261222",
+      "source_name": "PJM · official 2029/2030 Base Residual Auction report",
+      "source_role": "primary",
+      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+      "reviewed_at": "2026-12-24T13:28:39.663277+00:00",
+      "published_at": "2026-12-22",
+      "event_date": "2026-12-22",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "PJM’s 2029/30 reserve gap more than doubles despite cap-price bids",
+      "rank": 95,
+      "entities": [
+        "PJM",
+        "FERC",
+        "Vistra",
+        "Constellation Energy"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "PJM’s Dec. 22 auction report shows a 16,313 MW shortfall against future reliability requirements, up from 6,831 MW last auction. 131,466 MW of unforced capacity cleared at $337.83 per MW-day, the approved cap.",
+      "summary": "The projected overall reserve margin was 8.0% versus a 20.4% target. Higher forecast demand, fewer offers and winter accreditation contributed. Clearing awards for June 2029 to May 2030 are not energy delivered today.",
+      "implication": "PJM expects normal demand met but has a thinner projected reserve cushion. Suppliers’ awards shift gross contracted capacity receipts differently; the result is not a near-term retail bill or an immediate blackout.",
+      "counterevidence": "Vistra’s auction-only comparison mixes price and awarded volume and does not identify specific assets or organic gains. Constellation’s nuclear capacity revenue interacts with production tax credits.",
+      "confirms": "Watch formal FERC action on the proposed March backstop and actual additional supply commitments, then whether reserve forecasts improve.",
+      "refutes": "Additional reserves, lower realized demand or demand response could narrow the gap before delivery. No effect on current bills follows mechanically.",
+      "uncertainty": "Realized reserve margin and consumer costs are not known; gross supplier comparisons exclude hedges, tax effects, availability and costs.",
+      "report_period": "Dec. 22 original PJM report; delivery June 2029 to May 2030 versus 2028/29 previous result.",
+      "highlights": [
+        {
+          "title": "Reserve gap, not lost current supply",
+          "observation": "June 2029 to May 2030 shortfall was 16,313 MW versus 6,831 MW in the prior auction.",
+          "implication": "Watch whether FERC approves a proposed backstop, not a blackout prediction.",
+          "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+          "source_date": "2026-12-22",
+          "claim_type": "PJM report."
+        },
+        {
+          "title": "Vistra cleared more auction capacity",
+          "observation": "12,528.9 MW at $337.83 versus 10,924.4 MW at $325 in prior issuer filing. A flat 365-day calculation gives approximately $249M more gross capacity value.",
+          "implication": "This is auction-only; no net profit, organic growth, collection, specific plant attribution or estimate revision follows.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+          "source_date": "2026-12-22",
+          "claim_type": "SEC current and prior auction filings."
+        },
+        {
+          "title": "A like-for-like measure is auction-only",
+          "observation": "The earlier 2028/29 filing is a cleared capacity disclosure, not all bilateral or purchased positions.",
+          "implication": "Do not add previously disclosed all-in positions or Amazon contract rights to cleared volume.",
+          "source_url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-028454/ef20077988_8k.htm",
+          "source_date": "2026-07-14",
+          "claim_type": "SEC prior auction filing."
+        },
+        {
+          "title": "Different volume and tax treatment for Constellation",
+          "observation": "Constellation cleared 18,625 MW at the rounded $338 rate and notes nuclear auction revenue enters the tax-credit gross receipts calculation.",
+          "implication": "Do not mechanically turn gross award values into after-tax margins.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+          "source_date": "2026-12-22",
+          "claim_type": "SEC Constellation filing."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "PJM expects normal demand met but has a thinner projected reserve cushion. Suppliers’ awards shift gross contracted capacity receipts differently; the result is not a near-term retail bill or an immediate blackout.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Market operator reserve gap and issuer awards are one auction event; compare future delivery years without reading it as current delivery.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-24T13:28:39.663277+00:00",
+        "content_hash": "db8c1adeba49cb5343dd7cc42be3b770d975357e9d1b21a9083f3d4eb222b183"
+      }
+    },
+    {
+      "id": "bea-nov-pce-mixed-20261223",
+      "source_id": "bea-nov-personal-income-pce-20261223",
+      "source_name": "U.S. BEA · November income, spending and prices",
+      "source_role": "primary",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+      "reviewed_at": "2026-12-24T13:28:39.663306+00:00",
+      "published_at": "2026-12-23",
+      "event_date": "2026-12-23",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "November headline PCE slows monthly while core rises year over year",
+      "rank": 85,
+      "entities": [
+        "U.S. Bureau of Economic Analysis",
+        "Federal Reserve"
+      ],
+      "lens": "funding",
+      "ai_layers": [],
+      "observation": "November headline PCE prices were up 0.1% month over month; core prices gained 0.2%. Year over year, headline was 3.8% and core 3.4%.",
+      "summary": "The BEA estimated real consumer spending up 0.3% month over month. Price increases and real spending growth are separate measures.",
+      "implication": "Slower headline monthly inflation did not remove pressure in the core annual reading. One month does not determine a Federal Reserve decision or future returns.",
+      "counterevidence": "Monthly and annual changes reflect different comparisons. Energy and revisions can affect the patterns.",
+      "confirms": "Check the next official PCE print for broad or persistent disinflation across the monthly and annual measures.",
+      "refutes": "A broad and sustained moderation would weaken an inference of persistent pressures from one print.",
+      "uncertainty": "The release is not a confirmed policy or market forecast.",
+      "report_period": "BEA Dec. 23, November monthly income and outlays release.",
+      "highlights": [
+        {
+          "title": "Separate prices and real spending",
+          "observation": "Monthly headline +0.1%, core +0.2% and inflation-adjusted spending +0.3%.",
+          "implication": "Do not substitute spending growth for a price index or a Fed decision.",
+          "source_url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+          "source_date": "2026-12-23",
+          "claim_type": "Original BEA release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Slower headline monthly inflation did not remove pressure in the core annual reading. One month does not determine a Federal Reserve decision or future returns.",
+        "worth_reading": "dig_deeper",
+        "rationale": "BEA primary levels are separated from the Fed’s future actions and quarterly GDP.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-24T13:28:39.663306+00:00",
+        "content_hash": "f2e0ea69da3c503dfc49269c5bb3955cbf07f61c8ddfeb77f7952d39f9e0dbf4"
+      }
+    },
     {
       "id": "us-senate-ai-chip-export-licensing-passage-20261220",
       "source_id": "us-house-export-modernization-roll382-20261221",
@@ -928,133 +1195,6 @@
       }
     },
     {
-      "id": "terawulf-raylan-secured-notes-pricing-20261216",
-      "source_id": "terawulf-raylan-sec-pricing-20261216",
-      "source_name": "TeraWulf · SEC Exhibit 99.1, Raylan pricing",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
-      "reviewed_at": "2026-12-17T13:40:46.920457+00:00",
-      "published_at": "2026-12-16",
-      "event_date": "2026-12-16",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "TeraWulf prices $5.25B of Kentucky notes at 10.25%",
-      "rank": 99,
-      "entities": [
-        "TeraWulf",
-        "Raylan Finance",
-        "Anthropic"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure",
-        "energy"
-      ],
-      "observation": "Raylan priced $5.25B face amount of 2031 secured notes at a 10.25% coupon and 97.5 issue price. The December 28 close remains conditional.",
-      "summary": "A signed letter allocates 8.5625 percentage points of annual interest to TeraWulf and 1.6875 to Anthropic, the campus tenant. This allocation does not reduce the stated coupon or prove payments already made.",
-      "implication": "The financing now has a measurable cost and a tenant sharing mechanism. The issue discount adds to cost; net proceeds, uses and delivery still matter.",
-      "counterevidence": "S&P’s preliminary BB-minus analysis describes a 401 MW computing campus and conditional Google support that is separate from New York. It does not remove the cost of completion or establish funded cash.",
-      "confirms": "Check issuer or indenture confirmation of closing, actual proceeds, restricted uses or escrow release, then certifications for tenant rent and effective credit support.",
-      "refutes": "A delayed close, higher cash needs or delivery delay would weaken the case that the issuance covers the planned build.",
-      "uncertainty": "The disclosed interest allocation is not the entire financing cost. No financial close, cash receipt, commissioned Kentucky megawatts or paid rent was verified at cutoff.",
-      "report_period": "Dec. 16 pricing filing (22:06:54 UTC), prior same-size Dec. 14 plan. Expected close Dec. 28 is conditional.",
-      "highlights": [
-        {
-          "title": "The same face amount now has a price",
-          "observation": "Raylan priced the $5.25B notes with a 10.25% coupon at 97.5.",
-          "implication": "Do not count this as closed or add the size to the prior proposed issue.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
-          "source_date": "2026-12-16",
-          "claim_type": "SEC Exhibit 99.1, pricing."
-        },
-        {
-          "title": "Dec. 14 was a proposal",
-          "observation": "The launch already named the amount and the 20-year Anthropic lease.",
-          "implication": "Do not treat pricing as a second independent financing.",
-          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-078720/tectonic-exx993pressrelease.htm",
-          "source_date": "2026-12-14",
-          "claim_type": "Original issuer filing."
-        },
-        {
-          "title": "Credit support is conditional",
-          "observation": "S&P’s preliminary analysis distinguishes project completion from future tenant-default support.",
-          "implication": "New York operations do not activate the Kentucky support.",
-          "source_url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3678177",
-          "source_date": "2026-12-16",
-          "claim_type": "Independent preliminary credit analysis."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The financing now has a measurable cost and a tenant sharing mechanism. The issue discount adds to cost; net proceeds, uses and delivery still matter.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The filed pricing evidence is decisive; the earlier launch repeated the same face amount but left cost and conditions open.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-17T13:40:46.920457+00:00",
-        "content_hash": "7b50431ef59005adc4d39e02e81fb941f1b659465aa4a12cbc051a7ffae8f5a2"
-      }
-    },
-    {
-      "id": "terawulf-lake-mariner-cb4-delivery-20261216",
-      "source_id": "terawulf-lake-mcb4-issuer-20261216",
-      "source_name": "TeraWulf · Lake Mariner CB-4 commercial delivery",
-      "source_role": "primary",
-      "url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
-      "reviewed_at": "2026-12-17T13:40:46.920494+00:00",
-      "published_at": "2026-12-16",
-      "event_date": "2026-12-16",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "TeraWulf puts 168 MW into commercial service at Lake Mariner",
-      "rank": 98,
-      "entities": [
-        "TeraWulf",
-        "Fluidstack",
-        "Anthropic",
-        "Google"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "infrastructure",
-        "energy"
-      ],
-      "observation": "TeraWulf says all four 42 MW CB-4 halls in New York entered commercial service and started earning contracted rent, taking revenue-generating capacity at Lake Mariner to 270 MW.",
-      "summary": "TeraWulf says the milestone made an additional $1.2B of Google credit support effective, about $1.8B total at Lake Mariner. CB-4 supports Anthropic workloads under a Fluidstack lease.",
-      "implication": "This is delivered infrastructure and lease commencement, not merely signed capacity. The roughly $500M is average annual contracted lease revenue across the campus’s operating halls, not reported collections.",
-      "counterevidence": "The 438 MW and approximately $700M targeted after CB-5 are future expectations. Google support is a credit enhancement, not new cash or protection for the separate Kentucky offering.",
-      "confirms": "In the next filing, check recognized rental revenue and operating cash, and whether CB-5 reaches service by the issuer’s Q1 2027 target.",
-      "refutes": "Weak conversion from contracted rent into actual operating cash or a CB-5 delay would temper the read-through to other sites.",
-      "uncertainty": "Rack utilization, realized collections, independent operating records and performance at other sites are not established by this release.",
-      "report_period": "Issuer announcement of December 16, 2026; reference design demonstrated at Lake Mariner rather than Kentucky.",
-      "highlights": [
-        {
-          "title": "Four halls are in commercial service",
-          "observation": "CB-4 adds 168 MW of critical IT capacity and commenced rent.",
-          "implication": "This is actual delivery evidence, not a booking or future projection.",
-          "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
-          "source_date": "2026-12-16",
-          "claim_type": "Issuer release."
-        },
-        {
-          "title": "Support is not cash",
-          "observation": "An extra $1.2B of Lake Mariner credit support became effective.",
-          "implication": "Keep it separate from collected rent, realized collateral changes and conditional Kentucky support.",
-          "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
-          "source_date": "2026-12-16",
-          "claim_type": "Issuer release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "This is delivered infrastructure and lease commencement, not merely signed capacity. The roughly $500M is average annual contracted lease revenue across the campus’s operating halls, not reported collections.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Separate in-service contracted IT capacity from the issuer’s average lease run-rate and credit support.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-17T13:40:46.920494+00:00",
-        "content_hash": "9851ac1c6f380694b3d4b779cf2a0481b25c66c3187529d90f3fc5b84fc68835"
-      }
-    },
-    {
       "id": "accenture-fy27q1-bookings-cash-20261217",
       "source_id": "accenture-fy27q1-sec-20261217",
       "source_name": "Accenture · SEC fiscal Q1 earnings exhibit",
@@ -1156,178 +1296,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-17T13:40:46.920536+00:00",
         "content_hash": "d3f1421bab3215e1ddb4837870444dd8b60a5a0a784ead16a197967439908744"
-      }
-    },
-    {
-      "id": "stm-aws-optical-lasers-20261216",
-      "source_id": "stm-aws-laser-agreement-20261216",
-      "source_name": "STMicroelectronics · AWS optical laser supply announcement",
-      "source_role": "primary",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
-      "reviewed_at": "2026-12-16T13:59:17.976060+00:00",
-      "published_at": "2026-12-16",
-      "event_date": "2026-12-16",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "STMicroelectronics adds a second AWS deal, this time for optical lasers",
-      "rank": 97,
-      "entities": [
-        "STMicroelectronics",
-        "Amazon Web Services"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "ST announced a second multi-year, multi-billion-dollar commercial engagement with AWS to develop and supply indium phosphide laser products for cloud optical links.",
-      "summary": "The new laser agreement is distinct from the February multi-category engagement. ST says AWS warrants cover up to 13.6M shares, with vesting substantially tied to payments for laser products.",
-      "implication": "It is a clearer signal of demand for optical components, but the investor test is qualified volume shipments, actual paid product and the warrant effect.",
-      "counterevidence": "The separate Almae laser capability acquisition and Lumiere launch concern manufacturing capability. They are not another AWS purchase, recognized laser revenue or exercised warrants.",
-      "confirms": "Product qualifications, volume shipments, reported revenue and collections attributable to the agreement; evidence of vesting or exercise if material.",
-      "refutes": "Late qualification, weak volumes or lack of disclosed collections would weaken the inference that the agreement translates promptly into reported sales.",
-      "uncertainty": "No exact agreement value, annual schedule, committed volumes, realized yield, margin, revenue or cash received was disclosed.",
-      "report_period": "ST issuer release dated December 16, 2026; prior separately disclosed February agreement linked.",
-      "highlights": [
-        {
-          "title": "The new demand signal is for lasers",
-          "observation": "ST describes a second multiyear AWS engagement dedicated to optical laser products.",
-          "implication": "Products still need to qualify, ship and be paid for; size language is not booked sales.",
-          "source_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
-          "source_date": "2026-12-16",
-          "claim_type": "ST dated issuer release."
-        },
-        {
-          "title": "The February deal was separate",
-          "observation": "ST had disclosed an earlier agreement covering multiple product categories.",
-          "implication": "Do not recycle that announcement into a second optical event or sum undisclosed totals.",
-          "source_url": "https://newsroom.st.com/media-center/press-item.html/c3385.html",
-          "source_date": "2026-02-09",
-          "claim_type": "ST prior release."
-        },
-        {
-          "title": "Almae is capacity and capability",
-          "observation": "ST separately disclosed laser capabilities acquired from Almae and a new platform.",
-          "implication": "No additional AWS sale is established by this platform or manufacturing announcement.",
-          "source_url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
-          "source_date": "2026-12-16",
-          "claim_type": "ST separate same-day release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "It is a clearer signal of demand for optical components, but the investor test is qualified volume shipments, actual paid product and the warrant effect.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Read the distinct supply agreement beside its procurement-linked warrants; do not count milestones or potential shares as current shipments or income.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-16T13:59:17.976060+00:00",
-        "content_hash": "8130e91e5b5e68dcb910f47b07161ddd4f122cf3a9087ae75af774c0ffe83ad7"
-      }
-    },
-    {
-      "id": "jabil-fy27q1-ai-manufacturing-results-20261216",
-      "source_id": "jabil-fy27q1-sec-results-20261216",
-      "source_name": "Jabil · SEC Exhibit 99.1, fiscal Q1 results",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
-      "reviewed_at": "2026-12-16T13:59:17.976115+00:00",
-      "published_at": "2026-12-16",
-      "event_date": "2026-12-16",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Jabil lifts FY2027 sales outlook to $50.4B after a stronger quarter",
-      "rank": 91,
-      "entities": [
-        "Jabil"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "Jabil reported $12.55B preliminary fiscal Q1 revenue versus $8.31B a year earlier and raised its FY2027 sales guide from $44.5B to $50.4B.",
-      "summary": "It now projects about $27.6B of AI-related FY2027 revenue, up 92%, and $1.8B-plus adjusted FCF. Actual quarter U.S. GAAP operating cash was $609M against $185M gross capex; issuer-adjusted FCF was $428M.",
-      "implication": "The upgrade and higher reported operating cash provide a useful supplier-side demand check. The AI sales projection and adjusted cash target are not booked results.",
-      "counterevidence": "The results are preliminary and Jabil says seven of eight end markets grew. Do not assign all company sales growth or operating cash to AI customers.",
-      "confirms": "Continued growth tied to deployed capacity and reported margin, operating cash and collections in subsequent quarters.",
-      "refutes": "A gap between guided and realized AI revenue, slowing cash conversion or rising net capex would weaken the read-through to sustained supply-chain returns.",
-      "uncertainty": "No verified customer-specific purchase, split of operating cash by end market, or result for the rest of the fiscal year.",
-      "report_period": "Fiscal Q1 ended November 30, 2026; preliminary results and revised forecast released December 16.",
-      "highlights": [
-        {
-          "title": "Separate quarter cash from a full-year target",
-          "observation": "Quarter operating cash was $609M; gross capex was $185M; issuer-adjusted FCF was $428M.",
-          "implication": "The $1.8B-plus full-year adjusted figure remains guidance.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
-          "source_date": "2026-12-16",
-          "claim_type": "Issuer quarter release and cash reconciliation."
-        },
-        {
-          "title": "The prior guide was $44.5B",
-          "observation": "Jabil previously projected $44.5B of fiscal 2027 sales and about $1.6B adjusted FCF.",
-          "implication": "Measure the latest change against the old guide, not against an undisclosed consensus.",
-          "source_url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx",
-          "source_date": "2026-09-30",
-          "claim_type": "Issuer previous outlook."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The upgrade and higher reported operating cash provide a useful supplier-side demand check. The AI sales projection and adjusted cash target are not booked results.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Separate reported operating cash from adjusted free cash flow and the raised future AI revenue estimate.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-16T13:59:17.976115+00:00",
-        "content_hash": "d378524b0eb274a069531feaf414e688ff5c98380fcd28ad561f714f57caa177"
-      }
-    },
-    {
-      "id": "us-producer-prices-nov2026-20261215",
-      "source_id": "bls-ppi-november2026-20261215",
-      "source_name": "BLS · archived Producer Price Index release",
-      "source_role": "primary",
-      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
-      "reviewed_at": "2026-12-16T13:59:17.976099+00:00",
-      "published_at": "2026-12-15",
-      "event_date": "2026-12-15",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "U.S. producer prices fell 0.1%, but the exclusion measure rose 0.4%",
-      "rank": 84,
-      "entities": [
-        "U.S. Bureau of Labor Statistics",
-        "Federal Reserve"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy"
-      ],
-      "observation": "November’s final-demand PPI fell 0.1% on a seasonally adjusted monthly basis. Excluding food, energy and trade services, the index rose 0.4%, matching October.",
-      "summary": "Final-demand goods fell 1.4% and energy 6.8%, but services increased 0.5%. The exclusion measure rose 4.9% year over year unadjusted.",
-      "implication": "Cheaper energy softened the headline, without showing a broad decline in prices received by domestic producers.",
-      "counterevidence": "PPI is not the CPI or PCE measure. A single print does not establish a Fed decision, overall rate path or equipment financing cost.",
-      "confirms": "Look at the next producer, consumer and PCE releases, and watch whether the discrepancy persists beyond the energy move.",
-      "refutes": "Broad weakness across services and the PPI exclusion measure would weaken the view the headline drop is narrowly driven.",
-      "uncertainty": "Seasonally adjusted monthly and unadjusted annual data are distinct; no causal rate or trade call.",
-      "report_period": "November 2026 PPI, released December 15 at 08:30 ET.",
-      "highlights": [
-        {
-          "title": "Energy pulled in one direction, services in another",
-          "observation": "Headline PPI fell despite increases in services and the exclusion measure.",
-          "implication": "This does not independently establish broad inflation cooling.",
-          "source_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
-          "source_date": "2026-12-15",
-          "claim_type": "BLS official release and Table A."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Cheaper energy softened the headline, without showing a broad decline in prices received by domestic producers.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The all-items drop and the exclusion measure answer different questions. Group them rather than treating a gasoline move as broad disinflation.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-16T13:59:17.976099+00:00",
-        "content_hash": "3033f5082fb280760a89c2fde45fd8855291d71a29daf3be53490b4661fb465b"
       }
     }
   ],
@@ -3066,146 +3034,6 @@
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     },
     {
-      "id": "stm-aws-laser-agreement-20261216",
-      "name": "STMicroelectronics · AWS optical laser supply announcement",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
-      "source_date": "2026-12-16",
-      "reviewed_at": "2026-12-16T13:59:17.976014+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Official ST announcement. States second multiyear commercial engagement and payment-linked warrants; not realized revenue or exercised warrants."
-    },
-    {
-      "id": "stm-aws-prior-multicategory-20260209",
-      "name": "STMicroelectronics · February AWS collaboration",
-      "url": "https://newsroom.st.com/media-center/press-item.html/c3385.html",
-      "source_date": "2026-02-09",
-      "reviewed_at": "2026-12-16T13:59:17.976015+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Earlier separately described AWS multicategory arrangement; no sum or payment assumed."
-    },
-    {
-      "id": "stm-almae-lumiere-20261216",
-      "name": "STMicroelectronics · Almae capabilities and Lumiere announcement",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
-      "source_date": "2026-12-16",
-      "reviewed_at": "2026-12-16T13:59:17.976017+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Separate capabilities acquisition and platform announcement, not an additional AWS supply contract or sales."
-    },
-    {
-      "id": "bls-ppi-november2026-20261215",
-      "name": "BLS · archived Producer Price Index release",
-      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-16T13:59:17.976019+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "November 2026 original release, 08:30 ET Dec. 15. Year-over-year and monthly measures use different adjustment conventions."
-    },
-    {
-      "id": "jabil-fy27q1-sec-results-20261216",
-      "name": "Jabil · SEC Exhibit 99.1, fiscal Q1 results",
-      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
-      "source_date": "2026-12-16",
-      "reviewed_at": "2026-12-16T13:59:17.976020+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer preliminary results and raised FY27 outlook. EDGAR accepted at 12:33:12 UTC. Cash-flow reconciliation shows $609M operating cash and $185M gross capex."
-    },
-    {
-      "id": "jabil-fy26q4-ir-prior-fy27-guide-20260930",
-      "name": "Jabil · prior FY2027 outlook",
-      "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx",
-      "source_date": "2026-09-30",
-      "reviewed_at": "2026-12-16T13:59:17.976021+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Prior full-year guidance and Q4 report; old source supports the comparison and is not a new event."
-    },
-    {
-      "id": "terawulf-raylan-sec-pricing-20261216",
-      "name": "TeraWulf · SEC Exhibit 99.1, Raylan pricing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
-      "source_date": "2026-12-16",
-      "reviewed_at": "2026-12-17T13:40:46.920333+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Original issuer pricing statement in 8-K accepted Dec. 16 at 22:06:54 UTC. Pricing is not a funding close."
-    },
-    {
-      "id": "terawulf-raylan-sec-original-proposal-20261214",
-      "name": "TeraWulf · earlier Raylan intended offering",
-      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-078720/tectonic-exx993pressrelease.htm",
-      "source_date": "2026-12-14",
-      "reviewed_at": "2026-12-17T13:40:46.920445+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Prior intended offering stated the same $5.25B face amount. The coupon, discount and tenant allocation are the change."
-    },
-    {
-      "id": "raylan-sp-preliminary-rating-20261216",
-      "name": "S&P Global Ratings · preliminary Raylan rating",
-      "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3678177",
-      "source_date": "2026-12-16",
-      "reviewed_at": "2026-12-17T13:40:46.920447+00:00",
-      "kind": "ratings_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Preliminary BB-minus credit analysis discusses completion risk and separately conditional Google support, not Kentucky cash or current rent."
-    },
-    {
-      "id": "terawulf-lake-mcb4-issuer-20261216",
-      "name": "TeraWulf · Lake Mariner CB-4 commercial delivery",
-      "url": "https://investors.terawulf.com/news-events/press-releases/detail/151/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
-      "source_date": "2026-12-16",
-      "reviewed_at": "2026-12-17T13:40:46.920448+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer reported commercial delivery in New York and differentiated actual operating capacity, hired support and future targets."
-    },
-    {
       "id": "accenture-fy27q1-sec-20261217",
       "name": "Accenture · SEC fiscal Q1 earnings exhibit",
       "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
@@ -3758,6 +3586,172 @@
       ],
       "role": "primary",
       "quality_note": "Dec. 21 21:38:38 UTC acceptance. The company described financing as a priority; this filing does not establish a funding close."
+    },
+    {
+      "id": "whitefiber-8k-cloud-reset-20261223",
+      "name": "WhiteFiber · Form 8-K, Cloud Services outlook",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+      "source_date": "2026-12-23",
+      "kind": "sec_filing",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted 21:26:45 UTC; discloses contracted value and full-deployment annualized revenue outlook resets and conditional conversion/refund risks.",
+      "reviewed_at": "2026-12-24T13:26:46.245000+00:00"
+    },
+    {
+      "id": "whitefiber-s3-cloud-reset-20261223",
+      "name": "WhiteFiber · SEC S-3, recent developments",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132489/ea0315966-s3_whitefiber.htm",
+      "source_date": "2026-12-23",
+      "kind": "sec_filing",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted 21:16:35 UTC, earlier same-day primary. Separate primary shelf, bridge proposal and existing colocation financing.",
+      "reviewed_at": "2026-12-24T13:26:46.245331+00:00"
+    },
+    {
+      "id": "whitefiber-q3-cloud-target-20261110",
+      "name": "WhiteFiber · original Q3 earnings release",
+      "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
+      "source_date": "2026-11-10",
+      "kind": "issuer_release",
+      "topics": [
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "The prior $365M annualized full-deployment cloud target was conditional, not reported annual revenue.",
+      "reviewed_at": "2026-12-24T13:26:46.245463+00:00"
+    },
+    {
+      "id": "whitefiber-nc1-term-loan-funded-20261222",
+      "name": "WhiteFiber · Form 8-K, NC-1 loan receipt",
+      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+      "source_date": "2026-12-22",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted 21:49:16 UTC Dec. 22; separate colocation funding. $200M drawn; $100M conditional and undrawn.",
+      "reviewed_at": "2026-12-24T13:26:46.245578+00:00"
+    },
+    {
+      "id": "new-era-lease-8k-20261223",
+      "name": "New Era Energy & Digital · SEC 8-K, Phase 1 lease",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm",
+      "source_date": "2026-12-23",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted Dec. 23 13:02:05 UTC. Contract signed Dec. 22, expected delivery/rent are not accomplished.",
+      "reviewed_at": "2026-12-24T13:26:46.383257+00:00"
+    },
+    {
+      "id": "new-era-lease-exhibit-20261223",
+      "name": "New Era Energy & Digital · SEC lease release exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
+      "source_date": "2026-12-23",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer distinguishes powered pads, tenant modules, rent credits and conditional funding.",
+      "reviewed_at": "2026-12-24T13:26:46.429707+00:00"
+    },
+    {
+      "id": "new-era-consent-20261223",
+      "name": "New Era Energy & Digital · SEC lender consent exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex10_1.htm",
+      "source_date": "2026-12-23",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Consent and $940M maximum landlord guaranty do not establish that fresh lending closed.",
+      "reviewed_at": "2026-12-24T13:26:46.480813+00:00"
+    },
+    {
+      "id": "pjm-2029-30-bra-20261222",
+      "name": "PJM · official 2029/2030 Base Residual Auction report",
+      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+      "source_date": "2026-12-22",
+      "kind": "agency_release",
+      "topics": [
+        "energy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 22 original report, tables 1–2 and reserve calculation. Capacity performance awards for a future delivery year, not electricity delivered.",
+      "reviewed_at": "2026-12-24T13:26:46.577769+00:00"
+    },
+    {
+      "id": "vistra-pjm-2029-30-sec-20261222",
+      "name": "Vistra · SEC 2029/2030 PJM auction disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+      "source_date": "2026-12-22",
+      "kind": "sec_filing",
+      "topics": [
+        "energy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Vistra portfolio cleared volume and price for June 2029 to May 2030, not specific asset allocation or forecast.",
+      "reviewed_at": "2026-12-24T13:26:46.589421+00:00"
+    },
+    {
+      "id": "vistra-pjm-2028-29-sec-20260714",
+      "name": "Vistra · SEC prior PJM award filing",
+      "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-028454/ef20077988_8k.htm",
+      "source_date": "2026-07-14",
+      "kind": "sec_filing",
+      "topics": [
+        "energy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Prior auction-only portfolio, not total bilateral commitments nor proof of organic volume growth.",
+      "reviewed_at": "2026-12-24T13:26:46.682179+00:00"
+    },
+    {
+      "id": "constellation-pjm-2029-30-sec-20261222",
+      "name": "Constellation Energy · SEC PJM awards",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+      "source_date": "2026-12-22",
+      "kind": "sec_filing",
+      "topics": [
+        "energy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Nuclear auction revenues interact with nuclear production tax credit gross receipts; rounded clearing price.",
+      "reviewed_at": "2026-12-24T13:26:46.759271+00:00"
+    },
+    {
+      "id": "bea-nov-personal-income-pce-20261223",
+      "name": "U.S. BEA · November income, spending and prices",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+      "source_date": "2026-12-23",
+      "kind": "agency_release",
+      "topics": [
+        "macro",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Monthly spending and price indexes are distinct; November data published 8:30 Eastern Dec. 23.",
+      "reviewed_at": "2026-12-24T13:26:46.791275+00:00"
     }
   ],
   "ledger": [
@@ -6997,22 +6991,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-22T13:43:19.560646+00:00",
+    "reviewed_at": "2026-12-24T13:28:39.663375+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "us-senate-ai-chip-export-licensing-passage-20261220",
-        "what_changed": "The House passed S.6088 by 331–0 after Senate passage. The enrolled text is public; enactment wasn’t confirmed at the review cutoff.",
-        "why_it_matters": "The bill cleared Congress. If enacted, Commerce would still have to set rules for certain remote access to covered chips; permissions haven’t changed on this evidence.",
-        "watch_next": "Check presidential action and final Commerce rules, then actual licensing decisions or company disclosures of affected sales.",
-        "evidence_hash": "f281208a79eb57ec884a9f8c8efd16ac31359c555d6a320aec1f8f19eac3d584"
+        "article_id": "whitefiber-cloud-outlook-reset-20261223",
+        "what_changed": "WhiteFiber expects far less cloud revenue than its prior $365M annualized full-deployment target. Its separate NC-1 colocation project received a $200M loan.",
+        "why_it_matters": "Actual project lending can coexist with a cloud revenue reset. WhiteFiber still needs agreement to alter contracts; deposits spent on equipment can complicate refunds.",
+        "watch_next": "Look for the revised cloud target, executed contract changes, refund amounts and cost savings that actually materialize.",
+        "evidence_hash": "9be33d0b9f69729bcf310ceb8c271bf446fa12f1cf04237d2d0017c28e98d31e"
       },
       {
-        "article_id": "sivers-wt-inp-laser-initial-po-20261222",
-        "what_changed": "Sivers reported a $5.8M initial laser order from distributor WT Microelectronics after their November distribution agreement.",
-        "why_it_matters": "A distributor has placed an order. This isn’t proof of end-customer qualification, production shipments or cash collection.",
-        "watch_next": "Look for customer qualification, follow-on volume orders, shipments and receipts.",
-        "evidence_hash": "3982cce19b98f597daf66c60711a1ee7e0e0f92c2defae7c29c8c2ab116dfab7"
+        "article_id": "new-era-ector-phase1-binding-lease-20261222",
+        "what_changed": "New Era signed a 15-year Texas lease for 180 MW of IT capacity. Estimated initial-term rent is $5.2B, after delivery and including escalators.",
+        "why_it_matters": "A signed lease is not cash. The landlord has site and module costs; tenant financing could come back as rent credits rather than free capital.",
+        "watch_next": "Track funded construction and reimbursements, actual pad delivery and the first rent payment.",
+        "evidence_hash": "aad625320a2aeeeae6abab5d4f7b765b42c0136c9a8ad5a99cb2a4e06bd95681"
+      },
+      {
+        "article_id": "pjm-capacity-auction-reserve-gap-2029-2030-20261222",
+        "what_changed": "PJM’s future reserve shortfall widened to 16.3 GW from 6.8 GW as auction prices again reached the cap.",
+        "why_it_matters": "PJM still expects to meet normal demand. The weaker reserve buffer matters for new large loads and constrained hours, not as proof of a current shortage.",
+        "watch_next": "Check FERC’s decision on PJM’s proposed backstop and which new commitments actually narrow the reserve gap.",
+        "evidence_hash": "db8c1adeba49cb5343dd7cc42be3b770d975357e9d1b21a9083f3d4eb222b183"
       }
     ]
   }
