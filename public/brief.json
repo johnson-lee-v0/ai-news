@@ -1,13 +1,269 @@
 {
-  "reviewed_at": "2026-12-24T13:28:39.663375+00:00",
-  "headline": "Cloud funding meets a contract reset; Texas powered land and PJM reserves show different delivery risks",
+  "reviewed_at": "2026-12-25T13:53:48.232356+00:00",
+  "headline": "New York’s enacted permit constraints, amended customer funding and continuing model-price competition",
   "bullets": [
-    "WhiteFiber lowered its cloud outlook even as its separate NC-1 colocation loan funded.",
-    "New Era signed a 180 MW lease, not a financing close or rent start.",
-    "PJM’s projected 2029/30 reserve gap more than doubled; results do not imply a current shortage."
+    "New York signed Chapter 595; negotiated amendments are distinct from the signed text.",
+    "Duos changed an existing 10 MW contract; the upfront payment is not confirmed received.",
+    "Tencent’s same-price model release raises a conditional cost-per-completed-task question."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "new-york-responsible-data-center-law-20261223",
+      "source_id": "ny-a11560-signed-chapter595-20261223",
+      "source_name": "New York State Assembly · A11560 enacted text and action record",
+      "source_role": "primary",
+      "url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
+      "reviewed_at": "2026-12-25T13:53:48.232224+00:00",
+      "published_at": "2026-12-23",
+      "event_date": "2026-12-23",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "New York signs a large-data-center permit moratorium into law",
+      "rank": 99,
+      "entities": [
+        "New York State Legislature",
+        "New York Public Service Commission",
+        "New York Department of Environmental Conservation"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "A11560 was signed Dec. 23 as Chapter 595. The signed text pauses specified department approvals for one year for covered data centers with at least 20 MW peak demand and includes explicit exceptions.",
+      "summary": "Existing permit modifications or renewals and facilities where construction already started are excluded from the permit pause. The statute calls for public hearings and utility cost-allocation measures.",
+      "implication": "Developers must account for legal and utility-rate constraints before equating prospective MW with projects able to start. The restriction is not a halt to every operating or already-started site.",
+      "counterevidence": "The Governor’s Dec. 24 account describes a negotiated amendment package including a 36 MW framework and pause through end-2027. That announcement does not substitute for evidence of the chapter amendments being enacted.",
+      "confirms": "Track final chapter amendment text, agency permit rules and site-specific applicability; then verify project delivery dates and cost changes.",
+      "refutes": "Actual exemptions or modified statutory thresholds could change the impact on particular projects.",
+      "uncertainty": "No project-specific permit denial, cancelled construction or current capacity reduction was established. Negotiated provisions may change.",
+      "report_period": "Signed Dec. 23; Governor public explanation Dec. 24. Original signed statute and agreed future chapter amendments separate.",
+      "highlights": [
+        {
+          "title": "Actual enacted action",
+          "observation": "Assembly action record records Chapter 595 signing and approval memo 110. Signed section defines 20 MW threshold and a one-year specified permit pause.",
+          "implication": "Treat statutory requirements as separate from planned changes.",
+          "source_url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
+          "source_date": "2026-12-23",
+          "claim_type": "Official bill text and action."
+        },
+        {
+          "title": "Exceptions matter",
+          "observation": "The pause excludes specified prior permit modifications or renewals and construction commenced by the effective date.",
+          "implication": "Do not infer cancellation of existing projects without individual case evidence.",
+          "source_url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
+          "source_date": "2026-12-23",
+          "claim_type": "Signed §31-0103."
+        },
+        {
+          "title": "Negotiated amendment, not verified enacted revision",
+          "observation": "Governor describes a changed framework and extending the pause through end-2027.",
+          "implication": "Watch actual chapter amendment and tariff implementation, not only the press release.",
+          "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+          "source_date": "2026-12-24",
+          "claim_type": "Governor Dec. 24 statement."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Developers must account for legal and utility-rate constraints before equating prospective MW with projects able to start. The restriction is not a halt to every operating or already-started site.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The actual signed Assembly action/text is distinguished from the Governor’s announcement of negotiated chapter revisions.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-25T13:53:48.232224+00:00",
+        "content_hash": "ffee35a1a742b44191ca1ba07cf5707705f87e81538aa2eed8ec8461a11da719"
+      }
+    },
+    {
+      "id": "duos-axe-replacement-order-20261223",
+      "source_id": "duos-axe-columbus-replacement-issuer-20261223",
+      "source_name": "Duos Technologies · Columbus amended service order",
+      "source_role": "primary",
+      "url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
+      "reviewed_at": "2026-12-25T13:53:48.231989+00:00",
+      "published_at": "2026-12-23T12:30:00Z",
+      "event_date": "2026-12-23",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Duos rewrites its 10 MW Columbus deal with customer funding due",
+      "rank": 97,
+      "entities": [
+        "Duos Technologies Group",
+        "Axe Compute",
+        "Streeterville Capital"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The five-year Axe order for 10 MW replaces the July agreement rather than adding another 10 MW. Estimated $127M equals $102M of rent and a one-time $25M install charge.",
+      "summary": "Axe is due to pay $65M within 10 business days: the install amount plus $40M accelerated from an earlier GPU subsidiary sale. The new order does not by itself confirm collection.",
+      "implication": "Existing receivables and installation funding may cover the Columbus build, while scheduled rent still depends on delivery and customer acceptance. Cash due is not cash received.",
+      "counterevidence": "The contract has delay/refund/termination rights. Duos separately documented a $50M-price short-term secured note for another project, with conditions for $20M and costly fees. The 10 MW payment plan does not settle financing of the other build.",
+      "confirms": "Check actual collection of the two payment components, deployment and acceptance at mid-June 2027 target, then Q3 rent separately from the other bridge.",
+      "refutes": "Late customer payment, cost overruns or missed delivery could impair the stated self-funding case and receipts.",
+      "uncertainty": "No verified payment receipt, delivered capacity, recurring rent or funded $20M bridge balance. The $40M earlier deferred consideration is not new rent.",
+      "report_period": "Dec. 23 issuer release, first covered in Dec. 25 edition; separate bridge 8-K Dec. 23 (Dec. 21 event).",
+      "highlights": [
+        {
+          "title": "One 10 MW contract replacing July deal",
+          "observation": "The revised five-year amount contains base rent and one-time installation payment.",
+          "implication": "Do not add it to the superseded July >$111M amount.",
+          "source_url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
+          "source_date": "2026-12-23",
+          "claim_type": "Original issuer release."
+        },
+        {
+          "title": "Two components of cash due",
+          "observation": "The $65M payment combines $25M installation and a $40M older sale receivable; Axe also covers equipment and gas for onsite generation.",
+          "implication": "Check timely receipt before assuming the build is funded.",
+          "source_url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
+          "source_date": "2026-12-23",
+          "claim_type": "Issuer contract summary."
+        },
+        {
+          "title": "Other funding remains separate",
+          "observation": "The secured note has $54.094M face, $50M purchase price, 90-day maturity and a 7.5% payment fee. $20M requires lien conditions.",
+          "implication": "No inference that all proceeds were funded or that customer-funded 10 MW frees this bridge.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/duot_8k.htm",
+          "source_date": "2026-12-23",
+          "claim_type": "SEC separate financing filing."
+        },
+        {
+          "title": "Separate project funding",
+          "observation": "The other announced loan concerns another 20 MW project.",
+          "implication": "Do not aggregate announcements as ready-for-service capacity.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/ex99x1.htm",
+          "source_date": "2026-12-21",
+          "claim_type": "Issuer exhibit."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Existing receivables and installation funding may cover the Columbus build, while scheduled rent still depends on delivery and customer acceptance. Cash due is not cash received.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The split between new installation payment, old receivable and rent prevents double counting. The separately issued bridge illustrates different company-level funding risk.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-25T13:53:48.231989+00:00",
+        "content_hash": "e9b5ed58c7648f09e991b9211f11ebe75fe4f6ad8709ff71534dfc2d530a42ca"
+      }
+    },
+    {
+      "id": "tencent-hy41-flash-releases-same-price-20261224",
+      "source_id": "tencent-hy41-flash-model-card-20261224",
+      "source_name": "Tencent Hunyuan · official Hy4.1 flash model release",
+      "source_role": "primary",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "reviewed_at": "2026-12-25T13:53:48.232252+00:00",
+      "published_at": "2026-12-24",
+      "event_date": "2026-12-24",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Tencent releases Hy4.1 flash at the previous model price",
+      "rank": 95,
+      "entities": [
+        "Tencent Hunyuan"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "models",
+        "applications"
+      ],
+      "observation": "Tencent released open-weight Hy4.1 flash variants and says its posted price is unchanged from the prior flash model. It reports 74.9% success on OSWorld 2.1, 6.8 percentage points above its previous flash model.",
+      "summary": "The claimed improvement reflects performance on the developer’s tests, including computer-use and daily work tasks. Tencent also identifies remaining limitations in multi-application and specialized work.",
+      "implication": "If vendor gains hold on real workloads, at an unchanged service price users could need fewer failed attempts per completed task, increasing pressure on competing model economics.",
+      "counterevidence": "Benchmark outcomes do not verify actual cost per successful task, compute bills, paid adoption, customer retention or margins. The weights release is not by itself revenue.",
+      "confirms": "Look for independent task-completion and actual paid cost-per-completed-task comparisons and observed business adoption.",
+      "refutes": "A lack of sustained gains on real workloads or extra compute costs could erase the claimed economic advantage.",
+      "uncertainty": "No independent benchmark reproduction, actual provider financial return or customer volumes assessed.",
+      "report_period": "Dec. 24 public model release, first carried here. Original repository has Dec. 24 commits before prior edition cutoff.",
+      "highlights": [
+        {
+          "title": "New model with vendor-stated unchanged price",
+          "observation": "Tencent reports the same price as its earlier flash model and higher vendor-measured task completion.",
+          "implication": "Competitive implication is conditional on independent real task results.",
+          "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "source_date": "2026-12-24",
+          "claim_type": "Original developer documentation."
+        },
+        {
+          "title": "Benchmark is not whole-workflow proof",
+          "observation": "Reported OSWorld 2.1 success 74.9%, up 6.8 percentage points; multi-app workflows remain a stated limitation.",
+          "implication": "Watch actual customer task costs, not claimed accuracy or raw price alone.",
+          "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "source_date": "2026-12-24",
+          "claim_type": "Vendor model release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "If vendor gains hold on real workloads, at an unchanged service price users could need fewer failed attempts per completed task, increasing pressure on competing model economics.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Developer’s price and benchmark statements show a competitive direction, but real task costs require independent measurements.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-25T13:53:48.232252+00:00",
+        "content_hash": "77aa2d502c19213fb847570ae7138704a37de3e59ea97f5ee3f835889ef613ff"
+      }
+    },
+    {
+      "id": "japan-gx-grid-early-works-20261225",
+      "source_id": "japan-gx-policy-materials-20261225",
+      "source_name": "Japan Cabinet Secretariat · updated GX policy materials",
+      "source_role": "primary",
+      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf#page=101",
+      "reviewed_at": "2026-12-25T13:53:48.232272+00:00",
+      "published_at": "2026-12-25",
+      "event_date": "2026-12-25",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Japan updates GX materials for advance grid construction from FY2027",
+      "rank": 86,
+      "entities": [
+        "Japan Cabinet Secretariat"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The Dec. 25 GX materials describe beginning advance power-grid development in FY2027 in selected transition regions and guiding where data centers locate.",
+      "summary": "The December 21 strategy already anticipated AI data-center investment demand above 10 GW in FY2031 and 20 GW in FY2035, with corresponding approximate 15 GW and 30 GW power-infrastructure goals.",
+      "implication": "Site-level power readiness is part of the industrial policy, but announced aggregate targets are not individual funded connections or operational IT load.",
+      "counterevidence": "Target demand and infrastructure plans are different measures. Actual approvals, network capacity and project funding are still needed.",
+      "confirms": "Watch region designation, utility construction commitments, dated commissioning and actual connected demand.",
+      "refutes": "Delays in network construction, approvals or realized demand could reduce the pace of development.",
+      "uncertainty": "No particular award, commissioned additional MW, company rent or recognized revenue verified.",
+      "report_period": "Dec. 25 published policy materials, p.101; prior Dec. 21 strategy p.6.",
+      "highlights": [
+        {
+          "title": "Earlier grid work planned",
+          "observation": "Dec. 25 official GX materials call for advance grid improvement from FY2027.",
+          "implication": "Do not count it as network capacity already built.",
+          "source_url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf#page=101",
+          "source_date": "2026-12-25",
+          "claim_type": "Cabinet Secretariat policy material."
+        },
+        {
+          "title": "Goals are not projects",
+          "observation": "Prior approved strategy details infrastructure objectives of around 15 GW and 30 GW over longer horizons.",
+          "implication": "Track actually approved/connected projects and do not restate prior goals as new awards.",
+          "source_url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/dai19/shiryo1.pdf#page=6",
+          "source_date": "2026-12-21",
+          "claim_type": "Prior strategy packet."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Site-level power readiness is part of the industrial policy, but announced aggregate targets are not individual funded connections or operational IT load.",
+        "worth_reading": "dig_deeper",
+        "rationale": "New implementation deck is distinguished from prior policy targets and actual utility commitments.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-25T13:53:48.232272+00:00",
+        "content_hash": "2ea857191b055b57217d4f81f8cc72f9636e954f99a97d1c8dcfdface2fcc839"
+      }
+    },
     {
       "id": "whitefiber-cloud-outlook-reset-20261223",
       "source_id": "whitefiber-8k-cloud-reset-20261223",
@@ -1005,148 +1261,6 @@
       }
     },
     {
-      "id": "micron-fy27q1-cash-after-capex-20261217",
-      "source_id": "micron-fy27q1-sec-cash-20261217",
-      "source_name": "Micron · fiscal Q1 SEC earnings exhibit",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-      "reviewed_at": "2026-12-18T14:01:17.474632+00:00",
-      "published_at": "2026-12-17",
-      "event_date": "2026-12-17",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Micron’s cash after gross capex rises to $35.0B, excluding customer deposits",
-      "rank": 99,
-      "entities": [
-        "Micron"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "Micron reported $48.248B of operating cash and $13.210B of gross property and equipment spend: $35.038B after gross capex, up from $32.863B last quarter.",
-      "summary": "Its $13.655B of customer deposits on the cash-flow statement are financing, not included in that measure. The issuer’s $36.515B adjusted free cash flow also includes $1.446B of incentives and $31M of asset sales.",
-      "implication": "Memory operations produced more cash after gross spending without relying on that financing inflow. The 10-Q says nearly all the deposits are scheduled to be returned in 2028–33 when minimum purchases are met.",
-      "counterevidence": "Operating cash at current pricing is not a through-cycle baseline. Management reported roughly 10% sequential DRAM pricing growth and low-20s NAND price growth while NAND bits declined low single digits, alongside higher expected second-half net capex and consumer/export/regulatory risks.",
-      "confirms": "Check operating cash minus gross spend again as memory prices, bits, and mix change. Track customer-deposit repayments separately from operating cash.",
-      "refutes": "Weaker pricing or heavier gross spend that reverses this cash improvement would undermine the positive read-through to recurring earnings.",
-      "uncertainty": "The 10-Q reports $26.69B total customer contract liabilities, distinct from the $26.551B noncurrent balance and the separate $13.78B deposit note figure. The $172B priced obligations are staged and not additive to deposits or guaranteed sales.",
-      "report_period": "Quarter ended December 3, 2026. Earnings December 17 21:01 UTC; 10-Q accepted December 18 00:07:14 UTC.",
-      "highlights": [
-        {
-          "title": "Cash without double-counting the deposits",
-          "observation": "Operating cash less gross capex was $35.038B vs $32.863B. The $13.655B deposit line is financing.",
-          "implication": "Do not subtract deposits again or mix adjusted FCF with simple after-capex cash.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-          "source_date": "2026-12-17",
-          "claim_type": "Issuer SEC cash-flow statement."
-        },
-        {
-          "title": "Nearly all deposits scheduled for return",
-          "observation": "Note 13 says deposits are returned if minimum purchases are met, with nearly all scheduled for 2028–33.",
-          "implication": "The cash supports liquidity today, not permanent margin or unrestricted surplus.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-          "source_date": "2026-12-18",
-          "claim_type": "Filed revenue note."
-        },
-        {
-          "title": "Sustainability depends on pricing and capital spend",
-          "observation": "Management reports much stronger selling prices and expects higher second-half net capex.",
-          "implication": "Recheck operating cash if price gains cool or larger capacity investments arrive.",
-          "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
-          "source_date": "2026-12-17",
-          "claim_type": "Issuer prepared remarks."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Memory operations produced more cash after gross spending without relying on that financing inflow. The 10-Q says nearly all the deposits are scheduled to be returned in 2028–33 when minimum purchases are met.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The cash-flow statement makes the deposit classification testable, and Note 13 explains why the separate liquidity advance is not earned cash.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-18T14:01:17.474632+00:00",
-        "content_hash": "c9bda6a36a803047b65fe632dc210820e6ec10a61f8f7db37c2ddb6c5b901497"
-      }
-    },
-    {
-      "id": "ferc-project-jupiter-green-chile-approval-20261217",
-      "source_id": "ferc-green-chile-order-cp26-80-20261217",
-      "source_name": "FERC · Green Chile certificate, CP26-80-000",
-      "source_role": "primary",
-      "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
-      "reviewed_at": "2026-12-18T14:01:17.474668+00:00",
-      "published_at": "2026-12-17",
-      "event_date": "2026-12-17",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "FERC clears Project Jupiter’s gas pipeline, not the power plant",
-      "rank": 97,
-      "entities": [
-        "FERC",
-        "Transwestern Pipeline",
-        "Green Chile Ventures",
-        "Oracle",
-        "New Mexico Environment Department"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "FERC granted conditional authority to construct and operate Transwestern’s Green Chile lateral in New Mexico, designed for up to 400,000 dekatherms of gas per day for Project Jupiter.",
-      "summary": "The order identifies Oracle as sponsor of the data center campus. The gas capacity is pipeline design and contracted transport, not delivered gas, power generation or customer-ready computing.",
-      "implication": "The campus’s intended fuel route cleared a federal permit gate. The separate state application for the YGI microgrid was still under review when checked.",
-      "counterevidence": "Certificate conditions and project construction remain. The state draft and its public status are not a final generation permit. This is not Oracle’s already-delivered Abilene capacity.",
-      "confirms": "Check pipeline notices to proceed, New Mexico permit 10883, and later confirmed fuel flow, generation and customer-ready deployment.",
-      "refutes": "Delayed permits, limits on commissioning or lack of qualifying gas transport would weaken evidence of on-schedule compute delivery.",
-      "uncertainty": "No verified operating date, delivered power or paid customer utilization follows from the federal certificate itself.",
-      "report_period": "FERC order and summary Dec. 17, 2026; New Mexico review status checked Dec. 18.",
-      "highlights": [
-        {
-          "title": "Federal lateral, not the microgrid",
-          "observation": "The certificate applies to up to 400,000 Dth/day of gas transport for the named campus.",
-          "implication": "It is one supply-chain gate, not generated electricity.",
-          "source_url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
-          "source_date": "2026-12-17",
-          "claim_type": "FERC final certificate."
-        },
-        {
-          "title": "The agency describes intended service",
-          "observation": "FERC says the lateral would supply gas for campus power.",
-          "implication": "This is not a new confirmation of actual flow or a commissioned facility.",
-          "source_url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs",
-          "source_date": "2026-12-17",
-          "claim_type": "FERC dated release."
-        },
-        {
-          "title": "State air authorization is separate",
-          "observation": "Application 10883 for the YGI Microgrid was listed under review.",
-          "implication": "Check final authorization and plant service separately.",
-          "source_url": "https://aqb-cpaur.env.nm.gov/",
-          "source_date": "2026-12-18",
-          "claim_type": "State permitting status."
-        },
-        {
-          "title": "Draft permit is not approval",
-          "observation": "The project notice links a draft permit.",
-          "implication": "Treat draft terms as provisional.",
-          "source_url": "https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/",
-          "source_date": "2026-07-29",
-          "claim_type": "State public notice and draft record."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The campus’s intended fuel route cleared a federal permit gate. The separate state application for the YGI microgrid was still under review when checked.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The certificate and live state docket separate real progress on fuel transport from the approvals and operating milestones that remain.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-18T14:01:17.474668+00:00",
-        "content_hash": "867f53a86358e659335154d420ab209a189e99067fafffbd32649e2204e8e143"
-      }
-    },
-    {
       "id": "boj-dec2026-hike-20261218",
       "source_id": "boj-dec2026-policy-statement-20261218",
       "source_name": "Bank of Japan · monetary policy statement",
@@ -1192,62 +1306,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-18T14:01:17.474692+00:00",
         "content_hash": "ec34c3b7b3c50cc8acdbbb6b81a948080e6d38bdf0702affa717fbb496e66303"
-      }
-    },
-    {
-      "id": "accenture-fy27q1-bookings-cash-20261217",
-      "source_id": "accenture-fy27q1-sec-20261217",
-      "source_name": "Accenture · SEC fiscal Q1 earnings exhibit",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
-      "reviewed_at": "2026-12-17T13:40:46.920518+00:00",
-      "published_at": "2026-12-17",
-      "event_date": "2026-12-17",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Accenture grows bookings and sales, but quarterly free cash flow falls",
-      "rank": 91,
-      "entities": [
-        "Accenture"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "applications"
-      ],
-      "observation": "Accenture reported $19.44B of fiscal Q1 revenue (+5% in local currency) and $21.45B of bookings (+4% local currency). Free cash flow was $0.78B versus $1.51B.",
-      "summary": "Revenue remained within its previous $18.95B–$19.60B range. GAAP margin was 17.2%, up 190 basis points reported but only 20 against the prior adjusted comparison.",
-      "implication": "This shows client services demand and modest adjusted margin progress, not a measured contribution from AI or a matching increase in cash.",
-      "counterevidence": "Full-year local-currency revenue growth of 3–6% and FCF of $11–$11.8B were unchanged. The reported EPS guidance adjustment reflects currencies, not a reduction to the ex-FX guide.",
-      "confirms": "Check conversion of bookings to recognized sales, repeat AI work with separately disclosed outcomes if available, and recovery of realized cash.",
-      "refutes": "Continued cash shortfalls alongside bookings or weak services conversion would undercut the strongest reading of demand.",
-      "uncertainty": "This release does not isolate realized AI-specific revenue or cash; quarterly cash differences may not describe the full-year trend.",
-      "report_period": "Fiscal first quarter ended Nov. 30; original release Dec. 17.",
-      "highlights": [
-        {
-          "title": "Bookings and cash moved differently",
-          "observation": "Local-currency bookings grew while free cash flow fell.",
-          "implication": "Do not interpret orders as cash or as AI-specific deployment.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
-          "source_date": "2026-12-17",
-          "claim_type": "Issuer SEC release."
-        },
-        {
-          "title": "Compare with the issuer’s previous guide",
-          "observation": "Quarter revenue landed inside the prior company range.",
-          "implication": "Market reaction is separate from performance versus the company’s assumptions.",
-          "source_url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/accentures-fourth-quarter-fiscal-2026-earnings-release.pdf",
-          "source_date": "2026-10-01",
-          "claim_type": "Prior issuer release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "This shows client services demand and modest adjusted margin progress, not a measured contribution from AI or a matching increase in cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Quarter bookings, growth and operating margin are aggregate; compare them with achieved cash and unchanged guidance.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-17T13:40:46.920518+00:00",
-        "content_hash": "6b1d590ef9198c669cf0728cd849bfc88ed8ce7768dba3933a5fee08516de56a"
       }
     },
     {
@@ -3034,34 +3092,6 @@
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     },
     {
-      "id": "accenture-fy27q1-sec-20261217",
-      "name": "Accenture · SEC fiscal Q1 earnings exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-17T13:40:46.920449+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Exact Q1 issuer release accepted 11:41:25 UTC. Bookings are not realized revenue and none of these totals measure AI alone."
-    },
-    {
-      "id": "accenture-fy26q4-prior-guide-20261001",
-      "name": "Accenture · prior company guide, fiscal Q4 2026",
-      "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2026/accentures-fourth-quarter-fiscal-2026-earnings-release.pdf",
-      "source_date": "2026-10-01",
-      "reviewed_at": "2026-12-17T13:40:46.920450+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Previous report gives the range against which to compare quarter revenue; not a current second release."
-    },
-    {
       "id": "boe-dec2026-bank-rate-decision-20261217",
       "name": "Bank of England · December decision and minutes",
       "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
@@ -3074,104 +3104,6 @@
       ],
       "role": "primary",
       "quality_note": "Committee decision released Dec. 17 after Dec. 16 meeting. Committee policy rate is not the staff inflation projection."
-    },
-    {
-      "id": "micron-fy27q1-sec-cash-20261217",
-      "name": "Micron · fiscal Q1 SEC earnings exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-18T14:01:17.474506+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer released at 21:01 UTC; SEC accepted at 21:02 UTC. Statement places customer deposits in financing; comparison uses identical gross spend treatment."
-    },
-    {
-      "id": "micron-fy27q1-10q-deposits-20261218",
-      "name": "Micron · Form 10-Q Note 13, revenue and customer deposits",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-18T14:01:17.474621+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "EDGAR acceptance 00:07:14 UTC Dec. 18 (evening Dec. 17 Eastern); Note 13 deposit disclosure differs from cash-flow classification line and explains conditional returns."
-    },
-    {
-      "id": "micron-fy27q1-prepared-remarks-20261217",
-      "name": "Micron · fiscal Q1 prepared remarks",
-      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-18T14:01:17.474623+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Management’s pricing and volume mix and higher second-half net-capex guide are context, not achieved future results."
-    },
-    {
-      "id": "ferc-green-chile-order-cp26-80-20261217",
-      "name": "FERC · Green Chile certificate, CP26-80-000",
-      "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-18T14:01:17.474624+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "FERC order dated Dec. 17, specific to the lateral. Certificate conditions remain; does not authorize the power plant or show delivery."
-    },
-    {
-      "id": "ferc-green-chile-release-20261217",
-      "name": "FERC · federal pipeline decision summary",
-      "url": "https://ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-18T14:01:17.474625+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Contemporaneous regulator summary corroborates capacity and intended gas use, not achieved gas or electricity delivery."
-    },
-    {
-      "id": "nmed-microgrid-active-permit-20261218",
-      "name": "New Mexico Environment Department · permitting status for YGI 10883",
-      "url": "https://aqb-cpaur.env.nm.gov/",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-18T14:01:17.474626+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "State public status as checked Dec. 18; YGI Microgrid application 10883 listed under review, no final permit established."
-    },
-    {
-      "id": "nmed-jupiter-microgrid-draft-2026",
-      "name": "New Mexico Environment Department · draft Project Jupiter microgrid permit",
-      "url": "https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/",
-      "source_date": "2026-07-29",
-      "reviewed_at": "2026-12-18T14:01:17.474627+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Separate state draft explicitly dated July 29; not a new approval or necessarily the latest procedural update."
     },
     {
       "id": "boj-dec2026-policy-statement-20261218",
@@ -3752,6 +3684,119 @@
       "role": "primary",
       "quality_note": "Monthly spending and price indexes are distinct; November data published 8:30 Eastern Dec. 23.",
       "reviewed_at": "2026-12-24T13:26:46.791275+00:00"
+    },
+    {
+      "id": "duos-axe-columbus-replacement-issuer-20261223",
+      "name": "Duos Technologies · Columbus amended service order",
+      "url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
+      "source_date": "2026-12-23",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer original at 7:30 Eastern Dec. 23. First carried here, not new publication since Dec. 24. Replaces July agreement rather than adding 10 MW.",
+      "reviewed_at": "2026-12-25T13:50:19.651795+00:00"
+    },
+    {
+      "id": "duos-bridge-sec-20261223",
+      "name": "Duos Technologies · SEC separate bridge terms",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/duot_8k.htm",
+      "source_date": "2026-12-23",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Accepted Dec. 23 at 21:15:16Z, event Dec. 21. Different financing, not the 10 MW upgraded Columbus site.",
+      "reviewed_at": "2026-12-25T13:50:19.652117+00:00"
+    },
+    {
+      "id": "duos-separate-project-funding-ex-20261221",
+      "name": "Duos Technologies · issuer exhibit, other project financing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/ex99x1.htm",
+      "source_date": "2026-12-21",
+      "kind": "sec_filing",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 21 issuer release enclosed in Dec. 23 SEC filing; other build funding does not show current whole-business financing risk cleared.",
+      "reviewed_at": "2026-12-25T13:52:24.374353+00:00"
+    },
+    {
+      "id": "ny-a11560-signed-chapter595-20261223",
+      "name": "New York State Assembly · A11560 enacted text and action record",
+      "url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
+      "source_date": "2026-12-23",
+      "kind": "agency_release",
+      "topics": [
+        "energy",
+        "capacity",
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Assembly record shows signing as Chapter 595 and approval memo 110. The entered statute and future negotiated amendments are distinct.",
+      "reviewed_at": "2026-12-25T13:52:24.374683+00:00"
+    },
+    {
+      "id": "ny-governor-data-center-chapter-amendments-20261224",
+      "name": "New York Governor · signing and negotiated protections",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "source_date": "2026-12-24",
+      "kind": "agency_release",
+      "topics": [
+        "energy",
+        "capacity",
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 24 official account of agreed chapter amendment package; not itself the amended operative statute.",
+      "reviewed_at": "2026-12-25T13:51:23.041119+00:00"
+    },
+    {
+      "id": "tencent-hy41-flash-model-card-20261224",
+      "name": "Tencent Hunyuan · official Hy4.1 flash model release",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "source_date": "2026-12-24",
+      "kind": "issuer_release",
+      "topics": [
+        "demand",
+        "models"
+      ],
+      "role": "primary",
+      "quality_note": "Vendor original README and model description. Two recorded public commits Dec. 24 04:03:17Z and 08:06:11Z; day-only release date. Metric is vendor evaluation.",
+      "reviewed_at": "2026-12-25T13:50:19.940235+00:00"
+    },
+    {
+      "id": "japan-power-gx-package-20261221",
+      "name": "Japan Cabinet Secretariat · Power GX approved strategy packet",
+      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/dai19/shiryo1.pdf#page=6",
+      "source_date": "2026-12-21",
+      "kind": "agency_release",
+      "topics": [
+        "energy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Earlier December 21 policy packet; FY2031 and FY2035 forecasts and infrastructure goals, not new project grants.",
+      "reviewed_at": "2026-12-25T13:50:21.296778+00:00"
+    },
+    {
+      "id": "japan-gx-policy-materials-20261225",
+      "name": "Japan Cabinet Secretariat · updated GX policy materials",
+      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf#page=101",
+      "source_date": "2026-12-25",
+      "kind": "agency_release",
+      "topics": [
+        "energy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Dec. 25 official deck p.101 calls for early electricity-network construction from FY2027; not a completed build.",
+      "reviewed_at": "2026-12-25T13:50:20.498953+00:00"
     }
   ],
   "ledger": [
@@ -6991,29 +7036,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-24T13:28:39.663375+00:00",
+    "reviewed_at": "2026-12-25T13:53:48.232356+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "whitefiber-cloud-outlook-reset-20261223",
-        "what_changed": "WhiteFiber expects far less cloud revenue than its prior $365M annualized full-deployment target. Its separate NC-1 colocation project received a $200M loan.",
-        "why_it_matters": "Actual project lending can coexist with a cloud revenue reset. WhiteFiber still needs agreement to alter contracts; deposits spent on equipment can complicate refunds.",
-        "watch_next": "Look for the revised cloud target, executed contract changes, refund amounts and cost savings that actually materialize.",
-        "evidence_hash": "9be33d0b9f69729bcf310ceb8c271bf446fa12f1cf04237d2d0017c28e98d31e"
+        "article_id": "new-york-responsible-data-center-law-20261223",
+        "what_changed": "New York signed Chapter 595, pausing specified new approvals for one year at 20 MW peak demand or above, with exceptions.",
+        "why_it_matters": "Actual law now matters to eligible projects. A negotiated 36 MW framework and extended pause are distinct from the signed text; not all projects stop.",
+        "watch_next": "Track enacted chapter amendments, utility implementation and each project’s permit and construction status.",
+        "evidence_hash": "ffee35a1a742b44191ca1ba07cf5707705f87e81538aa2eed8ec8461a11da719"
       },
       {
-        "article_id": "new-era-ector-phase1-binding-lease-20261222",
-        "what_changed": "New Era signed a 15-year Texas lease for 180 MW of IT capacity. Estimated initial-term rent is $5.2B, after delivery and including escalators.",
-        "why_it_matters": "A signed lease is not cash. The landlord has site and module costs; tenant financing could come back as rent credits rather than free capital.",
-        "watch_next": "Track funded construction and reimbursements, actual pad delivery and the first rent payment.",
-        "evidence_hash": "aad625320a2aeeeae6abab5d4f7b765b42c0136c9a8ad5a99cb2a4e06bd95681"
+        "article_id": "duos-axe-replacement-order-20261223",
+        "what_changed": "Duos replaced its July 10 MW deal with a $127M order. The promised $65M upfront includes $40M from an existing receivable.",
+        "why_it_matters": "The payment is scheduled, not confirmed received. A separate short-term secured bridge still carries high fees for a different project.",
+        "watch_next": "Verify cash receipt on both components, followed by power, customer acceptance and rent.",
+        "evidence_hash": "e9b5ed58c7648f09e991b9211f11ebe75fe4f6ad8709ff71534dfc2d530a42ca"
       },
       {
-        "article_id": "pjm-capacity-auction-reserve-gap-2029-2030-20261222",
-        "what_changed": "PJM’s future reserve shortfall widened to 16.3 GW from 6.8 GW as auction prices again reached the cap.",
-        "why_it_matters": "PJM still expects to meet normal demand. The weaker reserve buffer matters for new large loads and constrained hours, not as proof of a current shortage.",
-        "watch_next": "Check FERC’s decision on PJM’s proposed backstop and which new commitments actually narrow the reserve gap.",
-        "evidence_hash": "db8c1adeba49cb5343dd7cc42be3b770d975357e9d1b21a9083f3d4eb222b183"
+        "article_id": "tencent-hy41-flash-releases-same-price-20261224",
+        "what_changed": "Tencent says its new Hy4.1 flash model keeps the prior price and raises its own computer-use benchmark by 6.8 percentage points to 74.9%.",
+        "why_it_matters": "If independently confirmed in real work, fewer failed tasks at the same price could pressure competing models. Vendor tests are not cash or paid adoption.",
+        "watch_next": "Compare independently measured completed-task costs and sustained enterprise usage.",
+        "evidence_hash": "77aa2d502c19213fb847570ae7138704a37de3e59ea97f5ee3f835889ef613ff"
       }
     ]
   }
