@@ -1,13 +1,137 @@
 {
-  "reviewed_at": "2026-12-25T13:53:48.232356+00:00",
-  "headline": "New York’s enacted permit constraints, amended customer funding and continuing model-price competition",
+  "reviewed_at": "2026-12-26T13:18:58.036855+00:00",
+  "headline": "Japan’s industrial funding draft and SK hynix’s planned external AI fund",
   "bullets": [
-    "New York signed Chapter 595; negotiated amendments are distinct from the signed text.",
-    "Duos changed an existing 10 MW contract; the upfront payment is not confirmed received.",
-    "Tencent’s same-price model release raises a conditional cost-per-completed-task question."
+    "Japan’s FY2027 budget proposal raises the annual AI, chip and robotics allocation; it is not enacted spending.",
+    "SK hynix discloses its external fund plan; no contributions or recipient deals are confirmed."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "japan-fy2027-ai-chip-robot-budget-draft-20261225",
+      "source_id": "japan-mof-fy2027-ai-robot-chip-budget-summary-20261225",
+      "source_name": "Japan Ministry of Finance · FY2027 industrial budget draft",
+      "source_role": "primary",
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=1",
+      "reviewed_at": "2026-12-26T13:18:58.036637+00:00",
+      "published_at": "2026-12-25",
+      "event_date": "2026-12-25",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Japan’s FY2027 draft increases AI, chip and robotics funding by ¥490 billion",
+      "rank": 99,
+      "entities": [
+        "Japan Ministry of Finance",
+        "Japan Ministry of Economy Trade and Industry"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "chips",
+        "models",
+        "applications"
+      ],
+      "observation": "The Dec. 25 Cabinet-backed draft has ¥1.9815T for AI, chips and robots, up ¥490B (about 33%) versus FY2026 initial plus FY2025 supplementary budgets. The existing energy account falls to ¥887.5B; the new account adds ¥1.094T.",
+      "summary": "Across both accounts, funding of multimodal foundation models for physical AI and robots totals ¥857.74B versus ¥387.3B previously. Separate proposals are ¥261.9B for AI-robot R&D, production and adoption, and ¥98.53B for a robotics R&D center.",
+      "implication": "The proposed mix shifts significant public research and adoption support toward physical AI and multimodal foundation models, not only fab and data-center building. Watch actual civil industrial program awards and deployments.",
+      "counterevidence": "The older energy-account AI/chip budget falls ¥604B versus the comparable amounts; the new account explains the aggregate increase. The draft is not yet enacted, funding awarded, disbursed or monetized. Broader multiyear obligations are a different measure.",
+      "confirms": "Track Diet appropriation, named program awards, actual disbursements and industrial adoption; compare annual model and robotics allocations with the authorized text.",
+      "refutes": "If enacted funding or disbursements are reduced, or deployments fail commercially, the planned allocation will overstate realized demand.",
+      "uncertainty": "No confirmed individual award, chip purchase order, compute usage or supplier cash receipt. Annual drafted amounts do not equal multiyear commitments or spending.",
+      "report_period": "Dec. 25 FY2027 government draft; baseline FY2026 initial budget plus FY2025 supplementary, as specified by MOF.",
+      "highlights": [
+        {
+          "title": "New budget account changes the total",
+          "observation": "Official annual draft ¥1.9815T versus ¥1.4915T in combined prior budgets. Energy account ¥887.5B and new special account ¥1.094T.",
+          "implication": "Separate new funding envelope from the old account contraction and from longer-lived obligations.",
+          "source_url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=1",
+          "source_date": "2026-12-25",
+          "claim_type": "MOF annual draft overview p.1."
+        },
+        {
+          "title": "Model funds more than double",
+          "observation": "Across two accounts, planned foundation-model support ¥418.72B plus ¥439.02B versus ¥387.3B baseline. Separate robotics industrial program ¥261.9B and R&D center ¥98.53B.",
+          "implication": "A clear prospective public-demand change for physical AI, but not an awarded contract or realized revenue.",
+          "source_url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/07.pdf#page=6",
+          "source_date": "2026-12-25",
+          "claim_type": "MOF industrial budget detail pp.6–7."
+        },
+        {
+          "title": "Cabinet decision, not disbursement",
+          "observation": "Cabinet adopted the annual budget proposal on Dec. 25.",
+          "implication": "Next verify legislation and actual appropriated awards.",
+          "source_url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+          "source_date": "2026-12-25",
+          "claim_type": "Cabinet decision list."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The proposed mix shifts significant public research and adoption support toward physical AI and multimodal foundation models, not only fab and data-center building. Watch actual civil industrial program awards and deployments.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The actual proposed annual spending and separate physical-AI allocation change the demand evidence; the prior GX grid plan was a different policy instrument.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-26T13:18:58.036637+00:00",
+        "content_hash": "27563d9ce5d6228df3f3e4443778f789e8f995191543924e5b073c07268bb8f9"
+      }
+    },
+    {
+      "id": "sk-hynix-external-ai-chip-fund-board-decision-20261224",
+      "source_id": "sk-hynix-dart-ai-semiconductor-fund-20261224",
+      "source_name": "SK hynix · DART board decision disclosure",
+      "source_role": "primary",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+      "reviewed_at": "2026-12-26T13:18:58.036781+00:00",
+      "published_at": "2026-12-24",
+      "event_date": "2026-12-23",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "SK hynix board authorizes planned $10 billion external AI and semiconductor fund",
+      "rank": 96,
+      "entities": [
+        "SK hynix"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "chips",
+        "infrastructure",
+        "models"
+      ],
+      "observation": "A Dec. 24 regulatory filing reports the Dec. 23 board decision to contribute $10B (₩13.4T) indirectly through an external AI and semiconductor fund during 2027.",
+      "summary": "The issuer expects cash contributions quarterly in installments after the external fund is formed. Objectives include exposure to long-term AI industry growth and investment returns. The filing says the amount and schedule may change.",
+      "implication": "This is a large supplier capital-allocation commitment beyond operating output sales. Actual counterparties and cash flows will show whether it expands available financing or merely recycles capital within the AI supply chain.",
+      "counterevidence": "The filing identifies neither fund investments nor a manager, and does not confirm fund formation or paid contributions. It is not incremental customer demand, received financing, or an additional $10B over any prior capital plan without reconciliation.",
+      "confirms": "Watch formation, named recipient deals, quarterly cash contributions and their treatment in cash flow and investment balances.",
+      "refutes": "A reduced or deferred contribution schedule, unformed fund, or concentration in related-party financing could change the broader ecosystem impact.",
+      "uncertainty": "No actual cash contribution, standalone recipient commitments, deployment or revenue was verified. No reconciliation with previous capital or AI investment plans.",
+      "report_period": "Dec. 24 Korean DART filing; Dec. 23 board decision, first covered now on verified original.",
+      "highlights": [
+        {
+          "title": "Board decision and conditional cash schedule",
+          "observation": "The original states $10B / ₩13.4T, January–December 2027 cash contributions quarterly after external fund establishment.",
+          "implication": "Watch actual fund formation and contribution cash flows before treating the money as deployable.",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+          "source_date": "2026-12-24",
+          "claim_type": "Original Korean DART disclosure."
+        },
+        {
+          "title": "Not proof of supplier sales",
+          "observation": "The amount and period may change as investment progresses and business conditions evolve. No recipients named.",
+          "implication": "Do not count expected fund contributions as HBM sales, revenue or other previously announced funding.",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+          "source_date": "2026-12-24",
+          "claim_type": "Original DART disclosure caveat."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "This is a large supplier capital-allocation commitment beyond operating output sales. Actual counterparties and cash flows will show whether it expands available financing or merely recycles capital within the AI supply chain.",
+        "worth_reading": "dig_deeper",
+        "rationale": "An actual original filing records a capital-allocation decision with a conditional cash timetable. It does not prove a new investment receipt or output purchase.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-26T13:18:58.036781+00:00",
+        "content_hash": "46124a803284d91f6e586a4d8dbe5a9c6f476ebd77960150f3cae59198f93248"
+      }
+    },
     {
       "id": "new-york-responsible-data-center-law-20261223",
       "source_id": "ny-a11560-signed-chapter595-20261223",
@@ -1258,102 +1382,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-19T13:35:29.771530+00:00",
         "content_hash": "249144a7e9b9c55bf75696a9dab009f674cb61eacbd1bbef9abb4ca2de040dff"
-      }
-    },
-    {
-      "id": "boj-dec2026-hike-20261218",
-      "source_id": "boj-dec2026-policy-statement-20261218",
-      "source_name": "Bank of Japan · monetary policy statement",
-      "source_role": "primary",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "reviewed_at": "2026-12-18T14:01:17.474692+00:00",
-      "published_at": "2026-12-18",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Bank of Japan raises its overnight rate guideline to about 1.5%",
-      "rank": 86,
-      "entities": [
-        "Bank of Japan"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "The Bank of Japan voted 7–2 to guide the uncollateralized overnight call rate to about 1.5%, up from about 1.25%.",
-      "summary": "The complementary deposit facility becomes 1.5%, and the basic loan rate 1.75%, effective December 21.",
-      "implication": "Japanese short-term funding policy has tightened; realized borrowing costs, currency movements and positioning are separate questions.",
-      "counterevidence": "A 25-basis-point policy move does not establish forced selling, currency direction or spillovers into AI shares.",
-      "confirms": "Check actual overnight rates, funding spreads and the next official guidance rather than attributing any one stock move to the decision.",
-      "refutes": "Contained spreads or stable funding despite the hike would temper a broader tightening inference.",
-      "uncertainty": "No inference about carry-trade size, FX momentum or market exposure from the policy statement alone.",
-      "report_period": "Dec. 17–18 Policy Board meeting and Dec. 18 original statement.",
-      "highlights": [
-        {
-          "title": "The overnight guideline increased 25 basis points",
-          "observation": "A 7–2 vote set the overnight rate guideline around 1.5%.",
-          "implication": "Subsequent market or currency moves need independent dated evidence.",
-          "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-          "source_date": "2026-12-18",
-          "claim_type": "Central bank policy statement."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Japanese short-term funding policy has tightened; realized borrowing costs, currency movements and positioning are separate questions.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The policy rate changed; exchange rate and financing moves require separate evidence.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-18T14:01:17.474692+00:00",
-        "content_hash": "ec34c3b7b3c50cc8acdbbb6b81a948080e6d38bdf0702affa717fbb496e66303"
-      }
-    },
-    {
-      "id": "uk-boe-dec2026-hold-20261217",
-      "source_id": "boe-dec2026-bank-rate-decision-20261217",
-      "source_name": "Bank of England · December decision and minutes",
-      "source_role": "primary",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "reviewed_at": "2026-12-17T13:40:46.920536+00:00",
-      "published_at": "2026-12-17",
-      "event_date": "2026-12-17",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Bank of England holds at 4% in a 5–4 vote",
-      "rank": 83,
-      "entities": [
-        "Bank of England"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy"
-      ],
-      "observation": "The committee held Bank Rate at 4%; four members preferred a 25-basis-point increase. Bank staff’s expected mid-2027 UK CPI peak fell to about 4% from about 5%.",
-      "summary": "November headline UK CPI was 3.6%; services CPI was 3.7%. The committee said another hike in February remained possible.",
-      "implication": "The softer inflation projection may ease some pressure, but the split and persistent services inflation do not establish an easing turn.",
-      "counterevidence": "Staff’s mid-2027 inflation projection is not the interest-rate forecast. The median market-participant survey indicated a 4.5% Bank Rate peak before the meeting.",
-      "confirms": "Watch actual energy-price transmission, services inflation and pay data, as well as the next decision.",
-      "refutes": "Persistent services strength or renewed energy pressure could reverse the improvement in the projection.",
-      "uncertainty": "Neither Bank staff estimates nor market surveys establish a future policy decision.",
-      "report_period": "December committee meeting ended Dec. 16; original publication Dec. 17.",
-      "highlights": [
-        {
-          "title": "Hold does not rule out a hike",
-          "observation": "Four members supported a rate increase and the minutes keep February open.",
-          "implication": "Keep 4% policy and the separate projected 4% CPI peak distinct.",
-          "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-          "source_date": "2026-12-17",
-          "claim_type": "Central bank minutes."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The softer inflation projection may ease some pressure, but the split and persistent services inflation do not establish an easing turn.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The actual vote, CPI projection and survey-based future rate path are different inputs.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-17T13:40:46.920536+00:00",
-        "content_hash": "d3f1421bab3215e1ddb4837870444dd8b60a5a0a784ead16a197967439908744"
       }
     }
   ],
@@ -3092,34 +3120,6 @@
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     },
     {
-      "id": "boe-dec2026-bank-rate-decision-20261217",
-      "name": "Bank of England · December decision and minutes",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-17T13:40:46.920451+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Committee decision released Dec. 17 after Dec. 16 meeting. Committee policy rate is not the staff inflation projection."
-    },
-    {
-      "id": "boj-dec2026-policy-statement-20261218",
-      "name": "Bank of Japan · monetary policy statement",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-18T14:01:17.474629+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Official majority vote and new overnight guideline. Supplementary facility rates have separate effective date; no market causality inferred."
-    },
-    {
       "id": "ercot-gen-only-notice-20261218",
       "name": "ERCOT · December 18 generation resource notice",
       "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
@@ -3797,6 +3797,64 @@
       "role": "primary",
       "quality_note": "Dec. 25 official deck p.101 calls for early electricity-network construction from FY2027; not a completed build.",
       "reviewed_at": "2026-12-25T13:50:20.498953+00:00"
+    },
+    {
+      "id": "japan-mof-fy2027-ai-robot-chip-budget-summary-20261225",
+      "name": "Japan Ministry of Finance · FY2027 industrial budget draft",
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=1",
+      "source_date": "2026-12-25",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Official PDF overview p.1, read locally; budget amounts versus FY2026 initial plus FY2025 supplementary, not comparable to annual outturn or multiyear obligations.",
+      "reviewed_at": "2026-12-26T13:16:45.161118+00:00"
+    },
+    {
+      "id": "japan-mof-fy2027-ai-robot-chip-budget-details-20261225",
+      "name": "Japan Ministry of Finance · industrial budget details",
+      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/07.pdf#page=6",
+      "source_date": "2026-12-25",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Official PDF pp.6–7; separates energy and new accounts and annual budget from broader government obligations.",
+      "reviewed_at": "2026-12-26T13:16:42.946443+00:00"
+    },
+    {
+      "id": "japan-cabinet-fy2027-budget-decisions-20261225",
+      "name": "Japan Cabinet · Dec. 25 budget decision",
+      "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
+      "source_date": "2026-12-25",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Official Cabinet decision list; approved government draft, not evidence of parliamentary enactment or actual disbursement.",
+      "reviewed_at": "2026-12-26T13:16:40.958666+00:00"
+    },
+    {
+      "id": "sk-hynix-dart-ai-semiconductor-fund-20261224",
+      "name": "SK hynix · DART board decision disclosure",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+      "source_date": "2026-12-24",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "chips"
+      ],
+      "role": "primary",
+      "quality_note": "Original Korean regulatory disclosure, receipt 20261224800001 and issuer viewer document read directly, Dec. 23 board decision and Dec. 24 filing. Planned amount and period may change.",
+      "reviewed_at": "2026-12-26T13:17:10.300565+00:00"
     }
   ],
   "ledger": [
@@ -7036,29 +7094,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-25T13:53:48.232356+00:00",
+    "reviewed_at": "2026-12-26T13:18:58.036855+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "new-york-responsible-data-center-law-20261223",
-        "what_changed": "New York signed Chapter 595, pausing specified new approvals for one year at 20 MW peak demand or above, with exceptions.",
-        "why_it_matters": "Actual law now matters to eligible projects. A negotiated 36 MW framework and extended pause are distinct from the signed text; not all projects stop.",
-        "watch_next": "Track enacted chapter amendments, utility implementation and each project’s permit and construction status.",
-        "evidence_hash": "ffee35a1a742b44191ca1ba07cf5707705f87e81538aa2eed8ec8461a11da719"
+        "article_id": "japan-fy2027-ai-chip-robot-budget-draft-20261225",
+        "what_changed": "Japan’s Cabinet-backed FY2027 draft allocates ¥1.98T for AI, chips and robots, up ¥490B against its stated prior-budget baseline.",
+        "why_it_matters": "Proposed funding for multimodal models more than doubles to ¥857.74B, with separate physical-AI adoption and robotics support. This is not an enacted or spent budget.",
+        "watch_next": "Diet approval, specific program awards, actual disbursements and evidence of industrial deployment.",
+        "evidence_hash": "27563d9ce5d6228df3f3e4443778f789e8f995191543924e5b073c07268bb8f9"
       },
       {
-        "article_id": "duos-axe-replacement-order-20261223",
-        "what_changed": "Duos replaced its July 10 MW deal with a $127M order. The promised $65M upfront includes $40M from an existing receivable.",
-        "why_it_matters": "The payment is scheduled, not confirmed received. A separate short-term secured bridge still carries high fees for a different project.",
-        "watch_next": "Verify cash receipt on both components, followed by power, customer acceptance and rent.",
-        "evidence_hash": "e9b5ed58c7648f09e991b9211f11ebe75fe4f6ad8709ff71534dfc2d530a42ca"
-      },
-      {
-        "article_id": "tencent-hy41-flash-releases-same-price-20261224",
-        "what_changed": "Tencent says its new Hy4.1 flash model keeps the prior price and raises its own computer-use benchmark by 6.8 percentage points to 74.9%.",
-        "why_it_matters": "If independently confirmed in real work, fewer failed tasks at the same price could pressure competing models. Vendor tests are not cash or paid adoption.",
-        "watch_next": "Compare independently measured completed-task costs and sustained enterprise usage.",
-        "evidence_hash": "77aa2d502c19213fb847570ae7138704a37de3e59ea97f5ee3f835889ef613ff"
+        "article_id": "sk-hynix-external-ai-chip-fund-board-decision-20261224",
+        "what_changed": "SK hynix’s Dec. 24 filing discloses a Dec. 23 board decision to contribute $10B to an external AI and semiconductor fund during 2027.",
+        "why_it_matters": "Cash contributions are planned quarterly after fund formation and may change. No funds paid, recipients or incremental memory demand are verified.",
+        "watch_next": "Verify fund formation, named investments, actual quarterly outgoing cash and whether the plan overlaps earlier capital commitments.",
+        "evidence_hash": "46124a803284d91f6e586a4d8dbe5a9c6f476ebd77960150f3cae59198f93248"
       }
     ]
   }
