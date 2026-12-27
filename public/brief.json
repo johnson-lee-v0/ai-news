@@ -1,12 +1,151 @@
 {
-  "reviewed_at": "2026-12-26T13:18:58.036855+00:00",
-  "headline": "Japan’s industrial funding draft and SK hynix’s planned external AI fund",
+  "reviewed_at": "2026-12-27T13:44:40.699323+00:00",
+  "headline": "SK hynix advances HBM4E production; China industrial profits remain concentrated in electronics",
   "bullets": [
-    "Japan’s FY2027 budget proposal raises the annual AI, chip and robotics allocation; it is not enacted spending.",
-    "SK hynix discloses its external fund plan; no contributions or recipient deals are confirmed."
+    "SK hynix starts 8-high HBM4E production early; commercial qualification and scale remain to be verified.",
+    "China official cumulative data report electronics and optical manufacturing strength amid slower total profit growth."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "sk-hynix-hbm4e-8-high-production-20261227",
+      "source_id": "sk-hynix-hbm4e-8-high-production-issuer-20261227",
+      "source_name": "SK hynix · HBM4E early production release",
+      "source_role": "primary",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "reviewed_at": "2026-12-27T13:44:40.699043+00:00",
+      "published_at": "2026-12-27",
+      "event_date": "2026-12-27",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "SK hynix starts early production of 8-high HBM4E",
+      "rank": 99,
+      "entities": [
+        "SK hynix",
+        "Samsung Electronics",
+        "Micron"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "chips"
+      ],
+      "observation": "SK hynix announced on Dec. 27 it has started mass production of an 8-high, 32GB HBM4E product ahead of schedule. In June it had begun sampling the separate 12-high 48GB configuration, and says customer focus is shifting toward the smaller stack.",
+      "summary": "The company says early production enables production-grade qualification units for multiple global customers, with scale tied to product launches. It reports more than 20% improved power efficiency and speeds exceeding 16Gbps per pin versus prior generation capabilities.",
+      "implication": "The earlier production milestone advances HBM4E supply readiness and suggests a changed accelerator memory configuration mix. It may intensify supplier competition, but does not establish qualified volume, AI system deployment, market share or sales.",
+      "counterevidence": "Samsung announced 12-high sampling in May with other configurations planned. Micron’s Dec. 17 deck says it is sampling HBM4E with multiple customers; its 2027 sold-out statement covers total HBM, not HBM4E alone. Vendor metrics are not normalized competitive tests.",
+      "confirms": "Watch platform-specific qualification completion, confirmed volume shipments and actual product revenue and cash, mix of 8-high and 12-high units, and customer launch timing.",
+      "refutes": "Delayed platform launches, qualification setbacks or competitive wins by other suppliers could limit the subsequent commercial ramp.",
+      "uncertainty": "No named design wins, HBM4E production quantities, standalone unit economics, shipment or realized revenue figures disclosed. Earlier 12-high samples are not evidence of commercial volume. Separate from Dec. 24 external fund plan.",
+      "report_period": "Dec. 27 issuer announcement; earlier June 18 SK sampling, May 29 Samsung, Dec. 17 Micron contextual only. Original dated sources.",
+      "highlights": [
+        {
+          "title": "Production milestone, not revenue",
+          "observation": "Eight-layer 32GB HBM4E production begins; issuer specifies qualification-grade units and future demand-driven ramp.",
+          "implication": "Monitor actual qualification and commercial shipments rather than equating process start with paid orders.",
+          "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "source_date": "2026-12-27",
+          "claim_type": "Original issuer announcement."
+        },
+        {
+          "title": "Earlier larger-stack sampling",
+          "observation": "In June SK hynix disclosed sampling 12-high HBM4E; the newly produced 8-high part is distinct.",
+          "implication": "Customer stack preference can change product mix without indicating additional accelerator demand.",
+          "source_url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
+          "source_date": "2026-06-18",
+          "claim_type": "Earlier issuer release."
+        },
+        {
+          "title": "Competing supplier also sampled",
+          "observation": "Samsung previously disclosed 12-high samples and planned further configurations.",
+          "implication": "Cannot infer exclusive supply or comparable performance based on vendors’ figures.",
+          "source_url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples",
+          "source_date": "2026-05-29",
+          "claim_type": "Original rival issuer release."
+        },
+        {
+          "title": "Micron also reports sampling",
+          "observation": "Micron has begun HBM4E sampling with multiple customers. Its 2027 sold-out claim covers aggregate HBM.",
+          "implication": "Await specific qualified design and revenue evidence rather than extending the sold-out claim to HBM4E.",
+          "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf#page=10",
+          "source_date": "2026-12-17",
+          "claim_type": "Micron earnings deck."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The earlier production milestone advances HBM4E supply readiness and suggests a changed accelerator memory configuration mix. It may intensify supplier competition, but does not establish qualified volume, AI system deployment, market share or sales.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The original release confirms a change from early sampling to production of a specific configuration; ongoing qualification and competitor roadmaps prevent an assumption of booked revenue or exclusive share.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-27T13:44:40.699043+00:00",
+        "content_hash": "e76828c3da3881a94d9296ca694abb7b7df03cc1dc7791ab55bc3df4c4366f1c"
+      }
+    },
+    {
+      "id": "china-industrial-profits-optical-electronics-20261227",
+      "source_id": "china-nbs-jan-nov-industrial-profits-20261227",
+      "source_name": "China National Bureau of Statistics · industrial profits",
+      "source_role": "primary",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "reviewed_at": "2026-12-27T13:44:40.699201+00:00",
+      "published_at": "2026-12-27",
+      "event_date": "2026-12-27",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "China’s latest industrial profits show continued electronics and optical strength",
+      "rank": 87,
+      "entities": [
+        "China National Bureau of Statistics"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "China’s Dec. 27 report shows Jan–Nov industrial profits grew 14.8% year-over-year, compared with 16.0% for Jan–Oct; November alone grew 4.9%, versus 20.1% in October.",
+      "summary": "The official interpretation reports electronics-industry profits roughly doubled for the cumulative period, contributing about ten percentage points to overall growth. Fiber manufacturing profits grew 660% and optical-cable manufacturing profits 170% cumulatively.",
+      "implication": "The official breakdown is consistent with AI-network and electronics demand benefiting parts of the supply chain even as wider industrial growth slows. It provides an aggregate signal rather than attribution of a specific company’s earnings or cash.",
+      "counterevidence": "The prior ten-month report already showed fiber and cable profit growth of 670% and 150%, respectively. Cumulative figures are not November-only changes. The report uses covered industrial entities and does not isolate pure AI workloads, volumes or individual company returns.",
+      "confirms": "Check subsequent comparable official data and individual industrial filings for actual pricing, volume, margins and cash receipts.",
+      "refutes": "If the sector profit growth fades or supplier filings show deteriorating cash conversion, aggregate headline growth may not translate to durable company results.",
+      "uncertainty": "Cumulative year-over-year profit growth on comparable statistical coverage; no company-level attribution or AI-only denominator, and no cash-flow measurement.",
+      "report_period": "Dec. 27 Jan–Nov industrial profit release; Nov. 27 Jan–Oct comparison.",
+      "highlights": [
+        {
+          "title": "Broader growth slows",
+          "observation": "Cumulative profit growth 14.8%, November alone 4.9%.",
+          "implication": "Aggregate industrial profits are not company-specific or cash measures.",
+          "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+          "source_date": "2026-12-27",
+          "claim_type": "Official statistical release."
+        },
+        {
+          "title": "Sector divergence",
+          "observation": "Electronics roughly +100%, fiber +660%, optical cable +170% cumulatively; statistics office attributes optical strength to compute demand.",
+          "implication": "Inspect actual constituent company filings before applying to valuations.",
+          "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
+          "source_date": "2026-12-27",
+          "claim_type": "Official statistical interpretation."
+        },
+        {
+          "title": "Already high growth in earlier period",
+          "observation": "Earlier Jan–Oct fiber +670%, cable +150%, all industrial profits +16%.",
+          "implication": "Avoid classifying difference in cumulative rates as stand-alone monthly growth or company-level sales.",
+          "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965950.html",
+          "source_date": "2026-11-27",
+          "claim_type": "Prior official interpretation."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The official breakdown is consistent with AI-network and electronics demand benefiting parts of the supply chain even as wider industrial growth slows. It provides an aggregate signal rather than attribution of a specific company’s earnings or cash.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Official data show divergence between electronic and broader industrial profits, while adjacent cumulative periods prevent interpreting sector numbers as a standalone monthly acceleration.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-27T13:44:40.699201+00:00",
+        "content_hash": "888346dce86897d815898713a3f17dc73e5075631f01dc3e26e8baeb48a988b9"
+      }
+    },
     {
       "id": "japan-fy2027-ai-chip-robot-budget-draft-20261225",
       "source_id": "japan-mof-fy2027-ai-robot-chip-budget-summary-20261225",
@@ -1111,72 +1250,6 @@
       }
     },
     {
-      "id": "digi-power-x-inference-contract-20261218",
-      "source_id": "digipowerx-inference-agreement-20261218",
-      "source_name": "Digi Power X · December 18 AI inference contract",
-      "source_role": "primary",
-      "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
-      "reviewed_at": "2026-12-20T13:50:43.056549+00:00",
-      "published_at": "2026-12-18",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Digi Power X signs a $171.6M inference contract, with deposits expected",
-      "rank": 97,
-      "entities": [
-        "Digi Power X"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "applications"
-      ],
-      "observation": "Digi Power X announced a five-year $171.6M inference agreement with an unnamed customer. It targets June 2027 service from 1.6 MW of IT load at an existing power site.",
-      "summary": "The issuer says $45M in customer deposits is expected to fund more than half of the GPU acquisition cost. It expects to cover remaining hardware and infrastructure with company resources or additional financing.",
-      "implication": "The agreement adds a named revenue model and a customer-financing mechanism. Contract value is not recognized revenue, and a described deposit structure does not verify cash received.",
-      "counterevidence": "The separate December 15 Alabama early-access announcement concerns colocation commissioning. It is not proof of this inference deployment, paid service or funding close.",
-      "confirms": "Look for dated receipt and restrictions on deposits, balance financing, GPU deployment and customer acceptance or initial billing.",
-      "refutes": "Missing deposits or funding, a commissioning delay or no service commencement would weaken the path from contract to realized cash.",
-      "uncertainty": "Customer name, actual receipt or terms of the deposits, full capital needs, margins, utilization and recognized revenue were not confirmed.",
-      "report_period": "Dec. 18 issuer release; June 2027 service and remaining financing are prospective.",
-      "highlights": [
-        {
-          "title": "Agreement is signed; service is not live",
-          "observation": "The issuer disclosed a $171.6M five-year inference deal and a 1.6 MW initial deployment target.",
-          "implication": "Do not convert the full contract value into present revenue or cash.",
-          "source_url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
-          "source_date": "2026-12-18",
-          "claim_type": "Original company release."
-        },
-        {
-          "title": "Expected deposits cover only part of costs",
-          "observation": "The company cites $45M expected for more than half of GPU acquisition cost.",
-          "implication": "Require actual deposit receipt/terms and separate remaining funding.",
-          "source_url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
-          "source_date": "2026-12-18",
-          "claim_type": "Original company release."
-        },
-        {
-          "title": "Alabama is separate colocation",
-          "observation": "The earlier release disclosed tenant early access and commissioning at an Alabama site.",
-          "implication": "No inference deployment, financing or rent claim follows from that event.",
-          "source_url": "https://www.digipowerx.com/press-releases/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center-gcgmgibyc4ft75is0gtiq1n5",
-          "source_date": "2026-12-15",
-          "claim_type": "Prior separate issuer release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The agreement adds a named revenue model and a customer-financing mechanism. Contract value is not recognized revenue, and a described deposit structure does not verify cash received.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The release confirms a signed commercial agreement while separating scheduled service, expected deposits and the remaining funding need.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-20T13:50:43.056549+00:00",
-        "content_hash": "b3eb131a92039083a3bd0014cf060d1152dbef62dd1b36437cc1d95cb1f9db8b"
-      }
-    },
-    {
       "id": "iren-texas-eligibility-mackenzie-handover-20261218",
       "source_id": "iren-ercot-base-load-projects-20261218",
       "source_name": "IREN · Texas Batch Zero utility confirmations",
@@ -1240,89 +1313,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-20T13:50:43.056570+00:00",
         "content_hash": "dc5a2ec510324a348ea76b2d2fb5e090092c826ea2ac5e43d29cf0b2200634a3"
-      }
-    },
-    {
-      "id": "ercot-batch-zero-verification-20261210",
-      "source_id": "ercot-gen-only-notice-20261218",
-      "source_name": "ERCOT · December 18 generation resource notice",
-      "source_role": "primary",
-      "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
-      "reviewed_at": "2026-12-19T13:35:29.771490+00:00",
-      "published_at": "2026-12-18",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "ERCOT posts a generation forecast but defers its five-year demand picture",
-      "rank": 99,
-      "entities": [
-        "ERCOT",
-        "Public Utility Commission of Texas"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "ERCOT released its December generation workbook after Texas regulators approved skipping the full December capacity, demand and reserves report. Finalized five-year load data are not expected until early 2027.",
-      "summary": "The workbook is a supply-side update, not a new reserve margin. The December 17 briefing distinguishes checklist-cleared Base Loads resuming processing from 136 study-group requests totaling 107.296 GW that still need study and allocation.",
-      "implication": "There is fresh evidence on the supply forecast’s publication, not enough comparable evidence to conclude whether Texas has caught up with new large-load demand or whether any named data center can connect.",
-      "counterevidence": "The 107.296 GW is requested load, not allocated or energized capacity. The new read-only portal is limited to eligible participants, not a public project-by-project authorization list.",
-      "confirms": "When ERCOT publishes the finalized early-2027 load outlook, compare it with matching-vintage generation and the stated reserve methodology. Follow actual project allocation and energization separately.",
-      "refutes": "An unchanged, delayed or revised public load forecast would counter claims that the new generation workbook alone established a smaller shortfall.",
-      "uncertainty": "No new five-year demand or reserve figure, individual project timetable, official replacement full-report date or achieved capacity inferred.",
-      "report_period": "Dec. 18 official generation-only notice; Dec. 17 commission/briefing; Dec. 10 audit retained as original dated context.",
-      "publication_note": "Updates the stable Texas large-load review card with the distinct December 18 publication and preserves earlier audit evidence.",
-      "highlights": [
-        {
-          "title": "A supply workbook is not an adequacy report",
-          "observation": "ERCOT published available generator information, not a finalized load forecast or full December CDR.",
-          "implication": "Do not pair unmatched vintages to infer a new official reserve margin.",
-          "source_url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
-          "source_date": "2026-12-18",
-          "claim_type": "Official market notice."
-        },
-        {
-          "title": "New official workbook is supply-side",
-          "observation": "The files explicitly identify the December generation forecast.",
-          "implication": "No claim is derived from individual workbook cells here.",
-          "source_url": "https://www.ercot.com/files/MarketNotice/2026/12/375241/Generation_Resource_Forecast_December2026.xlsx",
-          "source_date": "2026-12-18",
-          "claim_type": "Public workbook linked by ERCOT."
-        },
-        {
-          "title": "Study-group requests are not allocations",
-          "observation": "The briefing identifies 136 study-group large loads totaling 107.296 GW requested and conditions on process dates.",
-          "implication": "Do not use the number as approved or energized demand.",
-          "source_url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf#page=7",
-          "source_date": "2026-12-17",
-          "claim_type": "Earlier commission briefing."
-        },
-        {
-          "title": "A new portal does not make the queue public",
-          "observation": "ERCOT opened a scoped read-only pilot for interconnecting entities and service providers.",
-          "implication": "It is no evidence of a public project-level data release or faster energization.",
-          "source_url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
-          "source_date": "2026-12-18",
-          "claim_type": "Separate ERCOT operations notice."
-        },
-        {
-          "title": "The clearly comparable cut",
-          "observation": "18 disqualified requests add to 11,237 MW across advancing and studied categories.",
-          "implication": "This is requested load removed from this batch, not physically delivered electricity lost.",
-          "source_url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
-          "source_date": "2026-12-10",
-          "claim_type": "ERCOT official report, verification table."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "There is fresh evidence on the supply forecast’s publication, not enough comparable evidence to conclude whether Texas has caught up with new large-load demand or whether any named data center can connect.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The newest release covers generation, not demand. The dated notice makes it clear when an apples-to-apples grid adequacy comparison can be tested.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-19T13:35:29.771490+00:00",
-        "content_hash": "201cd58ef13b99b19a0bd4dfa112afb2b84588518d9dd70dabc808cb84027b6a"
       }
     },
     {
@@ -3078,20 +3068,6 @@
       "access_note": "Read Item 8.01 scope and Meta-subsidiary lease reference; no amounts or commencement inferred."
     },
     {
-      "id": "ercot-batch-zero-audit-20261210",
-      "name": "ERCOT · Batch Zero eligibility audit",
-      "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf#page=18",
-      "source_date": "2026-12-10",
-      "reviewed_at": "2026-12-11T13:11:18.798605+00:00",
-      "kind": "agency_report",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Primary operator report. Verification table and process timeline reviewed; no company-specific interconnection or operating power inferred."
-    },
-    {
       "id": "ercot-batch-zero-puc-letter-20261210",
       "name": "ERCOT · Dec. 10 filing letter to PUCT",
       "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf#page=3",
@@ -3118,62 +3094,6 @@
       ],
       "role": "primary",
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
-    },
-    {
-      "id": "ercot-gen-only-notice-20261218",
-      "name": "ERCOT · December 18 generation resource notice",
-      "url": "https://www.ercot.com/services/comm/mkt_notices/M-D121826-01",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-19T13:35:29.771355+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Official release confirms PUCT approved exception Dec. 17, newly provides available generation workbook, but no December five-year CDR or final load forecast yet."
-    },
-    {
-      "id": "ercot-dec2026-generation-workbook-20261218",
-      "name": "ERCOT · December Generation Resource Forecast workbook",
-      "url": "https://www.ercot.com/files/MarketNotice/2026/12/375241/Generation_Resource_Forecast_December2026.xlsx",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-19T13:35:29.771476+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Official published generation workbook linked to notice. Release/scope only; no spreadsheet-derived adequacy or plant timing claim."
-    },
-    {
-      "id": "ercot-batch-zero-verification-briefing-20261217",
-      "name": "ERCOT · December 17 Batch Zero briefing",
-      "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf#page=7",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-19T13:35:29.771478+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Qualifying Base Loads that cleared checklist can resume processing; 136 evaluated separately are requests pending study and allocation."
-    },
-    {
-      "id": "ercot-large-load-pilot-20261218",
-      "name": "ERCOT · read-only Large Load portal release",
-      "url": "https://www.ercot.com/services/comm/mkt_notices/M-A111726-02",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-19T13:35:29.771481+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Official release confirms participant-scoped read-only pilot. No public project-level dataset or new interconnection capacity."
     },
     {
       "id": "gpus-dowagiac-permit-sec-20261218",
@@ -3244,34 +3164,6 @@
       ],
       "role": "primary",
       "quality_note": "Customer guidance separates Phase 1 from reset and explicitly does not establish dates or outcomes for affected customers."
-    },
-    {
-      "id": "digipowerx-inference-agreement-20261218",
-      "name": "Digi Power X · December 18 AI inference contract",
-      "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-20T13:50:43.056508+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer says it entered a distinct inference contract. Describes expected deposits for hardware and a planned service date, neither realized cash nor already-operating capacity."
-    },
-    {
-      "id": "digipowerx-alabama-early-access-20261215",
-      "name": "Digi Power X · separate Alabama early-access announcement",
-      "url": "https://www.digipowerx.com/press-releases/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center-gcgmgibyc4ft75is0gtiq1n5",
-      "source_date": "2026-12-15",
-      "reviewed_at": "2026-12-20T13:50:43.056509+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Prior colocation milestone; early access and commissioning not the inference contract or earned cash."
     },
     {
       "id": "iren-ercot-base-load-projects-20261218",
@@ -3855,6 +3747,102 @@
       "role": "primary",
       "quality_note": "Original Korean regulatory disclosure, receipt 20261224800001 and issuer viewer document read directly, Dec. 23 board decision and Dec. 24 filing. Planned amount and period may change.",
       "reviewed_at": "2026-12-26T13:17:10.300565+00:00"
+    },
+    {
+      "id": "sk-hynix-hbm4e-8-high-production-issuer-20261227",
+      "name": "SK hynix · HBM4E early production release",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "source_date": "2026-12-27",
+      "kind": "issuer_release",
+      "topics": [
+        "chips",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Original issuer announcement Dec. 27; company says it has started mass production of 8-high product, units available for ongoing qualification and future scale aligned with customers. Vendor metrics, no quantified sales.",
+      "reviewed_at": "2026-12-27T13:41:52.781580+00:00"
+    },
+    {
+      "id": "sk-hynix-hbm4e-12-high-sampling-issuer-20260618",
+      "name": "SK hynix · previous 12-high sampling release",
+      "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
+      "source_date": "2026-06-18",
+      "kind": "issuer_release",
+      "topics": [
+        "chips"
+      ],
+      "role": "primary",
+      "quality_note": "June 18 issuer release concerns sampled 12-layer 48GB product rather than current 8-high production.",
+      "reviewed_at": "2026-12-27T13:41:52.759010+00:00"
+    },
+    {
+      "id": "samsung-hbm4e-12-high-sampling-issuer-20260529",
+      "name": "Samsung · earlier HBM4E sampling announcement",
+      "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples",
+      "source_date": "2026-05-29",
+      "kind": "issuer_release",
+      "topics": [
+        "chips"
+      ],
+      "role": "primary",
+      "quality_note": "May 29 Samsung announced 12-layer HBM4E samples; future configurations were planned, not evidence of current comparative share or delivery.",
+      "reviewed_at": "2026-12-27T13:43:04.608990+00:00"
+    },
+    {
+      "id": "micron-q1fy27-hbm4e-portfolio-deck-20261217",
+      "name": "Micron · FY2027 Q1 portfolio deck",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf#page=10",
+      "source_date": "2026-12-17",
+      "kind": "issuer_release",
+      "topics": [
+        "chips",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Micron company deck p.10–11; all-HBM 2027 sold-out statement is not specific to HBM4E; HBM4E sampling and custom development remain distinct.",
+      "reviewed_at": "2026-12-27T13:43:04.116253+00:00"
+    },
+    {
+      "id": "china-nbs-jan-nov-industrial-profits-20261227",
+      "name": "China National Bureau of Statistics · industrial profits",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "source_date": "2026-12-27",
+      "kind": "agency_release",
+      "topics": [
+        "macro",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Official Jan–Nov data. Scope industrial legal entities with annual main-business revenue at least RMB20M; comparable YoY methodology, not stock-level or cash data.",
+      "reviewed_at": "2026-12-27T13:43:08.777290+00:00"
+    },
+    {
+      "id": "china-nbs-jan-nov-industrial-breakdown-20261227",
+      "name": "China National Bureau of Statistics · sector interpretation",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
+      "source_date": "2026-12-27",
+      "kind": "agency_release",
+      "topics": [
+        "macro",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Official chief statistician explanation of cumulative industry profit growth; compute-related explanation is attributed, not proved company-level causality.",
+      "reviewed_at": "2026-12-27T13:43:08.262506+00:00"
+    },
+    {
+      "id": "china-nbs-jan-oct-industrial-interpretation-20261127",
+      "name": "China National Bureau of Statistics · prior January–October figures",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965950.html",
+      "source_date": "2026-11-27",
+      "kind": "agency_release",
+      "topics": [
+        "macro",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Earlier report comparator; growth rates for cumulative periods are not discrete-month rates.",
+      "reviewed_at": "2026-12-27T13:43:30.363608+00:00"
     }
   ],
   "ledger": [
@@ -7094,22 +7082,15 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-26T13:18:58.036855+00:00",
+    "reviewed_at": "2026-12-27T13:44:40.699323+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "japan-fy2027-ai-chip-robot-budget-draft-20261225",
-        "what_changed": "Japan’s Cabinet-backed FY2027 draft allocates ¥1.98T for AI, chips and robots, up ¥490B against its stated prior-budget baseline.",
-        "why_it_matters": "Proposed funding for multimodal models more than doubles to ¥857.74B, with separate physical-AI adoption and robotics support. This is not an enacted or spent budget.",
-        "watch_next": "Diet approval, specific program awards, actual disbursements and evidence of industrial deployment.",
-        "evidence_hash": "27563d9ce5d6228df3f3e4443778f789e8f995191543924e5b073c07268bb8f9"
-      },
-      {
-        "article_id": "sk-hynix-external-ai-chip-fund-board-decision-20261224",
-        "what_changed": "SK hynix’s Dec. 24 filing discloses a Dec. 23 board decision to contribute $10B to an external AI and semiconductor fund during 2027.",
-        "why_it_matters": "Cash contributions are planned quarterly after fund formation and may change. No funds paid, recipients or incremental memory demand are verified.",
-        "watch_next": "Verify fund formation, named investments, actual quarterly outgoing cash and whether the plan overlaps earlier capital commitments.",
-        "evidence_hash": "46124a803284d91f6e586a4d8dbe5a9c6f476ebd77960150f3cae59198f93248"
+        "article_id": "sk-hynix-hbm4e-8-high-production-20261227",
+        "what_changed": "SK hynix says it started 8-high 32GB HBM4E production ahead of schedule. Earlier June sampling concerned a different, 12-high 48GB part.",
+        "why_it_matters": "The next memory generation is production-ready for continuing qualification, but no named design wins, qualified volumes, commercial deliveries or revenue are confirmed.",
+        "watch_next": "Qualification completions, platform launch timing, actual volume shipments and revenue, and 8-high versus 12-high customer mix.",
+        "evidence_hash": "e76828c3da3881a94d9296ca694abb7b7df03cc1dc7791ab55bc3df4c4366f1c"
       }
     ]
   }
