@@ -1,12 +1,245 @@
 {
-  "reviewed_at": "2026-12-27T13:44:40.699323+00:00",
-  "headline": "SK hynix advances HBM4E production; China industrial profits remain concentrated in electronics",
+  "reviewed_at": "2026-12-28T13:26:08.323566+00:00",
+  "headline": "Unpaid AI infrastructure advance removes a supplier order; new chip-policy and optical capacity developments",
   "bullets": [
-    "SK hynix starts 8-high HBM4E production early; commercial qualification and scale remain to be verified.",
-    "China official cumulative data report electronics and optical manufacturing strength amid slower total profit growth."
+    "Centiel removes a previously announced order after a missed advance; 2027 guidance unchanged.",
+    "The President states he will allow the chip bill to proceed without signing; enactment and rules remain unverified.",
+    "Suzhou reports a dedicated optical foundry line milestone, not validated commercial volume."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "centiel-europe-ai-ups-backlog-removal-20261228",
+      "source_id": "centiel-europe-ups-order-non-effective-20261228",
+      "source_name": "Centiel · Art. 53 ad hoc disclosure",
+      "source_role": "primary",
+      "url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
+      "reviewed_at": "2026-12-28T13:26:08.323309+00:00",
+      "published_at": "2026-12-28T06:00:00Z",
+      "event_date": "2026-12-28",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Centiel removes CHF 35.5 million AI data-center order after missed advance",
+      "rank": 99,
+      "entities": [
+        "Centiel SA"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Centiel’s Dec. 28 regulatory announcement removes the CHF 35.5M European AI data-center UPS order announced Dec. 16 from backlog. The customer did not make the agreed advance, and Centiel presently regards the order as non-effective.",
+      "summary": "The order had been due for 2027 manufacture and delivery. The company reiterates its Aug. 20 guidance of over CHF 100M net revenue and an EBIT margin above 20%; it has not disclosed replacement cash or orders.",
+      "implication": "A purchase order is not equivalent to funded deployment or recognized supplier revenue. The unpaid advance materially changes the quality of this specific previously announced backlog contribution.",
+      "counterevidence": "Centiel has not cut 2027 company guidance, and separately reported US$60.1M U.S. distributor backlog in October. Its October 2026 forecast cut reflected U.S. delivery postponement and upfront ramp costs, not a new cancellation of those orders.",
+      "confirms": "Watch actual collections, effective/replacement backlog, 2027 deliveries and segment cash conversion against unchanged consolidated guidance.",
+      "refutes": "A subsequently paid advance and reinstatement, or timely delivery and cash from separate contracts, could mitigate this specific order loss.",
+      "uncertainty": "No disclosed customer identity, rationale for missing advance, broader project cancellation, replacement order, amount of advance or cash receipt. Do not extrapolate a single contract to the entire AI market.",
+      "report_period": "Dec. 28 issuer disclosure 07:00 CET; Dec. 16 superseded European order and Oct. separate US evidence contextual.",
+      "highlights": [
+        {
+          "title": "Actual backlog removal",
+          "observation": "Centiel considers the CHF 35.5M European order ineffective because agreed advance was not received.",
+          "implication": "A firm-looking backlog announcement requires payment and delivery validation.",
+          "source_url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
+          "source_date": "2026-12-28",
+          "claim_type": "Original Art. 53 disclosure."
+        },
+        {
+          "title": "Prior visibility claim now qualified",
+          "observation": "The Dec. 16 release described a new order strengthening 2027 revenue visibility.",
+          "implication": "The same order is now removed, not additional lost cash or a new unrelated deal.",
+          "source_url": "https://www.centiel.com/eqs-news/8568ef1e-60d9-4291-a8fd-86c5acd74cec/en/",
+          "source_date": "2026-12-16",
+          "claim_type": "Previous issuer release."
+        },
+        {
+          "title": "Separate accepted US orders",
+          "observation": "Separate US distributor backlog totals US$60.1M after Oct. 19 acceptance.",
+          "implication": "No evidence this separate backlog has been cancelled or delivered.",
+          "source_url": "https://www.eqs-news.com/news/corporate/centiel-confirms-usd-51-4-million-u-s-purchase-order-bringing-u-s-order-backlog-to-usd-60-1-million-for-planned-delivery-in-2027/c072be3c-e919-4944-bab2-4d0f6727cc62_en",
+          "source_date": "2026-10-19",
+          "claim_type": "Issuer distributed release."
+        },
+        {
+          "title": "Ramp timing matters",
+          "observation": "October issuer cut 2026 revenue outlook from about CHF 65M to CHF 55M as U.S. shipments moved to 2027.",
+          "implication": "Costs can precede revenue even where an order remains in force.",
+          "source_url": "https://www.eqs-news.com/news/ad-hoc/centiel-obtains-ul-certification-and-receives-usd-51-million-u-s-purchase-order-u-s-deliveries-expected-in-2027-and-2026-guidance-revised/421d3e5e-4cef-4a0f-993b-68e708869cef_en",
+          "source_date": "2026-10-12",
+          "claim_type": "Historical issuer guidance."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A purchase order is not equivalent to funded deployment or recognized supplier revenue. The unpaid advance materially changes the quality of this specific previously announced backlog contribution.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Missed contracted prepayment directly demonstrates that a reported purchase order can fail to become effective; unchanged company guidance and separate US orders constrain inference.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-28T13:26:08.323309+00:00",
+        "content_hash": "5562d407f9599808d993df9897efdcde5c74ca2e8f6257fde039336c9e10708b"
+      }
+    },
+    {
+      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
+      "source_id": "president-s6088-no-signature-statement-20261227",
+      "source_name": "U.S. President · original public post metadata",
+      "source_role": "primary",
+      "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
+      "reviewed_at": "2026-12-28T13:26:08.323468+00:00",
+      "published_at": "2026-12-27",
+      "event_date": "2026-12-27",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Trump says chip-export bill should proceed without his signature",
+      "rank": 98,
+      "entities": [
+        "U.S. President",
+        "U.S. Congress",
+        "U.S. Department of Commerce",
+        "China Ministry of Foreign Affairs"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "On Dec. 27 the President said he would let S.6088 proceed but not sign it. This changes the stated approach after earlier signing intent; both chambers had already passed the bill and the GPO record remains enrolled.",
+      "summary": "China’s Dec. 28 official response reiterated opposition and warned of conditional countermeasures if enacted. No enacted retaliation, presidential signature, completed enactment or new implementation rule was verified.",
+      "implication": "A lack of signature does not necessarily prevent federal enactment. If it becomes law, licensing exposure may change, including remote-access provisions whose aggregate threshold and rules remain to be determined.",
+      "counterevidence": "The Constitution provides a ten-day presentment process excluding Sundays, subject to return and adjournment contingencies. This is not a veto, signed law, confirmed effective date, automatic prohibition of all chip sales or proof of any earnings impact.",
+      "confirms": "Verify formal public-law status, the effective provisions and subsequent BIS licensing rules including the stated remote-access rule timetable, plus any actual trade response.",
+      "refutes": "Different formal legislative disposition, later rule thresholds or absent retaliatory measures could change the practical business impact.",
+      "uncertainty": "Original public post content was read from the publisher metadata, not an authenticated session. The exact legal enactment date and operational rules are not verified; no estimates of export volumes or cash.",
+      "report_period": "Dec. 27 original presidential statement; Dec. 28 official China response; Dec. 22 enrolled bill (earlier House passage grouped under same stable story ID).",
+      "highlights": [
+        {
+          "title": "Changed presidential intention",
+          "observation": "President says he will let the measure proceed without signing.",
+          "implication": "Distinguish stated intent from the legal stage and implementation.",
+          "source_url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
+          "source_date": "2026-12-27",
+          "claim_type": "Original public publisher metadata."
+        },
+        {
+          "title": "Statement provenance",
+          "observation": "Independent archive ties the same published public post to Dec. 27 at 21:26:13Z.",
+          "implication": "Timestamp corroboration, not primary legal evidence.",
+          "source_url": "https://www.trumpstruth.org/statuses/44092",
+          "source_date": "2026-12-27",
+          "claim_type": "Independent archive."
+        },
+        {
+          "title": "Enrolled measure only",
+          "observation": "Latest GPO check returns enrolled bill; no public-law evidence verified.",
+          "implication": "A completed legal change must be confirmed independently.",
+          "source_url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+          "source_date": "2026-12-22",
+          "claim_type": "Official GPO record."
+        },
+        {
+          "title": "Rulemaking conditional on enactment",
+          "observation": "Enrolled bill calls for remote-access final rules within 60 days after enactment.",
+          "implication": "Scope and applicable thresholds depend on final implementation.",
+          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "source_date": "2026-12-22",
+          "claim_type": "Official enrolled text."
+        },
+        {
+          "title": "Constitutional process",
+          "observation": "Article I §7 sets the presentment timeline, excluding Sundays and subject to the adjournment exception.",
+          "implication": "Unsigned does not automatically mean vetoed or already law.",
+          "source_url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg4.htm",
+          "source_date": "1787-09-17",
+          "claim_type": "Official House Manual."
+        },
+        {
+          "title": "Conditional official reaction",
+          "observation": "China reiterated opposition and warned of a response if legislation proceeds.",
+          "implication": "No specified measure or completed retaliation verified.",
+          "source_url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html",
+          "source_date": "2026-12-28",
+          "claim_type": "Dec. 28 ministry briefing."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A lack of signature does not necessarily prevent federal enactment. If it becomes law, licensing exposure may change, including remote-access provisions whose aggregate threshold and rules remain to be determined.",
+        "worth_reading": "dig_deeper",
+        "rationale": "New presidential statement changes the stated path, not the legal status of the bill. Official response and enrolled text distinguish political intent, enactment and implementation.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-28T13:26:08.323468+00:00",
+        "content_hash": "688fd367069bfd496e611de59a86ae3b789cddf73287619e0a7176c83949b9e0"
+      }
+    },
+    {
+      "id": "suzhou-xingyao-silicon-photonics-line-completed-20261226",
+      "source_id": "suzhou-xingyao-silicon-photonics-line-detail-20261228",
+      "source_name": "Suzhou high-tech district · Xingyao line completion report",
+      "source_role": "primary",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml",
+      "reviewed_at": "2026-12-28T13:26:08.323500+00:00",
+      "published_at": "2026-12-28T05:18:00Z",
+      "event_date": "2026-12-26",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Suzhou opens a dedicated silicon-photonics foundry line",
+      "rank": 95,
+      "entities": [
+        "Xingyao Photonics",
+        "Suzhou High-tech District",
+        "Changguang Huaxin"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Suzhou’s Dec. 27–28 official reports describe Xingyao’s Dec. 26 line-completion ceremony and initial wafer unveiling. Phase one of the dedicated silicon-photonics foundry has planned capacity of 60,000 wafers per year at full operation.",
+      "summary": "The local authority reports that the manufacturer is accepting fabrication requests and signed with eight organizations. Management targets internationally competitive device performance in about six months, with further yield, process and packaging/test work.",
+      "implication": "A completed domestic fabrication line reduces one prospective supply-chain gap for optical component development. It provides a credible capacity option, but no independently established commercial yields, deliveries or ability to displace incumbent suppliers.",
+      "counterevidence": "Listed affiliate Changguang Huaxin’s Nov. 26 proposed RMB80M investment would increase its indirect stake to 33.1094%; filing says equity-method accounting, target was loss-making and capital-intensive, with utilization/depreciation risk. No investment closing was verified, nor actual output at nameplate capacity.",
+      "confirms": "Track paid tapeouts, process qualification, actual yields, utilization, customer deliveries and equity-method financial outcomes, separately from planned capacity and announced partnerships.",
+      "refutes": "Persistent qualification delays, low yields, low utilization or continued losses could limit the commercial impact despite completed equipment line.",
+      "uncertainty": "Local official accounts of a physical milestone, not audited output, revenue, margin or equivalent incumbent process quality. Eight signings lack disclosed order volumes. No verified incremental investment receipt.",
+      "report_period": "Dec. 26 ceremony, first official report Dec. 27, detailed release Dec. 28 13:18 China time. Nov. exchange disclosure historical context.",
+      "highlights": [
+        {
+          "title": "Physical milestone and design capacity",
+          "observation": "City report confirms first wafer unveiled and phase-one plan of 60,000 wafers per year.",
+          "implication": "Nameplate capacity is not production volumes or sales.",
+          "source_url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/673f0451512e49b986342d6c4478ebed.shtml",
+          "source_date": "2026-12-27",
+          "claim_type": "Official municipal account."
+        },
+        {
+          "title": "Commercial readiness still developing",
+          "observation": "District report says orders are being invited, with six-month performance ambition and further yield/package/test work.",
+          "implication": "Watch actual qualified output and paid deliveries.",
+          "source_url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml",
+          "source_date": "2026-12-28",
+          "claim_type": "Official detailed district report."
+        },
+        {
+          "title": "Financial exposure not all foundry revenue",
+          "observation": "Prior proposed investment would lift listed affiliate’s indirect holding to 33.1094%; equity method, no consolidation. Filing flagged losses and fixed-asset utilization.",
+          "implication": "Do not attribute all future foundry sales to the listed affiliate or assume a completed investment.",
+          "source_url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf#page=1",
+          "source_date": "2026-11-26",
+          "claim_type": "Nov. exchange filing."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A completed domestic fabrication line reduces one prospective supply-chain gap for optical component development. It provides a credible capacity option, but no independently established commercial yields, deliveries or ability to displace incumbent suppliers.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The physical line and initial wafer milestone are verified through official local accounts, but target capacity, utilization, yield and affiliate economics remain distinct.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-28T13:26:08.323500+00:00",
+        "content_hash": "6acb7bb9d4e8f41ee90a2607d5225b1db40ea18aa722a491f258a158dad8120b"
+      }
+    },
     {
       "id": "sk-hynix-hbm4e-8-high-production-20261227",
       "source_id": "sk-hynix-hbm4e-8-high-production-issuer-20261227",
@@ -794,64 +1027,6 @@
       }
     },
     {
-      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
-      "source_id": "us-house-export-modernization-roll382-20261221",
-      "source_name": "U.S. House Clerk · S.6088 roll call 382",
-      "source_role": "primary",
-      "url": "https://clerk.house.gov/Votes/2026382?Page=1",
-      "reviewed_at": "2026-12-22T13:43:19.560404+00:00",
-      "published_at": "2026-12-21T21:33:00Z",
-      "event_date": "2026-12-21",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "relevance": "material",
-      "title": "U.S. House passes AI chip export-control bill 331–0",
-      "rank": 99,
-      "entities": [
-        "U.S. House of Representatives",
-        "U.S. Senate",
-        "U.S. Department of Commerce"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips"
-      ],
-      "observation": "The House passed S.6088 on Dec. 21, 331–0 among voting members. The Senate had already passed it, and the Government Publishing Office has issued the enrolled text.",
-      "summary": "If enacted, it directs the Bureau of Industry and Security to publish final rules for certain remote access to covered chips within 60 days. The applicable compute threshold is for the agency to set.",
-      "implication": "The bill cleared both chambers, but there was no confirmation of enactment or a change to permissions for a shipment or a cloud account as of this review.",
-      "counterevidence": "Enrollment is not presidential approval. The scope and threshold of later rules must still be verified; legislative passage does not quantify vendor sales exposure.",
-      "confirms": "Check presidential action and dated Commerce rules, then verify company disclosures of licenses, restrictions or affected revenue.",
-      "refutes": "No enactment, narrower rules or limited affected sales would temper the inference that today’s vote changes near-term revenue.",
-      "uncertainty": "No change in actual export licenses or remote access was established at the cutoff.",
-      "report_period": "Dec. 21 roll call at 4:33 p.m. Eastern (21:33 UTC); enrolled bill version dated Dec. 22.",
-      "highlights": [
-        {
-          "title": "The House vote is official",
-          "observation": "Roll call 382 passed S.6088, 331–0.",
-          "implication": "This is a new procedural milestone after the Senate vote, not a rule in force.",
-          "source_url": "https://clerk.house.gov/Votes/2026382?Page=1",
-          "source_date": "2026-12-21",
-          "claim_type": "Official House roll call."
-        },
-        {
-          "title": "Proposed remote-access rules still depend on enactment",
-          "observation": "The enrolled text calls for a 60-day rulemaking deadline after enactment and leaves an aggregate threshold to the agency.",
-          "implication": "Watch the final text and effective rules rather than inferring an immediate change to all chip or cloud sales.",
-          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
-          "source_date": "2026-12-22",
-          "claim_type": "Official enrolled bill text."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The bill cleared both chambers, but there was no confirmation of enactment or a change to permissions for a shipment or a cloud account as of this review.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The roll call and enrolled text settle House passage and the status of the proposed remote-access licensing requirement.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-22T13:43:19.560404+00:00",
-        "content_hash": "f281208a79eb57ec884a9f8c8efd16ac31359c555d6a320aec1f8f19eac3d584"
-      }
-    },
-    {
       "id": "sivers-wt-inp-laser-initial-po-20261222",
       "source_id": "sivers-wt-optical-po-20261222",
       "source_name": "Sivers Semiconductors · WT Microelectronics purchase order",
@@ -1012,366 +1187,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-22T13:43:19.560587+00:00",
         "content_hash": "c879ab4cd134e5e58c7af25232e9d3ce8cd9c786dd93e65b9cd5ee3a58a7ecf8"
-      }
-    },
-    {
-      "id": "vistra-amazon-beaver-valley-contract-20261221",
-      "source_id": "vistra-amazon-beaver-valley-sec-20261221",
-      "source_name": "Vistra · Form 8-K, Beaver Valley agreements",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
-      "reviewed_at": "2026-12-21T13:53:12.028822+00:00",
-      "published_at": "2026-12-21",
-      "event_date": "2026-12-21",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Amazon signs for 1,872 MW from Vistra’s existing Beaver Valley plant",
-      "rank": 99,
-      "entities": [
-        "Amazon",
-        "Vistra",
-        "X-energy",
-        "PJM"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "Vistra disclosed a 20-year agreement for 1,872 MW of energy, capacity and associated attributes from its existing Beaver Valley nuclear plant. It starts January 1, 2027 and is scheduled to be fully ramped January 1, 2029.",
-      "summary": "At the same site Vistra signed a separate funding and development plan to assess the feasibility of 960 MW of new capacity. That effort is not at a final investment decision.",
-      "implication": "Amazon secured a contractual supply commitment from existing generation. Neither the contractual amount nor the feasibility proposal is new electricity delivered at the time of the filing.",
-      "counterevidence": "The plant already operates, the new offtake starts later, and feasibility has no confirmed new commissioning date. These details cannot be added to Amazon’s separately monetized data-center properties.",
-      "confirms": "Check 2027 delivery or billing under the existing-plant deal. For expansion, require a final investment decision and dated approvals or commissioning separately.",
-      "refutes": "A revised ramp or no development decision would undermine counting the full contract or expansion as near-term incremental supply.",
-      "uncertainty": "Contract economics, customer workload mix, actual delivered energy through the contract, and the proposed expansion decision are unverified.",
-      "report_period": "Dec. 21 disclosures, SEC accepted 11:01:38 UTC; start Jan. 1, 2027 and planned full ramp Jan. 1, 2029.",
-      "highlights": [
-        {
-          "title": "A 20-year obligation from an existing plant",
-          "observation": "Amazon contracted for energy, capacity and attributes associated with 1,872 MW.",
-          "implication": "Do not count it as new generation or as immediate fulfillment.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "SEC Form 8-K."
-        },
-        {
-          "title": "Expansion is a separate feasibility program",
-          "observation": "The partners agreed to assess a possible 960 MW build at the site.",
-          "implication": "Do not count new generation or use it to change the existing deal’s ramp.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "Issuer exhibit."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Amazon secured a contractual supply commitment from existing generation. Neither the contractual amount nor the feasibility proposal is new electricity delivered at the time of the filing.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The main disclosure distinguishes contracted energy from regional existing assets and the separate feasibility agreement.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-21T13:53:12.028822+00:00",
-        "content_hash": "0c9cb23dc4dd6209fda5e2ff168beae17bb0393dbadf550512b24fc38dade96f"
-      }
-    },
-    {
-      "id": "bxdc-amazon-aws-campus-jv-close-20261218",
-      "source_id": "bxdc-amazon-campus-jv-sec-20261221",
-      "source_name": "Blackstone Digital Infrastructure Trust · SEC JV closing filing",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
-      "reviewed_at": "2026-12-21T13:53:12.028858+00:00",
-      "published_at": "2026-12-21",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Amazon receives $4.3B as the Blackstone data-center venture closes",
-      "rank": 98,
-      "entities": [
-        "Amazon",
-        "Amazon Data Services",
-        "Blackstone Digital Infrastructure Trust"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "The previously announced $5B gross-property joint venture closed December 18. An Amazon affiliate contributed two data-center campuses and received a $4.3B cash distribution while retaining a 24.9% noncontrolling ownership stake.",
-      "summary": "BXDC used $1.9B of IPO cash and the venture used roughly $2.5B of net nonrecourse mortgage proceeds, both reported as rounded amounts. The portfolio contains 13 buildings with 647 MW of IT power capacity.",
-      "implication": "This is realized asset monetization for Amazon paired with future lease obligations, not AWS customer receipts, operating cash generation or new compute coming online.",
-      "counterevidence": "The two campuses are fully leased to an Amazon tenant under parent guarantees and a 12-year weighted initial term. That establishes tenancy and contract support, not workloads, utilization or earnings.",
-      "confirms": "Look for the affiliate’s disclosure of how it records the cash/leases, then the venture’s subsequent actual net rent, debt service and cash distribution.",
-      "refutes": "Weak rent conversion or heavier financing/lease burden would temper any inference from one closing to sustainable free cash generation.",
-      "uncertainty": "Cash proceeds are affiliated-party closing distributions, not a disclosed incremental net AWS FCF figure. Asset utilization and cash return over time are not disclosed.",
-      "report_period": "Dec. 18 transaction close; first dated Dec. 21 disclosure, SEC accepted 12:07:09 UTC.",
-      "highlights": [
-        {
-          "title": "The JV actually closed",
-          "observation": "Amazon’s affiliate got a $4.3B distribution and kept a 24.9% stake.",
-          "implication": "Do not treat the result as another $5B cash inflow or cloud operating receipts.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "Exact SEC filing."
-        },
-        {
-          "title": "The debt and lease remain separate",
-          "observation": "Asset-level mortgages helped finance the cash distribution; Amazon guarantees the tenant lease.",
-          "implication": "Borrowing, cash received and recurring lease costs have different effects.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "SEC financing and lease disclosure."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "This is realized asset monetization for Amazon paired with future lease obligations, not AWS customer receipts, operating cash generation or new compute coming online.",
-        "worth_reading": "dig_deeper",
-        "rationale": "New information is an actual property transaction closing and cash distribution; gross asset value, tenant lease and source of financing are distinct.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-21T13:53:12.028858+00:00",
-        "content_hash": "6ac0cb5681ecec4bff6523878e4d9b997bfb387cdaff62b033a0df72ca68e28c"
-      }
-    },
-    {
-      "id": "trane-baltimore-aircoil-definitive-agreement-20261221",
-      "source_id": "trane-baltimore-aircoil-sec-agreement-20261221",
-      "source_name": "Trane Technologies · SEC Baltimore Aircoil agreement exhibit",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "reviewed_at": "2026-12-21T13:53:12.028918+00:00",
-      "published_at": "2026-12-21",
-      "event_date": "2026-12-21",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Trane signs $6.75B Baltimore Aircoil cooling acquisition",
-      "rank": 89,
-      "entities": [
-        "Trane Technologies",
-        "Baltimore Aircoil Company",
-        "Amsted Industries"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "Trane signed a definitive agreement to buy Baltimore Aircoil for $6.75B, or an estimated $6.23B net of tax benefits.",
-      "summary": "Trane expects to fund the acquisition with a mix of cash and debt. Closing is expected late in the second quarter of 2027, subject to customary conditions and regulatory approvals.",
-      "implication": "It expands heat-rejection and thermal management exposure, but data centres are one of several business verticals, not the whole purchase.",
-      "counterevidence": "Trane’s 16.3× ratio uses estimated fiscal 2027 adjusted EBITDA and the net price, not realized earnings or an AI-only valuation. Expected accretion is prospective.",
-      "confirms": "Verify approvals and completion, actual financing and whether relevant cooling orders add to growth after close.",
-      "refutes": "A delayed close, weaker bookings or higher financing costs would temper the stated earnings case.",
-      "uncertainty": "Not closed at disclosure and does not establish new cooling deliveries or recognized data-center sales.",
-      "report_period": "Dec. 21 definitive agreement disclosure; late Q2 2027 close expected.",
-      "highlights": [
-        {
-          "title": "Cooling portfolio acquisition, not a shipment",
-          "observation": "Trane agreed to buy the supplier for $6.75B before estimated tax benefits.",
-          "implication": "Keep expected closing and expected earnings effects separate.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "Original SEC issuer exhibit."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "It expands heat-rejection and thermal management exposure, but data centres are one of several business verticals, not the whole purchase.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The closing terms and cooling mix are supported while the benefits are forecast and the business spans other end markets.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-21T13:53:12.028918+00:00",
-        "content_hash": "48a7868ef178b97d2996a252245857ce741688999dee5fb47bf75eac1264fec4"
-      }
-    },
-    {
-      "id": "uk-gate2-phase2-connections-pause-20261218",
-      "source_id": "uk-gate2-phase2-reset-letter-20261218",
-      "source_name": "UK Department for Energy Security and Net Zero · Gate 2 Phase 2 reset",
-      "source_role": "primary",
-      "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
-      "reviewed_at": "2026-12-20T13:50:43.056516+00:00",
-      "published_at": "2026-12-18",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Britain pauses a specific round of long-dated electricity connection offers",
-      "rank": 99,
-      "entities": [
-        "UK Department for Energy Security and Net Zero",
-        "National Energy System Operator",
-        "Ofgem"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The UK government directed an immediate pause on developing or issuing Phase 2 offers under Gate 2 in England, Scotland and Wales. NESO confirmed the stop while regulators review the framework.",
-      "summary": "These are a subset of longer-dated connections, normally beyond 2030 through the mid-2030s, across generation, storage and demand. Phase 1 offers remain unaffected by this decision even where their connection dates extend beyond 2030.",
-      "implication": "A new procedural risk applies to those longer-dated queue positions. It does not remove live grid capacity, cancel all data-center projects or prove a named site was delayed.",
-      "counterevidence": "The operator says Phase 1 continues. Individual project impacts, a replacement offer schedule and a next application window were not confirmed.",
-      "confirms": "Look for a published 2027 reform timetable and revised offer rules, then verify individual confirmed connections rather than inferring cancellations from the policy.",
-      "refutes": "A clear restart or transition allowing these applicants to retain actionable schedules would limit how much the decision delays delivery.",
-      "uncertainty": "No project-by-project outcomes, firm restart date, change in actual supply or proof of market impact.",
-      "report_period": "Ministerial letter and operator timeline update issued Dec. 18, 2026.",
-      "highlights": [
-        {
-          "title": "Only Gate 2 Phase 2 is paused",
-          "observation": "Ministers requested an immediate stop on issuing Phase 2 offers.",
-          "implication": "Do not apply it to Phase 1 offers, including those with post-2030 dates.",
-          "source_url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
-          "source_date": "2026-12-18",
-          "claim_type": "Government open letter."
-        },
-        {
-          "title": "The operator confirmed implementation",
-          "observation": "NESO and networks say they will stop these offers while Ofgem clearance and the revised framework are addressed.",
-          "implication": "This is an actual pause in the process, not assumed loss of operating capacity.",
-          "source_url": "https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline",
-          "source_date": "2026-12-18",
-          "claim_type": "NESO Dec. 18 timeline update."
-        },
-        {
-          "title": "Dates and outcomes remain unresolved",
-          "observation": "Customer information repeats the distinction between phases and the planned 2027 timetable.",
-          "implication": "Watch revised offer rules and named updates before assigning project consequences.",
-          "source_url": "https://www.neso.energy/document/391731/download",
-          "source_date": "2026-12-18",
-          "claim_type": "NESO customer guidance."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A new procedural risk applies to those longer-dated queue positions. It does not remove live grid capacity, cancel all data-center projects or prove a named site was delayed.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The ministerial letter and operator’s implementation specify where the stop applies and which offers continue.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-20T13:50:43.056516+00:00",
-        "content_hash": "cfb07d862f357322c1531627e8050cd45dd836389b67695e5e0a0bfd2fc6be57"
-      }
-    },
-    {
-      "id": "iren-texas-eligibility-mackenzie-handover-20261218",
-      "source_id": "iren-ercot-base-load-projects-20261218",
-      "source_name": "IREN · Texas Batch Zero utility confirmations",
-      "source_role": "primary",
-      "url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354",
-      "reviewed_at": "2026-12-20T13:50:43.056570+00:00",
-      "published_at": "2026-12-18",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "IREN confirms Texas grid eligibility and a separate customer handover in B.C.",
-      "rank": 91,
-      "entities": [
-        "IREN",
-        "ERCOT"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "IREN says utility confirmations put 3.2 GW across four projects in ERCOT Batch Zero Base Load, including the prior 2 GW Sweetwater campus, existing 0.6 GW Childress and new named 0.6 GW Roscoe.",
-      "summary": "The earlier 2 GW Sweetwater classification was conditional. The new 3.2 GW aggregate includes existing power and does not include another unresolved 0.15 GW at Childress.",
-      "implication": "Texas is evidence of projects advancing in the queue, not new grid power delivered. Separately, IREN says its first managed cluster is online and handed over at Mackenzie, British Columbia.",
-      "counterevidence": "No newly energized Texas capacity, Mackenzie MW, recognized service revenue or utilization was disclosed. The two updates describe different sites and different proof.",
-      "confirms": "For Texas, track actual connections and energized MW; for Mackenzie, check paid use, revenue and repeat deliveries.",
-      "refutes": "Weak customer uptake or delayed Texas connections would temper the evidence from the issuer milestones.",
-      "uncertainty": "No operational capacity uplift can be calculated from the Texas classification total, and managed-service revenue from Mackenzie was not quantified.",
-      "report_period": "Issuer releases Dec. 18 (Texas) and Dec. 17 (B.C.); earlier conditional Sweetwater note Sept. 8.",
-      "highlights": [
-        {
-          "title": "Texas classification is not grid delivery",
-          "observation": "Four projects were confirmed for Base Load, including sites with existing or previously disclosed capacity.",
-          "implication": "Do not count 3.2 GW of newly energized power.",
-          "source_url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354",
-          "source_date": "2026-12-18",
-          "claim_type": "Issuer Texas update."
-        },
-        {
-          "title": "Sweetwater had already been disclosed conditionally",
-          "observation": "The earlier 2 GW hub was conditionally included.",
-          "implication": "The confirmation is new; the entire project size is not.",
-          "source_url": "https://iren.gcs-web.com/news-releases/news-release-details/irens-2gw-sweetwater-hub-included-base-load-ercot-batch-zero",
-          "source_date": "2026-09-08",
-          "claim_type": "Prior issuer announcement."
-        },
-        {
-          "title": "Mackenzie is actual handover, not Texas",
-          "observation": "IREN reports a customer handover of its first managed services deployment in British Columbia.",
-          "implication": "Watch separately for revenue, usage and repeat delivery.",
-          "source_url": "https://iren.gcs-web.com/static-files/0922babf-29d0-4330-b38b-34935fe66ec5",
-          "source_date": "2026-12-17",
-          "claim_type": "Issuer Mackenzie release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Texas is evidence of projects advancing in the queue, not new grid power delivered. Separately, IREN says its first managed cluster is online and handed over at Mackenzie, British Columbia.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The releases let readers distinguish one online customer handover from geographically separate Texas connections milestones.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-20T13:50:43.056570+00:00",
-        "content_hash": "dc5a2ec510324a348ea76b2d2fb5e090092c826ea2ac5e43d29cf0b2200634a3"
-      }
-    },
-    {
-      "id": "gpus-dowagiac-20mw-building-permit-20261218",
-      "source_id": "gpus-dowagiac-permit-sec-20261218",
-      "source_name": "Hyperscale Data · Dowagiac permit, SEC Exhibit 99.2",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm",
-      "reviewed_at": "2026-12-19T13:35:29.771530+00:00",
-      "published_at": "2026-12-18",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Hyperscale Data reports city permit for its first 20 MW in Michigan",
-      "rank": 89,
-      "entities": [
-        "Hyperscale Data",
-        "Alliance Cloud Services",
-        "City of Dowagiac"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "Hyperscale Data says Dowagiac approved a building permit that allows its subsidiary to complete the first 20 MW compute build-out. The company now targets all 20 MW in operation in Q2 2027.",
-      "summary": "The November report targeted its first 10 MW in December 2026 and the next 10 MW by the end of March 2027. The latest release does not confirm operation of the first tranche.",
-      "implication": "A permitting milestone gives vendors room to proceed with installation and staged energization, but it is not customer-ready service, paid usage or realized revenue.",
-      "counterevidence": "The neocloud customer agreement predates the permit. The earlier longer-term value assumes both 5-year extensions and company performance, and another 32 MW remains optional/planned.",
-      "confirms": "Look for actual equipment commissioning, customer acceptance and reported contracted service/rent, starting with the first tranche.",
-      "refutes": "A missed energization milestone or no reported customer service and collections would undermine the read-through from permit to revenue.",
-      "uncertainty": "No independently verified evidence of delivered compute, a funded 32 MW expansion or operation at publication.",
-      "report_period": "Dec. 18 issuer SEC exhibit; November 19 earlier guidance used only for comparison.",
-      "highlights": [
-        {
-          "title": "Permit approved; output not verified",
-          "observation": "The issuer says the city approved the building permit and vendor work can begin.",
-          "implication": "The new Q2 target is not operational MW.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm",
-          "source_date": "2026-12-18",
-          "claim_type": "Original issuer 8-K exhibit."
-        },
-        {
-          "title": "Earlier targets were earlier than the full-build timing now discussed",
-          "observation": "The November exhibit targeted December for the first 10 MW and March 2027 for the next 10 MW.",
-          "implication": "Do not assume December commissioning happened unless separately confirmed.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014587/ex99_1.htm",
-          "source_date": "2026-11-19",
-          "claim_type": "November issuer exhibit."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A permitting milestone gives vendors room to proceed with installation and staged energization, but it is not customer-ready service, paid usage or realized revenue.",
-        "worth_reading": "dig_deeper",
-        "rationale": "This is a testable permitting milestone. Compare the newer phased timetable with the older 10 MW claim, and look for actual energization and service.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-19T13:35:29.771530+00:00",
-        "content_hash": "249144a7e9b9c55bf75696a9dab009f674cb61eacbd1bbef9abb4ca2de040dff"
       }
     }
   ],
@@ -3096,160 +2911,6 @@
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     },
     {
-      "id": "gpus-dowagiac-permit-sec-20261218",
-      "name": "Hyperscale Data · Dowagiac permit, SEC Exhibit 99.2",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-19T13:35:29.771482+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer reported local building permit, allowing completion and staged commissioning; not the city document or evidence capacity was energized."
-    },
-    {
-      "id": "gpus-prior-phase-guide-sec-20261119",
-      "name": "Hyperscale Data · Nov. 19 development targets",
-      "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014587/ex99_1.htm",
-      "source_date": "2026-11-19",
-      "reviewed_at": "2026-12-19T13:35:29.771483+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Prior issuer exhibit targeted first 10 MW Dec. 2026 and second 10 MW by March 2027. Long agreement value conditional on extensions and obligations."
-    },
-    {
-      "id": "uk-gate2-phase2-reset-letter-20261218",
-      "name": "UK Department for Energy Security and Net Zero · Gate 2 Phase 2 reset",
-      "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset/open-letter-on-connections-reform-gate-2-phase-2-reset",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-20T13:50:43.056384+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Dated ministerial letter requests immediate Phase 2 stop in England, Scotland and Wales; Phase 1 unaffected even where beyond 2030."
-    },
-    {
-      "id": "neso-gate2-phase2-stop-20261218",
-      "name": "NESO · December 18 connections timeline implementation update",
-      "url": "https://www.neso.energy/industry-information/connections-reform/connections-reform-timeline",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-20T13:50:43.056505+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Operator confirms compliance with request and no offers during Ofgem assurance interval. Live timeline, relevant section dated Dec. 18."
-    },
-    {
-      "id": "neso-phase2-customer-facts-20261218",
-      "name": "NESO · Phase 2 information for customers",
-      "url": "https://www.neso.energy/document/391731/download",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-20T13:50:43.056507+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Customer guidance separates Phase 1 from reset and explicitly does not establish dates or outcomes for affected customers."
-    },
-    {
-      "id": "iren-ercot-base-load-projects-20261218",
-      "name": "IREN · Texas Batch Zero utility confirmations",
-      "url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354",
-      "source_date": "2026-12-18",
-      "reviewed_at": "2026-12-20T13:50:43.056510+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer release states four named projects classified and separates existing Childress, pending additional 0.15 GW and other Studied Load projects."
-    },
-    {
-      "id": "iren-sweetwater-conditional-20260908",
-      "name": "IREN · September conditional Sweetwater classification",
-      "url": "https://iren.gcs-web.com/news-releases/news-release-details/irens-2gw-sweetwater-hub-included-base-load-ercot-batch-zero",
-      "source_date": "2026-09-08",
-      "reviewed_at": "2026-12-20T13:50:43.056511+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Earlier 2 GW Sweetwater confirmation was conditional, not newly-energized capacity."
-    },
-    {
-      "id": "iren-mackenzie-managed-services-20261217",
-      "name": "IREN · first Mackenzie managed services handover",
-      "url": "https://iren.gcs-web.com/static-files/0922babf-29d0-4330-b38b-34935fe66ec5",
-      "source_date": "2026-12-17",
-      "reviewed_at": "2026-12-20T13:50:43.056512+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Separate issuer-reported actual customer handover in British Columbia, without disclosed capacity scale, revenue or utilization."
-    },
-    {
-      "id": "vistra-amazon-beaver-valley-sec-20261221",
-      "name": "Vistra · Form 8-K, Beaver Valley agreements",
-      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
-      "source_date": "2026-12-21",
-      "reviewed_at": "2026-12-21T13:53:12.028680+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted Dec. 21 at 11:01:38 UTC. The existing-plant power contract is separate from funding and development agreements for a possible expansion."
-    },
-    {
-      "id": "vistra-amazon-beaver-valley-exhibit-20261221",
-      "name": "Vistra · SEC Exhibit 99.1, separate development agreements",
-      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
-      "source_date": "2026-12-21",
-      "reviewed_at": "2026-12-21T13:53:12.028808+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Joint issuer release confirms development to assess feasibility before a final investment decision, not new nuclear supply."
-    },
-    {
-      "id": "bxdc-amazon-campus-jv-sec-20261221",
-      "name": "Blackstone Digital Infrastructure Trust · SEC JV closing filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm",
-      "source_date": "2026-12-21",
-      "reviewed_at": "2026-12-21T13:53:12.028810+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Exact Dec. 21 12:07:09 UTC acceptance for Dec. 18 completion. Rounded capital sources and the $4.3B distribution are reported separately."
-    },
-    {
       "id": "us-senate-export-modernization-floor-20261219",
       "name": "U.S. Senate · official legislative floor record, S.6088",
       "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
@@ -3304,20 +2965,6 @@
       ],
       "role": "primary",
       "quality_note": "Committee minority statement corroborates Senate action and the broader package. Policy details are not verified effective restrictions."
-    },
-    {
-      "id": "trane-baltimore-aircoil-sec-agreement-20261221",
-      "name": "Trane Technologies · SEC Baltimore Aircoil agreement exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
-      "source_date": "2026-12-21",
-      "reviewed_at": "2026-12-21T13:53:12.028818+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted 12:30:18 UTC. Definitive agreement subject to conditions; late Q2 2027 close expected; distinct gross consideration and estimate net of tax benefits."
     },
     {
       "id": "us-house-export-modernization-roll382-20261221",
@@ -3843,6 +3490,169 @@
       "role": "primary",
       "quality_note": "Earlier report comparator; growth rates for cumulative periods are not discrete-month rates.",
       "reviewed_at": "2026-12-27T13:43:30.363608+00:00"
+    },
+    {
+      "id": "centiel-europe-ups-order-non-effective-20261228",
+      "name": "Centiel · Art. 53 ad hoc disclosure",
+      "url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
+      "source_date": "2026-12-28",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Original company site Dec.28 07:00 CET, 06:00Z, issuer says order removed and presently non-effective due unpaid advance; guidance unchanged.",
+      "reviewed_at": "2026-12-28T13:22:45.230195+00:00"
+    },
+    {
+      "id": "centiel-original-europe-ai-ups-order-20261216",
+      "name": "Centiel · earlier European order disclosure",
+      "url": "https://www.centiel.com/eqs-news/8568ef1e-60d9-4291-a8fd-86c5acd74cec/en/",
+      "source_date": "2026-12-16",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Original Dec.16 order announcement, planned 2027 production/delivery, originally stated strengthened visibility.",
+      "reviewed_at": "2026-12-28T13:22:45.271443+00:00"
+    },
+    {
+      "id": "centiel-us-order-backlog-accepted-20261019",
+      "name": "Centiel · separate US distributor order acceptance",
+      "url": "https://www.eqs-news.com/news/corporate/centiel-confirms-usd-51-4-million-u-s-purchase-order-bringing-u-s-order-backlog-to-usd-60-1-million-for-planned-delivery-in-2027/c072be3c-e919-4944-bab2-4d0f6727cc62_en",
+      "source_date": "2026-10-19",
+      "kind": "issuer_release",
+      "topics": [
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer-distributed statement Oct.19 on separate US order backlog and future planned delivery, not receipt or the removed European order.",
+      "reviewed_at": "2026-12-28T13:23:32.148607+00:00"
+    },
+    {
+      "id": "centiel-us-delivery-delay-20261012",
+      "name": "Centiel · October delivery guidance revision",
+      "url": "https://www.eqs-news.com/news/ad-hoc/centiel-obtains-ul-certification-and-receives-usd-51-million-u-s-purchase-order-u-s-deliveries-expected-in-2027-and-2026-guidance-revised/421d3e5e-4cef-4a0f-993b-68e708869cef_en",
+      "source_date": "2026-10-12",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Historical Oct.12 disclosure on U.S. delivery deferral and ramp cost ahead of revenue; not a fresh loss of U.S. order.",
+      "reviewed_at": "2026-12-28T13:23:31.361082+00:00"
+    },
+    {
+      "id": "president-s6088-no-signature-statement-20261227",
+      "name": "U.S. President · original public post metadata",
+      "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
+      "source_date": "2026-12-27",
+      "kind": "government_statement",
+      "topics": [
+        "policy",
+        "chips"
+      ],
+      "role": "primary",
+      "quality_note": "Exact original public page publisher OG description contained complete statement; rendered page shell JS-only. Day corroborated by independently archived timestamp 21:26:13Z. Statement of intent, not law.",
+      "reviewed_at": "2026-12-28T13:20:46.306608+00:00"
+    },
+    {
+      "id": "president-s6088-independent-post-archive-20261227",
+      "name": "Independent archive · December 27 presidential post",
+      "url": "https://www.trumpstruth.org/statuses/44092",
+      "source_date": "2026-12-27",
+      "kind": "archived_statement",
+      "topics": [
+        "policy"
+      ],
+      "role": "secondary",
+      "quality_note": "Independent reproduction, exact source URL and ISO timestamp; do not treat archive as primary or evidence of enactment.",
+      "reviewed_at": "2026-12-28T13:20:46.384185+00:00"
+    },
+    {
+      "id": "china-mfa-s6088-no-signature-response-20261228",
+      "name": "China Ministry of Foreign Affairs · press conference",
+      "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html",
+      "source_date": "2026-12-28",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "chips"
+      ],
+      "role": "primary",
+      "quality_note": "Official December 28 answer on changed presidential intent; opposition and conditional countermeasures, not specific enacted retaliation.",
+      "reviewed_at": "2026-12-28T13:20:46.352615+00:00"
+    },
+    {
+      "id": "govinfo-s6088-enrolled-status-20261222",
+      "name": "U.S. Government Publishing Office · enrolled bill status",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "source_date": "2026-12-22",
+      "kind": "agency_release",
+      "topics": [
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "GPO still lists enrolled bill at the latest check. No signed law or completed enactment was verified.",
+      "reviewed_at": "2026-12-28T13:20:46.193424+00:00"
+    },
+    {
+      "id": "us-constitution-article-i-presentment-rule",
+      "name": "U.S. House Manual · constitutional presentment process",
+      "url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg4.htm",
+      "source_date": "1787-09-17",
+      "kind": "agency_release",
+      "topics": [
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Article I section 7 text reproduced in official House Manual, legal process context only. Ten days excluding Sundays and adjournment contingency; no verified enactment date.",
+      "reviewed_at": "2026-12-28T13:20:46.235170+00:00"
+    },
+    {
+      "id": "suzhou-xingyao-silicon-photonics-line-detail-20261228",
+      "name": "Suzhou high-tech district · Xingyao line completion report",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml",
+      "source_date": "2026-12-28",
+      "kind": "agency_release",
+      "topics": [
+        "chips",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Government-hosted report from the district authority, released 13:18 China time. Dec26 event, capacity plan/CEO targets not independently verified throughput.",
+      "reviewed_at": "2026-12-28T13:20:49.852007+00:00"
+    },
+    {
+      "id": "suzhou-xingyao-line-opening-ceremony-20261227",
+      "name": "Suzhou municipal government · opening ceremony",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/673f0451512e49b986342d6c4478ebed.shtml",
+      "source_date": "2026-12-27",
+      "kind": "agency_release",
+      "topics": [
+        "chips",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Official city-hosted report Dec27 on Dec26 event, phase-one design capacity explicitly 60,000 wafers/year, first wafer unveiled.",
+      "reviewed_at": "2026-12-28T13:22:05.717949+00:00"
+    },
+    {
+      "id": "changguang-huaxin-xingyao-capital-proposal-sse-20261126",
+      "name": "Changguang Huaxin (688048) · SSE related-party investment disclosure",
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf#page=1",
+      "source_date": "2026-11-26",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original listed-company exchange disclosure, November 26 context. Proposed increase in equity-method affiliate; no verified approval/closing of this investment assumed.",
+      "reviewed_at": "2026-12-28T13:22:07.061442+00:00"
     }
   ],
   "ledger": [
@@ -7082,15 +6892,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-27T13:44:40.699323+00:00",
+    "reviewed_at": "2026-12-28T13:26:08.323566+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "sk-hynix-hbm4e-8-high-production-20261227",
-        "what_changed": "SK hynix says it started 8-high 32GB HBM4E production ahead of schedule. Earlier June sampling concerned a different, 12-high 48GB part.",
-        "why_it_matters": "The next memory generation is production-ready for continuing qualification, but no named design wins, qualified volumes, commercial deliveries or revenue are confirmed.",
-        "watch_next": "Qualification completions, platform launch timing, actual volume shipments and revenue, and 8-high versus 12-high customer mix.",
-        "evidence_hash": "e76828c3da3881a94d9296ca694abb7b7df03cc1dc7791ab55bc3df4c4366f1c"
+        "article_id": "centiel-europe-ai-ups-backlog-removal-20261228",
+        "what_changed": "Centiel removed its CHF 35.5M European AI data-center UPS order from backlog because the customer failed to pay the agreed advance.",
+        "why_it_matters": "A previously announced purchase order is now considered ineffective. Centiel keeps 2027 guidance above CHF 100M revenue and a 20%+ EBIT margin.",
+        "watch_next": "Paid advances, effective orders and actual deliveries and collections in 2027, including separately contracted US orders.",
+        "evidence_hash": "5562d407f9599808d993df9897efdcde5c74ca2e8f6257fde039336c9e10708b"
+      },
+      {
+        "article_id": "us-senate-ai-chip-export-licensing-passage-20261220",
+        "what_changed": "Trump said Dec. 27 he would let the chip-export bill proceed without signing it. On Dec. 28, China reiterated its conditional opposition.",
+        "why_it_matters": "The bill remains enrolled at the latest check. An unsigned measure can still become law, but enactment and operational licensing changes are not verified.",
+        "watch_next": "Official legal status, implementing BIS rules and any actually enacted trade response.",
+        "evidence_hash": "688fd367069bfd496e611de59a86ae3b789cddf73287619e0a7176c83949b9e0"
+      },
+      {
+        "article_id": "suzhou-xingyao-silicon-photonics-line-completed-20261226",
+        "what_changed": "Suzhou reports Xingyao’s silicon-photonics line completed with an initial wafer; phase one plans 60,000 wafers/year at full capacity.",
+        "why_it_matters": "Domestic fabrication readiness improves, but future yields, utilization, qualified delivery and equity-method financial returns are not established.",
+        "watch_next": "Actual customer tapeouts, qualification, utilization, paid shipments and audited financial results.",
+        "evidence_hash": "6acb7bb9d4e8f41ee90a2607d5225b1db40ea18aa722a491f258a158dad8120b"
       }
     ]
   }
