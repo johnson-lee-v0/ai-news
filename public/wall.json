@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T13:19:12Z",
+  "updated_at": "2026-12-29T13:43:56Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 10
     },
     {
@@ -30,7 +30,7 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage. Latest fetch failed; previously stored items and last-success date are retained.",
       "status": "error",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
       "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 31
     },
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
-      "item_count": 4
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
+      "item_count": 7
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 8
     },
     {
@@ -131,8 +131,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 3
     },
     {
@@ -149,9 +149,9 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
-      "item_count": 2
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
+      "item_count": 4
     },
     {
       "id": "ben-felix",
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 3
     },
     {
@@ -183,8 +183,8 @@
       ],
       "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 2
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2026-12-28T13:19:12Z",
-      "last_success_at": "2026-12-28T13:19:12Z",
+      "last_attempt_at": "2026-12-29T13:43:56Z",
+      "last_success_at": "2026-12-29T13:43:56Z",
       "item_count": 0
     },
     {
@@ -356,6 +356,511 @@
   ],
   "items": [
     {
+      "id": "wall-d075b93b1fabbb70ce4e90a1",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Canadian Natural Resources short interest jumps to 13.2% of shares from 4.5%",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/short-interest-canadian-natural-usa-rare-earth-transocean-finra-2026-12-29/",
+      "published_at": "2026-12-29T13:20:09Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:43:56Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "Reported CNQ short interest rose from 4.5% to 13.2% of shares outstanding in the Dec. 15 settlement snapshot, not today’s trading.",
+        "text": "The publisher compares Nov. 30 and Dec. 15 reported open US-market short positions and says CNQ's short-share count rose 192.5%. FINRA confirms these settlement dates were scheduled for publication Dec. 9 and Dec. 24, respectively. The issuer-specific numerator and outstanding-share denominator were not independently retrieved; these reported percentages are not verified Canadian-market totals or float percentages.",
+        "basis": "Exact article full text, plus independently retrieved FINRA reporting calendar and methodology. FINRA distinguishes open positions on settlement dates from daily short-sale volume. CIRO separately publishes Canadian aggregate positions, but direct CIRO retrieval returned 403; no combined US/Canada total is claimed.",
+        "rationale": "Changes in outstanding shorts may reflect hedging or other strategies and are delayed observations. Confirm the listing, shares-outstanding denominator and position coverage before interpreting company-specific sentiment.",
+        "confidence": "medium",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "content_hash": "735ff4eb9724a952487ede542b7cec3657e1c482c90c80f5be51521afdcfa409",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/short-interest-canadian-natural-usa-rare-earth-transocean-finra-2026-12-29/",
+          "https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest",
+          "https://syndication.finra.org/content/short-interest-what-it-what-it-not"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/short-interest-canadian-natural-usa-rare-earth-transocean-finra-2026-12-29/",
+            "published_at": "2026-12-29T13:20:09Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "d79a767cee71e430ab0a3f26c689007f0a940210aa31325fa1ff2038e5a59331",
+            "scope": "full_text"
+          },
+          {
+            "url": "https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest",
+            "published_at": null,
+            "retrieved_at": "2026-12-29T13:45:26Z",
+            "content_hash": "58ca42355fb14d090f1bc68bb03631f2de89140868d4179254138bb99152f924",
+            "scope": "excerpt"
+          },
+          {
+            "url": "https://syndication.finra.org/content/short-interest-what-it-what-it-not",
+            "published_at": null,
+            "retrieved_at": "2026-12-29T13:45:26Z",
+            "content_hash": "671d2205aee622d08e791f7b1cef52f3cff6b57963d0dac9f308a8009edcb004",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "735ff4eb9724a952487ede542b7cec3657e1c482c90c80f5be51521afdcfa409"
+    },
+    {
+      "id": "wall-8414db6d86f743f5d2d97a53",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Stocks slip before the bell as Cuba strikes weigh and the 10-year yield tops 5%",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29/",
+      "published_at": "2026-12-29T12:47:16Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Dec. 29 publisher metadata identifies a premarket roundup; intraday rates and futures claims were not independently verified.",
+      "analysis": {
+        "key_takeaway": "The Dec. 29 publisher metadata identifies a premarket roundup; its intraday rates and futures claims were not independently verified.",
+        "text": "The original title confirms publication of a premarket overview. Treasury’s separately indexed release reports the 10-year par yield at 5.04% for Dec. 28, a prior-day reference rather than a Dec. 29 premarket quote. The article’s body and current quotations were not examined.",
+        "basis": "Exact originating HTML head only. Treasury’s dated table was readable through web-indexed results, but direct retrieved HTML did not contain the Dec. 28 row; no primary Treasury raw hash is claimed.",
+        "rationale": "A premarket snapshot is not the session close. Compare time-aligned market data before drawing conclusions about realized returns or catalysts.",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "scope": "metadata",
+        "content_hash": "ec9800344dc051e240cbe4b18c982801ea127c7bcaa28a87c148e9dafaaca080",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29/"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29/",
+            "published_at": "2026-12-29T12:47:16Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "1b9ec5e081937d4e86845951a6c8927db010ef9911946b466e3c40573c9d7701",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "ec9800344dc051e240cbe4b18c982801ea127c7bcaa28a87c148e9dafaaca080"
+    },
+    {
+      "id": "wall-14da15e292874d48b2bedd3f",
+      "section": "markets",
+      "source_id": "tevis-investing",
+      "title": "FIVE STOCKS I'm BUYING NOW (JAN. 2027)",
+      "url": "https://www.youtube.com/watch?v=Mbd5tHSbhNk",
+      "published_at": "2026-12-28T17:44:55-08:00",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "video",
+      "topics": [
+        "Markets",
+        "Company analysis"
+      ],
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
+      "analysis": {
+        "key_takeaway": "Could not identify or assess the creator’s stock selections or reasoning.",
+        "text": "Could not identify or assess the creator’s stock selections or reasoning.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone does not establish the names, holdings, reasoning or evidence underlying those selections.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "c54df57975ebfc4634f3b774969d2dd3ec287e3eee3c5066ef3b5dbe11e76e0d",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=Mbd5tHSbhNk"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=Mbd5tHSbhNk",
+            "published_at": "2026-12-28T17:44:55-08:00",
+            "retrieved_at": "2026-12-29T13:44:41Z",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "a91ca323cad25e715acadf67c4c039176feb0996d5e96103c8130ca2b1890952",
+      "content_hash": "c54df57975ebfc4634f3b774969d2dd3ec287e3eee3c5066ef3b5dbe11e76e0d",
+      "duration": 638
+    },
+    {
+      "id": "wall-9568d12394cfc1602ed1d4ee",
+      "section": "sports",
+      "source_id": "knicks-highlights",
+      "title": "Josh Hart 2026 Highlights",
+      "url": "https://www.youtube.com/watch?v=SuHVkwavOIA",
+      "published_at": "2026-12-29T00:00:25Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "video",
+      "topics": [
+        "NBA",
+        "Knicks",
+        "Highlights"
+      ],
+      "summary": "Official Knicks year-end player highlights listing. Exact caption track returned no text, and footage/moments were not reviewed.",
+      "analysis": {
+        "text": "New York Knicks lists this 4:34 YouTube upload on 2026-12-29 UTC. The Knicks identify this as a 2026 year-end highlights compilation for Josh Hart; the specific moments are unverified.",
+        "basis": "Exact official Knicks watch-page metadata and description only, not a single fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
+        "reviewed_at": "2026-12-29T13:45:49Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=SuHVkwavOIA"
+        ],
+        "key_takeaway": "The Knicks identify this as a 2026 year-end highlights compilation for Josh Hart; the specific moments are unverified.",
+        "worth_reading": "unavailable",
+        "rationale": "Only the original upload’s title and description were available; the unavailable captions prevent an assessment of what clips are included, their dates or how useful the compilation is.",
+        "scope": "metadata",
+        "confidence": "low",
+        "content_hash": "b243e258a5190c8ebaceaf9f1b1323b6c9c085743f7cb649c1b0c48161191dd1",
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=SuHVkwavOIA",
+            "published_at": "2026-12-29T00:00:25Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": "db954b316d631682d463c928d4d68f23c88be058d92d328ef3278fc03145d656",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=SuHVkwavOIA",
+            "published_at": "2026-12-29T00:00:25Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": null,
+            "scope": "unavailable"
+          }
+        ]
+      },
+      "provenance_hash": "db954b316d631682d463c928d4d68f23c88be058d92d328ef3278fc03145d656",
+      "content_hash": "b243e258a5190c8ebaceaf9f1b1323b6c9c085743f7cb649c1b0c48161191dd1",
+      "duration": 274
+    },
+    {
+      "id": "wall-6590ea1c05ef5a820159f09a",
+      "section": "sports",
+      "source_id": "knicks-highlights",
+      "title": "Mikal Bridges 2026 Highlights",
+      "url": "https://www.youtube.com/watch?v=vRvi5t3JxNw",
+      "published_at": "2026-12-28T23:14:42Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "video",
+      "topics": [
+        "NBA",
+        "Knicks",
+        "Highlights"
+      ],
+      "summary": "Official Knicks year-end player highlights listing. Exact caption track returned no text, and footage/moments were not reviewed.",
+      "analysis": {
+        "text": "New York Knicks lists this 4:34 YouTube upload on 2026-12-28 UTC. The Knicks identify this as a 2026 year-end highlights compilation for Mikal Bridges; the specific moments are unverified.",
+        "basis": "Exact official Knicks watch-page metadata and description only, not a single fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
+        "reviewed_at": "2026-12-29T13:45:49Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=vRvi5t3JxNw"
+        ],
+        "key_takeaway": "The Knicks identify this as a 2026 year-end highlights compilation for Mikal Bridges; the specific moments are unverified.",
+        "worth_reading": "unavailable",
+        "rationale": "Only the original upload’s title and description were available; the unavailable captions prevent an assessment of what clips are included, their dates or how useful the compilation is.",
+        "scope": "metadata",
+        "confidence": "low",
+        "content_hash": "214355b2f47da70ad78eca73710b153c10c797d0fc4f611ee4788105cf821aa6",
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=vRvi5t3JxNw",
+            "published_at": "2026-12-28T23:14:42Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": "6b1af79ec4bf138b3814bc7317b6180a8d40044f49d01097efe64e8c139d1aef",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=vRvi5t3JxNw",
+            "published_at": "2026-12-28T23:14:42Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": null,
+            "scope": "unavailable"
+          }
+        ]
+      },
+      "provenance_hash": "6b1af79ec4bf138b3814bc7317b6180a8d40044f49d01097efe64e8c139d1aef",
+      "content_hash": "214355b2f47da70ad78eca73710b153c10c797d0fc4f611ee4788105cf821aa6",
+      "duration": 274
+    },
+    {
+      "id": "wall-d690bb28a2d86dee222892a4",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Options volume of 52.9M runs 25% below average as stocks slip after Cuba strike",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/options-volume-runs-below-average-as-stocks-slip-after-cuba-strike-2026-12-28/",
+      "published_at": "2026-12-28T22:06:07Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Dec. 28 publisher metadata identifies an options-market recap; body and causal claims were not reviewed.",
+      "analysis": {
+        "key_takeaway": "The Dec. 28 options recap’s metadata reports 52.9 million contracts, described as 25% below its average.",
+        "text": "The exact headline and publication date were confirmed, but the comparison period, contract universe, venue coverage and method were not assessed. The OCC public daily-volume request timed out, so the headline figures remain publisher-reported.",
+        "basis": "HTTP 200 original inspected only through the HTML head. No article body or independent exchange aggregate was retrieved.",
+        "rationale": "Contract volume alone does not establish investor direction, actual positioning or a causal market narrative.",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "scope": "metadata",
+        "content_hash": "943352182172a46000489c1f17e4b9bba0c8eab4d5f6766454a17732c78bb0a2",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/options-volume-runs-below-average-as-stocks-slip-after-cuba-strike-2026-12-28/"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/options-volume-runs-below-average-as-stocks-slip-after-cuba-strike-2026-12-28/",
+            "published_at": "2026-12-28T22:06:07Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "c9dc8dd6a1e84ededd955ecc000d576f08ec9d956beca3c0d4c62995006cb444",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "943352182172a46000489c1f17e4b9bba0c8eab4d5f6766454a17732c78bb0a2"
+    },
+    {
+      "id": "wall-14782ed9ce40d505fdeff9b0",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Stocks slip after US strike on Cuba, SPY falls 0.2% as dollar stores rally",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/stock-market-close-cuba-strike-chip-export-bill-2026-12-28/",
+      "published_at": "2026-12-28T21:23:47Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Dec. 28 publisher metadata reports a market roundup. Article body and the claimed explanation were not assessed.",
+      "analysis": {
+        "key_takeaway": "The Dec. 28 headline reports a small decline in SPY; the source’s explanation was not assessed.",
+        "text": "The publisher's exact metadata reports a 0.2% fall in the broad-market ETF SPY on Dec. 28. No underlying price series, closing time, sector performance or causal explanation was independently verified. This is a retrospective headline, not a live quote.",
+        "basis": "Exact origin returned HTTP 200. Inspected and hashed only the HTML head; the article body and its broader event details were not examined.",
+        "rationale": "A single headline percentage supplies little information about fundamental repricing or broad-market risk.",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "scope": "metadata",
+        "content_hash": "d9ac4779d835576717cde28e8cf6a2b62754e5fd6d8b3e9d78bd3b5231f53552",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/stock-market-close-cuba-strike-chip-export-bill-2026-12-28/"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/stock-market-close-cuba-strike-chip-export-bill-2026-12-28/",
+            "published_at": "2026-12-28T21:23:47Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "1b5bf5f09a5d8f3a5698542c5206c24748f3caf91422b072926d678beff8b609",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "d9ac4779d835576717cde28e8cf6a2b62754e5fd6d8b3e9d78bd3b5231f53552"
+    },
+    {
+      "id": "wall-5dba8b6dc0fe02bb77af4650",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Anthropic and OpenAI Employees Are Looking to Build Family Compounds With $10 Million to $20 Million Budgets, per Fortune",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-openai-employees-family-compounds-fortune-2026-12-28/",
+      "published_at": "2026-12-28T21:12:15Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Publisher metadata attributes an anecdote to a third-party report. The article body and private-residence details were not reviewed; not operating results.",
+      "analysis": {
+        "key_takeaway": "The article attributes a luxury-property anecdote to Fortune, but it is not evidence about AI-company operating results.",
+        "text": "The exact publisher headline and date were confirmed. Its reported household property budgets and broader demand implications were not independently verified. The article body and personal residence details were deliberately not examined.",
+        "basis": "HTTP 200 original; only public article title and publication metadata were inspected. The underlying Fortune report was not retrieved.",
+        "rationale": "Private spending anecdotes cannot establish the distribution of AI wealth, company cash flows or actual housing-market demand.",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "scope": "metadata",
+        "content_hash": "915e32eb4619b08a014dcf4e03c7d311d7a76140c45a3e426f964f0d900e3360",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-openai-employees-family-compounds-fortune-2026-12-28/"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-openai-employees-family-compounds-fortune-2026-12-28/",
+            "published_at": "2026-12-28T21:12:15Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "ee2e8f9657da032250888ce5b7d6a2a1cb83d1847af6b1e042a97e988bd76b96",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "915e32eb4619b08a014dcf4e03c7d311d7a76140c45a3e426f964f0d900e3360"
+    },
+    {
+      "id": "wall-d6344270303d467338dd75e0",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "OpenAI CEO Sam Altman Says Most People Don't Love Their Jobs and Calls Unfulfilling Work and Long Commutes \"Toil\"",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28/",
+      "published_at": "2026-12-28T21:10:31Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:43:56Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "The Dec. 28 recap relays a CEO’s longer-term views on work, not measured employment or productivity outcomes.",
+        "text": "The article attributes to Sam Altman a distinction between meaningful work and unwanted routine effort, while noting the interview’s discussion of the value of retaining jobs. The original a16z episode metadata dates that discussion to Dec. 6. No transcript or quantitative labor-market evidence was independently reviewed here.",
+        "basis": "Exact Unusual Whales article reviewed in full; independently accessed the podcast's public HTML head only to confirm identity and date. The original audio and technical discussion were not examined.",
+        "rationale": "This is an older opinion about possible future change, not evidence of new adoption, job losses, macroeconomic deflation or corporate results.",
+        "confidence": "low",
+        "worth_reading": "skip",
+        "scope": "full_text",
+        "content_hash": "cb486cfbc932db3a2711b4dc765f1e6feddda645d71464466432ed451deda557",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28/",
+          "https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/sam-altman-most-people-dont-love-their-jobs-toil-a16z-2026-12-28/",
+            "published_at": "2026-12-28T21:10:31Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "80af86335c1589f3166652039463bc36198a407f2c00e7ec93adc80268190a79",
+            "scope": "full_text"
+          },
+          {
+            "url": "https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/",
+            "published_at": "2026-12-06",
+            "retrieved_at": "2026-12-29T13:46:04Z",
+            "content_hash": "4538de1984e92585a6a2ac69634778671c4dcce5d1b4657871b5f8069abea328",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "cb486cfbc932db3a2711b4dc765f1e6feddda645d71464466432ed451deda557"
+    },
+    {
+      "id": "wall-fb21e480b19a6d1536737e95",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "OpenAI's Codex lets users preview iPhone apps on an iPhone; Apple closes at $343.77",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-codex-iphone-app-previews-apple-stock-2026-12-28/",
+      "published_at": "2026-12-28T21:10:20Z",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:43:56Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "",
+      "analysis": {
+        "key_takeaway": "OpenAI’s official Dec. 28 feature announcement confirms iPhone/iPad cloud previews; native installation still requires additional tooling.",
+        "text": "OpenAI's announcement and help page confirm that eligible Codex Cloud users on Plus, Pro or Business can preview an app from a phone or desktop browser without local Xcode setup for the preview. A Mac with Xcode remains required to build, sign and install the native app. The article’s $343.77 Apple closing quote is historical and was not independently checked; no causal link is established.",
+        "basis": "Exact publisher article full text, plus the original dated OpenAI announcement and directly retrieved Help Center feature instructions. The article reports limited SwiftUI support; no app or device was tested.",
+        "rationale": "The concrete change is lower-friction prototype review, not replacement of native app distribution or proof of paid adoption, hardware demand or revenue impact.",
+        "confidence": "medium",
+        "worth_reading": "skim",
+        "scope": "full_text",
+        "content_hash": "0a30781d32ee77b3bac50cb25abe32cabbd768ce5c5b09026b3558c46a94241e",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/openai-codex-iphone-app-previews-apple-stock-2026-12-28/",
+          "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+          "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+        ],
+        "reviewed_at": "2026-12-29T13:47:18Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/openai-codex-iphone-app-previews-apple-stock-2026-12-28/",
+            "published_at": "2026-12-28T21:10:20Z",
+            "retrieved_at": "2026-12-29T13:44:52Z",
+            "content_hash": "c5a8181e9b9465ed978703af06466de9904ca4246c3c2e5d70d7dbeec4ee4bb5",
+            "scope": "full_text"
+          },
+          {
+            "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+            "published_at": null,
+            "retrieved_at": "2026-12-29T13:45:26Z",
+            "content_hash": "c7e9f453edcac4757798ac14a624b8e1bfab0d8bc03c9a6efaca37156bc35609",
+            "scope": "excerpt"
+          },
+          {
+            "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+            "published_at": "2026-12-28T20:16:05Z",
+            "retrieved_at": "2026-12-29T13:45:26Z",
+            "content_hash": "5668281340cadf04f43d1948b7384a52cdbcfb971ae499fcb5b998d4bea40569",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "4c827d27f4a79d088bf7903308df2494d298b15807401322ddfdc24db09059a5",
+      "content_hash": "0a30781d32ee77b3bac50cb25abe32cabbd768ce5c5b09026b3558c46a94241e"
+    },
+    {
+      "id": "wall-da330f8a148d9de76a962878",
+      "section": "sports",
+      "source_id": "formula1-video",
+      "title": "Top 100 Onboards | 2026 Season | Qatar Airways",
+      "url": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+      "published_at": "2026-12-28T08:00:16-08:00",
+      "first_seen_at": "2026-12-29T13:43:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
+      "format": "video",
+      "topics": [
+        "F1",
+        "Highlights",
+        "Race analysis"
+      ],
+      "summary": "Official publisher metadata, including upload date and runtime. No English caption track advertised; no footage or audio reviewed.",
+      "analysis": {
+        "key_takeaway": "Could not review the actual collection of onboard clips.",
+        "text": "Could not review the actual collection of onboard clips.",
+        "basis": "The exact public watch page for this video and the official FORMULA 1 channel matched. The exact watch page advertised no English caption track. No caption URL was guessed. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The official title identifies a season compilation but does not establish the selected moments, sequence or any analysis.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
+        "scope": "unavailable",
+        "confidence": "low",
+        "worth_reading": "unavailable",
+        "content_hash": "68b7f82558ffcb24f56d01019e80c9e6cbb5d6975e285778bb08e94fcdd19295",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=AEdL5zvVRm8"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
+            "published_at": "2026-12-28T08:00:16-08:00",
+            "retrieved_at": "2026-12-29T13:44:39Z",
+            "scope": "unavailable",
+            "content_hash": null
+          }
+        ]
+      },
+      "provenance_hash": "471c707282e5202ecaefbb5b561dabddfb92dc224fa563d8710d3f4ba7f69337",
+      "duration": 5139,
+      "content_hash": "68b7f82558ffcb24f56d01019e80c9e6cbb5d6975e285778bb08e94fcdd19295"
+    },
+    {
       "id": "wall-c1aa0938489726d8a58ab782",
       "section": "sports",
       "source_id": "sixers-highlights",
@@ -363,18 +868,18 @@
       "url": "https://www.youtube.com/watch?v=l3zhlatW6I4",
       "published_at": "2026-12-28T04:47:52Z",
       "first_seen_at": "2026-12-28T13:19:12Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "NBA",
         "Sixers",
         "Highlights"
       ],
-      "summary": "Official Sixers longer YouTube edit. Publisher description identifies the Clippers game; exact captions unavailable. Use separately verified shorter NBA.com recap for caption-supported review.",
+      "summary": "Official longer Sixers YouTube edit describes Clippers game; captions unavailable. Separately verified shorter NBA.com edit is distinct.",
       "analysis": {
-        "text": "Philadelphia 76ers lists this 8:55 YouTube upload on Dec. 28 UTC. The Sixers’ longer road-sweep upload describes the Clippers game. Use the separate 2:01 official NBA.com recap for the verified shorter edit.",
-        "basis": "Exact publisher watch-page metadata. The official league game record independently confirms the game named in its description. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2026-12-28T13:21:31Z",
+        "text": "Philadelphia 76ers lists this 8:55 YouTube upload on 2026-12-28 UTC. The Sixers’ longer road-sweep upload describes the Clippers game. Use the separate 2:01 official NBA.com recap for the verified shorter edit.",
+        "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
+        "reviewed_at": "2026-12-29T13:45:58Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=l3zhlatW6I4",
           "https://www.nba.com/game/phi-vs-lac-0022600456",
@@ -385,40 +890,40 @@
         "rationale": "Only the metadata for the longer YouTube upload was available; do not treat the separate NBA.com edit’s captions or timing as proof about it.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "88c3549a791831e0e7dbc5112504e5855ed56180bfc2e23cc639c60fd417982f",
+        "content_hash": "0f4c68346dc92d926912b69d2afa02090c2e43b01873c43dfa428d219dae991b",
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=l3zhlatW6I4",
             "published_at": "2026-12-28T04:47:52Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
-            "content_hash": "e50cb158f735d1379372e3027eb34464c7a6ec34f055fc57bccadb7eb1e16909",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": "e566dc99774dad851522146717bbca9d44c353b645704e3b5e9e7ea128610d54",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=l3zhlatW6I4",
             "published_at": "2026-12-28T04:47:52Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/phi-vs-lac-0022600456",
             "published_at": null,
-            "retrieved_at": "2026-12-28T13:21:31Z",
-            "content_hash": "8af5f14fcb26124e3ac1635c362cdb538d70bd95dd9c24c1052d133bf1c2d203",
+            "retrieved_at": "2026-12-29T13:45:56Z",
+            "content_hash": "3f123ca35e2e788ae05a4caa9cc81a4f9380389d40e64f30bdef5470283c238b",
             "scope": "metadata"
           },
           {
             "url": "https://www.nba.com/sixers/videos/la-clippers-vs-philadelphia-76ers-game-highlights-12-27-2026",
             "published_at": "2026-12-28T04:35:27Z",
-            "retrieved_at": "2026-12-28T13:21:31Z",
-            "content_hash": "c621ba67ff86cd9efa7c285f12d9dc813aa448611dece37236ccd73f02b95bd7",
+            "retrieved_at": "2026-12-29T13:45:58Z",
+            "content_hash": "33379333ee4fa145c4c3fbfd9c7c18d4be737b5103ab515f644c7c08de41a997",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "e50cb158f735d1379372e3027eb34464c7a6ec34f055fc57bccadb7eb1e16909",
-      "content_hash": "88c3549a791831e0e7dbc5112504e5855ed56180bfc2e23cc639c60fd417982f",
+      "provenance_hash": "e566dc99774dad851522146717bbca9d44c353b645704e3b5e9e7ea128610d54",
+      "content_hash": "0f4c68346dc92d926912b69d2afa02090c2e43b01873c43dfa428d219dae991b",
       "duration": 535
     },
     {
@@ -791,23 +1296,23 @@
       "url": "https://www.youtube.com/watch?v=_NyzYSMn0YY",
       "published_at": "2026-12-26T06:00:05-08:00",
       "first_seen_at": "2026-12-27T13:41:56Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The SoFi financial discussion could not be assessed from the video.",
-        "text": "The SoFi financial discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The title names SoFi but does not establish the metric, financial event, reason for the stated calendar date, or supporting records.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not assess the SoFi financial observation or the stated date.",
+        "text": "Could not assess the SoFi financial observation or the stated date.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone does not establish the financial metric or why the named calendar date matters.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "2958883ad9dd7b21413680569b050e6d6dc37fc66799077d906083aac7d7e012",
+        "content_hash": "2e89910857216c36007e32cd4ee71a67299a7e13de29caa2f01c43a11594ed58",
         "source_urls": [
           "https://www.youtube.com/watch?v=_NyzYSMn0YY"
         ],
@@ -815,14 +1320,14 @@
           {
             "url": "https://www.youtube.com/watch?v=_NyzYSMn0YY",
             "published_at": "2026-12-26T06:00:05-08:00",
-            "retrieved_at": "2026-12-28T13:20:05Z",
+            "retrieved_at": "2026-12-29T13:44:41Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "09e60a96712271f8b4a4843cacbc6f5862babb45b35ebc209a6d4c587f2dfb14",
-      "content_hash": "2958883ad9dd7b21413680569b050e6d6dc37fc66799077d906083aac7d7e012",
+      "provenance_hash": "8d0acccb4ac9e180cf7b476a921f081bd1f5b58a0636b235920b892ec91359f2",
+      "content_hash": "2e89910857216c36007e32cd4ee71a67299a7e13de29caa2f01c43a11594ed58",
       "duration": 931
     },
     {
@@ -833,18 +1338,18 @@
       "url": "https://www.youtube.com/watch?v=2Th7Um8dbEg",
       "published_at": "2026-12-26T01:21:19Z",
       "first_seen_at": "2026-12-26T13:15:32Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "NBA",
         "Sixers",
         "Highlights"
       ],
-      "summary": "Official Sixers YouTube upload with contradictory game description. Captions unavailable, and the exact game shown could not be established. Prefer the separately identified NBA.com recap.",
+      "summary": "Official Sixers YouTube upload with contradictory game description. Exact captions unavailable; prefer separately identified NBA.com recap.",
       "analysis": {
-        "text": "Official 8:43 YouTube upload published Dec. 26 UTC. The Christmas-in-LA title conflicts with its description of the earlier Dallas game; exact captions were empty.",
+        "text": "Official 8:43 YouTube upload published Dec. 26 UTC; the Christmas-in-LA title conflicts with its earlier Dallas game description; exact captions empty.",
         "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2026-12-28T13:21:30Z",
+        "reviewed_at": "2026-12-29T13:45:56Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=2Th7Um8dbEg",
           "https://www.nba.com/game/phi-vs-lal-0022600012",
@@ -852,43 +1357,43 @@
         ],
         "key_takeaway": "The title and description identify different games. This exact longer upload could not be verified; use the separately identified NBA.com recap.",
         "worth_reading": "unavailable",
-        "rationale": "The title and description conflict, so the game shown by this longer cut remains unverified. The separately verified NBA.com recap is a different edit; do not transfer its captions or timing here.",
+        "rationale": "The title and description conflict, so the game shown by this longer cut remains unverified. The verified short recap is a different edit; do not transfer captions or timing here.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "1582cd6b7ac727c7f59e01c76de9821a13d640f6f62f5697d53947a1e6db2071",
+        "content_hash": "e313a35c3eaf1a17eb3cbf79ede5f429aa97b6bc74f6c371a61655835560090c",
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=2Th7Um8dbEg",
             "published_at": "2026-12-26T01:21:19Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
-            "content_hash": "66679d4881b557802c9c9e270ca119d2a1c40e638dbfdd16b3b377310b5782f9",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": "5db2d81609806e159a03f4d05290c80334f79c05752a0330f59556fa5b8ac05d",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=2Th7Um8dbEg",
             "published_at": "2026-12-26T01:21:19Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/phi-vs-lal-0022600012",
             "published_at": null,
-            "retrieved_at": "2026-12-28T13:21:29Z",
-            "content_hash": "4a312d173d9a33613352a3d64c37adb81b577cfa8ba68d060c8c692d7bb3b1fc",
+            "retrieved_at": "2026-12-29T13:45:53Z",
+            "content_hash": "d6fcbfa65c43b3c805fe21f3fb5012fd888ed014c08acca48601c4f625df2248",
             "scope": "metadata"
           },
           {
             "url": "https://www.nba.com/sixers/videos/los-angeles-lakers-vs-philadelphia-76ers-game-highlights-12-25-2026",
             "published_at": "2026-12-26T00:52:55Z",
-            "retrieved_at": "2026-12-28T13:21:30Z",
-            "content_hash": "bee5c2c772d38597309cd6d2e6c0d535ad85ad774bf15a4a11fe2f4ba32a66a1",
+            "retrieved_at": "2026-12-29T13:45:56Z",
+            "content_hash": "8c2b6469a511e3cbbd67fa91351b400e9201c884ebdeb2ef7db50936a65c12ff",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "66679d4881b557802c9c9e270ca119d2a1c40e638dbfdd16b3b377310b5782f9",
-      "content_hash": "1582cd6b7ac727c7f59e01c76de9821a13d640f6f62f5697d53947a1e6db2071",
+      "provenance_hash": "5db2d81609806e159a03f4d05290c80334f79c05752a0330f59556fa5b8ac05d",
+      "content_hash": "e313a35c3eaf1a17eb3cbf79ede5f429aa97b6bc74f6c371a61655835560090c",
       "duration": 523
     },
     {
@@ -976,23 +1481,23 @@
       "url": "https://www.youtube.com/watch?v=5o_v7ONRNd4",
       "published_at": "2026-12-25T14:29:11-08:00",
       "first_seen_at": "2026-12-26T13:15:32Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The earnings and stock-price discussion could not be assessed from the video.",
-        "text": "The earnings and stock-price discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The title does not identify the company, measured earnings, comparison period or independently verified price decline.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not assess the earnings and price-move claim.",
+        "text": "Could not assess the earnings and price-move claim.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone does not establish the issuer, earnings comparison or verified change in price.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "879fcb6b147d5517564074bc99e6f25d116a1e17c58ca522255968f7db734830",
+        "content_hash": "e35537f15c1d4374ef0f9db2c8413a85e6ddc0adc545d190e8734c6594c34bc0",
         "source_urls": [
           "https://www.youtube.com/watch?v=5o_v7ONRNd4"
         ],
@@ -1000,14 +1505,14 @@
           {
             "url": "https://www.youtube.com/watch?v=5o_v7ONRNd4",
             "published_at": "2026-12-25T14:29:11-08:00",
-            "retrieved_at": "2026-12-28T13:20:04Z",
+            "retrieved_at": "2026-12-29T13:44:41Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "feef38d65f64b307fbffe4623b4328fb2989f17be9b89004169ad39cb3c6441d",
-      "content_hash": "879fcb6b147d5517564074bc99e6f25d116a1e17c58ca522255968f7db734830",
+      "provenance_hash": "93f1a006300a9ae68204ae843a99337f195aea5a705f1df5b1571966814d669f",
+      "content_hash": "e35537f15c1d4374ef0f9db2c8413a85e6ddc0adc545d190e8734c6594c34bc0",
       "duration": 867
     },
     {
@@ -1143,23 +1648,23 @@
       "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
       "published_at": "2026-12-24T17:11:01-08:00",
       "first_seen_at": "2026-12-26T13:15:32Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "NBA",
         "Basketball analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The basketball spacing analysis could not be assessed from the video.",
-        "text": "The basketball spacing analysis could not be assessed from the video.",
-        "basis": "The exact public Thinking Basketball watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The title does not identify the team, tactical evidence, examples or author’s analysis. No viewed play or conclusion is claimed.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not assess the creator’s proposed basketball spacing change.",
+        "text": "Could not assess the creator’s proposed basketball spacing change.",
+        "basis": "The exact public watch page for this video and the official Thinking Basketball channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title does not identify the team, examined plays or the analyst’s evidence.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "995a573b72640933d77becd157dea6f2c2f9141b4d51e8cd2eb7db422f62c287",
+        "content_hash": "321e3e9e22b7b21a55afbbf00a2586249460016ca4c8a4e150bcf2765a0b873c",
         "source_urls": [
           "https://www.youtube.com/watch?v=fb-T9-M9s6o"
         ],
@@ -1167,15 +1672,15 @@
           {
             "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
             "published_at": "2026-12-24T17:11:01-08:00",
-            "retrieved_at": "2026-12-28T13:20:03Z",
+            "retrieved_at": "2026-12-29T13:44:39Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "e6da08d0995f3a35be220180d0a97aa0351cacd90d4cf9d8fdd14e05a5201236",
+      "provenance_hash": "9a4b8ddfb78e563c32afc86d2e80fde162ebfdbfd607f27b3b3907a23b25710c",
       "duration": 752,
-      "content_hash": "995a573b72640933d77becd157dea6f2c2f9141b4d51e8cd2eb7db422f62c287"
+      "content_hash": "321e3e9e22b7b21a55afbbf00a2586249460016ca4c8a4e150bcf2765a0b873c"
     },
     {
       "id": "wall-b1eb635531a9cc29924cd5f0",
@@ -1378,126 +1883,6 @@
       "content_hash": "43e17ff3a71dddf66f3fb7e241c745f76789fc98ff7d7212cc9160048e3e4107"
     },
     {
-      "id": "wall-5c73d0de022422e9532b83e2",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Kevin O'Leary Says a Couple Earning $140,000 Should Expect a 1,500-Square-Foot Home",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/kevin-oleary-140000-couple-1500-square-foot-home/",
-      "published_at": "2026-12-24T20:02:13Z",
-      "first_seen_at": "2026-12-25T13:48:59Z",
-      "updated_at": "2026-12-25T13:48:59Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Kevin O’Leary’s reported housing-size and mortgage-rate comments are personal opinion, not a market-wide affordability estimate.",
-        "text": "The two-paragraph article attributes to O’Leary a smaller-home expectation for a couple earning $140,000 and the view that earlier low mortgage rates were unusual. It does not supply household debts, down payment, geography, home prices or actual mortgage quotes.",
-        "basis": "Exact brief inspected in full; source of the interview and market affordability figures were not independently checked.",
-        "rationale": "The quote adds no defensible national housing benchmark or actionable new information. An affordability assessment would require local price and borrowing data.",
-        "confidence": "low",
-        "worth_reading": "skip",
-        "scope": "full_text",
-        "content_hash": "5ffda4544487debb275dacf097c6beac45bb131f6221a26e42381c7ee244fc49",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/kevin-oleary-140000-couple-1500-square-foot-home/"
-        ],
-        "reviewed_at": "2026-12-25T13:50:56Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/kevin-oleary-140000-couple-1500-square-foot-home/",
-            "published_at": "2026-12-24T20:02:13Z",
-            "retrieved_at": "2026-12-25T13:49:45Z",
-            "content_hash": "df686500d8cebc205d3a847be661252b20c9b625a9a7cd774843ea4c2814a77f",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "839e671d69e255928a82bb40c0be1ff385a17d30abe83bc8fcb3bd23772991b0",
-      "content_hash": "5ffda4544487debb275dacf097c6beac45bb131f6221a26e42381c7ee244fc49"
-    },
-    {
-      "id": "wall-5b8dcc9578960b8c8c1f9057",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Even Americans Earning Over $100,000 Are Cutting Back on Christmas Spending, per NBC News",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/americans-earning-over-100000-cutting-back-christmas/",
-      "published_at": "2026-12-24T19:59:17Z",
-      "first_seen_at": "2026-12-25T13:48:59Z",
-      "updated_at": "2026-12-25T13:48:59Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "A Dec. 24 report describes holiday budget pressure even among some higher-income US households.",
-        "text": "The brief attributes to NBC reports of households spending less on gifts and travel and, in some cases, finding extra income to pay for the holidays. It provides no sample size, survey methodology, spending aggregates or age-adjusted income comparison.",
-        "basis": "Exact public short article reviewed in full; NBC reporting and population-level spending data not independently examined.",
-        "rationale": "Treat it as a possible consumer-stress lead, not evidence that overall discretionary spending or any particular retailer’s sales fell.",
-        "confidence": "low",
-        "worth_reading": "skip",
-        "scope": "full_text",
-        "content_hash": "a371585ab4cd2ca3d516d6dc11dc7d6d36a4a207f234c77996b73740aea46d4f",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/americans-earning-over-100000-cutting-back-christmas/"
-        ],
-        "reviewed_at": "2026-12-25T13:50:56Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/americans-earning-over-100000-cutting-back-christmas/",
-            "published_at": "2026-12-24T19:59:17Z",
-            "retrieved_at": "2026-12-25T13:49:45Z",
-            "content_hash": "cb00ad17192c0081054b7597aaf560292886c4d7b9d8196f9e88bd514bd20e76",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "839e671d69e255928a82bb40c0be1ff385a17d30abe83bc8fcb3bd23772991b0",
-      "content_hash": "a371585ab4cd2ca3d516d6dc11dc7d6d36a4a207f234c77996b73740aea46d4f"
-    },
-    {
-      "id": "wall-9e8401124f85f842e7ce1faf",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Singapore to Criminally Charge Megaspeed in Nvidia Chip Smuggling Case, per NYT",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/singapore-charges-megaspeed-nvidia-chip-smuggling/",
-      "published_at": "2026-12-24T19:55:48Z",
-      "first_seen_at": "2026-12-25T13:48:59Z",
-      "updated_at": "2026-12-25T13:48:59Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "A publisher headline relays a report of prospective Singapore charges involving a chip company; the legal outcome was not verified.",
-        "text": "The exact article’s public headline and publication metadata were available. The underlying body, alleged conduct and supporting legal record were not examined. No finding of wrongdoing, completed charge or quantified supply-chain impact can be inferred here.",
-        "basis": "Exact originating page returned HTTP 200; inspection and hash deliberately limited to HTML head through its closing tag, not the body.",
-        "rationale": "Only consider independently confirmed official procedural developments for any later assessment of regulatory or supply-chain significance.",
-        "confidence": "low",
-        "worth_reading": "unavailable",
-        "scope": "metadata",
-        "content_hash": "ec20d541575295ac72ac6a6a80844f3c82f06526126ca093e5e35b8b8bc66070",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/singapore-charges-megaspeed-nvidia-chip-smuggling/"
-        ],
-        "reviewed_at": "2026-12-25T13:50:56Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/singapore-charges-megaspeed-nvidia-chip-smuggling/",
-            "published_at": "2026-12-24T19:55:48Z",
-            "retrieved_at": "2026-12-25T13:49:45Z",
-            "content_hash": "ac7ae0a2e64c8cdba79c528119608499101e47551449a27b891159e2b46b7187",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "839e671d69e255928a82bb40c0be1ff385a17d30abe83bc8fcb3bd23772991b0",
-      "content_hash": "ec20d541575295ac72ac6a6a80844f3c82f06526126ca093e5e35b8b8bc66070"
-    },
-    {
       "id": "wall-704ddd33047b0d813a502510",
       "section": "markets",
       "source_id": "tevis-investing",
@@ -1505,23 +1890,23 @@
       "url": "https://www.youtube.com/watch?v=7S-Hlb3SDqo",
       "published_at": "2026-12-24T09:14:16-08:00",
       "first_seen_at": "2026-12-25T13:48:59Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The BMNR shareholder discussion could not be assessed from the video.",
-        "text": "The BMNR shareholder discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The title does not establish the shareholder question, company response, or evidence behind a claimed development.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not verify the shareholder question or an issuer response.",
+        "text": "Could not verify the shareholder question or an issuer response.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone identifies neither a specific question nor a verified response.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "ca21f037b5f42d480ac599e50f0a66e0c2c8d0b85a5ec0927874c40a74b9c082",
+        "content_hash": "01d036d9fa14a6783be6a61e7431e23370694f142f5ed95baf761a01e106ed31",
         "source_urls": [
           "https://www.youtube.com/watch?v=7S-Hlb3SDqo"
         ],
@@ -1529,63 +1914,15 @@
           {
             "url": "https://www.youtube.com/watch?v=7S-Hlb3SDqo",
             "published_at": "2026-12-24T09:14:16-08:00",
-            "retrieved_at": "2026-12-28T13:20:04Z",
+            "retrieved_at": "2026-12-29T13:44:40Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "5395fe868880ed64523dcaf6a5e72822baa4951b305cf1ce539b1f3cab291967",
-      "content_hash": "ca21f037b5f42d480ac599e50f0a66e0c2c8d0b85a5ec0927874c40a74b9c082",
+      "provenance_hash": "bd329e958fcdea417f167fa4a1ea3349d7939465fd1d010625a539361ea18c11",
+      "content_hash": "01d036d9fa14a6783be6a61e7431e23370694f142f5ed95baf761a01e106ed31",
       "duration": 1126
-    },
-    {
-      "id": "wall-2953d52090aeabc25925df04",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Stock funds rise before a shortened Christmas Eve session; S&P 500 fund up 0.3%",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-christmas-eve-2026-12-24/",
-      "published_at": "2026-12-24T12:47:45Z",
-      "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2026-12-24T13:25:48Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales’ 7:44 a.m. ET Dec. 24 snapshot put SPY up 0.3% and QQQ up 0.2% ahead of the shortened Christmas Eve session.",
-        "text": "Those are premarket ETF quotes measured against Dec. 23 closes, not the holiday session’s result. NYSE scheduled a 1 p.m. ET close for its cash equity markets.",
-        "basis": "Read the full original and checked the official NYSE calendar for the scheduled close. The dated market quotes were not independently verified.",
-        "rationale": "Skim for the early snapshot and shorter session, not for a view on where the indexes would finish.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "c2621467c08386035649f565b4a2fbd039b42fef6e6a979be36ce1f64b6c6fd6",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-christmas-eve-2026-12-24/",
-          "https://www.nyse.com/trade/hours-calendars"
-        ],
-        "reviewed_at": "2026-12-24T13:28:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-christmas-eve-2026-12-24/",
-            "published_at": "2026-12-24T12:47:45Z",
-            "retrieved_at": "2026-12-24T13:26:31Z",
-            "content_hash": "f9e5aeced40340ab83f9a2a21352aefd3b529ba10d2c050f44c0bd22368c5acd",
-            "scope": "full_text"
-          },
-          {
-            "url": "https://www.nyse.com/trade/hours-calendars",
-            "published_at": null,
-            "retrieved_at": "2026-12-24T13:27:16Z",
-            "content_hash": "ef96db5e183821fd6072b02e215b63727c43daffb0601d0b106a108984e007a1",
-            "scope": "excerpt"
-          }
-        ]
-      },
-      "provenance_hash": "e55bb33f5583b72a214f26367b3f479a90ab4092882dd168f63a5aec321263d0",
-      "content_hash": "c2621467c08386035649f565b4a2fbd039b42fef6e6a979be36ce1f64b6c6fd6"
     },
     {
       "id": "wall-bb2681b26f86ed7689799a48",
@@ -1749,23 +2086,23 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-12-24",
       "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "podcast",
       "topics": [
         "Markets",
         "Finance education"
       ],
-      "summary": "Exact public episode listing; publisher feed variants disagree on the release time. Publisher day only is confirmed. Audio and transcript were not reviewed.",
+      "summary": "Exact public episode listing; publisher feed variants disagree on release time. Day only confirmed. Audio and transcript not reviewed.",
       "analysis": {
         "key_takeaway": "The December 24 episode listing was verified under its latest title; audio was not reviewed.",
         "text": "The December 24 episode listing was verified under its latest title; audio was not reviewed.",
         "basis": "Publisher RSS and exact Apple episode page identify the previously listed episode under an updated title. Publisher release-time metadata has varied; the RSS does not link a transcript.",
         "rationale": "Listing metadata does not establish the content of the discussion or any investment result.",
-        "reviewed_at": "2026-12-28T13:20:26.272647+00:00",
+        "reviewed_at": "2026-12-29T13:44:59.158598+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "4a28a14bdb52dd7fef99625e148189e86ddbace4a55dbae0af102fdce9361acf",
+        "content_hash": "35c7eb5dcd97fd6e9b193d27902e124329ce7f84741dd17dd2c14d6bebbd7dd2",
         "source_urls": [
           "https://thewallstreetskinny.com/podcast/",
           "https://podcasts.apple.com/us/podcast/inside-the-ai-chip-hedge-fund-trade-that-made-and/id1680425507?i=1000809220881"
@@ -1774,21 +2111,21 @@
           {
             "url": "https://thewallstreetskinny.com/podcast/",
             "published_at": null,
-            "retrieved_at": "2026-12-28T13:20:25.684943+00:00",
+            "retrieved_at": "2026-12-29T13:44:58.379132+00:00",
             "scope": "unavailable",
             "content_hash": null
           },
           {
             "url": "https://podcasts.apple.com/us/podcast/inside-the-ai-chip-hedge-fund-trade-that-made-and/id1680425507?i=1000809220881",
             "published_at": "2026-12-24",
-            "retrieved_at": "2026-12-28T13:20:25.905302+00:00",
+            "retrieved_at": "2026-12-29T13:44:58.800174+00:00",
             "scope": "unavailable",
             "content_hash": null
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-12-24",
-            "retrieved_at": "2026-12-28T13:20:26.257365+00:00",
+            "retrieved_at": "2026-12-29T13:44:59.142680+00:00",
             "scope": "metadata",
             "content_hash": "311d23c1de823e1686b41a340d76efa9a247110431b92e42602391c87bdf2ee4"
           }
@@ -1796,127 +2133,7 @@
       },
       "provenance_hash": "311d23c1de823e1686b41a340d76efa9a247110431b92e42602391c87bdf2ee4",
       "duration": 2042,
-      "content_hash": "4a28a14bdb52dd7fef99625e148189e86ddbace4a55dbae0af102fdce9361acf"
-    },
-    {
-      "id": "wall-eac6e92ff4d4004a31dcc9d3",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Real Eisman Playbook host Steve Eisman says he sold Nvidia over OpenAI, Huang doubts",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/steve-eisman-says-he-sold-nvidia-real-eisman-playbook-2026-12-23/",
-      "published_at": "2026-12-23T22:48:53Z",
-      "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2026-12-24T13:25:48Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Steve Eisman said he sold Nvidia because his view of the growth and leadership assumptions behind his investment changed, according to Unusual Whales.",
-        "text": "The story describes one investor’s stated reasoning, not independently confirmed changes to OpenAI’s trajectory or Nvidia’s prospects. The episode appeared after that day’s market close.",
-        "basis": "Read the full original report of the Dec. 23 episode. The full episode, personal holdings and market quotes were not independently verified.",
-        "rationale": "Skim for the example of revisiting an investment thesis; it is not evidence on its own that the thesis failed.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "03cfc040bc0be13af0e912c896eb4054e689cee4d7d0b7156127515b17246ee7",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/steve-eisman-says-he-sold-nvidia-real-eisman-playbook-2026-12-23/"
-        ],
-        "reviewed_at": "2026-12-24T13:28:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/steve-eisman-says-he-sold-nvidia-real-eisman-playbook-2026-12-23/",
-            "published_at": "2026-12-23T22:48:53Z",
-            "retrieved_at": "2026-12-24T13:26:32Z",
-            "content_hash": "1dc023257eef998cb186e35d838d0ee69c89f6258ffeefe02a53e742034a240e",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "e55bb33f5583b72a214f26367b3f479a90ab4092882dd168f63a5aec321263d0",
-      "content_hash": "03cfc040bc0be13af0e912c896eb4054e689cee4d7d0b7156127515b17246ee7"
-    },
-    {
-      "id": "wall-a9fc6125ae1e135ca107e4f1",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Commerce.com agrees to Haveli buyout at $4.15 a share, stock up 24.0% late",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/commerce-com-8-k-haveli-buyout-2026-12-23/",
-      "published_at": "2026-12-23T22:35:58Z",
-      "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2026-12-24T13:25:48Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Commerce.com signed a deal to be acquired by Haveli affiliates through a $4.15-per-share cash tender offer. The transaction had not closed.",
-        "text": "The agreement is subject to a minimum tender threshold and regulatory conditions. The $4.03 after-hours figure in Unusual Whales’ Dec. 23 report is a dated market quote, not the offer price or evidence of completion.",
-        "basis": "Read the full original’s account of the merger filing and checked the deal terms against the SEC filing and issuer announcement. The extended-hours quote was not independently checked.",
-        "rationale": "The relevant next steps are commencement of the tender offer and fulfillment of the closing conditions.",
-        "worth_reading": "dig_deeper",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "ec52039aaa8ba0d32ece87ed72da5490690772c0944ea69a53710ede041221bb",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/commerce-com-8-k-haveli-buyout-2026-12-23/"
-        ],
-        "reviewed_at": "2026-12-24T13:28:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/commerce-com-8-k-haveli-buyout-2026-12-23/",
-            "published_at": "2026-12-23T22:35:58Z",
-            "retrieved_at": "2026-12-24T13:26:32Z",
-            "content_hash": "11d7511cabc546f354dcdcd07d04362702955a469b4cf94e33e724909dd77273",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "e55bb33f5583b72a214f26367b3f479a90ab4092882dd168f63a5aec321263d0",
-      "content_hash": "ec52039aaa8ba0d32ece87ed72da5490690772c0944ea69a53710ede041221bb"
-    },
-    {
-      "id": "wall-660c5c12a75cd34a0e8bd96a",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Stocks rise as Anthropic jumps 10.9% and tech leads, QQQ up 1.2%",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/stock-market-close-anthropic-tech-rally-2026-12-23/",
-      "published_at": "2026-12-23T21:23:01Z",
-      "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2026-12-24T13:25:48Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Unusual Whales reported that QQQ gained 1.2% and SPY gained 0.8% at the Dec. 23 close. It put Anthropic shares up 10.9%.",
-        "text": "The report describes a broad advance, with technology and industrials among the leading sector funds. The session’s gains alongside the inflation release do not establish what caused the moves or how policy expectations changed.",
-        "basis": "Read the full original closing recap. The quoted closes, rankings and explanations were not independently reconstructed.",
-        "rationale": "Skim as a dated record of the session, not as a live quote or a causal explanation.",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "confidence": "medium",
-        "content_hash": "a3d72ccf2b1c2d123220cb98c1e149ac3ddd2bb4ca21a8d805a2832ce2a6d024",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/stock-market-close-anthropic-tech-rally-2026-12-23/"
-        ],
-        "reviewed_at": "2026-12-24T13:28:06Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/stock-market-close-anthropic-tech-rally-2026-12-23/",
-            "published_at": "2026-12-23T21:23:01Z",
-            "retrieved_at": "2026-12-24T13:26:32Z",
-            "content_hash": "e6488a9ff663391774f096704c9d6b333df7ee117e0961152ebc6436d2497837",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "e55bb33f5583b72a214f26367b3f479a90ab4092882dd168f63a5aec321263d0",
-      "content_hash": "a3d72ccf2b1c2d123220cb98c1e149ac3ddd2bb4ca21a8d805a2832ce2a6d024"
+      "content_hash": "35c7eb5dcd97fd6e9b193d27902e124329ce7f84741dd17dd2c14d6bebbd7dd2"
     },
     {
       "id": "wall-d2b6bce12fd270327315aebd",
@@ -1926,23 +2143,23 @@
       "url": "https://www.youtube.com/watch?v=kVV6xIYUd_c",
       "published_at": "2026-12-23T08:27:28-08:00",
       "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The Nebius discussion could not be assessed from the video.",
-        "text": "The Nebius discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The title asks a question but does not identify the queue or establish a change in eligibility, priority, or delivery.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not verify the proposed Nebius queue or its status.",
+        "text": "Could not verify the proposed Nebius queue or its status.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title raises a question but cannot establish a particular queue, the status or evidence.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "6e573ed90e948bd15e512b93c913242a3fda4e9649f07214a9b08c3928d25315",
+        "content_hash": "662a9878af8a4110410e65865fa0ff814665d1afb7531bd29ae7ea109cbef135",
         "source_urls": [
           "https://www.youtube.com/watch?v=kVV6xIYUd_c"
         ],
@@ -1950,14 +2167,14 @@
           {
             "url": "https://www.youtube.com/watch?v=kVV6xIYUd_c",
             "published_at": "2026-12-23T08:27:28-08:00",
-            "retrieved_at": "2026-12-28T13:20:04Z",
+            "retrieved_at": "2026-12-29T13:44:40Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "283c20c8d16c3183f367b84632f3c86b86292b11f375902d9f3b3b540abd06df",
-      "content_hash": "6e573ed90e948bd15e512b93c913242a3fda4e9649f07214a9b08c3928d25315",
+      "provenance_hash": "5c67919f6a17b963855cda40be9e48a4e8400ab08814feb14245db5c7286d64b",
+      "content_hash": "662a9878af8a4110410e65865fa0ff814665d1afb7531bd29ae7ea109cbef135",
       "duration": 798
     },
     {
@@ -2122,23 +2339,23 @@
       "url": "https://www.youtube.com/watch?v=H5nCcgPlWRk",
       "published_at": "2026-12-21T09:05:53-08:00",
       "first_seen_at": "2026-12-22T13:41:23Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The BitMine discussion could not be assessed from the video.",
-        "text": "The BitMine discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The exact title is not evidence that a share repurchase program changed, when that occurred, or why.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not verify the claimed BitMine repurchase change or its explanation.",
+        "text": "Could not verify the claimed BitMine repurchase change or its explanation.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone does not establish whether the share program changed or why.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "c4423e433262eb72623631715dde2b7e0763d026dcd70cec8d4eab36bd3b315b",
+        "content_hash": "bd98559024e86dd2bbeef24f22a0102aa7917e0f058c121f88c699eb944cf1f6",
         "source_urls": [
           "https://www.youtube.com/watch?v=H5nCcgPlWRk"
         ],
@@ -2146,14 +2363,14 @@
           {
             "url": "https://www.youtube.com/watch?v=H5nCcgPlWRk",
             "published_at": "2026-12-21T09:05:53-08:00",
-            "retrieved_at": "2026-12-28T13:20:04Z",
+            "retrieved_at": "2026-12-29T13:44:40Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "b82174f6bb217727d69a405096b16cc27a38ea06c4188645ae1222b06340c7cb",
-      "content_hash": "c4423e433262eb72623631715dde2b7e0763d026dcd70cec8d4eab36bd3b315b",
+      "provenance_hash": "b73f32d62fcbfec06a9035f0779d7a7fb5dee35ff8c0a7cc4cf7cae8f8fe16d2",
+      "content_hash": "bd98559024e86dd2bbeef24f22a0102aa7917e0f058c121f88c699eb944cf1f6",
       "duration": 749
     },
     {
@@ -2164,23 +2381,23 @@
       "url": "https://www.youtube.com/watch?v=8DNdhguTA_E",
       "published_at": "2026-12-20T09:00:38-08:00",
       "first_seen_at": "2026-12-21T13:50:15Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The market-direction discussion could not be assessed from the video.",
-        "text": "The market-direction discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "A question in the title does not identify a benchmark, time period, supporting indicators, or reasons for concluding that market direction changed.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not verify the proposed market trend or its evidence.",
+        "text": "Could not verify the proposed market trend or its evidence.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone does not establish a benchmark, time period, indicators or trend change.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "955cd6a225e83d127faa5870ec9a2bea6190b4fd57ee92de4d89de4fa835e850",
+        "content_hash": "fb4f56070fd88d596da1f059142bd9c6fedce18fd4c5d41fb49eb2a483d21945",
         "source_urls": [
           "https://www.youtube.com/watch?v=8DNdhguTA_E"
         ],
@@ -2188,14 +2405,14 @@
           {
             "url": "https://www.youtube.com/watch?v=8DNdhguTA_E",
             "published_at": "2026-12-20T09:00:38-08:00",
-            "retrieved_at": "2026-12-28T13:20:03Z",
+            "retrieved_at": "2026-12-29T13:44:40Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "c319084fcef7490529978d659b404d180389bfc5b44b7c79f0067919caf46f19",
-      "content_hash": "955cd6a225e83d127faa5870ec9a2bea6190b4fd57ee92de4d89de4fa835e850",
+      "provenance_hash": "7c38b4a81ad9167754039bd1539a327d2eff1ca6a95dd0f18f1cca64e0906bed",
+      "content_hash": "fb4f56070fd88d596da1f059142bd9c6fedce18fd4c5d41fb49eb2a483d21945",
       "duration": 717
     },
     {
@@ -2206,23 +2423,23 @@
       "url": "https://www.youtube.com/watch?v=t2tn88zy0nY",
       "published_at": "2026-12-19T11:00:32-08:00",
       "first_seen_at": "2026-12-20T13:48:51Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "Markets",
         "Company analysis"
       ],
-      "summary": "Official publisher metadata, including the upload date and runtime. The exact caption track yielded no text, and footage was not reviewed.",
+      "summary": "Official publisher metadata, including upload date and runtime. Exact caption track returned no text; footage was not reviewed.",
       "analysis": {
-        "key_takeaway": "The Rocket Lab discussion could not be assessed from the video.",
-        "text": "The Rocket Lab discussion could not be assessed from the video.",
-        "basis": "The exact public Tevis watch page and official channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
-        "rationale": "The title names the company but does not establish the event, business impact, or supporting evidence.",
-        "reviewed_at": "2026-12-28T13:20:57Z",
+        "key_takeaway": "Could not verify what changed at Rocket Lab or why it matters.",
+        "text": "Could not verify what changed at Rocket Lab or why it matters.",
+        "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
+        "rationale": "The title alone does not establish the company event, its significance or supporting evidence.",
+        "reviewed_at": "2026-12-29T13:45:05Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "6247477eb86906300d8c52365019ea4f71bf679878f13949e6857c72c0c7228d",
+        "content_hash": "49639ca742e85b6a8f742a6fdb951367bc14f45bbccae59858302a2143effc28",
         "source_urls": [
           "https://www.youtube.com/watch?v=t2tn88zy0nY"
         ],
@@ -2230,14 +2447,14 @@
           {
             "url": "https://www.youtube.com/watch?v=t2tn88zy0nY",
             "published_at": "2026-12-19T11:00:32-08:00",
-            "retrieved_at": "2026-12-28T13:20:13Z",
+            "retrieved_at": "2026-12-29T13:44:39Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "7131180c674d64caeab344cbb063af8d88e29cb47abb9ac9e66b4c9c0be3f7b2",
-      "content_hash": "6247477eb86906300d8c52365019ea4f71bf679878f13949e6857c72c0c7228d",
+      "provenance_hash": "173cc73944df1dac6e79ec8c59bb78c0cb216fdc001cb51d785cfbfc79a882db",
+      "content_hash": "49639ca742e85b6a8f742a6fdb951367bc14f45bbccae59858302a2143effc28",
       "duration": 727
     },
     {
@@ -2399,62 +2616,62 @@
       "url": "https://www.youtube.com/watch?v=-dz9n1Q3m50",
       "published_at": "2026-12-18T03:14:13Z",
       "first_seen_at": "2026-12-18T13:59:33Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "NBA",
         "Sixers",
         "Highlights"
       ],
-      "summary": "Official Sixers YouTube edit of the Dec. 17 game. Exact captions unavailable; separately linked shorter NBA.com edit is metadata only.",
+      "summary": "Official Sixers YouTube edit of the Dec. 17 game. Exact captions unavailable; separately linked NBA.com recap is a different edit.",
       "analysis": {
-        "text": "Philadelphia 76ers lists this 8:56 YouTube upload on 2026-12-18 UTC. Philadelphia beat Dallas 111–108 on Dec. 17. The team also lists a separate 2:01 NBA.com recap.",
+        "text": "Philadelphia 76ers lists this 8:56 YouTube upload on 2026-12-18 UTC. Philadelphia beat Dallas 111–108 on Dec. 17. The Sixers also list a separate 2:01 NBA.com recap.",
         "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2026-12-28T13:21:31Z",
+        "reviewed_at": "2026-12-29T13:45:56Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=-dz9n1Q3m50",
           "https://www.nba.com/game/dal-vs-phi-0022600382",
           "https://www.nba.com/sixers/videos/philadelphia-76ers-vs-dallas-mavericks-game-highlights-12-17-2026"
         ],
-        "key_takeaway": "Philadelphia beat Dallas 111–108 on Dec. 17. The team also lists a separate 2:01 NBA.com recap.",
+        "key_takeaway": "Philadelphia beat Dallas 111–108 on Dec. 17. The Sixers also list a separate 2:01 NBA.com recap.",
         "worth_reading": "unavailable",
-        "rationale": "The official game page confirms the result. The shorter recap is a separate edit; its timing and captions cannot verify this longer YouTube upload.",
+        "rationale": "The official game page confirms the result. The shorter recap is a separate edit; its captions and timing cannot verify the longer YouTube upload.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "7e9b9c1086f4e0a3a66545b27b85760adaa74c8cdd781fed8e084450b40a20cb",
+        "content_hash": "9319f3503c945969ce4a7b9793a70e7ae9e5a0fc69920ae6a28db4d811084aa5",
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=-dz9n1Q3m50",
             "published_at": "2026-12-18T03:14:13Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
-            "content_hash": "5131c1257b23e9f2634fa4889b468f317a10dfdeb269729b746af9c582823b0a",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": "c8baf55db63036f6933dd047092e2f9704e99244fe4cf760a8aec56c1d89360d",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=-dz9n1Q3m50",
             "published_at": "2026-12-18T03:14:13Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/dal-vs-phi-0022600382",
             "published_at": null,
-            "retrieved_at": "2026-12-28T13:21:30Z",
-            "content_hash": "faf07cdbbec837b9c14686159aaaa650a336618bc8e7fbbecff047e3b9e53967",
+            "retrieved_at": "2026-12-29T13:45:53Z",
+            "content_hash": "940e1a8ea68b00191845162b6d59163babf564d6ec03048ce2662c9313f13cb6",
             "scope": "metadata"
           },
           {
             "url": "https://www.nba.com/sixers/videos/philadelphia-76ers-vs-dallas-mavericks-game-highlights-12-17-2026",
             "published_at": "2026-12-18T02:38:55Z",
-            "retrieved_at": "2026-12-28T13:21:31Z",
-            "content_hash": "98ade0a3dcd75211f51618c7e0fb67ca071688cefb9c934c17c12ef52563a28a",
+            "retrieved_at": "2026-12-29T13:45:56Z",
+            "content_hash": "567a7d263b62dac4229d2a09f5cb3543f78850bb4e7452ed5c5e4879c611961f",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "5131c1257b23e9f2634fa4889b468f317a10dfdeb269729b746af9c582823b0a",
-      "content_hash": "7e9b9c1086f4e0a3a66545b27b85760adaa74c8cdd781fed8e084450b40a20cb",
+      "provenance_hash": "c8baf55db63036f6933dd047092e2f9704e99244fe4cf760a8aec56c1d89360d",
+      "content_hash": "9319f3503c945969ce4a7b9793a70e7ae9e5a0fc69920ae6a28db4d811084aa5",
       "duration": 536
     },
     {
@@ -2507,13 +2724,13 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-12-17T19:54:00Z",
       "first_seen_at": "2026-12-18T13:59:33Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "podcast",
       "topics": [
         "Markets",
         "Finance education"
       ],
-      "summary": "Exact published episode and listing identified. Audio and transcripts were not reviewed.",
+      "summary": "Exact published episode and listing identified. Audio and transcript were not reviewed.",
       "analysis": {
         "key_takeaway": "The December 17 episode was identified; its audio was not reviewed.",
         "text": "The December 17 episode was identified; its audio was not reviewed.",
@@ -2523,7 +2740,7 @@
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "8507ac7bfa43154d1ca9e9e04f016c68bfda0bb95eb5534f2662fb098a2bd769",
+        "content_hash": "71c950f8979de0a794081aabcb14fcfe02770b26730e1f322f1d2fa8bc0730e2",
         "source_urls": [
           "https://thewallstreetskinny.com/podcast/",
           "https://podcasts.apple.com/us/podcast/could-ai-break-crypto-your-guide-to-encryption-quantum/id1680425507?i=1000808095248"
@@ -2554,7 +2771,7 @@
       },
       "provenance_hash": "311d23c1de823e1686b41a340d76efa9a247110431b92e42602391c87bdf2ee4",
       "duration": 2408,
-      "content_hash": "8507ac7bfa43154d1ca9e9e04f016c68bfda0bb95eb5534f2662fb098a2bd769"
+      "content_hash": "71c950f8979de0a794081aabcb14fcfe02770b26730e1f322f1d2fa8bc0730e2"
     },
     {
       "id": "wall-ca00e90fca5d65ed644f82b9",
@@ -2606,54 +2823,54 @@
       "url": "https://www.youtube.com/watch?v=EAclChEI9ZY",
       "published_at": "2026-12-17T04:52:40Z",
       "first_seen_at": "2026-12-17T13:38:22Z",
-      "updated_at": "2026-12-28T13:26:56Z",
+      "updated_at": "2026-12-29T13:48:42Z",
       "format": "video",
       "topics": [
         "NBA",
         "Knicks",
         "Highlights"
       ],
-      "summary": "Official Knicks upload with a conflicting game date in its description. Footage and the exact game shown were not verified.",
+      "summary": "Official Knicks upload with conflicting game date in its description. Footage and exact game shown were not verified.",
       "analysis": {
         "text": "New York Knicks lists this 6:57 YouTube upload on 2026-12-17 UTC. The NBA records New York’s 114–113 win in New Orleans on Dec. 16. The team YouTube description gives Dec. 10.",
         "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2026-12-28T13:21:29Z",
+        "reviewed_at": "2026-12-29T13:45:51Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=EAclChEI9ZY",
           "https://www.nba.com/game/nyk-vs-nop-0022600377"
         ],
         "key_takeaway": "The NBA records New York’s 114–113 win in New Orleans on Dec. 16. The team YouTube description gives Dec. 10.",
         "worth_reading": "unavailable",
-        "rationale": "Use the NBA game page for the result and date. The conflicting description and inaccessible captions prevent assessment of this exact edit.",
+        "rationale": "Use the official NBA game page for the result and date. The conflicting description and inaccessible captions prevent assessment of this exact cut.",
         "scope": "metadata",
         "confidence": "low",
-        "content_hash": "6a37a97df4fd25f48241dac176282d357d59befbcde54e97a3affdc1ac1abc2b",
+        "content_hash": "cedb914af6bba10149052fe9fbc8654b56c7e32e5006416b695c229a82cac19f",
         "evidence": [
           {
             "url": "https://www.youtube.com/watch?v=EAclChEI9ZY",
             "published_at": "2026-12-17T04:52:40Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
-            "content_hash": "3bc116a4a6c639239ee1e0a91c832c4f764982bf09af4a6ddfd7a21c05878e65",
+            "retrieved_at": "2026-12-29T13:45:49Z",
+            "content_hash": "ce80e8fd9c94b2830f9e228a7b9363568c18001044209c2bff2d55dece4e452b",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=EAclChEI9ZY",
             "published_at": "2026-12-17T04:52:40Z",
-            "retrieved_at": "2026-12-28T13:21:28Z",
+            "retrieved_at": "2026-12-29T13:45:49Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/nyk-vs-nop-0022600377",
             "published_at": null,
-            "retrieved_at": "2026-12-28T13:21:29Z",
-            "content_hash": "842977123786cd112247262c2dc695014392bbc56d7b93abe1ee5ce451355782",
+            "retrieved_at": "2026-12-29T13:45:51Z",
+            "content_hash": "6cea147d13beb0361bb165e80782122a3a2e7f7c29be62f424b546256e17f766",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "3bc116a4a6c639239ee1e0a91c832c4f764982bf09af4a6ddfd7a21c05878e65",
-      "content_hash": "6a37a97df4fd25f48241dac176282d357d59befbcde54e97a3affdc1ac1abc2b",
+      "provenance_hash": "ce80e8fd9c94b2830f9e228a7b9363568c18001044209c2bff2d55dece4e452b",
+      "content_hash": "cedb914af6bba10149052fe9fbc8654b56c7e32e5006416b695c229a82cac19f",
       "duration": 417
     },
     {
@@ -2750,54 +2967,6 @@
       "duration": 819
     },
     {
-      "id": "wall-4dfa5019c208d4c2a96a63d2",
-      "section": "sports",
-      "source_id": "f1-official",
-      "title": "Red Bull names Verstappen’s 2027 race engineer as Lambiase heads to McLaren",
-      "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-      "published_at": "2026-12-15T16:09:51.181Z",
-      "first_seen_at": "2026-12-16T13:54:23Z",
-      "updated_at": "2026-12-16T13:59:37Z",
-      "format": "article",
-      "topics": [
-        "F1"
-      ],
-      "summary": "Red Bull announced the 2027 race-engineering change and confirmed Tom McCullough as Head of Racing. McLaren’s hiring was already known; the July start is the new development.",
-      "analysis": {
-        "key_takeaway": "Red Bull named Tom Hart as Max Verstappen’s 2027 race engineer. Gianpiero Lambiase starts at McLaren on July 1, 2027, earlier than his previously expected 2028 move.",
-        "text": "Red Bull named Tom Hart as Max Verstappen’s 2027 race engineer. Gianpiero Lambiase starts at McLaren on July 1, 2027, earlier than his previously expected 2028 move.",
-        "basis": "Read the exact official Formula 1 article and two teams’ published statements; the two bound sources show the change in role and timing.",
-        "rationale": "The January handover and July move update a known 2028 plan; there is no evidence yet about effect on race execution.",
-        "reviewed_at": "2026-12-16T13:59:37.429477+00:00",
-        "scope": "full_text",
-        "confidence": "high",
-        "worth_reading": "skim",
-        "content_hash": "533f6815fb3daeefa5f96144dd00f452dce3ebb3f12157bee310abc026d9ef97",
-        "source_urls": [
-          "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-          "https://www.redbullracing.com/int-en/oracle-red-bull-racing-new-racing-structure-2027"
-        ],
-        "evidence": [
-          {
-            "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-            "published_at": "2026-12-15T16:09:51.181Z",
-            "retrieved_at": "2026-12-16T13:54:12Z",
-            "content_hash": "e1a335f400eed028c15f56ba7ebdac16bd50d67afaf4bc0f3ae9fd4d1faf7f2e",
-            "scope": "full_text"
-          },
-          {
-            "url": "https://www.redbullracing.com/int-en/oracle-red-bull-racing-new-racing-structure-2027",
-            "published_at": "2026-12-15T16:10:48Z",
-            "retrieved_at": "2026-12-16T13:54:13Z",
-            "content_hash": "57fe865e1b5c144d4a2cbabf0b51367b548c5ae3f9e8417867832492b42c3d00",
-            "scope": "full_text"
-          }
-        ]
-      },
-      "provenance_hash": "e1a335f400eed028c15f56ba7ebdac16bd50d67afaf4bc0f3ae9fd4d1faf7f2e",
-      "content_hash": "533f6815fb3daeefa5f96144dd00f452dce3ebb3f12157bee310abc026d9ef97"
-    },
-    {
       "id": "wall-d3498eac301577eda202cef7",
       "section": "markets",
       "source_id": "tevis-investing",
@@ -2838,144 +3007,6 @@
       "provenance_hash": "e7b861dc646a441ff2687678731b5234741cc5ddd26a48090c3569a361d4fdb7",
       "content_hash": "2459160ba09d6a98927745a407da5518f08c1a2a592c05a7f68330cfdaea34e3",
       "duration": 742
-    },
-    {
-      "id": "wall-195066f5a0172c9048da705c",
-      "source_id": "knicks-highlights",
-      "section": "sports",
-      "format": "video",
-      "url": "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-houston-rockets-dec-14-2026",
-      "title": "Full Game Highlights: New York Knicks vs. Houston Rockets | Dec. 14, 2026",
-      "published_at": "2026-12-15T04:10:26Z",
-      "first_seen_at": "2026-12-15T13:28:00Z",
-      "updated_at": "2026-12-15T13:28:00Z",
-      "topics": [
-        "NBA",
-        "Knicks",
-        "Highlights"
-      ],
-      "summary": "Official New York Knicks team edit of the Dec. 14 Eastern game, filed under Knicks coverage. Captions consulted; no video footage reviewed.",
-      "analysis": {
-        "key_takeaway": "The Knicks’ cut features Landry Shamet hitting from outside, Karl-Anthony Towns finding OG Anunoby for a dunk, and Jalen Brunson making a late three.",
-        "text": "The Knicks’ cut features Landry Shamet hitting from outside, Karl-Anthony Towns finding OG Anunoby for a dunk, and Jalen Brunson making a late three.",
-        "basis": "Official Knicks video page confirms the title, duration and upload date. The league game record and play-by-play confirm the Dec. 14 matchup and New York’s 113–107 win. This hash covers page metadata; the publisher-linked English captions were reviewed separately, not footage. Publisher-linked English captions came from the NBA’s separate official media CDN, not an independent transcript. Third-party transcript; not verified against video footage. The timed notes are based only on selected calls, not a full-video assessment.",
-        "rationale": "Skim for how New York got scoring from its bench and closed out the game. Inexact names in the linked English captions were checked against league play-by-play; footage was not viewed.",
-        "reviewed_at": "2026-12-15T13:28:00.443293+00:00",
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "content_hash": "a5bdfe558745dd21a54dca6f0013eb1108b18465d023a307853cbec2d59b9b76",
-        "source_urls": [
-          "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-houston-rockets-dec-14-2026",
-          "https://cdn.nba.com/videos/teams/wordpress/media/sites/knicks/f6ec86e4-b05b-4614-9757-25f97389f6a8_eng.vtt"
-        ],
-        "video_citations": [
-          {
-            "start_seconds": 36,
-            "end_seconds": 52,
-            "note": "The broadcast calls two Landry Shamet threes early in the cut; play-by-play records two first-quarter makes."
-          },
-          {
-            "start_seconds": 206,
-            "end_seconds": 215,
-            "note": "The call describes Karl-Anthony Towns passing inside for an OG Anunoby dunk; the league credits Towns with the fourth-quarter assist."
-          },
-          {
-            "start_seconds": 241,
-            "end_seconds": 251,
-            "note": "The broadcast calls a late Jalen Brunson three set up by Karl-Anthony Towns; play-by-play records the make with 2:26 left."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-houston-rockets-dec-14-2026",
-            "published_at": "2026-12-15T04:10:26Z",
-            "retrieved_at": "2026-12-15T13:25:22Z",
-            "scope": "metadata",
-            "content_hash": "e243eb02340abf66c287c1fa9c4f60a3e3ecdad6d561e59ad0e006741974f1b3"
-          },
-          {
-            "url": "https://cdn.nba.com/videos/teams/wordpress/media/sites/knicks/f6ec86e4-b05b-4614-9757-25f97389f6a8_eng.vtt",
-            "published_at": null,
-            "retrieved_at": "2026-12-15T13:25:22Z",
-            "scope": "partial_transcript",
-            "content_hash": "b542c8723ba1d006673051b20c7970ec32a13a8ba2f006487a1f117f51923a65",
-            "video_url": "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-houston-rockets-dec-14-2026"
-          }
-        ]
-      },
-      "duration": 251,
-      "provenance_hash": "e243eb02340abf66c287c1fa9c4f60a3e3ecdad6d561e59ad0e006741974f1b3",
-      "content_hash": "a5bdfe558745dd21a54dca6f0013eb1108b18465d023a307853cbec2d59b9b76"
-    },
-    {
-      "id": "wall-7388b5a09f7b7918fe564986",
-      "source_id": "sixers-highlights",
-      "section": "sports",
-      "format": "video",
-      "url": "https://www.nba.com/sixers/videos/orlando-magic-vs-philadelphia-76ers-game-highlights-12-14-2026",
-      "title": "Orlando Magic vs. Philadelphia 76ers - Game Highlights 12/14/2026",
-      "published_at": "2026-12-15T02:36:23Z",
-      "first_seen_at": "2026-12-15T13:28:00Z",
-      "updated_at": "2026-12-15T13:28:00Z",
-      "topics": [
-        "NBA",
-        "Sixers",
-        "Highlights"
-      ],
-      "summary": "Official Philadelphia team edit of the Dec. 14 Eastern game. Captions consulted; no video footage reviewed.",
-      "analysis": {
-        "key_takeaway": "The Sixers’ short cut includes Joel Embiid scoring after a VJ Edgecombe pass and Tyrese Maxey making a three; the league confirms Orlando won 133–101.",
-        "text": "The Sixers’ short cut includes Joel Embiid scoring after a VJ Edgecombe pass and Tyrese Maxey making a three; the league confirms Orlando won 133–101.",
-        "basis": "Official Sixers video page confirms the title, duration and upload date. The league game record and play-by-play confirm the Dec. 14 matchup and Orlando’s 133–101 win. This hash covers page metadata; the publisher-linked English captions were reviewed separately, not footage. Publisher-linked English captions came from the NBA’s separate official media CDN, not an independent transcript. Third-party transcript; not verified against video footage. The timed notes are based only on selected calls, not a full-video assessment.",
-        "rationale": "Skim for a two-minute recap and a few Philadelphia baskets despite the loss. The linked English captions have transcription errors, so player names and the result were checked against league play-by-play. Footage was not viewed.",
-        "reviewed_at": "2026-12-15T13:28:00.443231+00:00",
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "content_hash": "941cbd7a417961d9ff05dec49bb6879d11d6a140d2e1637acac86c1e887e2f43",
-        "source_urls": [
-          "https://www.nba.com/sixers/videos/orlando-magic-vs-philadelphia-76ers-game-highlights-12-14-2026",
-          "https://cdn.nba.com/videos/teams/wsc-feed/media/team/sixers/2026/12/14/0022600357/82248FBAEC8F69D25C12F32D044F9760057545CF_eng.vtt"
-        ],
-        "video_citations": [
-          {
-            "start_seconds": 44,
-            "end_seconds": 50,
-            "note": "The call describes VJ Edgecombe finding Joel Embiid for a turnaround; league play-by-play records a second-quarter hook shot from that pair."
-          },
-          {
-            "start_seconds": 55,
-            "end_seconds": 67,
-            "note": "The announcers call a Tyrese Maxey three; league play-by-play confirms his third-quarter make."
-          },
-          {
-            "start_seconds": 92,
-            "end_seconds": 101,
-            "note": "The announcers give Orlando’s 133–101 final, matching the official game result."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.nba.com/sixers/videos/orlando-magic-vs-philadelphia-76ers-game-highlights-12-14-2026",
-            "published_at": "2026-12-15T02:36:23Z",
-            "retrieved_at": "2026-12-15T13:25:22Z",
-            "scope": "metadata",
-            "content_hash": "3930eddee4386d3a99dbc9a2b2930521dc0e0f68bea9d19e17b8ff6d728b0d2d"
-          },
-          {
-            "url": "https://cdn.nba.com/videos/teams/wsc-feed/media/team/sixers/2026/12/14/0022600357/82248FBAEC8F69D25C12F32D044F9760057545CF_eng.vtt",
-            "published_at": null,
-            "retrieved_at": "2026-12-15T13:25:22Z",
-            "scope": "partial_transcript",
-            "content_hash": "7537b630ad05c4549b3f10da95596f60040e449cea9e29ee6197e8f275c5509d",
-            "video_url": "https://www.nba.com/sixers/videos/orlando-magic-vs-philadelphia-76ers-game-highlights-12-14-2026"
-          }
-        ]
-      },
-      "duration": 121,
-      "provenance_hash": "3930eddee4386d3a99dbc9a2b2930521dc0e0f68bea9d19e17b8ff6d728b0d2d",
-      "content_hash": "941cbd7a417961d9ff05dec49bb6879d11d6a140d2e1637acac86c1e887e2f43"
     },
     {
       "id": "wall-73e115c69a90854e42a7c0ba",
@@ -3263,71 +3294,6 @@
       "provenance_hash": "df31529b9d6eb903e012ebdf3922f78968a77897eeeccff89b382503e9e7ee56",
       "duration": "9:39",
       "content_hash": "ed00aee7491ce4e6a014e71fbd70064be7591f13b8a90ec1f6bf85d021a3736a"
-    },
-    {
-      "id": "wall-4c5d7f3f8fdc0b74e2bd8659",
-      "section": "markets",
-      "source_id": "tevis-investing",
-      "title": "FIVE STOCKS I'm BUYING NOW (DEC. 2026)",
-      "url": "https://www.youtube.com/watch?v=QpywrH6bq90",
-      "published_at": "2026-12-01T18:54:35Z",
-      "first_seen_at": "2026-12-02T13:22:35Z",
-      "updated_at": "2026-12-02T13:22:35Z",
-      "format": "video",
-      "topics": [
-        "Markets",
-        "Company analysis"
-      ],
-      "summary": "Public channel video listing. The review below states what could be accessed; footage is not automatically analyzed.",
-      "analysis": {
-        "text": "The sampled passages introduce the creator’s own buying thesis, discuss possible reversal of merger enthusiasm and illustrate how a smaller share count can lift EPS at unchanged net income. The five company theses and current prices were not reviewed or verified.",
-        "key_takeaway": "Separate a creator’s catalyst-driven buying thesis from operating improvement. The sampled merger-risk and buyback passages show why deal completion and share-count effects need separate scrutiny.",
-        "rationale": "Skim the specific caveats, not as a recommendation to copy the creator’s positions. Only five segments were read, so no verdict is made on the five-stock selection or its valuations.",
-        "worth_reading": "skim",
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "video_citations": [
-          {
-            "start_seconds": 0,
-            "end_seconds": 16,
-            "note": "Tevis frames December/January opportunities and discloses his own positions. This is creator opinion, not a recommendation or disclosure of the user’s holdings."
-          },
-          {
-            "start_seconds": 404,
-            "end_seconds": 413,
-            "note": "A sampled caveat warns that merger enthusiasm could reverse if a transaction fails. The surrounding transaction and its terms were not reviewed."
-          },
-          {
-            "start_seconds": 792,
-            "end_seconds": 808,
-            "note": "The example separates EPS growth caused by a smaller share count from net-income growth. Actual repurchases, valuations and future earnings were not verified."
-          }
-        ],
-        "basis": "Partial English auto-caption review using the exact original YouTube transcript control. Five of 113 available segments: 0:00–0:16, 6:44–6:53 and 13:12–13:28 of 14:35. One hundred eight segments were not read. Creator positions are not user holdings or financial advice. No footage or audio reviewed. Auto-captions misrender names and terminology. Raw transcript text was not retained; hashes cover the selected text only. Creator claims are attributed, not independently verified research.",
-        "reviewed_at": "2026-12-02T13:29:05.316993+00:00",
-        "source_urls": [
-          "https://www.youtube.com/watch?v=QpywrH6bq90"
-        ],
-        "content_hash": "c15a37990e3b61430e12d2c2de3171b28f80401848f3fd6c56116b392c13fd01",
-        "evidence": [
-          {
-            "url": "https://www.youtube.com/watch?v=QpywrH6bq90",
-            "published_at": "2026-12-01T18:54:35Z",
-            "retrieved_at": "2026-12-02T13:25:14.791Z",
-            "content_hash": "20044316ecd4eb15e78964ad71a938fff9aa234536e236435f0ca1ee893cab5f",
-            "scope": "partial_transcript"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=QpywrH6bq90",
-            "published_at": "2026-12-01T18:54:35Z",
-            "retrieved_at": "2026-12-02T13:25:13.218Z",
-            "content_hash": "61f10d1db8ce6c50bb1d95fa3520e442a6fe2117a96c2fb76d5040970f6f2059",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "988c616afc3eac18605c56eadb74ae6f2fbbab2f0f2b8a06653d5fd55b177e96",
-      "content_hash": "c15a37990e3b61430e12d2c2de3171b28f80401848f3fd6c56116b392c13fd01"
     },
     {
       "id": "wall-579b8f626bbb677e4430ca61",

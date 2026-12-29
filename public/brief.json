@@ -1,13 +1,221 @@
 {
-  "reviewed_at": "2026-12-28T13:26:08.323566+00:00",
-  "headline": "Unpaid AI infrastructure advance removes a supplier order; new chip-policy and optical capacity developments",
+  "reviewed_at": "2026-12-29T13:47:13.536380+00:00",
+  "headline": "TeraWulf’s project financing closes; Munters gains multi-year cooling orders",
   "bullets": [
-    "Centiel removes a previously announced order after a missed advance; 2027 guidance unchanged.",
-    "The President states he will allow the chip bill to proceed without signing; enactment and rules remain unverified.",
-    "Suzhou reports a dedicated optical foundry line milestone, not validated commercial volume."
+    "Raylan notes actually issued; construction, delivery and rent remain distinct.",
+    "Munters records large cooling-equipment orders due in 2028–29; actual cash and margins remain to be tested.",
+    "TKH and Prysmian proposed fiber-asset sale covered with original pre-prior-edition publication date."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "terawulf-raylan-secured-notes-pricing-20261216",
+      "source_id": "terawulf-raylan-closing-sec-8k-20261228",
+      "source_name": "TeraWulf · Dec. 28 issuer-hosted SEC Form 8-K",
+      "source_role": "primary",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
+      "reviewed_at": "2026-12-29T13:47:13.536149+00:00",
+      "published_at": "2026-12-28T21:49:19Z",
+      "event_date": "2026-12-28",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "TeraWulf closes its $5.25 billion Kentucky data-center notes",
+      "rank": 99,
+      "entities": [
+        "TeraWulf",
+        "Raylan Finance",
+        "Anthropic"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Dec. 28 Form 8-K confirms completed issuance of $5.25B face amount of 10.25% senior secured project notes at 97.5% of face. Issue-price gross is $5.11875B before fees, not net freely deployable cash.",
+      "summary": "Existing TeraWulf capital funded the equity portion at closing, including earlier investment. First contractual coupon is June 15, 2027; building-attributable principal amortization waits until each building completes. Funds intended for construction of the Kentucky campus under 20-year leases.",
+      "implication": "An announced financing became an actual closed offering. The funding stage advances, but high carrying cost, delivery timing and customer acceptance still determine commercial cash flow.",
+      "counterevidence": "Prior 8-K assigns 8.5625 percentage points of coupon cost to TeraWulf and 1.6875 to Anthropic (not paid cash). Parent guarantees completion and certain credit-support-provider payments if available funds insufficient; not the project notes themselves. No inference that rents or new IT capacity started.",
+      "confirms": "Verify project spending, achieved construction and power/acceptance milestones, actual tenant payments, interest cost, liquidity and note debt service.",
+      "refutes": "Cost overruns, delay or funding shortfall may call on separate parent support and defer contracted rent, despite closed note issuance.",
+      "uncertainty": "No independently confirmed net proceeds, project rent receipt, operational IT delivery or payment under tenant interest-sharing and support arrangements. Face value and issue-price gross differ.",
+      "report_period": "Dec. 28 actual 8-K accepted Dec. 28 21:49:19Z. Prior Dec.16 pricing/interest sharing grouped under same stable ID.",
+      "highlights": [
+        {
+          "title": "Actual closing",
+          "observation": "Face amount $5.25B at 97.5 issue price. Gross price multiplication $5.11875B before any discount/expense beyond issue price.",
+          "implication": "Closing is a distinct funding milestone, not construction complete.",
+          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
+          "source_date": "2026-12-28",
+          "claim_type": "Issuer 8-K."
+        },
+        {
+          "title": "Debt service and contingent parent support",
+          "observation": "First coupon June 15, 2027; specified building amortization after completion. Parent completion and payment guarantees not note guarantee.",
+          "implication": "Timing and costs matter before rent collection; distinguish different guarantees.",
+          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
+          "source_date": "2026-12-28",
+          "claim_type": "Issuer 8-K terms."
+        },
+        {
+          "title": "Interest split previously agreed",
+          "observation": "Prior 8-K allocates 8.5625 and 1.6875 percentage points of coupon cost to TeraWulf and Anthropic.",
+          "implication": "No evidence that tenant paid cash or lease commenced.",
+          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm",
+          "source_date": "2026-12-16",
+          "claim_type": "Prior Dec.16 issuer 8-K."
+        },
+        {
+          "title": "Actual known-at time",
+          "observation": "SEC submissions metadata records Dec.28 21:49:19Z acceptance.",
+          "implication": "After prior edition, not duplicate announcement.",
+          "source_url": "https://data.sec.gov/submissions/CIK0001083301.json",
+          "source_date": "2026-12-28",
+          "claim_type": "SEC metadata."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "An announced financing became an actual closed offering. The funding stage advances, but high carrying cost, delivery timing and customer acceptance still determine commercial cash flow.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The actual closing is distinct from earlier pricing and gives a clear transition in financing stage without assuming delivered capacity, customer cash or parent guarantee of notes.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-29T13:47:13.536149+00:00",
+        "content_hash": "3927d974b4ccf0d88058b120cd0f50f39774fe9e2c5cbb924a61cfc4ed5a3446"
+      }
+    },
+    {
+      "id": "munters-cooling-colocation-record-orders-20261228",
+      "source_id": "munters-q4-record-cooling-orders-20261228",
+      "source_name": "Munters · Dec. 28 regulated order announcement",
+      "source_role": "primary",
+      "url": "https://www.munters.com/en-in/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
+      "reviewed_at": "2026-12-29T13:47:13.536293+00:00",
+      "published_at": "2026-12-28T16:20:00Z",
+      "event_date": "2026-12-28",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Munters books SEK 4.7 billion of cooling-equipment orders for 2028–29",
+      "rank": 97,
+      "entities": [
+        "Munters",
+        "Data Center Technologies"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Munters’ Dec.28 disclosure reports SEK4.7B of Q4 equipment order intake from one U.S. colocation customer. Production planned in Texas and Virginia; deliveries expected from Q1 2028 to Q2 2029 across multiple sites.",
+      "summary": "The scope includes chilled-water air handlers, coolant-distribution units and chillers. Size is about 80% of the DCT segment’s reported 2025 full-year SEK5.906B net sales, but this order spans future deliveries and is not current-year revenue.",
+      "implication": "The order signals concentration and scale in cooling demand and potential supplier backlog. Payment, manufacturing ramp and delivery schedules govern whether incremental orders become profitable cash.",
+      "counterevidence": "Q3 2026 DCT adjusted EBITA margin fell to 9.7% from 19.5% a year earlier; Jan–Sep 11.7% vs 21.1%. Issuer cited product mix, components and ramp inefficiency, and group operating cash was negative in Q3 partly from DCT inventories. Large orders are not proven profit or cash.",
+      "confirms": "Check deposits, cancellation and order conversion, supplier component availability, actual deliveries, DCT margins and operating cash over the contracted windows.",
+      "refutes": "Payment or timing delays, cost inflation or further margin compression could limit cash returns from the order intake.",
+      "uncertainty": "Customer identity, deposit receipt, price margins and final delivery quantities not disclosed. This is order value, not collected cash, recognized sales or guaranteed earnings.",
+      "report_period": "Dec. 28 original regulated release 17:20 CET; Q3 October 23 report used as historical execution context.",
+      "highlights": [
+        {
+          "title": "Large future delivery order",
+          "observation": "SEK4.7B Q4 bookings from one colocation customer; expected 2028–29 deliveries.",
+          "implication": "Recognize future order backlog, not annual sales.",
+          "source_url": "https://www.munters.com/en-in/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
+          "source_date": "2026-12-28",
+          "claim_type": "Issuer release."
+        },
+        {
+          "title": "Scale against prior-year sales",
+          "observation": "DCT 2025 net sales SEK5.906B; order size about 80% of that prior annual figure.",
+          "implication": "Do not treat multi-year order value as one-year revenue.",
+          "source_url": "https://www.munters.com/globalassets/story-page-import-images/munters-delarsrapport-jan-sep-2026.pdf?download=true&v=639283302450000000#page=8",
+          "source_date": "2026-10-23",
+          "claim_type": "Original Q3 report p.8."
+        },
+        {
+          "title": "Profitability lagged",
+          "observation": "Q3 adjusted EBITA margin 9.7% vs 19.5%; nine-month 11.7% vs 21.1%.",
+          "implication": "Actual margin compression is contrary evidence to equating orders with profit.",
+          "source_url": "https://www.munters.com/globalassets/story-page-import-images/munters-delarsrapport-jan-sep-2026.pdf?download=true&v=639283302450000000#page=8",
+          "source_date": "2026-10-23",
+          "claim_type": "Issuer segment report."
+        },
+        {
+          "title": "Cash and ramp still matter",
+          "observation": "Issuer Q3 explained negative group operating cash partly by DCT inventory, mitigated by advances.",
+          "implication": "Monitor actual advances and shipment-related collections.",
+          "source_url": "https://www.munters.com/nb-no/news-media/press-releases/2026/significant-order-growth-as-operational-improvements-progress/",
+          "source_date": "2026-10-23",
+          "claim_type": "Issuer Q3 release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "The order signals concentration and scale in cooling demand and potential supplier backlog. Payment, manufacturing ramp and delivery schedules govern whether incremental orders become profitable cash.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Order scale is meaningful, but delivery dates and observed margin decline provide direct counterevidence to immediate realized profitability.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-29T13:47:13.536293+00:00",
+        "content_hash": "c99bf2f2f2fb5dc7ca475143299241ec210463534e706e3e4218d0bd48307360"
+      }
+    },
+    {
+      "id": "tkh-prysmian-optical-activities-proposed-acquisition-20261228",
+      "source_id": "tkh-prysmian-optical-divestment-20261228",
+      "source_name": "TKH · proposed optical fiber division sale",
+      "source_role": "primary",
+      "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+      "reviewed_at": "2026-12-29T13:47:13.536319+00:00",
+      "published_at": "2026-12-28T05:40:51Z",
+      "event_date": "2026-12-28",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Prysmian agrees proposed €225 million optical-fiber asset acquisition from TKH",
+      "rank": 86,
+      "entities": [
+        "Prysmian",
+        "TKH Group",
+        "TKF Telecom"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "TKH and Prysmian report agreement to transfer TKF Telecom’s single-mode fiber manufacturing in China and cable operations in Poland at €225M enterprise value, with customary approvals and employee consultation.",
+      "summary": "Seller estimates 2026 turnover €126M and adjusted EBITDA €33M, corresponding to about 6.8× estimated adjusted EBITDA enterprise multiple. Buyer intends to use balance-sheet cash; seller expects just over €200M in proceeds, not received.",
+      "implication": "Proposed asset consolidation could increase Prysmian’s existing optical-fiber operating scale, but it does not build new qualified capacity or confirm new hyperscaler orders.",
+      "counterevidence": "Final price depends on closing, debt/cash and normalized working capital; expected H1 2027 closure is conditional. No verified completed purchase, new output, qualified customer wins or incremental cash.",
+      "confirms": "Watch regulatory/employee consultation, actual close and net proceeds, transferred asset utilization and customer contracts, margins and cash.",
+      "refutes": "Regulatory delay, repricing, lower utilization or failure to convert scale into paid sales could reduce actual impact.",
+      "uncertainty": "Seller figures are 2026 estimates and final price/proceeds are conditional. First covered now; dated seller release before previous edition, not a new overnight acquisition.",
+      "report_period": "Dec. 28 seller 05:40:51Z original time (first covered here), same-day buyer release.",
+      "highlights": [
+        {
+          "title": "Conditional acquisition terms",
+          "observation": "€225M EV for China single-mode fiber and Poland cable assets; €126M estimated sales and €33M adjusted EBITDA.",
+          "implication": "Scale transfer, not delivered new capacity.",
+          "source_url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+          "source_date": "2026-12-28",
+          "claim_type": "Seller release."
+        },
+        {
+          "title": "Final price and closing conditions",
+          "observation": "All-cash intended from buyer’s balance sheet; final cash/debt and working-capital adjustments, expected first-half 2027 close.",
+          "implication": "No confirmed cash receipt or newly signed customer order.",
+          "source_url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf#page=1",
+          "source_date": "2026-12-28",
+          "claim_type": "Buyer price-sensitive release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Proposed asset consolidation could increase Prysmian’s existing optical-fiber operating scale, but it does not build new qualified capacity or confirm new hyperscaler orders.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Two issuer originals establish proposed asset transfer, not orders, operating expansion or cash settlement; original publication predates prior edition.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-29T13:47:13.536319+00:00",
+        "content_hash": "46fe5e74216dcd2e86a23c1cf5ca62d58190e6be24b959ca97d6278ae98eac3c"
+      }
+    },
     {
       "id": "centiel-europe-ai-ups-backlog-removal-20261228",
       "source_id": "centiel-europe-ups-order-non-effective-20261228",
@@ -505,73 +713,6 @@
       }
     },
     {
-      "id": "new-york-responsible-data-center-law-20261223",
-      "source_id": "ny-a11560-signed-chapter595-20261223",
-      "source_name": "New York State Assembly · A11560 enacted text and action record",
-      "source_role": "primary",
-      "url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
-      "reviewed_at": "2026-12-25T13:53:48.232224+00:00",
-      "published_at": "2026-12-23",
-      "event_date": "2026-12-23",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "New York signs a large-data-center permit moratorium into law",
-      "rank": 99,
-      "entities": [
-        "New York State Legislature",
-        "New York Public Service Commission",
-        "New York Department of Environmental Conservation"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "A11560 was signed Dec. 23 as Chapter 595. The signed text pauses specified department approvals for one year for covered data centers with at least 20 MW peak demand and includes explicit exceptions.",
-      "summary": "Existing permit modifications or renewals and facilities where construction already started are excluded from the permit pause. The statute calls for public hearings and utility cost-allocation measures.",
-      "implication": "Developers must account for legal and utility-rate constraints before equating prospective MW with projects able to start. The restriction is not a halt to every operating or already-started site.",
-      "counterevidence": "The Governor’s Dec. 24 account describes a negotiated amendment package including a 36 MW framework and pause through end-2027. That announcement does not substitute for evidence of the chapter amendments being enacted.",
-      "confirms": "Track final chapter amendment text, agency permit rules and site-specific applicability; then verify project delivery dates and cost changes.",
-      "refutes": "Actual exemptions or modified statutory thresholds could change the impact on particular projects.",
-      "uncertainty": "No project-specific permit denial, cancelled construction or current capacity reduction was established. Negotiated provisions may change.",
-      "report_period": "Signed Dec. 23; Governor public explanation Dec. 24. Original signed statute and agreed future chapter amendments separate.",
-      "highlights": [
-        {
-          "title": "Actual enacted action",
-          "observation": "Assembly action record records Chapter 595 signing and approval memo 110. Signed section defines 20 MW threshold and a one-year specified permit pause.",
-          "implication": "Treat statutory requirements as separate from planned changes.",
-          "source_url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
-          "source_date": "2026-12-23",
-          "claim_type": "Official bill text and action."
-        },
-        {
-          "title": "Exceptions matter",
-          "observation": "The pause excludes specified prior permit modifications or renewals and construction commenced by the effective date.",
-          "implication": "Do not infer cancellation of existing projects without individual case evidence.",
-          "source_url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
-          "source_date": "2026-12-23",
-          "claim_type": "Signed §31-0103."
-        },
-        {
-          "title": "Negotiated amendment, not verified enacted revision",
-          "observation": "Governor describes a changed framework and extending the pause through end-2027.",
-          "implication": "Watch actual chapter amendment and tariff implementation, not only the press release.",
-          "source_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
-          "source_date": "2026-12-24",
-          "claim_type": "Governor Dec. 24 statement."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Developers must account for legal and utility-rate constraints before equating prospective MW with projects able to start. The restriction is not a halt to every operating or already-started site.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The actual signed Assembly action/text is distinguished from the Governor’s announcement of negotiated chapter revisions.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-25T13:53:48.232224+00:00",
-        "content_hash": "ffee35a1a742b44191ca1ba07cf5707705f87e81538aa2eed8ec8461a11da719"
-      }
-    },
-    {
       "id": "duos-axe-replacement-order-20261223",
       "source_id": "duos-axe-columbus-replacement-issuer-20261223",
       "source_name": "Duos Technologies · Columbus amended service order",
@@ -901,292 +1042,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-24T13:28:39.663249+00:00",
         "content_hash": "aad625320a2aeeeae6abab5d4f7b765b42c0136c9a8ad5a99cb2a4e06bd95681"
-      }
-    },
-    {
-      "id": "pjm-capacity-auction-reserve-gap-2029-2030-20261222",
-      "source_id": "pjm-2029-30-bra-20261222",
-      "source_name": "PJM · official 2029/2030 Base Residual Auction report",
-      "source_role": "primary",
-      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
-      "reviewed_at": "2026-12-24T13:28:39.663277+00:00",
-      "published_at": "2026-12-22",
-      "event_date": "2026-12-22",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "PJM’s 2029/30 reserve gap more than doubles despite cap-price bids",
-      "rank": 95,
-      "entities": [
-        "PJM",
-        "FERC",
-        "Vistra",
-        "Constellation Energy"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "PJM’s Dec. 22 auction report shows a 16,313 MW shortfall against future reliability requirements, up from 6,831 MW last auction. 131,466 MW of unforced capacity cleared at $337.83 per MW-day, the approved cap.",
-      "summary": "The projected overall reserve margin was 8.0% versus a 20.4% target. Higher forecast demand, fewer offers and winter accreditation contributed. Clearing awards for June 2029 to May 2030 are not energy delivered today.",
-      "implication": "PJM expects normal demand met but has a thinner projected reserve cushion. Suppliers’ awards shift gross contracted capacity receipts differently; the result is not a near-term retail bill or an immediate blackout.",
-      "counterevidence": "Vistra’s auction-only comparison mixes price and awarded volume and does not identify specific assets or organic gains. Constellation’s nuclear capacity revenue interacts with production tax credits.",
-      "confirms": "Watch formal FERC action on the proposed March backstop and actual additional supply commitments, then whether reserve forecasts improve.",
-      "refutes": "Additional reserves, lower realized demand or demand response could narrow the gap before delivery. No effect on current bills follows mechanically.",
-      "uncertainty": "Realized reserve margin and consumer costs are not known; gross supplier comparisons exclude hedges, tax effects, availability and costs.",
-      "report_period": "Dec. 22 original PJM report; delivery June 2029 to May 2030 versus 2028/29 previous result.",
-      "highlights": [
-        {
-          "title": "Reserve gap, not lost current supply",
-          "observation": "June 2029 to May 2030 shortfall was 16,313 MW versus 6,831 MW in the prior auction.",
-          "implication": "Watch whether FERC approves a proposed backstop, not a blackout prediction.",
-          "source_url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
-          "source_date": "2026-12-22",
-          "claim_type": "PJM report."
-        },
-        {
-          "title": "Vistra cleared more auction capacity",
-          "observation": "12,528.9 MW at $337.83 versus 10,924.4 MW at $325 in prior issuer filing. A flat 365-day calculation gives approximately $249M more gross capacity value.",
-          "implication": "This is auction-only; no net profit, organic growth, collection, specific plant attribution or estimate revision follows.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
-          "source_date": "2026-12-22",
-          "claim_type": "SEC current and prior auction filings."
-        },
-        {
-          "title": "A like-for-like measure is auction-only",
-          "observation": "The earlier 2028/29 filing is a cleared capacity disclosure, not all bilateral or purchased positions.",
-          "implication": "Do not add previously disclosed all-in positions or Amazon contract rights to cleared volume.",
-          "source_url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-028454/ef20077988_8k.htm",
-          "source_date": "2026-07-14",
-          "claim_type": "SEC prior auction filing."
-        },
-        {
-          "title": "Different volume and tax treatment for Constellation",
-          "observation": "Constellation cleared 18,625 MW at the rounded $338 rate and notes nuclear auction revenue enters the tax-credit gross receipts calculation.",
-          "implication": "Do not mechanically turn gross award values into after-tax margins.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
-          "source_date": "2026-12-22",
-          "claim_type": "SEC Constellation filing."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "PJM expects normal demand met but has a thinner projected reserve cushion. Suppliers’ awards shift gross contracted capacity receipts differently; the result is not a near-term retail bill or an immediate blackout.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Market operator reserve gap and issuer awards are one auction event; compare future delivery years without reading it as current delivery.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-24T13:28:39.663277+00:00",
-        "content_hash": "db8c1adeba49cb5343dd7cc42be3b770d975357e9d1b21a9083f3d4eb222b183"
-      }
-    },
-    {
-      "id": "bea-nov-pce-mixed-20261223",
-      "source_id": "bea-nov-personal-income-pce-20261223",
-      "source_name": "U.S. BEA · November income, spending and prices",
-      "source_role": "primary",
-      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
-      "reviewed_at": "2026-12-24T13:28:39.663306+00:00",
-      "published_at": "2026-12-23",
-      "event_date": "2026-12-23",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "November headline PCE slows monthly while core rises year over year",
-      "rank": 85,
-      "entities": [
-        "U.S. Bureau of Economic Analysis",
-        "Federal Reserve"
-      ],
-      "lens": "funding",
-      "ai_layers": [],
-      "observation": "November headline PCE prices were up 0.1% month over month; core prices gained 0.2%. Year over year, headline was 3.8% and core 3.4%.",
-      "summary": "The BEA estimated real consumer spending up 0.3% month over month. Price increases and real spending growth are separate measures.",
-      "implication": "Slower headline monthly inflation did not remove pressure in the core annual reading. One month does not determine a Federal Reserve decision or future returns.",
-      "counterevidence": "Monthly and annual changes reflect different comparisons. Energy and revisions can affect the patterns.",
-      "confirms": "Check the next official PCE print for broad or persistent disinflation across the monthly and annual measures.",
-      "refutes": "A broad and sustained moderation would weaken an inference of persistent pressures from one print.",
-      "uncertainty": "The release is not a confirmed policy or market forecast.",
-      "report_period": "BEA Dec. 23, November monthly income and outlays release.",
-      "highlights": [
-        {
-          "title": "Separate prices and real spending",
-          "observation": "Monthly headline +0.1%, core +0.2% and inflation-adjusted spending +0.3%.",
-          "implication": "Do not substitute spending growth for a price index or a Fed decision.",
-          "source_url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
-          "source_date": "2026-12-23",
-          "claim_type": "Original BEA release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Slower headline monthly inflation did not remove pressure in the core annual reading. One month does not determine a Federal Reserve decision or future returns.",
-        "worth_reading": "dig_deeper",
-        "rationale": "BEA primary levels are separated from the Fed’s future actions and quarterly GDP.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-24T13:28:39.663306+00:00",
-        "content_hash": "f2e0ea69da3c503dfc49269c5bb3955cbf07f61c8ddfeb77f7952d39f9e0dbf4"
-      }
-    },
-    {
-      "id": "sivers-wt-inp-laser-initial-po-20261222",
-      "source_id": "sivers-wt-optical-po-20261222",
-      "source_name": "Sivers Semiconductors · WT Microelectronics purchase order",
-      "source_role": "primary",
-      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-      "reviewed_at": "2026-12-22T13:43:19.560547+00:00",
-      "published_at": "2026-12-22",
-      "event_date": "2026-12-22",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Sivers reports a $5.8M initial laser order from distributor WT",
-      "rank": 97,
-      "entities": [
-        "Sivers Semiconductors",
-        "WT Microelectronics"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "Sivers announced a $5.8M initial purchase order from its distributor WT Microelectronics after their November distribution agreement.",
-      "summary": "The lasers target 800G and 1.6T data-centre optical modules. The issuer points to customer qualification and possible production ramps through 2027.",
-      "implication": "The distributor moved from an agreement to an order, a more concrete demand signal. It is not confirmation of end-customer volume commitments, shipments, recognized revenue or cash.",
-      "counterevidence": "In its Q3 release Sivers reported SEK 30.8M sales and SEK 83.8M operating cash outflow. The new order is in a different currency and does not resolve cash conversion.",
-      "confirms": "Look for named customer qualification, shipments under the order, follow-on production volumes and receipts.",
-      "refutes": "Delayed qualification, no second orders or weaker cash collection would limit the signal from the initial distributor order.",
-      "uncertainty": "The issuer has not stated downstream volume commitments, exact delivery schedules or cash received for this order.",
-      "report_period": "Issuer announcement Dec. 22, 2026, after the November distribution agreement.",
-      "highlights": [
-        {
-          "title": "WT placed an initial $5.8M order",
-          "observation": "Sivers identified its distributor as the buyer, with sales efforts for 800G and 1.6T optical modules.",
-          "implication": "An initial distributor order does not establish broad volume production or hyperscaler purchases.",
-          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-          "source_date": "2026-12-22",
-          "claim_type": "Issuer release."
-        },
-        {
-          "title": "Historical cash is a separate test",
-          "observation": "Sivers reported negative operating cash flow in its Q3 results.",
-          "implication": "Look for conversion of the PO into shipments and cash instead of weighting it like revenue today.",
-          "source_url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-reports-q3-2026-results-and-reaffirms-q4-2026-revenue-inflection/",
-          "source_date": "2026-11-30",
-          "claim_type": "Issuer interim results."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The distributor moved from an agreement to an order, a more concrete demand signal. It is not confirmation of end-customer volume commitments, shipments, recognized revenue or cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The initial distributor PO is a concrete change from the November agreement. Qualification, production and realized cash remain separate tests.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-22T13:43:19.560547+00:00",
-        "content_hash": "3982cce19b98f597daf66c60711a1ee7e0e0f92c2defae7c29c8c2ab116dfab7"
-      }
-    },
-    {
-      "id": "core-scientific-full-bridge-draw-20261218",
-      "source_id": "core-scientific-bridge-full-draw-sec-20261221",
-      "source_name": "Core Scientific · SEC bridge borrowing disclosure",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
-      "reviewed_at": "2026-12-22T13:43:19.560568+00:00",
-      "published_at": "2026-12-21T12:03:12Z",
-      "event_date": "2026-12-18",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "relevance": "material",
-      "title": "Core Scientific draws the last $200M of its existing bridge",
-      "rank": 87,
-      "entities": [
-        "Core Scientific"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "Core Scientific disclosed that its borrowers drew $200M on Dec. 18, taking the amount drawn to the full $1.125B previously committed.",
-      "summary": "The Dec. 21 filing was public before the prior edition’s cutoff. The Nov. 30 facilities filing specifies a 364-day loan from closing with a floating spread that steps up over time.",
-      "implication": "Borrowed cash is different from a new commitment or customer proceeds. Full utilization removes the remaining borrowing headroom on this facility and increases the importance of replacement financing.",
-      "counterevidence": "The loans can fund specified data-centre development purposes and fees; the filing does not verify spending, new delivery, operating cash or how refinancing will occur.",
-      "confirms": "Check actual long-term refinancing terms, completed construction and customer collections separately.",
-      "refutes": "Early refinancing on favorable terms could reduce bridge exposure; no refinancing or delayed completion would increase it.",
-      "uncertainty": "The filing does not establish project completion or customer receipts.",
-      "report_period": "Dec. 18 draw; SEC accepted the Dec. 21 filing at 12:03:12 UTC.",
-      "highlights": [
-        {
-          "title": "The final $200M was actually drawn",
-          "observation": "The disclosed $1.125B now fully drawn was already committed before this borrowing.",
-          "implication": "Do not count the full facility again as new capacity or operating cash.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "SEC borrowing disclosure."
-        },
-        {
-          "title": "This is short-duration bridge funding",
-          "observation": "The facility matures 364 days from closing and its SOFR spread rises at defined intervals.",
-          "implication": "Track replacement financing terms rather than assuming an enduring funding solution.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-          "source_date": "2026-11-30",
-          "claim_type": "Original SEC terms."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Borrowed cash is different from a new commitment or customer proceeds. Full utilization removes the remaining borrowing headroom on this facility and increases the importance of replacement financing.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Clear borrowing amount, use and short tenor. This Browse item was filed before the prior edition’s cutoff, not a newly published disclosure.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-22T13:43:19.560568+00:00",
-        "content_hash": "8ceb0092312ea8e983fa6ad4d69af76f763c9e71e52ec259100b20a6fb13cf01"
-      }
-    },
-    {
-      "id": "aib-clt1-cfo-financing-priority-20261221",
-      "source_id": "aib-clt1-cfo-transition-20261221",
-      "source_name": "AIB Data Centers · SEC CFO transition exhibit",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/ea031601901ex99-1.htm",
-      "reviewed_at": "2026-12-22T13:43:19.560587+00:00",
-      "published_at": "2026-12-21T21:38:38Z",
-      "event_date": "2026-12-21",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "relevance": "material",
-      "title": "AIB names a new CFO, with CLT1 financing still a priority",
-      "rank": 85,
-      "entities": [
-        "AIB Data Centers",
-        "Nebius"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure"
-      ],
-      "observation": "AIB appointed former Getty Realty CFO Danion Fielding effective Jan. 1, replacing Jolienne Halisky after Dec. 31.",
-      "summary": "The incoming CFO identified CLT1 project financing as a priority. AIB did not report a funding close, new draw or construction contract in this filing.",
-      "implication": "The transition gives a specific follow-up on CLT1 financing, but does not advance the project’s funding status beyond the previously disclosed escrow release.",
-      "counterevidence": "Management’s stated priorities do not establish terms, external funding availability or a final construction work order.",
-      "confirms": "Look for signed debt or preferred equity terms, funded proceeds, and a finalized work order separately.",
-      "refutes": "Development or financing delays would diminish the significance of the leadership change for CLT1 readiness.",
-      "uncertainty": "The subsequent financing amount, cost, timing and capital mix are not verified.",
-      "report_period": "SEC accepted Dec. 21 at 21:38:38 UTC; appointment effective Jan. 1, 2027.",
-      "highlights": [
-        {
-          "title": "The company changed its CFO, not project financing",
-          "observation": "The incoming CFO described CLT1 financing as his immediate priority.",
-          "implication": "Do not count it as signed financing, a cash receipt or construction approval.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/ea031601901ex99-1.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "Issuer SEC exhibit."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The transition gives a specific follow-up on CLT1 financing, but does not advance the project’s funding status beyond the previously disclosed escrow release.",
-        "worth_reading": "dig_deeper",
-        "rationale": "A leadership transition is verified. Statements about priorities should not be treated as financing or construction milestones.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-22T13:43:19.560587+00:00",
-        "content_hash": "c879ab4cd134e5e58c7af25232e9d3ce8cd9c786dd93e65b9cd5ee3a58a7ecf8"
       }
     }
   ],
@@ -2911,6 +2766,48 @@
       "quality_note": "Date of regulator hearing. Transcript gives procedural timing for considering the Cleco application, not an order approving power."
     },
     {
+      "id": "terawulf-raylan-sec-pricing-20261216",
+      "name": "TeraWulf · SEC Exhibit 99.1, Raylan pricing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T13:40:46.920333+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original issuer pricing statement in 8-K accepted Dec. 16 at 22:06:54 UTC. Pricing is not a funding close."
+    },
+    {
+      "id": "terawulf-raylan-sec-original-proposal-20261214",
+      "name": "TeraWulf · earlier Raylan intended offering",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-078720/tectonic-exx993pressrelease.htm",
+      "source_date": "2026-12-14",
+      "reviewed_at": "2026-12-17T13:40:46.920445+00:00",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior intended offering stated the same $5.25B face amount. The coupon, discount and tenant allocation are the change."
+    },
+    {
+      "id": "raylan-sp-preliminary-rating-20261216",
+      "name": "S&P Global Ratings · preliminary Raylan rating",
+      "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3678177",
+      "source_date": "2026-12-16",
+      "reviewed_at": "2026-12-17T13:40:46.920447+00:00",
+      "kind": "ratings_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Preliminary BB-minus credit analysis discusses completion risk and separately conditional Google support, not Kentucky cash or current rent."
+    },
+    {
       "id": "us-senate-export-modernization-floor-20261219",
       "name": "U.S. Senate · official legislative floor record, S.6088",
       "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
@@ -2991,72 +2888,6 @@
       ],
       "role": "primary",
       "quality_note": "Enrolled bill version dated Dec. 22 records both chambers’ agreement but does not prove presidential approval or rules in force."
-    },
-    {
-      "id": "sivers-wt-optical-po-20261222",
-      "name": "Sivers Semiconductors · WT Microelectronics purchase order",
-      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
-      "source_date": "2026-12-22",
-      "reviewed_at": "2026-12-22T13:42:04.036325+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Reports a $5.8M initial distributor PO. The issuer discusses 2027 qualification and production ramps; it does not report downstream orders, shipments or cash."
-    },
-    {
-      "id": "sivers-q3-2026-issuer-sales-cash",
-      "name": "Sivers Semiconductors · Q3 interim results",
-      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-reports-q3-2026-results-and-reaffirms-q4-2026-revenue-inflection/",
-      "source_date": "2026-11-30",
-      "reviewed_at": "2026-12-22T13:42:04.047864+00:00",
-      "kind": "issuer_release",
-      "topics": [
-        "demand",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Reported Q3 sales of SEK 30.8M and operating cash outflow of SEK 83.8M. Different currency and accounting period from the December dollar purchase order."
-    },
-    {
-      "id": "core-scientific-bridge-full-draw-sec-20261221",
-      "name": "Core Scientific · SEC bridge borrowing disclosure",
-      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
-      "source_date": "2026-12-21",
-      "reviewed_at": "2026-12-22T13:42:03.869914+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 18 actual borrowing, reported Dec. 21 at 12:03:12 UTC before the previous edition’s cutoff. Added to Browse, not a newly published filing."
-    },
-    {
-      "id": "core-scientific-bridge-terms-sec-20261130",
-      "name": "Core Scientific · original SEC bridge facility terms",
-      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
-      "source_date": "2026-11-30",
-      "reviewed_at": "2026-12-22T13:42:03.870049+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Original up to $1.125B bridge financing, 364 days from closing at SOFR plus 3.50% before step-ups. Not operating receipts."
-    },
-    {
-      "id": "aib-clt1-cfo-transition-20261221",
-      "name": "AIB Data Centers · SEC CFO transition exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/ea031601901ex99-1.htm",
-      "source_date": "2026-12-21",
-      "reviewed_at": "2026-12-22T13:42:04.159678+00:00",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 21 21:38:38 UTC acceptance. The company described financing as a priority; this filing does not establish a funding close."
     },
     {
       "id": "whitefiber-8k-cloud-reset-20261223",
@@ -3155,76 +2986,6 @@
       "reviewed_at": "2026-12-24T13:26:46.480813+00:00"
     },
     {
-      "id": "pjm-2029-30-bra-20261222",
-      "name": "PJM · official 2029/2030 Base Residual Auction report",
-      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
-      "source_date": "2026-12-22",
-      "kind": "agency_release",
-      "topics": [
-        "energy",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 22 original report, tables 1–2 and reserve calculation. Capacity performance awards for a future delivery year, not electricity delivered.",
-      "reviewed_at": "2026-12-24T13:26:46.577769+00:00"
-    },
-    {
-      "id": "vistra-pjm-2029-30-sec-20261222",
-      "name": "Vistra · SEC 2029/2030 PJM auction disclosure",
-      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
-      "source_date": "2026-12-22",
-      "kind": "sec_filing",
-      "topics": [
-        "energy",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Vistra portfolio cleared volume and price for June 2029 to May 2030, not specific asset allocation or forecast.",
-      "reviewed_at": "2026-12-24T13:26:46.589421+00:00"
-    },
-    {
-      "id": "vistra-pjm-2028-29-sec-20260714",
-      "name": "Vistra · SEC prior PJM award filing",
-      "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-028454/ef20077988_8k.htm",
-      "source_date": "2026-07-14",
-      "kind": "sec_filing",
-      "topics": [
-        "energy",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Prior auction-only portfolio, not total bilateral commitments nor proof of organic volume growth.",
-      "reviewed_at": "2026-12-24T13:26:46.682179+00:00"
-    },
-    {
-      "id": "constellation-pjm-2029-30-sec-20261222",
-      "name": "Constellation Energy · SEC PJM awards",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
-      "source_date": "2026-12-22",
-      "kind": "sec_filing",
-      "topics": [
-        "energy",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Nuclear auction revenues interact with nuclear production tax credit gross receipts; rounded clearing price.",
-      "reviewed_at": "2026-12-24T13:26:46.759271+00:00"
-    },
-    {
-      "id": "bea-nov-personal-income-pce-20261223",
-      "name": "U.S. BEA · November income, spending and prices",
-      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
-      "source_date": "2026-12-23",
-      "kind": "agency_release",
-      "topics": [
-        "macro",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Monthly spending and price indexes are distinct; November data published 8:30 Eastern Dec. 23.",
-      "reviewed_at": "2026-12-24T13:26:46.791275+00:00"
-    },
-    {
       "id": "duos-axe-columbus-replacement-issuer-20261223",
       "name": "Duos Technologies · Columbus amended service order",
       "url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
@@ -3264,36 +3025,6 @@
       "role": "primary",
       "quality_note": "Dec. 21 issuer release enclosed in Dec. 23 SEC filing; other build funding does not show current whole-business financing risk cleared.",
       "reviewed_at": "2026-12-25T13:52:24.374353+00:00"
-    },
-    {
-      "id": "ny-a11560-signed-chapter595-20261223",
-      "name": "New York State Assembly · A11560 enacted text and action record",
-      "url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A11560&term=2025",
-      "source_date": "2026-12-23",
-      "kind": "agency_release",
-      "topics": [
-        "energy",
-        "capacity",
-        "policy"
-      ],
-      "role": "primary",
-      "quality_note": "Assembly record shows signing as Chapter 595 and approval memo 110. The entered statute and future negotiated amendments are distinct.",
-      "reviewed_at": "2026-12-25T13:52:24.374683+00:00"
-    },
-    {
-      "id": "ny-governor-data-center-chapter-amendments-20261224",
-      "name": "New York Governor · signing and negotiated protections",
-      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
-      "source_date": "2026-12-24",
-      "kind": "agency_release",
-      "topics": [
-        "energy",
-        "capacity",
-        "policy"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 24 official account of agreed chapter amendment package; not itself the amended operative statute.",
-      "reviewed_at": "2026-12-25T13:51:23.041119+00:00"
     },
     {
       "id": "tencent-hy41-flash-model-card-20261224",
@@ -3653,6 +3384,115 @@
       "role": "primary",
       "quality_note": "Original listed-company exchange disclosure, November 26 context. Proposed increase in equity-method affiliate; no verified approval/closing of this investment assumed.",
       "reviewed_at": "2026-12-28T13:22:07.061442+00:00"
+    },
+    {
+      "id": "terawulf-raylan-closing-sec-8k-20261228",
+      "name": "TeraWulf · Dec. 28 issuer-hosted SEC Form 8-K",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
+      "source_date": "2026-12-28",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Exact issuer-hosted accession 0001628280-26-081321 read; official SEC submissions accepted at 21:49:19Z. Actual completed note offering, not newly commissioned IT or rent.",
+      "reviewed_at": "2026-12-29T13:43:58.073475+00:00"
+    },
+    {
+      "id": "terawulf-raylan-pricing-8k-interest-split-20261216",
+      "name": "TeraWulf · Dec. 16 SEC interest-sharing disclosure",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm",
+      "source_date": "2026-12-16",
+      "kind": "sec_filing",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Earlier issuer-hosted Form 8-K interest-sharing agreement with tenant, then only conditional closing; not new payment.",
+      "reviewed_at": "2026-12-29T13:43:58.070902+00:00"
+    },
+    {
+      "id": "terawulf-sec-acceptance-record-20261228",
+      "name": "SEC · TeraWulf filings acceptance metadata",
+      "url": "https://data.sec.gov/submissions/CIK0001083301.json",
+      "source_date": "2026-12-28",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "SEC public submissions exact accession 0001628280-26-081321; accepted 2026-12-28 21:49:19Z. Metadata only; issuer filing provides content.",
+      "reviewed_at": "2026-12-29T13:45:09.291657+00:00"
+    },
+    {
+      "id": "munters-q4-record-cooling-orders-20261228",
+      "name": "Munters · Dec. 28 regulated order announcement",
+      "url": "https://www.munters.com/en-in/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
+      "source_date": "2026-12-28",
+      "kind": "issuer_release",
+      "topics": [
+        "demand",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Official issuer disclosure Dec. 28 17:20 CET = 16:20Z, Q4 intake and future Q1 2028–Q2 2029 deliveries. Not net sales or collected cash.",
+      "reviewed_at": "2026-12-29T13:43:58.375101+00:00"
+    },
+    {
+      "id": "munters-q3-ramp-cash-20261023",
+      "name": "Munters · Q3 2026 issuer release",
+      "url": "https://www.munters.com/nb-no/news-media/press-releases/2026/significant-order-growth-as-operational-improvements-progress/",
+      "source_date": "2026-10-23",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "October 23 historical results: data center ramp, mix and component shortages weighed on profitability, inventory cash drag partly offset by advances.",
+      "reviewed_at": "2026-12-29T13:43:58.111267+00:00"
+    },
+    {
+      "id": "munters-q3-report-dct-segment-20261023",
+      "name": "Munters · Q3 interim report, DCT segment p.8",
+      "url": "https://www.munters.com/globalassets/story-page-import-images/munters-delarsrapport-jan-sep-2026.pdf?download=true&v=639283302450000000#page=8",
+      "source_date": "2026-10-23",
+      "kind": "company_ir",
+      "topics": [
+        "funding",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Official Swedish interim report, PDF p8: segment 2025 net sales SEK5.906B, Q3 / nine-month adjusted EBITA margin deterioration.",
+      "reviewed_at": "2026-12-29T13:45:08.985430+00:00"
+    },
+    {
+      "id": "tkh-prysmian-optical-divestment-20261228",
+      "name": "TKH · proposed optical fiber division sale",
+      "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
+      "source_date": "2026-12-28",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Seller release JSON-LD published Dec. 28 05:40:51Z, before prior edition; first covered today. EV and earnings/proceeds are conditional/estimated.",
+      "reviewed_at": "2026-12-29T13:43:58.932737+00:00"
+    },
+    {
+      "id": "prysmian-acquires-tkh-fiber-proposal-20261228",
+      "name": "Prysmian · price-sensitive acquisition release",
+      "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf#page=1",
+      "source_date": "2026-12-28",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Original buyer PDF, same proposed €225M EV transaction; balance sheet cash proposed and final debt-free/cash-free normalized working capital price TBD.",
+      "reviewed_at": "2026-12-29T13:45:08.979123+00:00"
     }
   ],
   "ledger": [
@@ -6892,29 +6732,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-28T13:26:08.323566+00:00",
+    "reviewed_at": "2026-12-29T13:47:13.536380+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "centiel-europe-ai-ups-backlog-removal-20261228",
-        "what_changed": "Centiel removed its CHF 35.5M European AI data-center UPS order from backlog because the customer failed to pay the agreed advance.",
-        "why_it_matters": "A previously announced purchase order is now considered ineffective. Centiel keeps 2027 guidance above CHF 100M revenue and a 20%+ EBIT margin.",
-        "watch_next": "Paid advances, effective orders and actual deliveries and collections in 2027, including separately contracted US orders.",
-        "evidence_hash": "5562d407f9599808d993df9897efdcde5c74ca2e8f6257fde039336c9e10708b"
+        "article_id": "terawulf-raylan-secured-notes-pricing-20261216",
+        "what_changed": "TeraWulf’s Kentucky unit closed $5.25B face value of 10.25% notes at 97.5, or $5.12B gross issue price before fees.",
+        "why_it_matters": "The financing is no longer conditional. Expensive debt, construction risk and timing still separate issued financing from accepted capacity and rent.",
+        "watch_next": "Actual Kentucky project spend, power, completion, tenant acceptance and payments, plus interest and liquidity.",
+        "evidence_hash": "3927d974b4ccf0d88058b120cd0f50f39774fe9e2c5cbb924a61cfc4ed5a3446"
       },
       {
-        "article_id": "us-senate-ai-chip-export-licensing-passage-20261220",
-        "what_changed": "Trump said Dec. 27 he would let the chip-export bill proceed without signing it. On Dec. 28, China reiterated its conditional opposition.",
-        "why_it_matters": "The bill remains enrolled at the latest check. An unsigned measure can still become law, but enactment and operational licensing changes are not verified.",
-        "watch_next": "Official legal status, implementing BIS rules and any actually enacted trade response.",
-        "evidence_hash": "688fd367069bfd496e611de59a86ae3b789cddf73287619e0a7176c83949b9e0"
-      },
-      {
-        "article_id": "suzhou-xingyao-silicon-photonics-line-completed-20261226",
-        "what_changed": "Suzhou reports Xingyao’s silicon-photonics line completed with an initial wafer; phase one plans 60,000 wafers/year at full capacity.",
-        "why_it_matters": "Domestic fabrication readiness improves, but future yields, utilization, qualified delivery and equity-method financial returns are not established.",
-        "watch_next": "Actual customer tapeouts, qualification, utilization, paid shipments and audited financial results.",
-        "evidence_hash": "6acb7bb9d4e8f41ee90a2607d5225b1db40ea18aa722a491f258a158dad8120b"
+        "article_id": "munters-cooling-colocation-record-orders-20261228",
+        "what_changed": "Munters disclosed SEK4.7B of cooling orders from one U.S. colocation customer, with deliveries expected in Q1 2028–Q2 2029.",
+        "why_it_matters": "Large future orders do not settle profitability: DCT Q3 adjusted EBITA margin was 9.7%, versus 19.5% a year earlier.",
+        "watch_next": "Advances actually received, delivery milestones, cost and component availability, DCT margins and operating cash.",
+        "evidence_hash": "c99bf2f2f2fb5dc7ca475143299241ec210463534e706e3e4218d0bd48307360"
       }
     ]
   }
