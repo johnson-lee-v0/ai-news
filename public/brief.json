@@ -1,13 +1,218 @@
 {
-  "reviewed_at": "2026-12-29T13:47:13.536380+00:00",
-  "headline": "TeraWulf’s project financing closes; Munters gains multi-year cooling orders",
+  "reviewed_at": "2026-12-30T13:15:23.498502+00:00",
+  "headline": "SK hynix commits to DUV purchases; NRG moves its Texas power deal to signed agreement",
   "bullets": [
-    "Raylan notes actually issued; construction, delivery and rent remain distinct.",
-    "Munters records large cooling-equipment orders due in 2028–29; actual cash and margins remain to be tested.",
-    "TKH and Prysmian proposed fiber-asset sale covered with original pre-prior-edition publication date."
+    "SK hynix regulatory disclosure confirms €6.53B DUV equipment acquisition decision; purchases and payment staged.",
+    "NRG signs its prior planned Texas hyperscaler power agreement; completion and cash remain future.",
+    "Digi Power X confirms a first advance in Dec. 29 earlier release; separate financing and delivery still conditional."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "sk-hynix-asml-duv-purchase-decision-20261230",
+      "source_id": "sk-hynix-dart-duv-20261230",
+      "source_name": "SK hynix · Dec. 30 DART tangible asset acquisition decision",
+      "source_role": "primary",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+      "reviewed_at": "2026-12-30T13:15:23.498261+00:00",
+      "published_at": "2026-12-30",
+      "event_date": "2026-12-30",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "SK hynix discloses €6.53 billion DUV equipment purchase from ASML",
+      "rank": 99,
+      "entities": [
+        "SK hynix",
+        "ASML"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "chips"
+      ],
+      "observation": "Korean regulatory filing dated Dec. 30 records a €6.53B DUV scanner acquisition decision with ASML Netherlands B.V. Estimated KRW9.313T at the prior-day conversion, 5.3% of end-2025 assets.",
+      "summary": "Total estimated purchase includes machinery, installation and modifications for memory production. Purchases/payments are staged upon each tool acquisition over two years, with final delivery expected at end-2028.",
+      "implication": "A large advance purchasing decision supports planned memory investment and supplier demand visibility. It does not establish the actual volume of memory produced or tool revenue or cash today.",
+      "counterevidence": "The actual amount, final delivery timing and payment schedule are subject to changes agreed with the counterparty. March 24 separately disclosed a €6.9134B EUV equipment acquisition through 2027; do not treat those distinct contracts as fresh current revenue.",
+      "confirms": "Watch tools actually delivered and paid for, ASML recognized equipment revenue, memory fab ramp, qualification, bit supply and capital expenditure.",
+      "refutes": "Equipment schedule changes, reduced memory-capacity plans or slower fab qualification could reduce or defer the implied growth.",
+      "uncertainty": "Tool count and mix, deployment site, realized supplier receipts, final cost, and memory output were not disclosed. Estimated contract value is not paid capex.",
+      "report_period": "Dec. 30 original DART receipt 20261230801171; original document gives acquisition decision date. March 24 prior EUV disclosure separately compared.",
+      "highlights": [
+        {
+          "title": "New acquisition decision",
+          "observation": "€6.53B estimated DUV tools, installation and modifications; decision Dec. 30.",
+          "implication": "Large tool procurement commitment, not delivery.",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+          "source_date": "2026-12-30",
+          "claim_type": "Korean regulatory filing."
+        },
+        {
+          "title": "Payments follow tool receipts",
+          "observation": "Separate installments as each item is received; expected final Dec. 31, 2028, subject to agreement.",
+          "implication": "No current receipt or supplier cash implied.",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+          "source_date": "2026-12-30",
+          "claim_type": "Original filing terms."
+        },
+        {
+          "title": "Earlier EUV decision is distinct",
+          "observation": "March 24 filing €6.9134B EUV equipment; final expected Dec. 31, 2027.",
+          "implication": "Compare purchase types and timing without double-counting.",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324800457",
+          "source_date": "2026-03-24",
+          "claim_type": "Earlier original filing."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A large advance purchasing decision supports planned memory investment and supplier demand visibility. It does not establish the actual volume of memory produced or tool revenue or cash today.",
+        "worth_reading": "dig_deeper",
+        "rationale": "A material new memory-equipment commitment directly disclosed in DART, but tool receipts, production and recognized supplier cash must remain separate.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-30T13:15:23.498261+00:00",
+        "content_hash": "2e833fe5bf7e1d535a0c9c57ffe779b8454338b025d4182d038c1e21a04db94f"
+      }
+    },
+    {
+      "id": "nrg-byop-texas-definitive-ppa-20261230",
+      "source_id": "nrg-byop-definitive-ppa-20261230",
+      "source_name": "NRG Energy · Dec. 30 Form 8-K and exhibit",
+      "source_role": "primary",
+      "url": "https://investors.nrg.com/static-files/68b6fadd-e3f8-4e67-9e8e-622d34b33006",
+      "reviewed_at": "2026-12-30T13:15:23.498410+00:00",
+      "published_at": "2026-12-30T12:31:30Z",
+      "event_date": "2026-12-29",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "NRG signs a 15-year power agreement for its planned Texas AI project",
+      "rank": 98,
+      "entities": [
+        "NRG Energy",
+        "ERCOT"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Dec. 30 8-K discloses a Dec. 29 signed PPA for about 1 GW of customer load with an unnamed investment-grade hyperscaler. Existing planned 1.2 GW gas plant near Donie, Texas, with about 200 MW for ERCOT.",
+      "summary": "15-year term from commercial operation, first unit expected late 2029 and full contracted capacity early 2030. Project cost estimated $3.2B. Annual $500M adjusted EBITDA and $375M FCF before growth investment projected at full operation, not actual cash.",
+      "implication": "Moves the previously aligned August commercial terms to a definitive PPA. Contractual capacity payments can reduce utilization exposure, but completion and financial execution still matter.",
+      "counterevidence": "August projected the same investment and run-rate economics, with ~95% projected project FCF supported by capacity payments rather than utilization. Ad valorem agreements and normal construction/permit/interconnection/funding conditions remain; additional 2.4 GW separate-site talks not signed.",
+      "confirms": "Watch tax and permitting milestones, financing, construction spend, achieved power delivery and realized contracted capacity payments.",
+      "refutes": "Permit delays, construction cost escalation, later operation or inability to fund could undermine project returns before payments start.",
+      "uncertainty": "No customer name, actual project payments, delivered power or binding further expansion disclosed. Target returns and run-rate estimates are prospective.",
+      "report_period": "Dec. 29 signed; Dec. 30 filing accepted 12:31:30 UTC, same project previously discussed Aug. 4.",
+      "highlights": [
+        {
+          "title": "Agreement is signed",
+          "observation": "15-year PPA from plant operation covering approx. 1 GW of customer load; 1.2 GW planned generation.",
+          "implication": "Definitive commercial step, not delivered generation.",
+          "source_url": "https://investors.nrg.com/static-files/68b6fadd-e3f8-4e67-9e8e-622d34b33006",
+          "source_date": "2026-12-30",
+          "claim_type": "Issuer 8-K Item 8.01."
+        },
+        {
+          "title": "Future economics remain estimates",
+          "observation": "$3.2B capital project; $500M annual adjusted EBITDA and $375M annual FCF before growth estimated at full operation.",
+          "implication": "Compare later realized payments and project funding.",
+          "source_url": "https://investors.nrg.com/static-files/68b6fadd-e3f8-4e67-9e8e-622d34b33006",
+          "source_date": "2026-12-30",
+          "claim_type": "8-K exhibit."
+        },
+        {
+          "title": "Earlier terms already reflected same project",
+          "observation": "August presentation showed aligned terms, $3.2B cost and same run-rate projections, pending documentation.",
+          "implication": "No additional 1.2 GW versus earlier plan.",
+          "source_url": "https://investors.nrg.com/static-files/166760ef-79e6-4985-b776-09660ed84ae9#page=5",
+          "source_date": "2026-08-04",
+          "claim_type": "Prior Q2 issuer presentation."
+        },
+        {
+          "title": "Publication timing",
+          "observation": "SEC accepted actual Dec. 30 filing 12:31:30Z.",
+          "implication": "This was public after last edition.",
+          "source_url": "https://data.sec.gov/submissions/CIK0001013871.json",
+          "source_date": "2026-12-30",
+          "claim_type": "SEC acceptance metadata."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Moves the previously aligned August commercial terms to a definitive PPA. Contractual capacity payments can reduce utilization exposure, but completion and financial execution still matter.",
+        "worth_reading": "dig_deeper",
+        "rationale": "An agreement actually signed after the earlier aligned terms materially advances a project, while cash and power remain dependent on construction and commissioning.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-30T13:15:23.498410+00:00",
+        "content_hash": "dc1d0da39989cd3ed1317555a972c799068168e33e65e7fe7ec4269c7df5edb2"
+      }
+    },
+    {
+      "id": "digi-power-x-inference-contract-20261218",
+      "source_id": "digipowerx-customer-deposit-20261229",
+      "source_name": "Digi Power X · Dec. 29 ACCESS Newswire issuer release",
+      "source_role": "primary",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19188831/digi-power-x-receives-dollar214-million-customer-deposit-for-dollar1716-million-16-mw-ai-compute-contract?lang=en&publisherId=17848946",
+      "reviewed_at": "2026-12-30T13:15:23.498438+00:00",
+      "published_at": "2026-12-29T12:30:00Z",
+      "event_date": "2026-12-23",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Digi Power X confirms first $21.4 million customer advance",
+      "rank": 86,
+      "entities": [
+        "Digi Power X"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "chips",
+        "infrastructure",
+        "applications"
+      ],
+      "observation": "Dec. 29 issuer release reports $21.4M received Dec. 23 under its existing $171.6M five-year 1.6 MW inference contract. It revises total planned deposits from about $45M to about $42.9M.",
+      "summary": "Second installment remains conditional. Approx. $70M GPU purchase commitment; remaining approx. $27.1M after deposits, expected to use equipment financing not finalized, plus company capital and separate site/infrastructure cost. June 2027 service target unchanged.",
+      "implication": "Customer cash actually advanced differs from a promise of prepayments; it lowers upfront equipment funding needs, but deposits are offset against future monthly fees rather than incremental sales.",
+      "counterevidence": "Separate 15 MW Alabama Phase 1 commissioning/testing now targets Feb. 2027 due to supplier delay; proposed $200M project financing slipped from Q4 2026 to Q1 2027 and Phase 2 remains conditional. Do not conflate the separate projects.",
+      "confirms": "Watch second deposit actually received and milestone compliance, financing on agreed terms, service acceptance and net cash conversion after fee credits and costs.",
+      "refutes": "Delays, missing milestone deposits, unavailable equipment funding or customer acceptance problems could increase own-capital needs.",
+      "uncertainty": "No current inference service, second deposit, final equipment financing, full infrastructure costs or actual recognized inference revenue confirmed. First covered now; release before previous edition.",
+      "report_period": "Dec. 29 at 12:30Z issuer-distributed update on Dec. 23 receipt, dated before prior edition; updates Dec.18 stable contract.",
+      "highlights": [
+        {
+          "title": "Cash now received",
+          "observation": "$21.4M deposit received Dec. 23; total deposits estimate revised to $42.9M.",
+          "implication": "Second installment remains milestone dependent.",
+          "source_url": "https://kommunikasjon.ntb.no/pressemelding/19188831/digi-power-x-receives-dollar214-million-customer-deposit-for-dollar1716-million-16-mw-ai-compute-contract?lang=en&publisherId=17848946",
+          "source_date": "2026-12-29",
+          "claim_type": "Issuer-distributed Dec.29 release."
+        },
+        {
+          "title": "Remaining balance and fee credits",
+          "observation": "About $70M equipment commitment; $27.1M balance after expected deposits, financing not finalized. Advance is credited against later contractual fees.",
+          "implication": "Not a separate revenue source and excludes site cost.",
+          "source_url": "https://kommunikasjon.ntb.no/pressemelding/19188831/digi-power-x-receives-dollar214-million-customer-deposit-for-dollar1716-million-16-mw-ai-compute-contract?lang=en&publisherId=17848946",
+          "source_date": "2026-12-29",
+          "claim_type": "Issuer-distributed Dec.29 release."
+        },
+        {
+          "title": "Separate Alabama timeline",
+          "observation": "Phase 1 testing target Feb. 2027, $200M project financing target moved to Q1 2027.",
+          "implication": "No inference that funding or billing already occurred.",
+          "source_url": "https://kommunikasjon.ntb.no/pressemelding/19188831/digi-power-x-receives-dollar214-million-customer-deposit-for-dollar1716-million-16-mw-ai-compute-contract?lang=en&publisherId=17848946",
+          "source_date": "2026-12-29",
+          "claim_type": "Issuer-distributed Dec.29 release."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Customer cash actually advanced differs from a promise of prepayments; it lowers upfront equipment funding needs, but deposits are offset against future monthly fees rather than incremental sales.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Issuer confirms first actual cash advance, revised total and tangible separate delays. Original release predates last edition; Browse only, no new overnight rank.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-30T13:15:23.498438+00:00",
+        "content_hash": "f0af96119745db11caa2e2d64aa9069214d2d1b4f8268a82fe532f4198cddb53"
+      }
+    },
     {
       "id": "terawulf-raylan-secured-notes-pricing-20261216",
       "source_id": "terawulf-raylan-closing-sec-8k-20261228",
@@ -713,81 +918,6 @@
       }
     },
     {
-      "id": "duos-axe-replacement-order-20261223",
-      "source_id": "duos-axe-columbus-replacement-issuer-20261223",
-      "source_name": "Duos Technologies · Columbus amended service order",
-      "source_role": "primary",
-      "url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
-      "reviewed_at": "2026-12-25T13:53:48.231989+00:00",
-      "published_at": "2026-12-23T12:30:00Z",
-      "event_date": "2026-12-23",
-      "date_kind": "publication_date",
-      "date_precision": "minute",
-      "relevance": "material",
-      "title": "Duos rewrites its 10 MW Columbus deal with customer funding due",
-      "rank": 97,
-      "entities": [
-        "Duos Technologies Group",
-        "Axe Compute",
-        "Streeterville Capital"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The five-year Axe order for 10 MW replaces the July agreement rather than adding another 10 MW. Estimated $127M equals $102M of rent and a one-time $25M install charge.",
-      "summary": "Axe is due to pay $65M within 10 business days: the install amount plus $40M accelerated from an earlier GPU subsidiary sale. The new order does not by itself confirm collection.",
-      "implication": "Existing receivables and installation funding may cover the Columbus build, while scheduled rent still depends on delivery and customer acceptance. Cash due is not cash received.",
-      "counterevidence": "The contract has delay/refund/termination rights. Duos separately documented a $50M-price short-term secured note for another project, with conditions for $20M and costly fees. The 10 MW payment plan does not settle financing of the other build.",
-      "confirms": "Check actual collection of the two payment components, deployment and acceptance at mid-June 2027 target, then Q3 rent separately from the other bridge.",
-      "refutes": "Late customer payment, cost overruns or missed delivery could impair the stated self-funding case and receipts.",
-      "uncertainty": "No verified payment receipt, delivered capacity, recurring rent or funded $20M bridge balance. The $40M earlier deferred consideration is not new rent.",
-      "report_period": "Dec. 23 issuer release, first covered in Dec. 25 edition; separate bridge 8-K Dec. 23 (Dec. 21 event).",
-      "highlights": [
-        {
-          "title": "One 10 MW contract replacing July deal",
-          "observation": "The revised five-year amount contains base rent and one-time installation payment.",
-          "implication": "Do not add it to the superseded July >$111M amount.",
-          "source_url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
-          "source_date": "2026-12-23",
-          "claim_type": "Original issuer release."
-        },
-        {
-          "title": "Two components of cash due",
-          "observation": "The $65M payment combines $25M installation and a $40M older sale receivable; Axe also covers equipment and gas for onsite generation.",
-          "implication": "Check timely receipt before assuming the build is funded.",
-          "source_url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
-          "source_date": "2026-12-23",
-          "claim_type": "Issuer contract summary."
-        },
-        {
-          "title": "Other funding remains separate",
-          "observation": "The secured note has $54.094M face, $50M purchase price, 90-day maturity and a 7.5% payment fee. $20M requires lien conditions.",
-          "implication": "No inference that all proceeds were funded or that customer-funded 10 MW frees this bridge.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/duot_8k.htm",
-          "source_date": "2026-12-23",
-          "claim_type": "SEC separate financing filing."
-        },
-        {
-          "title": "Separate project funding",
-          "observation": "The other announced loan concerns another 20 MW project.",
-          "implication": "Do not aggregate announcements as ready-for-service capacity.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/ex99x1.htm",
-          "source_date": "2026-12-21",
-          "claim_type": "Issuer exhibit."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Existing receivables and installation funding may cover the Columbus build, while scheduled rent still depends on delivery and customer acceptance. Cash due is not cash received.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The split between new installation payment, old receivable and rent prevents double counting. The separately issued bridge illustrates different company-level funding risk.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-25T13:53:48.231989+00:00",
-        "content_hash": "e9b5ed58c7648f09e991b9211f11ebe75fe4f6ad8709ff71534dfc2d530a42ca"
-      }
-    },
-    {
       "id": "tencent-hy41-flash-releases-same-price-20261224",
       "source_id": "tencent-hy41-flash-model-card-20261224",
       "source_name": "Tencent Hunyuan · official Hy4.1 flash model release",
@@ -899,149 +1029,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-25T13:53:48.232272+00:00",
         "content_hash": "2ea857191b055b57217d4f81f8cc72f9636e954f99a97d1c8dcfdface2fcc839"
-      }
-    },
-    {
-      "id": "whitefiber-cloud-outlook-reset-20261223",
-      "source_id": "whitefiber-8k-cloud-reset-20261223",
-      "source_name": "WhiteFiber · Form 8-K, Cloud Services outlook",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
-      "reviewed_at": "2026-12-24T13:28:39.663068+00:00",
-      "published_at": "2026-12-23T21:26:45Z",
-      "event_date": "2026-12-23",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "relevance": "material",
-      "title": "WhiteFiber cuts its cloud revenue outlook despite funding NC-1",
-      "rank": 99,
-      "entities": [
-        "WhiteFiber",
-        "Stonepeak Credit",
-        "Bit Digital"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "infrastructure",
-        "chips"
-      ],
-      "observation": "WhiteFiber expects materially lower contracted cloud value and substantially lower annualized cloud revenue at full deployment than previously guided. Its prior conditional target was $365M annualized, with no replacement figure disclosed.",
-      "summary": "Tighter credit and evolving requirements prompted an effort to shift dedicated compute agreements to managed services and unwind some deployments not yet started. Contract changes still require counterparties to agree.",
-      "implication": "Colocation can receive project debt while cloud growth is constrained. The separate $200M NC-1 loan receipt is not cloud customer cash or evidence that old contracts will deploy.",
-      "counterevidence": "Management expects lower unfunded capex, but conversion is not completed and deposits already spent on equipment could limit refund funding. The $200M ATM is included inside the $500M shelf, not capital already raised.",
-      "confirms": "Look for a quantified revised cloud outlook, signed conversions or terminations, and any customer refunds, equipment losses or new debt draws.",
-      "refutes": "If counterparties do not agree, the company may remain obligated under existing contracts and not achieve the proposed capex reduction.",
-      "uncertainty": "No replacement cloud forecast, finalized contract amendments, refund totals or industry-wide contract change verified.",
-      "report_period": "Dec. 23 SEC 8-K at 21:26:45 UTC; same-day S-3 earlier. Separate Dec. 22 loan receipt.",
-      "highlights": [
-        {
-          "title": "Full-deployment outlook revised down",
-          "observation": "The issuer lowered its expected cloud contract value and annualized revenue, without a new number.",
-          "implication": "A signed contract can fail to convert into deployed cloud capacity on its original terms.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
-          "source_date": "2026-12-23",
-          "claim_type": "SEC filing."
-        },
-        {
-          "title": "Prior conditional target gives a baseline",
-          "observation": "The November release targeted $365M in annualized cloud revenue at full deployment.",
-          "implication": "This was a forward measure before the December reset, not actual revenue.",
-          "source_url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
-          "source_date": "2026-11-10",
-          "claim_type": "Issuer release."
-        },
-        {
-          "title": "Colocation debt funded separately",
-          "observation": "WhiteFiber actually received an initial $200M for NC-1; the other $100M is undrawn.",
-          "implication": "Borrowed funds do not offset reduced cloud revenue expectations or prove customer receipts.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
-          "source_date": "2026-12-22",
-          "claim_type": "SEC funding disclosure."
-        },
-        {
-          "title": "Customer deposits are not free cash",
-          "observation": "Existing customer prepayments were used for equipment; refund funding and redeployment depend on negotiated outcomes.",
-          "implication": "Track actual amendments, revised cash needs and signed funding rather than shelf size.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132489/ea0315966-s3_whitefiber.htm",
-          "source_date": "2026-12-23",
-          "claim_type": "SEC prospectus."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Colocation can receive project debt while cloud growth is constrained. The separate $200M NC-1 loan receipt is not cloud customer cash or evidence that old contracts will deploy.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The issuer filing separates the new outlook cut from previously committed, now funded NC-1 colocation debt.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-24T13:28:39.663068+00:00",
-        "content_hash": "9be33d0b9f69729bcf310ceb8c271bf446fa12f1cf04237d2d0017c28e98d31e"
-      }
-    },
-    {
-      "id": "new-era-ector-phase1-binding-lease-20261222",
-      "source_id": "new-era-lease-8k-20261223",
-      "source_name": "New Era Energy & Digital · SEC 8-K, Phase 1 lease",
-      "source_role": "primary",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm",
-      "reviewed_at": "2026-12-24T13:28:39.663249+00:00",
-      "published_at": "2026-12-23T13:02:05Z",
-      "event_date": "2026-12-22",
-      "date_kind": "publication_date",
-      "date_precision": "second",
-      "relevance": "material",
-      "title": "New Era signs a 180 MW powered-land lease; funding remains conditional",
-      "rank": 97,
-      "entities": [
-        "New Era Energy & Digital",
-        "Vistra",
-        "Luminant",
-        "Macquarie Equipment Capital"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "infrastructure",
-        "energy"
-      ],
-      "observation": "A New Era subsidiary signed a 15-year triple-net lease for 180 MW of critical IT capacity in Ector County, Texas, with an unnamed AI tenant. Initial-term rent is estimated at $5.2B including escalators.",
-      "summary": "The company targets September 2027 pad delivery, with rent beginning within 60 days of delivery. The existing Vistra affiliate contract is for up to 207 MW of firm power, not 207 MW of operational IT.",
-      "implication": "A signed lease is firmer than an announcement, but revenue depends on delivery. Landlord estimates about $360M of site work and up to $720M of tenant-module reimbursements.",
-      "counterevidence": "Module reimbursement depends on on-site modules and rent payment. The issuer expects nonrecourse project debt or tenant funding recovered through rent credits. The Macquarie option and restricted cash release are conditional.",
-      "confirms": "Check binding project funding or tenant reimbursement financing, delivery of pads, actual rent start and transfer of power-contract credit support.",
-      "refutes": "Delayed financing, fewer reimbursable modules or missed delivery deadlines would change receipts and timing even with a signed lease.",
-      "uncertainty": "Tenant identity, new financing proceeds and rent collection not verified. The guaranty in the lender consent is from the landlord side, not a tenant credit pledge.",
-      "report_period": "Signed Dec. 22; disclosed Dec. 23 at 13:02:05 UTC. Phase 1 only.",
-      "highlights": [
-        {
-          "title": "Signed lease, not delivered compute",
-          "observation": "15-year terms cover 180 MW IT. Initial $5.2B rent estimate includes escalators after commencement.",
-          "implication": "No rent collected or powered pads delivered at disclosure.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm",
-          "source_date": "2026-12-23",
-          "claim_type": "SEC filing."
-        },
-        {
-          "title": "Funding structure affects net collections",
-          "observation": "Reimbursement is expected to use project debt. The alternative recovers tenant funding through rent credits.",
-          "implication": "Check net rent after credits and debt service rather than gross contract total.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
-          "source_date": "2026-12-23",
-          "claim_type": "Issuer exhibit."
-        },
-        {
-          "title": "Lender consent is not a funding close",
-          "observation": "Consent references an unsecured landlord-side guaranty up to $940M and changes to existing obligations.",
-          "implication": "The cap is not money received or a tenant guarantee.",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex10_1.htm",
-          "source_date": "2026-12-23",
-          "claim_type": "SEC credit consent."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A signed lease is firmer than an announcement, but revenue depends on delivery. Landlord estimates about $360M of site work and up to $720M of tenant-module reimbursements.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Contracted future rent is separate from project delivery, the reimbursement burden and any drawn capital.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-24T13:28:39.663249+00:00",
-        "content_hash": "aad625320a2aeeeae6abab5d4f7b765b42c0136c9a8ad5a99cb2a4e06bd95681"
       }
     }
   ],
@@ -2808,6 +2795,34 @@
       "quality_note": "Preliminary BB-minus credit analysis discusses completion risk and separately conditional Google support, not Kentucky cash or current rent."
     },
     {
+      "id": "digipowerx-inference-agreement-20261218",
+      "name": "Digi Power X · December 18 AI inference contract",
+      "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+      "source_date": "2026-12-18",
+      "reviewed_at": "2026-12-20T13:50:43.056508+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer says it entered a distinct inference contract. Describes expected deposits for hardware and a planned service date, neither realized cash nor already-operating capacity."
+    },
+    {
+      "id": "digipowerx-alabama-early-access-20261215",
+      "name": "Digi Power X · separate Alabama early-access announcement",
+      "url": "https://www.digipowerx.com/press-releases/digi-power-x-achieves-key-milestone-successfully-providing-early-access-to-tenant-today-at-its-alabama-ai-data-center-gcgmgibyc4ft75is0gtiq1n5",
+      "source_date": "2026-12-15",
+      "reviewed_at": "2026-12-20T13:50:43.056509+00:00",
+      "kind": "issuer_release",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Prior colocation milestone; early access and commissioning not the inference contract or earned cash."
+    },
+    {
       "id": "us-senate-export-modernization-floor-20261219",
       "name": "U.S. Senate · official legislative floor record, S.6088",
       "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm",
@@ -2888,143 +2903,6 @@
       ],
       "role": "primary",
       "quality_note": "Enrolled bill version dated Dec. 22 records both chambers’ agreement but does not prove presidential approval or rules in force."
-    },
-    {
-      "id": "whitefiber-8k-cloud-reset-20261223",
-      "name": "WhiteFiber · Form 8-K, Cloud Services outlook",
-      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
-      "source_date": "2026-12-23",
-      "kind": "sec_filing",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted 21:26:45 UTC; discloses contracted value and full-deployment annualized revenue outlook resets and conditional conversion/refund risks.",
-      "reviewed_at": "2026-12-24T13:26:46.245000+00:00"
-    },
-    {
-      "id": "whitefiber-s3-cloud-reset-20261223",
-      "name": "WhiteFiber · SEC S-3, recent developments",
-      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132489/ea0315966-s3_whitefiber.htm",
-      "source_date": "2026-12-23",
-      "kind": "sec_filing",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted 21:16:35 UTC, earlier same-day primary. Separate primary shelf, bridge proposal and existing colocation financing.",
-      "reviewed_at": "2026-12-24T13:26:46.245331+00:00"
-    },
-    {
-      "id": "whitefiber-q3-cloud-target-20261110",
-      "name": "WhiteFiber · original Q3 earnings release",
-      "url": "https://www.prnewswire.com/news-releases/whitefiber-inc-reports-third-quarter-2026-results-302934441.html",
-      "source_date": "2026-11-10",
-      "kind": "issuer_release",
-      "topics": [
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "The prior $365M annualized full-deployment cloud target was conditional, not reported annual revenue.",
-      "reviewed_at": "2026-12-24T13:26:46.245463+00:00"
-    },
-    {
-      "id": "whitefiber-nc1-term-loan-funded-20261222",
-      "name": "WhiteFiber · Form 8-K, NC-1 loan receipt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
-      "source_date": "2026-12-22",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted 21:49:16 UTC Dec. 22; separate colocation funding. $200M drawn; $100M conditional and undrawn.",
-      "reviewed_at": "2026-12-24T13:26:46.245578+00:00"
-    },
-    {
-      "id": "new-era-lease-8k-20261223",
-      "name": "New Era Energy & Digital · SEC 8-K, Phase 1 lease",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm",
-      "source_date": "2026-12-23",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted Dec. 23 13:02:05 UTC. Contract signed Dec. 22, expected delivery/rent are not accomplished.",
-      "reviewed_at": "2026-12-24T13:26:46.383257+00:00"
-    },
-    {
-      "id": "new-era-lease-exhibit-20261223",
-      "name": "New Era Energy & Digital · SEC lease release exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
-      "source_date": "2026-12-23",
-      "kind": "sec_filing",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer distinguishes powered pads, tenant modules, rent credits and conditional funding.",
-      "reviewed_at": "2026-12-24T13:26:46.429707+00:00"
-    },
-    {
-      "id": "new-era-consent-20261223",
-      "name": "New Era Energy & Digital · SEC lender consent exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex10_1.htm",
-      "source_date": "2026-12-23",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Consent and $940M maximum landlord guaranty do not establish that fresh lending closed.",
-      "reviewed_at": "2026-12-24T13:26:46.480813+00:00"
-    },
-    {
-      "id": "duos-axe-columbus-replacement-issuer-20261223",
-      "name": "Duos Technologies · Columbus amended service order",
-      "url": "https://ir.duostechnologies.com/news-events/press-releases/detail/865/duos-technologies-signs-five-year-127-million-agreement",
-      "source_date": "2026-12-23",
-      "kind": "issuer_release",
-      "topics": [
-        "capacity",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer original at 7:30 Eastern Dec. 23. First carried here, not new publication since Dec. 24. Replaces July agreement rather than adding 10 MW.",
-      "reviewed_at": "2026-12-25T13:50:19.651795+00:00"
-    },
-    {
-      "id": "duos-bridge-sec-20261223",
-      "name": "Duos Technologies · SEC separate bridge terms",
-      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/duot_8k.htm",
-      "source_date": "2026-12-23",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Accepted Dec. 23 at 21:15:16Z, event Dec. 21. Different financing, not the 10 MW upgraded Columbus site.",
-      "reviewed_at": "2026-12-25T13:50:19.652117+00:00"
-    },
-    {
-      "id": "duos-separate-project-funding-ex-20261221",
-      "name": "Duos Technologies · issuer exhibit, other project financing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/ex99x1.htm",
-      "source_date": "2026-12-21",
-      "kind": "sec_filing",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 21 issuer release enclosed in Dec. 23 SEC filing; other build funding does not show current whole-business financing risk cleared.",
-      "reviewed_at": "2026-12-25T13:52:24.374353+00:00"
     },
     {
       "id": "tencent-hy41-flash-model-card-20261224",
@@ -3493,6 +3371,89 @@
       "role": "primary",
       "quality_note": "Original buyer PDF, same proposed €225M EV transaction; balance sheet cash proposed and final debt-free/cash-free normalized working capital price TBD.",
       "reviewed_at": "2026-12-29T13:45:08.979123+00:00"
+    },
+    {
+      "id": "sk-hynix-dart-duv-20261230",
+      "name": "SK hynix · Dec. 30 DART tangible asset acquisition decision",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Official Korean DART original registered filing 20261230801171, full declared document viewer read. Specific amount and phased future payments, not receipts.",
+      "reviewed_at": "2026-12-30T13:12:49.767917+00:00"
+    },
+    {
+      "id": "sk-hynix-dart-euv-20260324",
+      "name": "SK hynix · March 24 separate DART EUV decision",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260324800457",
+      "source_date": "2026-03-24",
+      "kind": "agency_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Official Korean DART original prior filing 20260324800457, full declared document viewer. Separate EUV equipment agreement, planned date and installment terms, not current cash.",
+      "reviewed_at": "2026-12-30T13:12:54.538782+00:00"
+    },
+    {
+      "id": "nrg-byop-definitive-ppa-20261230",
+      "name": "NRG Energy · Dec. 30 Form 8-K and exhibit",
+      "url": "https://investors.nrg.com/static-files/68b6fadd-e3f8-4e67-9e8e-622d34b33006",
+      "source_date": "2026-12-30",
+      "kind": "sec_filing",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Exact original issuer-hosted 8-K and exhibit reviewed through indexed full document; same-Mac direct raw fetch blocked. Agreement signed Dec. 29 and SEC acceptance Dec. 30 (separate metadata), no power delivered.",
+      "reviewed_at": "2026-12-30T13:13:00Z"
+    },
+    {
+      "id": "nrg-q2-byop-prior-terms-20260804",
+      "name": "NRG Energy · August 4 Q2 presentation pp.5–6",
+      "url": "https://investors.nrg.com/static-files/166760ef-79e6-4985-b776-09660ed84ae9#page=5",
+      "source_date": "2026-08-04",
+      "kind": "company_ir",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Original issuer PDF accessed via indexed full text, prior aligned terms and projected economics. Historical comparison, not new project.",
+      "reviewed_at": "2026-12-30T13:13:02Z"
+    },
+    {
+      "id": "nrg-sec-acceptance-20261230",
+      "name": "SEC · NRG filing acceptance metadata",
+      "url": "https://data.sec.gov/submissions/CIK0001013871.json",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "SEC public submissions exact accession 0001104659-26-141492 accepted 12:31:30Z; filing content reviewed separately.",
+      "reviewed_at": "2026-12-30T13:12:22.761800+00:00"
+    },
+    {
+      "id": "digipowerx-customer-deposit-20261229",
+      "name": "Digi Power X · Dec. 29 ACCESS Newswire issuer release",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19188831/digi-power-x-receives-dollar214-million-customer-deposit-for-dollar1716-million-16-mw-ai-compute-contract?lang=en&publisherId=17848946",
+      "source_date": "2026-12-29",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Issuer-distributed through ACCESS Newswire/NTB actual full release timestamp Dec. 29 13:30 CET; before last edition, first covered now. First cash deposit and revised conditional total; separate Alabama delays.",
+      "reviewed_at": "2026-12-30T13:13:49.404475+00:00"
     }
   ],
   "ledger": [
@@ -6732,22 +6693,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-29T13:47:13.536380+00:00",
+    "reviewed_at": "2026-12-30T13:15:23.498502+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "terawulf-raylan-secured-notes-pricing-20261216",
-        "what_changed": "TeraWulf’s Kentucky unit closed $5.25B face value of 10.25% notes at 97.5, or $5.12B gross issue price before fees.",
-        "why_it_matters": "The financing is no longer conditional. Expensive debt, construction risk and timing still separate issued financing from accepted capacity and rent.",
-        "watch_next": "Actual Kentucky project spend, power, completion, tenant acceptance and payments, plus interest and liquidity.",
-        "evidence_hash": "3927d974b4ccf0d88058b120cd0f50f39774fe9e2c5cbb924a61cfc4ed5a3446"
+        "article_id": "sk-hynix-asml-duv-purchase-decision-20261230",
+        "what_changed": "SK hynix disclosed a €6.53B DUV equipment purchase decision with ASML; staged payments on individual tool receipts through 2028.",
+        "why_it_matters": "Large planned memory investment is a demand signal for equipment suppliers, not today’s tool deliveries, revenue, cash or memory output.",
+        "watch_next": "Actual tool deliveries and payments, memory fab ramp and qualification, bit supply and ASML recognized equipment sales.",
+        "evidence_hash": "2e833fe5bf7e1d535a0c9c57ffe779b8454338b025d4182d038c1e21a04db94f"
       },
       {
-        "article_id": "munters-cooling-colocation-record-orders-20261228",
-        "what_changed": "Munters disclosed SEK4.7B of cooling orders from one U.S. colocation customer, with deliveries expected in Q1 2028–Q2 2029.",
-        "why_it_matters": "Large future orders do not settle profitability: DCT Q3 adjusted EBITA margin was 9.7%, versus 19.5% a year earlier.",
-        "watch_next": "Advances actually received, delivery milestones, cost and component availability, DCT margins and operating cash.",
-        "evidence_hash": "c99bf2f2f2fb5dc7ca475143299241ec210463534e706e3e4218d0bd48307360"
+        "article_id": "nrg-byop-texas-definitive-ppa-20261230",
+        "what_changed": "NRG signed a 15-year PPA for about 1 GW of hyperscaler demand, formalizing its previously discussed 1.2 GW Texas generation project.",
+        "why_it_matters": "A signed power agreement advances the project, but the estimated $3.2B build and future power delivery still stand between contract and cash.",
+        "watch_next": "Tax and permitting milestones, financing and construction, initial late-2029 operation, full early-2030 capacity and actual payments.",
+        "evidence_hash": "dc1d0da39989cd3ed1317555a972c799068168e33e65e7fe7ec4269c7df5edb2"
       }
     ]
   }
