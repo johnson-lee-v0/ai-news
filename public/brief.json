@@ -1,13 +1,300 @@
 {
-  "reviewed_at": "2026-12-30T13:15:23.498502+00:00",
-  "headline": "SK hynix commits to DUV purchases; NRG moves its Texas power deal to signed agreement",
+  "reviewed_at": "2026-12-31T13:30:37.764129+00:00",
+  "headline": "Xcel signs a large power deal; Fed minutes and copper import duties sharpen the cost side",
   "bullets": [
-    "SK hynix regulatory disclosure confirms €6.53B DUV equipment acquisition decision; purchases and payment staged.",
-    "NRG signs its prior planned Texas hyperscaler power agreement; completion and cash remain future.",
-    "Digi Power X confirms a first advance in Dec. 29 earlier release; separate financing and delivery still conditional."
+    "Xcel’s 20-year power agreement backs new generation plans; approvals and cash remain future.",
+    "Fed meeting minutes published yesterday describe a divergence between speculative projects and already-permitted builds.",
+    "New signed refined-copper import duties begin Jan. 1; assess actual domestic input costs and pass-through."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "xcel-definitive-hyperscaler-esa-20261231",
+      "source_id": "xcel-dec31-hyperscaler-8k-20261231",
+      "source_name": "Xcel Energy · Dec. 31 Form 8-K",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "reviewed_at": "2026-12-31T13:30:37.763799+00:00",
+      "published_at": "2026-12-31T01:49:18Z",
+      "event_date": "2026-12-30",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Xcel signs a 20-year hyperscaler power deal requiring about $8 billion of new investment",
+      "rank": 99,
+      "entities": [
+        "Xcel Energy"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Dec. 31 Form 8-K discloses a 20-year electric service agreement signed in December with an unnamed hyperscaler for a data center. Plans call for approximately 4.4 GW of new generation resources, 3 GW company owned and 1.4 GW under PPAs.",
+      "summary": "Company estimates $8B of incremental capital investment and expects to seek regulatory approval in 2027. Customer bears incremental service costs through the term, with credit protection consistent with applicable regulatory requirements.",
+      "implication": "Illustrates a shift from prospective large-load demand to signed customer-backed investment. Actual approvals, build finance and cost recovery determine cash realization and utility balance-sheet exposure.",
+      "counterevidence": "October 30 base 2027–31 investment plan was $70B excluding future large-load capex (base funding $35.81B operating cash net dividends/pension, $26.19B debt, $8B equity). New $8B is ~11% of that prior base for scale, not updated $78B guidance or funding mix.",
+      "confirms": "Watch submitted and approved regulatory applications, contracted generation and actual capital timing/funding, cost recovery, credit protections and energy in service.",
+      "refutes": "Unfavorable approval conditions, higher financing or construction cost, customer payment risk or project delays could impair expected returns despite signed agreement.",
+      "uncertainty": "No customer or site identification, exact delivered load, actual upfront cash, regulatory approval or revised multi-year corporate capex/financing plan established.",
+      "report_period": "8-K filed Dec. 31, accepted 01:49:18Z (Dec. 30 evening ET); agreement entered during December, earliest report event Dec. 30. Prior Q3 base separately compared.",
+      "highlights": [
+        {
+          "title": "Signed service arrangement",
+          "observation": "20-year contract; approximately 4.4 GW of new generation resources split 3 GW owned and 1.4 GW PPAs.",
+          "implication": "Generation resource scale is not delivered critical IT or customer peak load.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+          "source_date": "2026-12-31",
+          "claim_type": "Original 8-K Item7.01."
+        },
+        {
+          "title": "Investment and customer cost responsibility",
+          "observation": "$8B incremental investment estimate; customer cost responsibility for service, credit protections; regulatory approvals intended 2027.",
+          "implication": "No actual reimbursement or customer advance established.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+          "source_date": "2026-12-31",
+          "claim_type": "Original 8-K."
+        },
+        {
+          "title": "Prior base not a revised capex plan",
+          "observation": "$70B 2027–31 investment plan excluded new large-load commitments; financing mix applied to prior base.",
+          "implication": "Use new project scale without assuming a $78B revised plan.",
+          "source_url": "https://investors.xcelenergy.com/news-events/news-releases/news-details/2026/Xcel-Energy-Third-Quarter-2026-Earnings-Report/default.aspx",
+          "source_date": "2026-10-30",
+          "claim_type": "Historical issuer Q3 report."
+        },
+        {
+          "title": "Acceptance timing",
+          "observation": "Official filing accepted 01:49:18Z Dec. 31.",
+          "implication": "Fresh disclosure post-prior edition.",
+          "source_url": "https://data.sec.gov/submissions/CIK0000072903.json",
+          "source_date": "2026-12-31",
+          "claim_type": "SEC metadata."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Illustrates a shift from prospective large-load demand to signed customer-backed investment. Actual approvals, build finance and cost recovery determine cash realization and utility balance-sheet exposure.",
+        "worth_reading": "dig_deeper",
+        "rationale": "A signed utility contract adds a large distinct project with customer cost responsibility, but capital investment, approvals and actual delivery still need evidence.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-31T13:30:37.763799+00:00",
+        "content_hash": "3b1123f7e09b8a11ede8a7fb38d8be3e0d0bee5efc16ab25628d9bd07613f0e7"
+      }
+    },
+    {
+      "id": "fomc-rate-path-20261209",
+      "source_id": "fed-dec8-9-minutes-selective-funding-released-20261230",
+      "source_name": "Federal Reserve · December 8–9 meeting minutes",
+      "source_role": "primary",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "reviewed_at": "2026-12-31T13:30:37.763993+00:00",
+      "published_at": "2026-12-30T19:00:00Z",
+      "event_date": "2026-12-09",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Fed minutes describe financing pressure on marginal AI projects",
+      "rank": 98,
+      "entities": [
+        "Federal Reserve",
+        "AI infrastructure borrowers"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "The Dec. 30 release of Dec. 8–9 meeting minutes reports that a couple of participants saw rising funding costs and investor scrutiny prompting reconsideration of speculative or marginal AI projects; several saw already-permitted or underway projects sustaining investment.",
+      "summary": "Staff said expected speculative-grade default rates had increased, partly on technology-infrastructure concerns, while credit was broadly available through November and investment-grade corporate bond and equity financing were strong.",
+      "implication": "Financing cost and project maturity can separate projects: signed or funded builds can continue while weaker proposed projects get repriced or delayed. Avoid inferring that the entire AI capex cycle has stopped.",
+      "counterevidence": "The same minutes describe strong aggregate growth and still elevated inflation, including upward technology-price pressure associated with the buildout. Dec. 9 rate increase to 4.00%–4.25% is historical, not a new action today.",
+      "confirms": "Compare actual lower-rated credit spreads and financing closes, debt service, defaults, project deferrals or completion, realized capex and new inflation data by sector.",
+      "refutes": "Sustained new funding, completed speculative projects and falling credit risk would weaken the selective-constraint concern; broader defaults could worsen it.",
+      "uncertainty": "Minutes describe information available at the December meeting and views of some participants. No new measured actual default increase, project-specific attribution or guaranteed rate path.",
+      "report_period": "December 8–9 meeting minutes released Dec.30 2pm EST; updates prior stable FOMC card (no duplicate rate decision).",
+      "highlights": [
+        {
+          "title": "Selective project pressure",
+          "observation": "Some participants linked funding cost and investor scrutiny with marginal or speculative project reconsideration; others expected permitted or underway projects to sustain investment.",
+          "implication": "Differentiate planned capacity by maturity and financing.",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "source_date": "2026-12-30",
+          "claim_type": "Official meeting minutes."
+        },
+        {
+          "title": "Expected default risk vs actual credit",
+          "observation": "Staff observed expected speculative-grade defaults rising partly on tech-infrastructure concerns, while credit broadly available through Nov. and investment-grade financing strong.",
+          "implication": "Expected risk is not realized default count or broad market closure.",
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "source_date": "2026-12-30",
+          "claim_type": "Staff financial situation review."
+        },
+        {
+          "title": "Publication versus meeting date",
+          "observation": "Official minutes released Dec.30 2pm EST with historical Dec.8–9 information cutoff.",
+          "implication": "No new rate hike since the earlier decision.",
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "source_date": "2026-12-30",
+          "claim_type": "Fed release notice."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Financing cost and project maturity can separate projects: signed or funded builds can continue while weaker proposed projects get repriced or delayed. Avoid inferring that the entire AI capex cycle has stopped.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The actual new minutes describe differentiated credit conditions and project reconsideration, not a fresh rate hike or market-wide credit freeze.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-31T13:30:37.763993+00:00",
+        "content_hash": "791fffd20e4592fefdb63c37cacc89088a5f07f281a9e4549269af68057d73fe"
+      }
+    },
+    {
+      "id": "us-refined-copper-tariffs-signed-20261230",
+      "source_id": "us-refined-copper-signed-proclamation-20261230",
+      "source_name": "White House · December 30 signed copper proclamation",
+      "source_role": "primary",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "reviewed_at": "2026-12-31T13:30:37.764019+00:00",
+      "published_at": "2026-12-31T02:39:01Z",
+      "event_date": "2026-12-30",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "U.S. signs phased new duties on specified refined copper imports",
+      "rank": 97,
+      "entities": [
+        "United States",
+        "Copper refining",
+        "Grid equipment supply chain"
+      ],
+      "lens": "policy",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Dec. 30 signed Section 232 proclamation adds 15% duty on Annex-listed refined copper and alloys beginning Jan. 1, 2027, then 30% from Jan. 1, 2028. Additional to otherwise applicable duties, subject to stated provisions and future changes.",
+      "summary": "Annex new HTS 9903.82.27 covers seven specified 7403 refined copper/alloy subheadings. Earlier July 2025 action had instructed review of whether to impose these phased refined-copper rates; now signed. Separate copper derivative rules are not all changed.",
+      "implication": "A specific domestic input-cost wedge could matter for U.S. power/grid and data-center equipment supply chains. Actual import premium, sourcing, contract pass-through and domestic refining response matter more than headline tariffs.",
+      "counterevidence": "Clause 9 limits manufacturing drawback by product, trade partner and smelt/cast conditions (including Canada as potential eligible partner, not blanket exemption); clause 11 permits later modifications for trade partners. No universal 15% world copper price increase, tariff on all equipment, or miner margin windfall follows.",
+      "confirms": "Watch U.S. versus world refined-copper premiums, actual collection and customs implementation, product/country eligibility and OEM or utility contract cost pass-through.",
+      "refutes": "Sourcing shifts, drawback eligibility, market price offsets or future modifications could dampen the realized cost increase.",
+      "uncertainty": "Actual product-specific import costs, country mix, margins, customer contracts and copper price response remain unverified. Effective first stage tomorrow, not already collected.",
+      "report_period": "Signed/displayed Dec. 30, structured original publication Dec.31 02:39:01Z; duties start Jan.1 2027/2028 under Annex.",
+      "highlights": [
+        {
+          "title": "Signed rates and future start",
+          "observation": "15% effective Jan.1 2027, increasing to 30% Jan.1 2028 for covered refined copper imports, subject to provisions.",
+          "implication": "Moves earlier contemplated measures into a signed proclamation.",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "source_date": "2026-12-30",
+          "claim_type": "Signed original clauses1–2."
+        },
+        {
+          "title": "Specific tariff lines",
+          "observation": "Annex 9903.82.27 lists four refined copper and three alloy subheadings; not all copper-containing equipment.",
+          "implication": "Map exposure by actual imported product.",
+          "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026Copper232.prc_.ANNEX_.pdf",
+          "source_date": "2026-12-30",
+          "claim_type": "Original Annex."
+        },
+        {
+          "title": "Conditional relief and changes",
+          "observation": "Specific manufacturing drawback rules for trade partners and copper origin, later modification provisions.",
+          "implication": "No blanket exemption or automatic pass-through.",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "source_date": "2026-12-30",
+          "claim_type": "Signed original clauses9–12."
+        },
+        {
+          "title": "Prior rates were contemplated",
+          "observation": "July2025 action required domestic copper review before deciding whether to apply these refined copper rates.",
+          "implication": "Do not count existing earlier derivative tariffs as newly imposed.",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/",
+          "source_date": "2025-07-30",
+          "claim_type": "Historical proclamation."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "A specific domestic input-cost wedge could matter for U.S. power/grid and data-center equipment supply chains. Actual import premium, sourcing, contract pass-through and domestic refining response matter more than headline tariffs.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Signed policy replaces contemplated rates for defined imported inputs; useful cost-side signal across infrastructure and industrial supply chains, not an assumed investment return.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-31T13:30:37.764019+00:00",
+        "content_hash": "c81feb8d15a639cddf4c01c12c3c0fc7b1b87dcb94bb3ae8c6a9afa4ad18873e"
+      }
+    },
+    {
+      "id": "sharonai-replacement-contract-and-albury-financing-20261230",
+      "source_id": "sharonai-replacement-contract-issuer-20261230",
+      "source_name": "Sharon AI · Dec. 30 issuer-distributed contract disclosure",
+      "source_role": "primary",
+      "url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html",
+      "reviewed_at": "2026-12-31T13:30:37.764045+00:00",
+      "published_at": "2026-12-30T12:00:00Z",
+      "event_date": "2026-12-30",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Sharon AI replaces contracts, but reported portfolio value still falls",
+      "rank": 85,
+      "entities": [
+        "Sharon AI Holdings",
+        "Barry AI"
+      ],
+      "lens": "funding",
+      "ai_layers": [
+        "infrastructure"
+      ],
+      "observation": "Company disclosed $920M 4.75-year replacement 10.6 MW compute deal and a required $230M advance intended for senior cluster debt. It reports affected customer relationships terminated under BIS changes; total contract value fell from $9.6B Nov16 to $8.9B Dec30 despite over $2.5B new/amended agreements.",
+      "summary": "A separate $330M capital agreement is intended to fund long-lead equipment and $100M developer convertible notes investment. This $100M is included within Barry AI’s separate $180M initial funding plan, not additive; $40M convertible note for site and further $100M commitment conditional.",
+      "implication": "Export policy actually altered customer contracts, rather than merely theoretical risk. Replacement prices/prepayments may help, but signed value and required advance must convert into receipts, accepted capacity and debt repayment.",
+      "counterevidence": "The new $230M prepayment not reported received; TCV is not recognized revenue. Hypothetical further 27 MW contracts are not signed. $330M equity/warrant placement expected January close, 8.65M units and detachable warrants; first 80 MW Albury targeted H2 2027, not commissioned.",
+      "confirms": "Watch actual deposit and debt repayment, replacement customer agreement execution, financing close and dilution, build and accepted capacity, revenue/cash; Jan.5 scheduled call.",
+      "refutes": "Unmet contractual milestones, delayed prepayment or financing, lower realized portfolio revenue or delivery could weaken the replacement economics.",
+      "uncertainty": "Customer identity, actual advance receipt, timing/cancellation, placement cash and Albury deployment not established. Issuer release before prior edition, first-covered Browse only.",
+      "report_period": "Dec.30 issuer releases 12:00Z, SEC accepted 12:32/12:36Z, all before previous edition.",
+      "highlights": [
+        {
+          "title": "Replacement despite contraction",
+          "observation": "New $920M replacement contract, total portfolio value $8.9B vs $9.6B even after >$2.5B replacements/amendments.",
+          "implication": "Do not count gross replacement as net growth.",
+          "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html",
+          "source_date": "2026-12-30",
+          "claim_type": "Issuer-distributed contract release."
+        },
+        {
+          "title": "Required advance is not cash",
+          "observation": "$230M expected advance planned for senior cluster debt.",
+          "implication": "Await actual receipt and repayment; TCV is not sales.",
+          "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html",
+          "source_date": "2026-12-30",
+          "claim_type": "Issuer release."
+        },
+        {
+          "title": "Separate conditional capital",
+          "observation": "Signed $330M financing, expected early Jan close; $100M Barry investment included in its $180M plan, site transfer on $40M note.",
+          "implication": "Avoid double count and infer neither cash nor delivered 80 MW.",
+          "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+          "source_date": "2026-12-30",
+          "claim_type": "Issuer-distributed financing release."
+        },
+        {
+          "title": "Earlier publication",
+          "observation": "Separate SEC acceptances before previous edition.",
+          "implication": "First covered now rather than newly released today.",
+          "source_url": "https://data.sec.gov/submissions/CIK0002068385.json",
+          "source_date": "2026-12-30",
+          "claim_type": "SEC metadata."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Export policy actually altered customer contracts, rather than merely theoretical risk. Replacement prices/prepayments may help, but signed value and required advance must convert into receipts, accepted capacity and debt repayment.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Material company evidence of realized contract cancellation and replacement, expected prepayment and separate unfinished financing; disclosed before prior edition, Browse only.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2026-12-31T13:30:37.764045+00:00",
+        "content_hash": "6ea4760d1b56940a6737e9db09b2c7f2035352b496eff1e725336a89ae3bfa5f"
+      }
+    },
     {
       "id": "sk-hynix-asml-duv-purchase-decision-20261230",
       "source_id": "sk-hynix-dart-duv-20261230",
@@ -725,310 +1012,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-27T13:44:40.699043+00:00",
         "content_hash": "e76828c3da3881a94d9296ca694abb7b7df03cc1dc7791ab55bc3df4c4366f1c"
-      }
-    },
-    {
-      "id": "china-industrial-profits-optical-electronics-20261227",
-      "source_id": "china-nbs-jan-nov-industrial-profits-20261227",
-      "source_name": "China National Bureau of Statistics · industrial profits",
-      "source_role": "primary",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
-      "reviewed_at": "2026-12-27T13:44:40.699201+00:00",
-      "published_at": "2026-12-27",
-      "event_date": "2026-12-27",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "China’s latest industrial profits show continued electronics and optical strength",
-      "rank": 87,
-      "entities": [
-        "China National Bureau of Statistics"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "China’s Dec. 27 report shows Jan–Nov industrial profits grew 14.8% year-over-year, compared with 16.0% for Jan–Oct; November alone grew 4.9%, versus 20.1% in October.",
-      "summary": "The official interpretation reports electronics-industry profits roughly doubled for the cumulative period, contributing about ten percentage points to overall growth. Fiber manufacturing profits grew 660% and optical-cable manufacturing profits 170% cumulatively.",
-      "implication": "The official breakdown is consistent with AI-network and electronics demand benefiting parts of the supply chain even as wider industrial growth slows. It provides an aggregate signal rather than attribution of a specific company’s earnings or cash.",
-      "counterevidence": "The prior ten-month report already showed fiber and cable profit growth of 670% and 150%, respectively. Cumulative figures are not November-only changes. The report uses covered industrial entities and does not isolate pure AI workloads, volumes or individual company returns.",
-      "confirms": "Check subsequent comparable official data and individual industrial filings for actual pricing, volume, margins and cash receipts.",
-      "refutes": "If the sector profit growth fades or supplier filings show deteriorating cash conversion, aggregate headline growth may not translate to durable company results.",
-      "uncertainty": "Cumulative year-over-year profit growth on comparable statistical coverage; no company-level attribution or AI-only denominator, and no cash-flow measurement.",
-      "report_period": "Dec. 27 Jan–Nov industrial profit release; Nov. 27 Jan–Oct comparison.",
-      "highlights": [
-        {
-          "title": "Broader growth slows",
-          "observation": "Cumulative profit growth 14.8%, November alone 4.9%.",
-          "implication": "Aggregate industrial profits are not company-specific or cash measures.",
-          "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
-          "source_date": "2026-12-27",
-          "claim_type": "Official statistical release."
-        },
-        {
-          "title": "Sector divergence",
-          "observation": "Electronics roughly +100%, fiber +660%, optical cable +170% cumulatively; statistics office attributes optical strength to compute demand.",
-          "implication": "Inspect actual constituent company filings before applying to valuations.",
-          "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
-          "source_date": "2026-12-27",
-          "claim_type": "Official statistical interpretation."
-        },
-        {
-          "title": "Already high growth in earlier period",
-          "observation": "Earlier Jan–Oct fiber +670%, cable +150%, all industrial profits +16%.",
-          "implication": "Avoid classifying difference in cumulative rates as stand-alone monthly growth or company-level sales.",
-          "source_url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965950.html",
-          "source_date": "2026-11-27",
-          "claim_type": "Prior official interpretation."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The official breakdown is consistent with AI-network and electronics demand benefiting parts of the supply chain even as wider industrial growth slows. It provides an aggregate signal rather than attribution of a specific company’s earnings or cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Official data show divergence between electronic and broader industrial profits, while adjacent cumulative periods prevent interpreting sector numbers as a standalone monthly acceleration.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-27T13:44:40.699201+00:00",
-        "content_hash": "888346dce86897d815898713a3f17dc73e5075631f01dc3e26e8baeb48a988b9"
-      }
-    },
-    {
-      "id": "japan-fy2027-ai-chip-robot-budget-draft-20261225",
-      "source_id": "japan-mof-fy2027-ai-robot-chip-budget-summary-20261225",
-      "source_name": "Japan Ministry of Finance · FY2027 industrial budget draft",
-      "source_role": "primary",
-      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=1",
-      "reviewed_at": "2026-12-26T13:18:58.036637+00:00",
-      "published_at": "2026-12-25",
-      "event_date": "2026-12-25",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Japan’s FY2027 draft increases AI, chip and robotics funding by ¥490 billion",
-      "rank": 99,
-      "entities": [
-        "Japan Ministry of Finance",
-        "Japan Ministry of Economy Trade and Industry"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "chips",
-        "models",
-        "applications"
-      ],
-      "observation": "The Dec. 25 Cabinet-backed draft has ¥1.9815T for AI, chips and robots, up ¥490B (about 33%) versus FY2026 initial plus FY2025 supplementary budgets. The existing energy account falls to ¥887.5B; the new account adds ¥1.094T.",
-      "summary": "Across both accounts, funding of multimodal foundation models for physical AI and robots totals ¥857.74B versus ¥387.3B previously. Separate proposals are ¥261.9B for AI-robot R&D, production and adoption, and ¥98.53B for a robotics R&D center.",
-      "implication": "The proposed mix shifts significant public research and adoption support toward physical AI and multimodal foundation models, not only fab and data-center building. Watch actual civil industrial program awards and deployments.",
-      "counterevidence": "The older energy-account AI/chip budget falls ¥604B versus the comparable amounts; the new account explains the aggregate increase. The draft is not yet enacted, funding awarded, disbursed or monetized. Broader multiyear obligations are a different measure.",
-      "confirms": "Track Diet appropriation, named program awards, actual disbursements and industrial adoption; compare annual model and robotics allocations with the authorized text.",
-      "refutes": "If enacted funding or disbursements are reduced, or deployments fail commercially, the planned allocation will overstate realized demand.",
-      "uncertainty": "No confirmed individual award, chip purchase order, compute usage or supplier cash receipt. Annual drafted amounts do not equal multiyear commitments or spending.",
-      "report_period": "Dec. 25 FY2027 government draft; baseline FY2026 initial budget plus FY2025 supplementary, as specified by MOF.",
-      "highlights": [
-        {
-          "title": "New budget account changes the total",
-          "observation": "Official annual draft ¥1.9815T versus ¥1.4915T in combined prior budgets. Energy account ¥887.5B and new special account ¥1.094T.",
-          "implication": "Separate new funding envelope from the old account contraction and from longer-lived obligations.",
-          "source_url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=1",
-          "source_date": "2026-12-25",
-          "claim_type": "MOF annual draft overview p.1."
-        },
-        {
-          "title": "Model funds more than double",
-          "observation": "Across two accounts, planned foundation-model support ¥418.72B plus ¥439.02B versus ¥387.3B baseline. Separate robotics industrial program ¥261.9B and R&D center ¥98.53B.",
-          "implication": "A clear prospective public-demand change for physical AI, but not an awarded contract or realized revenue.",
-          "source_url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/07.pdf#page=6",
-          "source_date": "2026-12-25",
-          "claim_type": "MOF industrial budget detail pp.6–7."
-        },
-        {
-          "title": "Cabinet decision, not disbursement",
-          "observation": "Cabinet adopted the annual budget proposal on Dec. 25.",
-          "implication": "Next verify legislation and actual appropriated awards.",
-          "source_url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
-          "source_date": "2026-12-25",
-          "claim_type": "Cabinet decision list."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The proposed mix shifts significant public research and adoption support toward physical AI and multimodal foundation models, not only fab and data-center building. Watch actual civil industrial program awards and deployments.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The actual proposed annual spending and separate physical-AI allocation change the demand evidence; the prior GX grid plan was a different policy instrument.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-26T13:18:58.036637+00:00",
-        "content_hash": "27563d9ce5d6228df3f3e4443778f789e8f995191543924e5b073c07268bb8f9"
-      }
-    },
-    {
-      "id": "sk-hynix-external-ai-chip-fund-board-decision-20261224",
-      "source_id": "sk-hynix-dart-ai-semiconductor-fund-20261224",
-      "source_name": "SK hynix · DART board decision disclosure",
-      "source_role": "primary",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
-      "reviewed_at": "2026-12-26T13:18:58.036781+00:00",
-      "published_at": "2026-12-24",
-      "event_date": "2026-12-23",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "SK hynix board authorizes planned $10 billion external AI and semiconductor fund",
-      "rank": 96,
-      "entities": [
-        "SK hynix"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "chips",
-        "infrastructure",
-        "models"
-      ],
-      "observation": "A Dec. 24 regulatory filing reports the Dec. 23 board decision to contribute $10B (₩13.4T) indirectly through an external AI and semiconductor fund during 2027.",
-      "summary": "The issuer expects cash contributions quarterly in installments after the external fund is formed. Objectives include exposure to long-term AI industry growth and investment returns. The filing says the amount and schedule may change.",
-      "implication": "This is a large supplier capital-allocation commitment beyond operating output sales. Actual counterparties and cash flows will show whether it expands available financing or merely recycles capital within the AI supply chain.",
-      "counterevidence": "The filing identifies neither fund investments nor a manager, and does not confirm fund formation or paid contributions. It is not incremental customer demand, received financing, or an additional $10B over any prior capital plan without reconciliation.",
-      "confirms": "Watch formation, named recipient deals, quarterly cash contributions and their treatment in cash flow and investment balances.",
-      "refutes": "A reduced or deferred contribution schedule, unformed fund, or concentration in related-party financing could change the broader ecosystem impact.",
-      "uncertainty": "No actual cash contribution, standalone recipient commitments, deployment or revenue was verified. No reconciliation with previous capital or AI investment plans.",
-      "report_period": "Dec. 24 Korean DART filing; Dec. 23 board decision, first covered now on verified original.",
-      "highlights": [
-        {
-          "title": "Board decision and conditional cash schedule",
-          "observation": "The original states $10B / ₩13.4T, January–December 2027 cash contributions quarterly after external fund establishment.",
-          "implication": "Watch actual fund formation and contribution cash flows before treating the money as deployable.",
-          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
-          "source_date": "2026-12-24",
-          "claim_type": "Original Korean DART disclosure."
-        },
-        {
-          "title": "Not proof of supplier sales",
-          "observation": "The amount and period may change as investment progresses and business conditions evolve. No recipients named.",
-          "implication": "Do not count expected fund contributions as HBM sales, revenue or other previously announced funding.",
-          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
-          "source_date": "2026-12-24",
-          "claim_type": "Original DART disclosure caveat."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "This is a large supplier capital-allocation commitment beyond operating output sales. Actual counterparties and cash flows will show whether it expands available financing or merely recycles capital within the AI supply chain.",
-        "worth_reading": "dig_deeper",
-        "rationale": "An actual original filing records a capital-allocation decision with a conditional cash timetable. It does not prove a new investment receipt or output purchase.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-26T13:18:58.036781+00:00",
-        "content_hash": "46124a803284d91f6e586a4d8dbe5a9c6f476ebd77960150f3cae59198f93248"
-      }
-    },
-    {
-      "id": "tencent-hy41-flash-releases-same-price-20261224",
-      "source_id": "tencent-hy41-flash-model-card-20261224",
-      "source_name": "Tencent Hunyuan · official Hy4.1 flash model release",
-      "source_role": "primary",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "reviewed_at": "2026-12-25T13:53:48.232252+00:00",
-      "published_at": "2026-12-24",
-      "event_date": "2026-12-24",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Tencent releases Hy4.1 flash at the previous model price",
-      "rank": 95,
-      "entities": [
-        "Tencent Hunyuan"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "models",
-        "applications"
-      ],
-      "observation": "Tencent released open-weight Hy4.1 flash variants and says its posted price is unchanged from the prior flash model. It reports 74.9% success on OSWorld 2.1, 6.8 percentage points above its previous flash model.",
-      "summary": "The claimed improvement reflects performance on the developer’s tests, including computer-use and daily work tasks. Tencent also identifies remaining limitations in multi-application and specialized work.",
-      "implication": "If vendor gains hold on real workloads, at an unchanged service price users could need fewer failed attempts per completed task, increasing pressure on competing model economics.",
-      "counterevidence": "Benchmark outcomes do not verify actual cost per successful task, compute bills, paid adoption, customer retention or margins. The weights release is not by itself revenue.",
-      "confirms": "Look for independent task-completion and actual paid cost-per-completed-task comparisons and observed business adoption.",
-      "refutes": "A lack of sustained gains on real workloads or extra compute costs could erase the claimed economic advantage.",
-      "uncertainty": "No independent benchmark reproduction, actual provider financial return or customer volumes assessed.",
-      "report_period": "Dec. 24 public model release, first carried here. Original repository has Dec. 24 commits before prior edition cutoff.",
-      "highlights": [
-        {
-          "title": "New model with vendor-stated unchanged price",
-          "observation": "Tencent reports the same price as its earlier flash model and higher vendor-measured task completion.",
-          "implication": "Competitive implication is conditional on independent real task results.",
-          "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-          "source_date": "2026-12-24",
-          "claim_type": "Original developer documentation."
-        },
-        {
-          "title": "Benchmark is not whole-workflow proof",
-          "observation": "Reported OSWorld 2.1 success 74.9%, up 6.8 percentage points; multi-app workflows remain a stated limitation.",
-          "implication": "Watch actual customer task costs, not claimed accuracy or raw price alone.",
-          "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-          "source_date": "2026-12-24",
-          "claim_type": "Vendor model release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "If vendor gains hold on real workloads, at an unchanged service price users could need fewer failed attempts per completed task, increasing pressure on competing model economics.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Developer’s price and benchmark statements show a competitive direction, but real task costs require independent measurements.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-25T13:53:48.232252+00:00",
-        "content_hash": "77aa2d502c19213fb847570ae7138704a37de3e59ea97f5ee3f835889ef613ff"
-      }
-    },
-    {
-      "id": "japan-gx-grid-early-works-20261225",
-      "source_id": "japan-gx-policy-materials-20261225",
-      "source_name": "Japan Cabinet Secretariat · updated GX policy materials",
-      "source_role": "primary",
-      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf#page=101",
-      "reviewed_at": "2026-12-25T13:53:48.232272+00:00",
-      "published_at": "2026-12-25",
-      "event_date": "2026-12-25",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Japan updates GX materials for advance grid construction from FY2027",
-      "rank": 86,
-      "entities": [
-        "Japan Cabinet Secretariat"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "The Dec. 25 GX materials describe beginning advance power-grid development in FY2027 in selected transition regions and guiding where data centers locate.",
-      "summary": "The December 21 strategy already anticipated AI data-center investment demand above 10 GW in FY2031 and 20 GW in FY2035, with corresponding approximate 15 GW and 30 GW power-infrastructure goals.",
-      "implication": "Site-level power readiness is part of the industrial policy, but announced aggregate targets are not individual funded connections or operational IT load.",
-      "counterevidence": "Target demand and infrastructure plans are different measures. Actual approvals, network capacity and project funding are still needed.",
-      "confirms": "Watch region designation, utility construction commitments, dated commissioning and actual connected demand.",
-      "refutes": "Delays in network construction, approvals or realized demand could reduce the pace of development.",
-      "uncertainty": "No particular award, commissioned additional MW, company rent or recognized revenue verified.",
-      "report_period": "Dec. 25 published policy materials, p.101; prior Dec. 21 strategy p.6.",
-      "highlights": [
-        {
-          "title": "Earlier grid work planned",
-          "observation": "Dec. 25 official GX materials call for advance grid improvement from FY2027.",
-          "implication": "Do not count it as network capacity already built.",
-          "source_url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf#page=101",
-          "source_date": "2026-12-25",
-          "claim_type": "Cabinet Secretariat policy material."
-        },
-        {
-          "title": "Goals are not projects",
-          "observation": "Prior approved strategy details infrastructure objectives of around 15 GW and 30 GW over longer horizons.",
-          "implication": "Track actually approved/connected projects and do not restate prior goals as new awards.",
-          "source_url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/dai19/shiryo1.pdf#page=6",
-          "source_date": "2026-12-21",
-          "claim_type": "Prior strategy packet."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Site-level power readiness is part of the industrial policy, but announced aggregate targets are not individual funded connections or operational IT load.",
-        "worth_reading": "dig_deeper",
-        "rationale": "New implementation deck is distinguished from prior policy targets and actual utility commitments.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-25T13:53:48.232272+00:00",
-        "content_hash": "2ea857191b055b57217d4f81f8cc72f9636e954f99a97d1c8dcfdface2fcc839"
       }
     }
   ],
@@ -2725,6 +2708,34 @@
       "access_note": "Read Item 8.01 scope and Meta-subsidiary lease reference; no amounts or commencement inferred."
     },
     {
+      "id": "fomc-statement-20261209",
+      "name": "Federal Reserve · Dec. 9 policy statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_date": "2026-12-09",
+      "role": "primary",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
+      "access_note": "Reviewed primary policy action and released statement.",
+      "reviewed_at": "2026-12-10T13:19:56.815106+00:00"
+    },
+    {
+      "id": "fomc-projections-20261209",
+      "name": "Federal Reserve · December projections, Table 1",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "source_date": "2026-12-09",
+      "role": "primary",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "quality_note": "Original issuer or agency disclosure; distinguish observed outcome, assumption, guidance and inference.",
+      "access_note": "Reviewed Table 1 median summaries, comparing with September; horizons are year-end, not commitments.",
+      "reviewed_at": "2026-12-10T13:19:56.815108+00:00"
+    },
+    {
       "id": "ercot-batch-zero-puc-letter-20261210",
       "name": "ERCOT · Dec. 10 filing letter to PUCT",
       "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf#page=3",
@@ -2905,106 +2916,6 @@
       "quality_note": "Enrolled bill version dated Dec. 22 records both chambers’ agreement but does not prove presidential approval or rules in force."
     },
     {
-      "id": "tencent-hy41-flash-model-card-20261224",
-      "name": "Tencent Hunyuan · official Hy4.1 flash model release",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "source_date": "2026-12-24",
-      "kind": "issuer_release",
-      "topics": [
-        "demand",
-        "models"
-      ],
-      "role": "primary",
-      "quality_note": "Vendor original README and model description. Two recorded public commits Dec. 24 04:03:17Z and 08:06:11Z; day-only release date. Metric is vendor evaluation.",
-      "reviewed_at": "2026-12-25T13:50:19.940235+00:00"
-    },
-    {
-      "id": "japan-power-gx-package-20261221",
-      "name": "Japan Cabinet Secretariat · Power GX approved strategy packet",
-      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/dai19/shiryo1.pdf#page=6",
-      "source_date": "2026-12-21",
-      "kind": "agency_release",
-      "topics": [
-        "energy",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Earlier December 21 policy packet; FY2031 and FY2035 forecasts and infrastructure goals, not new project grants.",
-      "reviewed_at": "2026-12-25T13:50:21.296778+00:00"
-    },
-    {
-      "id": "japan-gx-policy-materials-20261225",
-      "name": "Japan Cabinet Secretariat · updated GX policy materials",
-      "url": "https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/pdf/all_20261225.pdf#page=101",
-      "source_date": "2026-12-25",
-      "kind": "agency_release",
-      "topics": [
-        "energy",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Dec. 25 official deck p.101 calls for early electricity-network construction from FY2027; not a completed build.",
-      "reviewed_at": "2026-12-25T13:50:20.498953+00:00"
-    },
-    {
-      "id": "japan-mof-fy2027-ai-robot-chip-budget-summary-20261225",
-      "name": "Japan Ministry of Finance · FY2027 industrial budget draft",
-      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf#page=1",
-      "source_date": "2026-12-25",
-      "kind": "agency_release",
-      "topics": [
-        "policy",
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Official PDF overview p.1, read locally; budget amounts versus FY2026 initial plus FY2025 supplementary, not comparable to annual outturn or multiyear obligations.",
-      "reviewed_at": "2026-12-26T13:16:45.161118+00:00"
-    },
-    {
-      "id": "japan-mof-fy2027-ai-robot-chip-budget-details-20261225",
-      "name": "Japan Ministry of Finance · industrial budget details",
-      "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/07.pdf#page=6",
-      "source_date": "2026-12-25",
-      "kind": "agency_release",
-      "topics": [
-        "policy",
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Official PDF pp.6–7; separates energy and new accounts and annual budget from broader government obligations.",
-      "reviewed_at": "2026-12-26T13:16:42.946443+00:00"
-    },
-    {
-      "id": "japan-cabinet-fy2027-budget-decisions-20261225",
-      "name": "Japan Cabinet · Dec. 25 budget decision",
-      "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html",
-      "source_date": "2026-12-25",
-      "kind": "agency_release",
-      "topics": [
-        "policy",
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Official Cabinet decision list; approved government draft, not evidence of parliamentary enactment or actual disbursement.",
-      "reviewed_at": "2026-12-26T13:16:40.958666+00:00"
-    },
-    {
-      "id": "sk-hynix-dart-ai-semiconductor-fund-20261224",
-      "name": "SK hynix · DART board decision disclosure",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
-      "source_date": "2026-12-24",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "chips"
-      ],
-      "role": "primary",
-      "quality_note": "Original Korean regulatory disclosure, receipt 20261224800001 and issuer viewer document read directly, Dec. 23 board decision and Dec. 24 filing. Planned amount and period may change.",
-      "reviewed_at": "2026-12-26T13:17:10.300565+00:00"
-    },
-    {
       "id": "sk-hynix-hbm4e-8-high-production-issuer-20261227",
       "name": "SK hynix · HBM4E early production release",
       "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
@@ -3057,48 +2968,6 @@
       "role": "primary",
       "quality_note": "Micron company deck p.10–11; all-HBM 2027 sold-out statement is not specific to HBM4E; HBM4E sampling and custom development remain distinct.",
       "reviewed_at": "2026-12-27T13:43:04.116253+00:00"
-    },
-    {
-      "id": "china-nbs-jan-nov-industrial-profits-20261227",
-      "name": "China National Bureau of Statistics · industrial profits",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
-      "source_date": "2026-12-27",
-      "kind": "agency_release",
-      "topics": [
-        "macro",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Official Jan–Nov data. Scope industrial legal entities with annual main-business revenue at least RMB20M; comparable YoY methodology, not stock-level or cash data.",
-      "reviewed_at": "2026-12-27T13:43:08.777290+00:00"
-    },
-    {
-      "id": "china-nbs-jan-nov-industrial-breakdown-20261227",
-      "name": "China National Bureau of Statistics · sector interpretation",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
-      "source_date": "2026-12-27",
-      "kind": "agency_release",
-      "topics": [
-        "macro",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Official chief statistician explanation of cumulative industry profit growth; compute-related explanation is attributed, not proved company-level causality.",
-      "reviewed_at": "2026-12-27T13:43:08.262506+00:00"
-    },
-    {
-      "id": "china-nbs-jan-oct-industrial-interpretation-20261127",
-      "name": "China National Bureau of Statistics · prior January–October figures",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965950.html",
-      "source_date": "2026-11-27",
-      "kind": "agency_release",
-      "topics": [
-        "macro",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Earlier report comparator; growth rates for cumulative periods are not discrete-month rates.",
-      "reviewed_at": "2026-12-27T13:43:30.363608+00:00"
     },
     {
       "id": "centiel-europe-ups-order-non-effective-20261228",
@@ -3454,6 +3323,156 @@
       "role": "primary",
       "quality_note": "Issuer-distributed through ACCESS Newswire/NTB actual full release timestamp Dec. 29 13:30 CET; before last edition, first covered now. First cash deposit and revised conditional total; separate Alabama delays.",
       "reviewed_at": "2026-12-30T13:13:49.404475+00:00"
+    },
+    {
+      "id": "xcel-dec31-hyperscaler-8k-20261231",
+      "name": "Xcel Energy · Dec. 31 Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+      "source_date": "2026-12-31",
+      "kind": "sec_filing",
+      "topics": [
+        "capacity",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Exact original SEC filing read through web-indexed full document; local direct raw fetch blocked. Actual agreement entered December, new planned generation, no delivered capacity.",
+      "reviewed_at": "2026-12-31T13:26:44Z"
+    },
+    {
+      "id": "xel-q3-base-investment-20261030",
+      "name": "Xcel Energy · October 30 prior base investment plan",
+      "url": "https://investors.xcelenergy.com/news-events/news-releases/news-details/2026/Xcel-Energy-Third-Quarter-2026-Earnings-Report/default.aspx",
+      "source_date": "2026-10-30",
+      "kind": "company_ir",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Original Q3 issuer report indexed full document read; prior $70B 2027–31 base and financing, not revised guidance.",
+      "reviewed_at": "2026-12-31T13:27:01Z"
+    },
+    {
+      "id": "xel-sec-acceptance-20261231",
+      "name": "SEC · Xcel filing acceptance metadata",
+      "url": "https://data.sec.gov/submissions/CIK0000072903.json",
+      "source_date": "2026-12-31",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Public SEC submissions exact accession 0000072903-26-000195, accepted 01:49:18 UTC Dec. 31. Filing text reviewed separately.",
+      "reviewed_at": "2026-12-31T13:27:18.245863+00:00"
+    },
+    {
+      "id": "fed-dec8-9-minutes-selective-funding-released-20261230",
+      "name": "Federal Reserve · December 8–9 meeting minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "funding",
+        "risk"
+      ],
+      "role": "primary",
+      "quality_note": "Official full minutes released December 30, actual observations known at meeting date not fresh rate change or bank-wide measured defaults.",
+      "reviewed_at": "2026-12-31T13:27:18.142855+00:00"
+    },
+    {
+      "id": "fed-official-minutes-release-20261230",
+      "name": "Federal Reserve · December 30 release notice",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Original Fed release confirms scheduled December 30 2:00 p.m. EST release, meeting December 8–9. Historical information cutoff.",
+      "reviewed_at": "2026-12-31T13:27:43.260953+00:00"
+    },
+    {
+      "id": "us-refined-copper-signed-proclamation-20261230",
+      "name": "White House · December 30 signed copper proclamation",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Signed action displayed Dec.30, structured publication timestamp Dec.31 02:39:01 UTC. Clauses 1–2 effective future, specific Annex, subject to modifications.",
+      "reviewed_at": "2026-12-31T13:28:32.076616+00:00"
+    },
+    {
+      "id": "us-refined-copper-annex-hts-20261230",
+      "name": "White House · signed proclamation Annex",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/2026Copper232.prc_.ANNEX_.pdf",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Original attached PDF Annex exact restricted HTS subheadings and additional rates, read via PDFKit.",
+      "reviewed_at": "2026-12-31T13:28:27.458181+00:00"
+    },
+    {
+      "id": "us-copper-prior-contemplated-policy-20250730",
+      "name": "White House · July 30 2025 prior copper proclamation",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/07/adjusting-imports-of-copper-into-the-united-states/",
+      "source_date": "2025-07-30",
+      "kind": "agency_release",
+      "topics": [
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Historical original contemplated later phased duties on refined copper subject to review, distinguished from December 30 signed action.",
+      "reviewed_at": "2026-12-31T13:28:27.798474+00:00"
+    },
+    {
+      "id": "sharonai-replacement-contract-issuer-20261230",
+      "name": "Sharon AI · Dec. 30 issuer-distributed contract disclosure",
+      "url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html",
+      "source_date": "2026-12-30",
+      "kind": "issuer_release",
+      "topics": [
+        "demand",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Exact original distribution at 12:00Z, earlier than prior edition; estimated contractual spend, not revenue; prior customer replacements and required advance.",
+      "reviewed_at": "2026-12-31T13:27:18.100929+00:00"
+    },
+    {
+      "id": "sharonai-conditional-albury-financing-20261230",
+      "name": "Sharon AI · Dec. 30 issuer-distributed capital agreement",
+      "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+      "source_date": "2026-12-30",
+      "kind": "issuer_release",
+      "topics": [
+        "funding",
+        "capacity"
+      ],
+      "role": "primary",
+      "quality_note": "Exact issuer wire before prior edition, $330M signed placement agreement not closed, distinct Albury build and related developer financing with overlapping $100M.",
+      "reviewed_at": "2026-12-31T13:27:43.450754+00:00"
+    },
+    {
+      "id": "sharonai-sec-acceptance-20261230",
+      "name": "SEC · Sharon AI acceptance metadata",
+      "url": "https://data.sec.gov/submissions/CIK0002068385.json",
+      "source_date": "2026-12-30",
+      "kind": "agency_release",
+      "topics": [
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Both original SEC accessions 0001493152-26-058703 and 0001493152-26-058705 accepted 12:32:08Z and 12:36:05Z before previous edition, issuer originals separately read.",
+      "reviewed_at": "2026-12-31T13:27:18.288355+00:00"
     }
   ],
   "ledger": [
@@ -6693,22 +6712,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-30T13:15:23.498502+00:00",
+    "reviewed_at": "2026-12-31T13:30:37.764129+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "sk-hynix-asml-duv-purchase-decision-20261230",
-        "what_changed": "SK hynix disclosed a €6.53B DUV equipment purchase decision with ASML; staged payments on individual tool receipts through 2028.",
-        "why_it_matters": "Large planned memory investment is a demand signal for equipment suppliers, not today’s tool deliveries, revenue, cash or memory output.",
-        "watch_next": "Actual tool deliveries and payments, memory fab ramp and qualification, bit supply and ASML recognized equipment sales.",
-        "evidence_hash": "2e833fe5bf7e1d535a0c9c57ffe779b8454338b025d4182d038c1e21a04db94f"
+        "article_id": "xcel-definitive-hyperscaler-esa-20261231",
+        "what_changed": "Xcel signed a 20-year hyperscaler service agreement, with about $8B incremental investment and 4.4 GW of planned generation resources.",
+        "why_it_matters": "Customer cost responsibility improves contracted demand visibility, but approvals, actual construction and financing still separate plans from cash.",
+        "watch_next": "2027 regulatory approval requests, capex timing and financing, construction, actual generation and cost recovery.",
+        "evidence_hash": "3b1123f7e09b8a11ede8a7fb38d8be3e0d0bee5efc16ab25628d9bd07613f0e7"
       },
       {
-        "article_id": "nrg-byop-texas-definitive-ppa-20261230",
-        "what_changed": "NRG signed a 15-year PPA for about 1 GW of hyperscaler demand, formalizing its previously discussed 1.2 GW Texas generation project.",
-        "why_it_matters": "A signed power agreement advances the project, but the estimated $3.2B build and future power delivery still stand between contract and cash.",
-        "watch_next": "Tax and permitting milestones, financing and construction, initial late-2029 operation, full early-2030 capacity and actual payments.",
-        "evidence_hash": "dc1d0da39989cd3ed1317555a972c799068168e33e65e7fe7ec4269c7df5edb2"
+        "article_id": "fomc-rate-path-20261209",
+        "what_changed": "Dec. 30 Fed minutes describe some speculative AI projects being reconsidered amid financing costs and scrutiny; permitted builds may sustain investment.",
+        "why_it_matters": "Expected speculative-grade default risk increased, but credit was broadly available. Project maturity matters; this is not a new rate hike or credit shutdown.",
+        "watch_next": "Actual high-risk funding spreads, completed financings, debt service, project starts/deferrals and credit performance.",
+        "evidence_hash": "791fffd20e4592fefdb63c37cacc89088a5f07f281a9e4549269af68057d73fe"
+      },
+      {
+        "article_id": "us-refined-copper-tariffs-signed-20261230",
+        "what_changed": "Signed U.S. proclamation adds 15% duties on specified refined copper imports from Jan. 1, 2027, then 30% from Jan. 1, 2028.",
+        "why_it_matters": "U.S. infrastructure input costs could shift, but import eligibility, sourcing and pass-through determine actual prices. It is not a global copper price increase.",
+        "watch_next": "U.S. refined-copper premium versus global benchmarks, customs implementation and equipment contract cost pass-through.",
+        "evidence_hash": "c81feb8d15a639cddf4c01c12c3c0fc7b1b87dcb94bb3ae8c6a9afa4ad18873e"
       }
     ]
   }
