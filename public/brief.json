@@ -1,13 +1,151 @@
 {
-  "reviewed_at": "2026-12-31T13:30:37.764129+00:00",
-  "headline": "Xcel signs a large power deal; Fed minutes and copper import duties sharpen the cost side",
+  "reviewed_at": "2027-01-01T13:28:41.045406+00:00",
+  "headline": "Korea’s memory exports break records while Rezolve AI’s sales estimate falls short of prior guidance",
   "bullets": [
-    "Xcel’s 20-year power agreement backs new generation plans; approvals and cash remain future.",
-    "Fed meeting minutes published yesterday describe a divergence between speculative projects and already-permitted builds.",
-    "New signed refined-copper import duties begin Jan. 1; assess actual domestic input costs and pass-through."
+    "Official Korean trade-dollar data show record memory export value, with prices and timing crucial.",
+    "Rezolve AI preliminary 2026 sales estimate is ~$60M below October guidance despite a near-$500M exit ARR expectation."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "korea-semiconductor-december-exports-20270101",
+      "source_id": "motir-dec2026-trade-release-20270101",
+      "source_name": "Korea MOTIR · January 1 trade release",
+      "source_role": "primary",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=20",
+      "reviewed_at": "2027-01-01T13:28:41.045112+00:00",
+      "published_at": "2027-01-01T02:00:00Z",
+      "event_date": "2026-12-31",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "South Korea’s December semiconductor exports hit $74.45 billion",
+      "rank": 99,
+      "entities": [
+        "South Korea",
+        "Memory semiconductor exporters",
+        "MOTIR"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Official January 1 trade release reports December semiconductor exports of $74.45B, +258.5% year-on-year and ~18.2% above November’s $62.98B. Memory $68.35B (+323.8% year-on-year) accounts for roughly 92% of semiconductor export value; system chips $5.51B (+34.6%).",
+      "summary": "Full-year semiconductor export value $534.19B, +208.1%; December total exports $141.3B, +103.3%. The ministry attributes strong semiconductor results to AI infrastructure demand, elevated prices and concentrated year-end shipments.",
+      "implication": "Realized export-dollar data provide stronger evidence of memory sales and pricing traction than announcements of planned chip capacity. The release does not establish bit volumes, HBM-specific shipments or actual data-center utilization.",
+      "counterevidence": "DDR4 8Gb benchmark fixed price was $28 in Nov and Dec versus $12.50 in Q1; DDR5 16Gb fell $51→$46 and NAND 128Gb $28.17→$24.25 Nov→Dec, although elevated year-on-year. DRAM export unit values rose 6.3% month-to-month, so price, mix and timing matter.",
+      "confirms": "Watch sequential export figures after year-end shipping, price-versus-volume data, memory product mix, supplier revenue and collections, and demand beyond deployment schedules.",
+      "refutes": "A post-year-end shipment fade, softer contract prices or weakening high-value memory mix would challenge extrapolation of the December dollar growth.",
+      "uncertainty": "Official reported export dollar value is not unit volume, HBM revenue share, company cash receipt, final utilization or confirmed profits. Prices and end-year timing are separate drivers.",
+      "report_period": "December 2026 and full-year 2026; official release January 1 at 11:00 Korea time, 02:00 UTC.",
+      "highlights": [
+        {
+          "title": "Recorded dollar exports",
+          "observation": "December semiconductor $74.45B +258.5% year-on-year vs $62.98B November. Memory $68.35B +323.8%, system $5.51B +34.6%.",
+          "implication": "Evidence of value shipped, not HBM-specific or unit volumes.",
+          "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=20",
+          "source_date": "2027-01-01",
+          "claim_type": "Original ministry PDF p20."
+        },
+        {
+          "title": "Price evidence constrains volume inference",
+          "observation": "DDR4 8Gb fixed $28 Nov/Dec; DDR5 16Gb fell $51→$46 and NAND $28.17→$24.25 while elevated year-on-year.",
+          "implication": "Value growth includes pricing/mix effects and shipment timing.",
+          "source_url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=20",
+          "source_date": "2027-01-01",
+          "claim_type": "Original PDF pp9,20."
+        },
+        {
+          "title": "Trade-wide context",
+          "observation": "December total exports $141.3B +103.3%; all-year semiconductor exports about $534B.",
+          "implication": "Avoid extrapolating one month to recurring unit growth.",
+          "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view",
+          "source_date": "2027-01-01",
+          "claim_type": "Official ministry publication."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Realized export-dollar data provide stronger evidence of memory sales and pricing traction than announcements of planned chip capacity. The release does not establish bit volumes, HBM-specific shipments or actual data-center utilization.",
+        "worth_reading": "dig_deeper",
+        "rationale": "New official realized trade-dollar print gives a demand and pricing-cycle signal from actual export data, with explicit limits on volume, product mix and end-use conclusions.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2027-01-01T13:28:41.045112+00:00",
+        "content_hash": "4177f67565cdfadfd57fa49825c6069facb987f1658d9114a804fcaef9be66d3"
+      }
+    },
+    {
+      "id": "rezolve-ai-preliminary-revenue-reset-20261231",
+      "source_id": "rzlv-fy26-preliminary-update-20261231",
+      "source_name": "Rezolve AI · Dec. 31 furnished SEC exhibit",
+      "source_role": "primary",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920294/000119312526516460/rzlv-ex99_1.htm",
+      "reviewed_at": "2027-01-01T13:28:41.045300+00:00",
+      "published_at": "2026-12-31T15:00:00Z",
+      "event_date": "2026-12-31",
+      "date_kind": "publication_date",
+      "date_precision": "minute",
+      "relevance": "material",
+      "title": "Rezolve AI’s preliminary 2026 sales estimate falls below prior guidance",
+      "rank": 98,
+      "entities": [
+        "Rezolve AI"
+      ],
+      "lens": "earnings",
+      "ai_layers": [
+        "applications"
+      ],
+      "observation": "Dec.31 preliminary 2026 revenue estimate about $300M, versus approximately $360M prior Oct.6 investor-day guidance, a $60M or about 17% reduction. Estimate still more than six times $46.8M 2025 reported sales but subject to closing adjustments.",
+      "summary": "Management expects exit ARR around $500M, near earlier target of at least $500M. ARR is a distinct operating metric rather than recognized annual revenue. The company continues to target positive adjusted EBITDA by June2027 and expects to fund its operating plan with existing cash and customer receipts.",
+      "implication": "Large headline recurring metrics and expected growth do not guarantee near-term recognized sales, collections or profit. The lower preliminary revenue estimate is the material change, not renewed claims of self-funding.",
+      "counterevidence": "The prior Dec.19 release already stated $42M annualized savings, positive adjusted EBITDA target and operating-plan funding expectation, while expanding permissible ATM capacity by 50M ordinary shares. No evidence those savings equal cash or the full share capacity was sold.",
+      "confirms": "Watch finalized audited 2026 results, organic/acquired revenue mix, reconciled ARR-to-revenue and collections, actual operating cash and January 2027 outlook.",
+      "refutes": "Further revenue resets, collection shortfalls, additional financing for operating needs or delayed profitability would weaken conversion; actual audited upside and sustainable cash could offset.",
+      "uncertainty": "Preliminary FY2026 results not final or audited. No independent actual cash receipts, net free cash flow or new financing draw confirmed; operating funding expectation does not encompass every strategic outlay.",
+      "report_period": "Dec.31 10am ET issuer release; furnished 6-K accepted later 22:20:02Z. Compare Oct.6 prior explicit guidance and Dec.19 prior operating plan.",
+      "highlights": [
+        {
+          "title": "Preliminary sales estimate reset",
+          "observation": "Approx. $300M preliminary FY2026 sales subject to finalization; prior FY2025 $46.8M.",
+          "implication": "Focus on forecast conversion as well as year-on-year growth.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1920294/000119312526516460/rzlv-ex99_1.htm",
+          "source_date": "2026-12-31",
+          "claim_type": "Original SEC furnished exhibit, excerpt."
+        },
+        {
+          "title": "Prior guidance and ARR target",
+          "observation": "October 6 guided ~$360M full-year revenue and targeted ≥$500M exit ARR.",
+          "implication": "New preliminary sales are ~17% below guidance; ARR and revenue differ.",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1920294/000119312526416054/rzlv-ex99_2.htm",
+          "source_date": "2026-10-06",
+          "claim_type": "Earlier SEC exhibit, excerpt."
+        },
+        {
+          "title": "Prior capital and cost plan",
+          "observation": "Dec19 already described $42M annualized savings and self-funding expectation, alongside 50M-share ATM capacity expansion.",
+          "implication": "Distinguish operating goals from realized FCF and possible equity issuance.",
+          "source_url": "https://rezolve.gcs-web.com/node/9351/pdf",
+          "source_date": "2026-12-19",
+          "claim_type": "Earlier issuer PDF."
+        },
+        {
+          "title": "Original known-at timing",
+          "observation": "Issuer wire time Dec31 10:00 ET; later SEC acceptance 22:20:02Z.",
+          "implication": "After prior edition; preliminary estimate not audited earnings.",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+          "source_date": "2026-12-31",
+          "claim_type": "Issuer wire; separate SEC metadata."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Large headline recurring metrics and expected growth do not guarantee near-term recognized sales, collections or profit. The lower preliminary revenue estimate is the material change, not renewed claims of self-funding.",
+        "worth_reading": "dig_deeper",
+        "rationale": "The preliminary annual sales estimate is materially below prior explicit guidance, despite management reiterating ARR and operating-plan targets; direct test of application-layer conversion and cash.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2027-01-01T13:28:41.045300+00:00",
+        "content_hash": "b7ce3095778a358b5f7b8623cf4547ffb61cb42d5e707c4b5f0c649a5280bb0b"
+      }
+    },
     {
       "id": "xcel-definitive-hyperscaler-esa-20261231",
       "source_id": "xcel-dec31-hyperscaler-8k-20261231",
@@ -782,98 +920,6 @@
       }
     },
     {
-      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
-      "source_id": "president-s6088-no-signature-statement-20261227",
-      "source_name": "U.S. President · original public post metadata",
-      "source_role": "primary",
-      "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
-      "reviewed_at": "2026-12-28T13:26:08.323468+00:00",
-      "published_at": "2026-12-27",
-      "event_date": "2026-12-27",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "Trump says chip-export bill should proceed without his signature",
-      "rank": 98,
-      "entities": [
-        "U.S. President",
-        "U.S. Congress",
-        "U.S. Department of Commerce",
-        "China Ministry of Foreign Affairs"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "On Dec. 27 the President said he would let S.6088 proceed but not sign it. This changes the stated approach after earlier signing intent; both chambers had already passed the bill and the GPO record remains enrolled.",
-      "summary": "China’s Dec. 28 official response reiterated opposition and warned of conditional countermeasures if enacted. No enacted retaliation, presidential signature, completed enactment or new implementation rule was verified.",
-      "implication": "A lack of signature does not necessarily prevent federal enactment. If it becomes law, licensing exposure may change, including remote-access provisions whose aggregate threshold and rules remain to be determined.",
-      "counterevidence": "The Constitution provides a ten-day presentment process excluding Sundays, subject to return and adjournment contingencies. This is not a veto, signed law, confirmed effective date, automatic prohibition of all chip sales or proof of any earnings impact.",
-      "confirms": "Verify formal public-law status, the effective provisions and subsequent BIS licensing rules including the stated remote-access rule timetable, plus any actual trade response.",
-      "refutes": "Different formal legislative disposition, later rule thresholds or absent retaliatory measures could change the practical business impact.",
-      "uncertainty": "Original public post content was read from the publisher metadata, not an authenticated session. The exact legal enactment date and operational rules are not verified; no estimates of export volumes or cash.",
-      "report_period": "Dec. 27 original presidential statement; Dec. 28 official China response; Dec. 22 enrolled bill (earlier House passage grouped under same stable story ID).",
-      "highlights": [
-        {
-          "title": "Changed presidential intention",
-          "observation": "President says he will let the measure proceed without signing.",
-          "implication": "Distinguish stated intent from the legal stage and implementation.",
-          "source_url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
-          "source_date": "2026-12-27",
-          "claim_type": "Original public publisher metadata."
-        },
-        {
-          "title": "Statement provenance",
-          "observation": "Independent archive ties the same published public post to Dec. 27 at 21:26:13Z.",
-          "implication": "Timestamp corroboration, not primary legal evidence.",
-          "source_url": "https://www.trumpstruth.org/statuses/44092",
-          "source_date": "2026-12-27",
-          "claim_type": "Independent archive."
-        },
-        {
-          "title": "Enrolled measure only",
-          "observation": "Latest GPO check returns enrolled bill; no public-law evidence verified.",
-          "implication": "A completed legal change must be confirmed independently.",
-          "source_url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-          "source_date": "2026-12-22",
-          "claim_type": "Official GPO record."
-        },
-        {
-          "title": "Rulemaking conditional on enactment",
-          "observation": "Enrolled bill calls for remote-access final rules within 60 days after enactment.",
-          "implication": "Scope and applicable thresholds depend on final implementation.",
-          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
-          "source_date": "2026-12-22",
-          "claim_type": "Official enrolled text."
-        },
-        {
-          "title": "Constitutional process",
-          "observation": "Article I §7 sets the presentment timeline, excluding Sundays and subject to the adjournment exception.",
-          "implication": "Unsigned does not automatically mean vetoed or already law.",
-          "source_url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg4.htm",
-          "source_date": "1787-09-17",
-          "claim_type": "Official House Manual."
-        },
-        {
-          "title": "Conditional official reaction",
-          "observation": "China reiterated opposition and warned of a response if legislation proceeds.",
-          "implication": "No specified measure or completed retaliation verified.",
-          "source_url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html",
-          "source_date": "2026-12-28",
-          "claim_type": "Dec. 28 ministry briefing."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A lack of signature does not necessarily prevent federal enactment. If it becomes law, licensing exposure may change, including remote-access provisions whose aggregate threshold and rules remain to be determined.",
-        "worth_reading": "dig_deeper",
-        "rationale": "New presidential statement changes the stated path, not the legal status of the bill. Official response and enrolled text distinguish political intent, enactment and implementation.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-28T13:26:08.323468+00:00",
-        "content_hash": "688fd367069bfd496e611de59a86ae3b789cddf73287619e0a7176c83949b9e0"
-      }
-    },
-    {
       "id": "suzhou-xingyao-silicon-photonics-line-completed-20261226",
       "source_id": "suzhou-xingyao-silicon-photonics-line-detail-20261228",
       "source_name": "Suzhou high-tech district · Xingyao line completion report",
@@ -938,80 +984,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-28T13:26:08.323500+00:00",
         "content_hash": "6acb7bb9d4e8f41ee90a2607d5225b1db40ea18aa722a491f258a158dad8120b"
-      }
-    },
-    {
-      "id": "sk-hynix-hbm4e-8-high-production-20261227",
-      "source_id": "sk-hynix-hbm4e-8-high-production-issuer-20261227",
-      "source_name": "SK hynix · HBM4E early production release",
-      "source_role": "primary",
-      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
-      "reviewed_at": "2026-12-27T13:44:40.699043+00:00",
-      "published_at": "2026-12-27",
-      "event_date": "2026-12-27",
-      "date_kind": "publication_date",
-      "date_precision": "day",
-      "relevance": "material",
-      "title": "SK hynix starts early production of 8-high HBM4E",
-      "rank": 99,
-      "entities": [
-        "SK hynix",
-        "Samsung Electronics",
-        "Micron"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "chips"
-      ],
-      "observation": "SK hynix announced on Dec. 27 it has started mass production of an 8-high, 32GB HBM4E product ahead of schedule. In June it had begun sampling the separate 12-high 48GB configuration, and says customer focus is shifting toward the smaller stack.",
-      "summary": "The company says early production enables production-grade qualification units for multiple global customers, with scale tied to product launches. It reports more than 20% improved power efficiency and speeds exceeding 16Gbps per pin versus prior generation capabilities.",
-      "implication": "The earlier production milestone advances HBM4E supply readiness and suggests a changed accelerator memory configuration mix. It may intensify supplier competition, but does not establish qualified volume, AI system deployment, market share or sales.",
-      "counterevidence": "Samsung announced 12-high sampling in May with other configurations planned. Micron’s Dec. 17 deck says it is sampling HBM4E with multiple customers; its 2027 sold-out statement covers total HBM, not HBM4E alone. Vendor metrics are not normalized competitive tests.",
-      "confirms": "Watch platform-specific qualification completion, confirmed volume shipments and actual product revenue and cash, mix of 8-high and 12-high units, and customer launch timing.",
-      "refutes": "Delayed platform launches, qualification setbacks or competitive wins by other suppliers could limit the subsequent commercial ramp.",
-      "uncertainty": "No named design wins, HBM4E production quantities, standalone unit economics, shipment or realized revenue figures disclosed. Earlier 12-high samples are not evidence of commercial volume. Separate from Dec. 24 external fund plan.",
-      "report_period": "Dec. 27 issuer announcement; earlier June 18 SK sampling, May 29 Samsung, Dec. 17 Micron contextual only. Original dated sources.",
-      "highlights": [
-        {
-          "title": "Production milestone, not revenue",
-          "observation": "Eight-layer 32GB HBM4E production begins; issuer specifies qualification-grade units and future demand-driven ramp.",
-          "implication": "Monitor actual qualification and commercial shipments rather than equating process start with paid orders.",
-          "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
-          "source_date": "2026-12-27",
-          "claim_type": "Original issuer announcement."
-        },
-        {
-          "title": "Earlier larger-stack sampling",
-          "observation": "In June SK hynix disclosed sampling 12-high HBM4E; the newly produced 8-high part is distinct.",
-          "implication": "Customer stack preference can change product mix without indicating additional accelerator demand.",
-          "source_url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
-          "source_date": "2026-06-18",
-          "claim_type": "Earlier issuer release."
-        },
-        {
-          "title": "Competing supplier also sampled",
-          "observation": "Samsung previously disclosed 12-high samples and planned further configurations.",
-          "implication": "Cannot infer exclusive supply or comparable performance based on vendors’ figures.",
-          "source_url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples",
-          "source_date": "2026-05-29",
-          "claim_type": "Original rival issuer release."
-        },
-        {
-          "title": "Micron also reports sampling",
-          "observation": "Micron has begun HBM4E sampling with multiple customers. Its 2027 sold-out claim covers aggregate HBM.",
-          "implication": "Await specific qualified design and revenue evidence rather than extending the sold-out claim to HBM4E.",
-          "source_url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf#page=10",
-          "source_date": "2026-12-17",
-          "claim_type": "Micron earnings deck."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The earlier production milestone advances HBM4E supply readiness and suggests a changed accelerator memory configuration mix. It may intensify supplier competition, but does not establish qualified volume, AI system deployment, market share or sales.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The original release confirms a change from early sampling to production of a specific configuration; ongoing qualification and competitor roadmaps prevent an assumption of booked revenue or exclusive share.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-27T13:44:40.699043+00:00",
-        "content_hash": "e76828c3da3881a94d9296ca694abb7b7df03cc1dc7791ab55bc3df4c4366f1c"
       }
     }
   ],
@@ -2903,73 +2875,6 @@
       "quality_note": "House passed the bill at 4:33 p.m. Eastern, 331–0 (101 not voting). Not an enacted law or operational licensing action."
     },
     {
-      "id": "govinfo-s6088-enrolled-20261222",
-      "name": "U.S. Government Publishing Office · enrolled S.6088",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
-      "source_date": "2026-12-22",
-      "reviewed_at": "2026-12-22T13:42:03.869763+00:00",
-      "kind": "agency_release",
-      "topics": [
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Enrolled bill version dated Dec. 22 records both chambers’ agreement but does not prove presidential approval or rules in force."
-    },
-    {
-      "id": "sk-hynix-hbm4e-8-high-production-issuer-20261227",
-      "name": "SK hynix · HBM4E early production release",
-      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
-      "source_date": "2026-12-27",
-      "kind": "issuer_release",
-      "topics": [
-        "chips",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Original issuer announcement Dec. 27; company says it has started mass production of 8-high product, units available for ongoing qualification and future scale aligned with customers. Vendor metrics, no quantified sales.",
-      "reviewed_at": "2026-12-27T13:41:52.781580+00:00"
-    },
-    {
-      "id": "sk-hynix-hbm4e-12-high-sampling-issuer-20260618",
-      "name": "SK hynix · previous 12-high sampling release",
-      "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
-      "source_date": "2026-06-18",
-      "kind": "issuer_release",
-      "topics": [
-        "chips"
-      ],
-      "role": "primary",
-      "quality_note": "June 18 issuer release concerns sampled 12-layer 48GB product rather than current 8-high production.",
-      "reviewed_at": "2026-12-27T13:41:52.759010+00:00"
-    },
-    {
-      "id": "samsung-hbm4e-12-high-sampling-issuer-20260529",
-      "name": "Samsung · earlier HBM4E sampling announcement",
-      "url": "https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples",
-      "source_date": "2026-05-29",
-      "kind": "issuer_release",
-      "topics": [
-        "chips"
-      ],
-      "role": "primary",
-      "quality_note": "May 29 Samsung announced 12-layer HBM4E samples; future configurations were planned, not evidence of current comparative share or delivery.",
-      "reviewed_at": "2026-12-27T13:43:04.608990+00:00"
-    },
-    {
-      "id": "micron-q1fy27-hbm4e-portfolio-deck-20261217",
-      "name": "Micron · FY2027 Q1 portfolio deck",
-      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf#page=10",
-      "source_date": "2026-12-17",
-      "kind": "issuer_release",
-      "topics": [
-        "chips",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Micron company deck p.10–11; all-HBM 2027 sold-out statement is not specific to HBM4E; HBM4E sampling and custom development remain distinct.",
-      "reviewed_at": "2026-12-27T13:43:04.116253+00:00"
-    },
-    {
       "id": "centiel-europe-ups-order-non-effective-20261228",
       "name": "Centiel · Art. 53 ad hoc disclosure",
       "url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
@@ -3023,73 +2928,6 @@
       "role": "primary",
       "quality_note": "Historical Oct.12 disclosure on U.S. delivery deferral and ramp cost ahead of revenue; not a fresh loss of U.S. order.",
       "reviewed_at": "2026-12-28T13:23:31.361082+00:00"
-    },
-    {
-      "id": "president-s6088-no-signature-statement-20261227",
-      "name": "U.S. President · original public post metadata",
-      "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
-      "source_date": "2026-12-27",
-      "kind": "government_statement",
-      "topics": [
-        "policy",
-        "chips"
-      ],
-      "role": "primary",
-      "quality_note": "Exact original public page publisher OG description contained complete statement; rendered page shell JS-only. Day corroborated by independently archived timestamp 21:26:13Z. Statement of intent, not law.",
-      "reviewed_at": "2026-12-28T13:20:46.306608+00:00"
-    },
-    {
-      "id": "president-s6088-independent-post-archive-20261227",
-      "name": "Independent archive · December 27 presidential post",
-      "url": "https://www.trumpstruth.org/statuses/44092",
-      "source_date": "2026-12-27",
-      "kind": "archived_statement",
-      "topics": [
-        "policy"
-      ],
-      "role": "secondary",
-      "quality_note": "Independent reproduction, exact source URL and ISO timestamp; do not treat archive as primary or evidence of enactment.",
-      "reviewed_at": "2026-12-28T13:20:46.384185+00:00"
-    },
-    {
-      "id": "china-mfa-s6088-no-signature-response-20261228",
-      "name": "China Ministry of Foreign Affairs · press conference",
-      "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html",
-      "source_date": "2026-12-28",
-      "kind": "agency_release",
-      "topics": [
-        "policy",
-        "chips"
-      ],
-      "role": "primary",
-      "quality_note": "Official December 28 answer on changed presidential intent; opposition and conditional countermeasures, not specific enacted retaliation.",
-      "reviewed_at": "2026-12-28T13:20:46.352615+00:00"
-    },
-    {
-      "id": "govinfo-s6088-enrolled-status-20261222",
-      "name": "U.S. Government Publishing Office · enrolled bill status",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
-      "source_date": "2026-12-22",
-      "kind": "agency_release",
-      "topics": [
-        "policy"
-      ],
-      "role": "primary",
-      "quality_note": "GPO still lists enrolled bill at the latest check. No signed law or completed enactment was verified.",
-      "reviewed_at": "2026-12-28T13:20:46.193424+00:00"
-    },
-    {
-      "id": "us-constitution-article-i-presentment-rule",
-      "name": "U.S. House Manual · constitutional presentment process",
-      "url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg4.htm",
-      "source_date": "1787-09-17",
-      "kind": "agency_release",
-      "topics": [
-        "policy"
-      ],
-      "role": "primary",
-      "quality_note": "Article I section 7 text reproduced in official House Manual, legal process context only. Ten days excluding Sundays and adjournment contingency; no verified enactment date.",
-      "reviewed_at": "2026-12-28T13:20:46.235170+00:00"
     },
     {
       "id": "suzhou-xingyao-silicon-photonics-line-detail-20261228",
@@ -3473,6 +3311,100 @@
       "role": "primary",
       "quality_note": "Both original SEC accessions 0001493152-26-058703 and 0001493152-26-058705 accepted 12:32:08Z and 12:36:05Z before previous edition, issuer originals separately read.",
       "reviewed_at": "2026-12-31T13:27:18.288355+00:00"
+    },
+    {
+      "id": "motir-dec2026-trade-release-20270101",
+      "name": "Korea MOTIR · January 1 trade release",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1f9c3c1c10b8ae0e72679c5f1f729af3#page=20",
+      "source_date": "2027-01-01",
+      "kind": "agency_release",
+      "topics": [
+        "demand",
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Official January 1 release PDF pp1/9/20 read locally, release header 11:00 KST. Trade-dollar data, no direct bit demand or profitability inference.",
+      "reviewed_at": "2027-01-01T13:27:09.677996+00:00"
+    },
+    {
+      "id": "motir-dec2026-trade-release-page-20270101",
+      "name": "Korea MOTIR · official trade publication",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view",
+      "source_date": "2027-01-01",
+      "kind": "agency_release",
+      "topics": [
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Official ministry page links full dated release, total monthly and annual export envelope.",
+      "reviewed_at": "2027-01-01T13:27:03.367992+00:00"
+    },
+    {
+      "id": "rzlv-fy26-preliminary-update-20261231",
+      "name": "Rezolve AI · Dec. 31 furnished SEC exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920294/000119312526516460/rzlv-ex99_1.htm",
+      "source_date": "2026-12-31",
+      "kind": "sec_filing",
+      "topics": [
+        "earnings",
+        "funding"
+      ],
+      "role": "primary",
+      "quality_note": "Exact original furnished exhibit excerpts read via public indexed view, local direct raw fetch blocked; preliminary revenue and ARR separate.",
+      "reviewed_at": "2027-01-01T13:27:21Z"
+    },
+    {
+      "id": "rzlv-investor-day-guidance-20261006",
+      "name": "Rezolve AI · Oct. 6 prior investor-day guidance",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920294/000119312526416054/rzlv-ex99_2.htm",
+      "source_date": "2026-10-06",
+      "kind": "sec_filing",
+      "topics": [
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Original SEC exhibit relevant excerpt via public indexed view; prior full-year revenue guidance and ARR target.",
+      "reviewed_at": "2027-01-01T13:27:21Z"
+    },
+    {
+      "id": "rzlv-prior-operating-funding-and-atm-20261219",
+      "name": "Rezolve AI · Dec. 19 prior operating plan",
+      "url": "https://rezolve.gcs-web.com/node/9351/pdf",
+      "source_date": "2026-12-19",
+      "kind": "company_ir",
+      "topics": [
+        "funding",
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Official issuer PDF full public indexed view; existing savings, operating-plan funding and EBITDA objective, separate potential ATM financing.",
+      "reviewed_at": "2027-01-01T13:27:21Z"
+    },
+    {
+      "id": "rzlv-issuer-release-timing-20261231",
+      "name": "Rezolve AI · Dec. 31 issuer-distributed announcement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+      "source_date": "2026-12-31",
+      "kind": "issuer_release",
+      "topics": [
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Exact issuer wire timestamp Dec.31 10am ET, public indexed excerpt. Local direct raw blocked, independently confirmed later SEC acceptance.",
+      "reviewed_at": "2027-01-01T13:27:21Z"
+    },
+    {
+      "id": "rzlv-sec-acceptance-metadata-20261231",
+      "name": "SEC · Rezolve AI filing acceptance metadata",
+      "url": "https://data.sec.gov/submissions/CIK0001920294.json",
+      "source_date": "2026-12-31",
+      "kind": "agency_release",
+      "topics": [
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Public SEC submissions exact accession 0001193125-26-516460 accepted Dec.31 22:20:02 UTC. Original issuer wire at earlier 15 UTC, not yet final audited results.",
+      "reviewed_at": "2027-01-01T13:26:58.690182+00:00"
     }
   ],
   "ledger": [
@@ -6712,29 +6644,22 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2026-12-31T13:30:37.764129+00:00",
+    "reviewed_at": "2027-01-01T13:28:41.045406+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "xcel-definitive-hyperscaler-esa-20261231",
-        "what_changed": "Xcel signed a 20-year hyperscaler service agreement, with about $8B incremental investment and 4.4 GW of planned generation resources.",
-        "why_it_matters": "Customer cost responsibility improves contracted demand visibility, but approvals, actual construction and financing still separate plans from cash.",
-        "watch_next": "2027 regulatory approval requests, capex timing and financing, construction, actual generation and cost recovery.",
-        "evidence_hash": "3b1123f7e09b8a11ede8a7fb38d8be3e0d0bee5efc16ab25628d9bd07613f0e7"
+        "article_id": "korea-semiconductor-december-exports-20270101",
+        "what_changed": "Korea’s December semiconductor exports rose to $74.45B (+258.5% year-on-year), including $68.35B in memory chips (+323.8%).",
+        "why_it_matters": "Actual export value supports memory demand and pricing, but elevated prices and year-end shipping affect dollars; this is not unit or HBM volume growth.",
+        "watch_next": "Post-year-end sequential exports, memory price and volume mix, company revenue and cash conversion.",
+        "evidence_hash": "4177f67565cdfadfd57fa49825c6069facb987f1658d9114a804fcaef9be66d3"
       },
       {
-        "article_id": "fomc-rate-path-20261209",
-        "what_changed": "Dec. 30 Fed minutes describe some speculative AI projects being reconsidered amid financing costs and scrutiny; permitted builds may sustain investment.",
-        "why_it_matters": "Expected speculative-grade default risk increased, but credit was broadly available. Project maturity matters; this is not a new rate hike or credit shutdown.",
-        "watch_next": "Actual high-risk funding spreads, completed financings, debt service, project starts/deferrals and credit performance.",
-        "evidence_hash": "791fffd20e4592fefdb63c37cacc89088a5f07f281a9e4549269af68057d73fe"
-      },
-      {
-        "article_id": "us-refined-copper-tariffs-signed-20261230",
-        "what_changed": "Signed U.S. proclamation adds 15% duties on specified refined copper imports from Jan. 1, 2027, then 30% from Jan. 1, 2028.",
-        "why_it_matters": "U.S. infrastructure input costs could shift, but import eligibility, sourcing and pass-through determine actual prices. It is not a global copper price increase.",
-        "watch_next": "U.S. refined-copper premium versus global benchmarks, customs implementation and equipment contract cost pass-through.",
-        "evidence_hash": "c81feb8d15a639cddf4c01c12c3c0fc7b1b87dcb94bb3ae8c6a9afa4ad18873e"
+        "article_id": "rezolve-ai-preliminary-revenue-reset-20261231",
+        "what_changed": "Rezolve AI now estimates about $300M in preliminary 2026 revenue, roughly 17% below October’s $360M guidance; exit ARR expected near $500M.",
+        "why_it_matters": "ARR forecasts and savings do not automatically become sales or operating cash. The prior self-funding and EBITDA objectives were already stated.",
+        "watch_next": "Audited results, recurring revenue mix and collections, operating cash and January’s 2027 outlook.",
+        "evidence_hash": "b7ce3095778a358b5f7b8623cf4547ffb61cb42d5e707c4b5f0c649a5280bb0b"
       }
     ]
   }
