@@ -1,12 +1,299 @@
 {
-  "reviewed_at": "2027-01-01T13:28:41.045406+00:00",
-  "headline": "Korea’s memory exports break records while Rezolve AI’s sales estimate falls short of prior guidance",
+  "reviewed_at": "2027-01-02T13:56:04.544566+00:00",
+  "headline": "New Mexico pauses new large-data-center approvals as Reuters reports chip-export enactment",
   "bullets": [
-    "Official Korean trade-dollar data show record memory export value, with prices and timing crucial.",
-    "Rezolve AI preliminary 2026 sales estimate is ~$60M below October guidance despite a near-$500M exit ARR expectation."
+    "New Mexico signed a discretionary moratorium for new large data centers; exemptions protect already permitted and complete applications.",
+    "Reuters reports chip-export legislation became law unsigned; official legal record still enrolled and specific rules remain outstanding.",
+    "Arcee releases two open-weight base models with vendor-reported training efficiency gains; deployed task economics not demonstrated."
   ],
   "notice": "Dated public research and attributed feed commentary. Publication, event and review dates remain separate. Source-access gaps are visible; X trends, live CDS and consensus are not connected.",
   "articles": [
+    {
+      "id": "new-mexico-data-center-moratorium-signed-20270101",
+      "source_id": "nm-executive-order-2027-001-20270101",
+      "source_name": "New Mexico · signed Executive Order 2027-001",
+      "source_role": "primary",
+      "url": "https://media.prod.newmexicocmssites.onconcourse.com/media/48b42d44-3494-476c-818a-27b3a1f829d0/7d51d3c5-d943-4d58-a6cf-4ba161bec50d.pdf",
+      "reviewed_at": "2027-01-02T13:56:04.544249+00:00",
+      "published_at": "2027-01-01",
+      "event_date": "2027-01-01",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "New Mexico pauses discretionary approvals for new large data centers",
+      "rank": 99,
+      "entities": [
+        "New Mexico",
+        "Data center developers",
+        "Utilities"
+      ],
+      "lens": "power",
+      "ai_layers": [
+        "energy",
+        "infrastructure"
+      ],
+      "observation": "Governor Deb Haaland signed EO2027-001 on Jan.1, effective immediately. It directs state agencies under her authority to pause discretionary actions for large data centers above 20MW peak demand, to the extent legally permitted.",
+      "summary": "Includes new discretionary development incentives, permitting and related approvals; ordered public hearings, a cumulative-impact working group and future community-benefit standards for discretionary incentives. Existing granted permits, already administratively complete applications and already-awarded incentives are exempt.",
+      "implication": "New large projects face another location-specific approval and financing hurdle, especially when developers must fund power buildout directly. A signed order is stronger than a campaign proposal; it is not a cancellation of all current construction.",
+      "counterevidence": "The order excludes public research, manufacturing and software-publishing primary uses, and exempts actions legally required during the moratorium. Independent regulators are invited to participate, not automatically controlled. The directed incentives rule is not yet promulgated.",
+      "confirms": "Watch Jan.19 legislative session, enacted standards, project-specific administrative completeness, agency permit calendars and actual power/infrastructure cost commitments.",
+      "refutes": "Existing permits or complete applications may be exempt; clear legislation, modified order or actual approvals could reduce delay for specific projects.",
+      "uncertainty": "No project-specific determination for Jupiter or other existing projects verified; no MW removed, delivery delay, lost sales or changed power economics quantified. Order remains until modified, superseded, rescinded, or governor signs standards legislation.",
+      "report_period": "Signed Jan.1 afternoon according to official announcement; publisher day only. EO §§1–3,5,8 and final terms.",
+      "highlights": [
+        {
+          "title": "Immediate discretionary pause",
+          "observation": "Scope is peak demand above 20MW and legally permitted discretionary agency actions.",
+          "implication": "New approval risk rather than blanket statewide operating shutdown.",
+          "source_url": "https://media.prod.newmexicocmssites.onconcourse.com/media/48b42d44-3494-476c-818a-27b3a1f829d0/7d51d3c5-d943-4d58-a6cf-4ba161bec50d.pdf",
+          "source_date": "2027-01-01",
+          "claim_type": "Signed EO §§1–3."
+        },
+        {
+          "title": "Existing approvals and complete applications exempt",
+          "observation": "Previously granted permits, administratively complete applications and existing awards are excluded.",
+          "implication": "Check actual project-specific status, not assumptions.",
+          "source_url": "https://media.prod.newmexicocmssites.onconcourse.com/media/48b42d44-3494-476c-818a-27b3a1f829d0/7d51d3c5-d943-4d58-a6cf-4ba161bec50d.pdf",
+          "source_date": "2027-01-01",
+          "claim_type": "Signed EO §8."
+        },
+        {
+          "title": "Future incentive conditions",
+          "observation": "Community-benefit rule to require applicant payment of direct power infrastructure buildout costs; not yet promulgated.",
+          "implication": "Cost allocation and new permits may matter to projected returns.",
+          "source_url": "https://media.prod.newmexicocmssites.onconcourse.com/media/48b42d44-3494-476c-818a-27b3a1f829d0/7d51d3c5-d943-4d58-a6cf-4ba161bec50d.pdf",
+          "source_date": "2027-01-01",
+          "claim_type": "Signed EO §5."
+        },
+        {
+          "title": "Legislative next step",
+          "observation": "Jan.19 session begins; governor plans work on standards legislation.",
+          "implication": "New law or revised order can change timeline.",
+          "source_url": "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers",
+          "source_date": "2027-01-01",
+          "claim_type": "Original governor announcement."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "New large projects face another location-specific approval and financing hurdle, especially when developers must fund power buildout directly. A signed order is stronger than a campaign proposal; it is not a cancellation of all current construction.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Actual signed statewide executive action creates incremental approval and discretionary incentive risk where permitted, not proof projects already approved or administratively complete are stopped.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2027-01-02T13:56:04.544249+00:00",
+        "content_hash": "942c009ba7d71217085c20fa4bb4ef6f9d69a6c56a320d0515ec1ba0ddd48bb9"
+      }
+    },
+    {
+      "id": "us-senate-ai-chip-export-licensing-passage-20261220",
+      "source_id": "reuters-s6088-unsigned-enactment-reported-20270102",
+      "source_name": "Reuters · Jan.2 revised enactment report",
+      "source_role": "secondary",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "reviewed_at": "2027-01-02T13:56:04.544435+00:00",
+      "published_at": "2027-01-02",
+      "event_date": "2027-01-02",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Reuters reports U.S. chip-export bill became law without a signature",
+      "rank": 98,
+      "entities": [
+        "U.S. Congress",
+        "U.S. Department of Commerce",
+        "Advanced chip suppliers",
+        "Semiconductor equipment suppliers",
+        "Cloud providers"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "Reuters’ updated report says S.6088 became law on Saturday Jan.2 without a presidential signature. Official GPO still shows the enrolled bill at the latest check; a public-law number or official completion notice was not independently verified.",
+      "summary": "The official Dec.21 presentment record and previous presidential statement explain the reported route. The enrolled text calls for licensing specified chip exports from enactment and final remote-access licensing regulations within 60 days, with an aggregate threshold to be defined.",
+      "implication": "If the reported enactment is confirmed, statutory licensing exposure changes, and remote compute and allied semiconductor equipment rulemaking become concrete near-term milestones. This is not an immediate blanket ban on cloud access.",
+      "counterevidence": "Government publication has not yet caught up or confirmed the legal outcome in sources accessible here. The bill’s 90-day equipment review and 150-day rulemaking requirements are separate from actual final rules, specific approvals or trade retaliation.",
+      "confirms": "Watch official public-law status, Commerce’s remote-compute threshold and final rules, equipment-review results, allied alignment and actual license decisions or formal China response.",
+      "refutes": "Official disposition differing from the report or narrower implemented scope would change the commercial impact; no China countermeasure verified today.",
+      "uncertainty": "Reuters-reported enactment, not primary-government-confirmed. No implementing BIS rule, specific shipment refusal, incremental company revenue or cash outcome verified.",
+      "report_period": "Jan.2 revised Reuters report, original article URL dated Jan.1; exact update hour not established. GPO enrolled Dec.22; official House calendar Dec.24.",
+      "highlights": [
+        {
+          "title": "Reported new legal stage",
+          "observation": "Reuters now reports law without signature on Jan.2.",
+          "implication": "Prior Dec.27 stated intent is not repeated as new.",
+          "source_url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+          "source_date": "2027-01-02",
+          "claim_type": "Reuters public rendered report excerpt."
+        },
+        {
+          "title": "Official status not confirmed",
+          "observation": "GPO remains enrolled at Jan.2 check.",
+          "implication": "Public-law publication or official notice is still needed.",
+          "source_url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+          "source_date": "2026-12-22",
+          "claim_type": "Latest official GPO record."
+        },
+        {
+          "title": "Actual presentment",
+          "observation": "House calendar records presentment Dec.21 after 331–0 House vote.",
+          "implication": "Unsigned route depends on legal presentment process.",
+          "source_url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/html/CCAL-119hcal-2026-12-24-pt13.htm",
+          "source_date": "2026-12-24",
+          "claim_type": "Official House calendar."
+        },
+        {
+          "title": "Rulemaking and licensing stages",
+          "observation": "Enrolled text calls for remote final rules within 60 days of enactment; separate equipment review within 90 days and rules within 150 days.",
+          "implication": "Threshold and practical implementation remain open.",
+          "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+          "source_date": "2026-12-22",
+          "claim_type": "Official enrolled text, §§2–3."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "If the reported enactment is confirmed, statutory licensing exposure changes, and remote compute and allied semiconductor equipment rulemaking become concrete near-term milestones. This is not an immediate blanket ban on cloud access.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Revised Reuters report indicates a new legal stage after the Jan.1 presentment deadline; latest primary record remains enrolled. Distinguish reported legal status from government confirmation and future rules.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2027-01-02T13:56:04.544435+00:00",
+        "content_hash": "5501c94903ecea43f2bd14b31f19b9159c97ad874c847b634f3189758dbc8d4e"
+      }
+    },
+    {
+      "id": "arcee-neo-open-base-models-20270101",
+      "source_id": "arcee-neo-models-release-20270101",
+      "source_name": "Arcee AI · Neo model announcement",
+      "source_role": "primary",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "reviewed_at": "2027-01-02T13:56:04.544465+00:00",
+      "published_at": "2027-01-01",
+      "event_date": "2027-01-01",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "Arcee releases two open-weight base models with lower claimed training compute",
+      "rank": 97,
+      "entities": [
+        "Arcee AI",
+        "Model developers",
+        "Cloud inference providers"
+      ],
+      "lens": "demand",
+      "ai_layers": [
+        "models",
+        "applications"
+      ],
+      "observation": "Arcee on Jan.1 released Neo-Flash-Base (426B total parameters) and Neo-Lite-Base (206B). It reports Flash trained on 18T tokens in under 19 days using 2,016 GB300 GPUs; 7.04B active per single pass, 13.19B weight activations accounting for loops.",
+      "summary": "Arcee reports Flash scores 5.16 points above its prior Trinity Large on its own coding suite with approximately 24% less estimated training compute. Lite trained on 65T tokens. These are base models, with post-trained releases planned.",
+      "implication": "Better open-model training efficiency could pressure cost and margins for proprietary and hosted AI, but buyer economics depend on post-training, task quality, throughput and actual inference cost.",
+      "counterevidence": "Arcee’s published model card lists approximately 852GB BF16 or 340GB prepacked downloads. Sparse active parameters do not equal memory or inference cost. The vendor’s scaling-curve extrapolations are not measured full-run cost savings.",
+      "confirms": "Watch independently comparable post-trained task evaluations, actual inference throughput and cost per successful task, production adoption and contracts.",
+      "refutes": "Post-training quality, memory/network overhead or inference latency could offset apparent training-compute efficiency.",
+      "uncertainty": "Issuer evaluation and estimated compute, not independent measured cost/usage or realized revenue. Published Jan.1; exact release hour unknown; artifact created 02:23Z and modified 16:48Z, and press indexed later, not proof of exact first access.",
+      "report_period": "Jan.1 Arcee publisher day, model card and exact repository timestamps; first covered today.",
+      "highlights": [
+        {
+          "title": "Training efficiency claim",
+          "observation": "Flash +5.16 points vs Trinity Large on vendor code suite, estimated ~24% lower training compute.",
+          "implication": "Cost advantage is a hypothesis, not shared benchmark or production cost.",
+          "source_url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+          "source_date": "2027-01-01",
+          "claim_type": "Publisher training report."
+        },
+        {
+          "title": "Memory and readiness",
+          "observation": "Base model; post-trained variants planned. Approx. 852GB BF16 or 340GB prepacked.",
+          "implication": "Deployment cost and utility require testing.",
+          "source_url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+          "source_date": "2027-01-01",
+          "claim_type": "Actual publisher model card."
+        },
+        {
+          "title": "Timing scope",
+          "observation": "Repository creation Jan.1 02:23Z, modification 16:48Z.",
+          "implication": "First publication hour of release not established.",
+          "source_url": "https://huggingface.co/api/models/arcee-ai/Neo-Flash-Base",
+          "source_date": "2027-01-01",
+          "claim_type": "Public repository metadata."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Better open-model training efficiency could pressure cost and margins for proprietary and hosted AI, but buyer economics depend on post-training, task quality, throughput and actual inference cost.",
+        "worth_reading": "dig_deeper",
+        "rationale": "Public model release and vendor-reported training efficiency provide useful cost-competition signal; publication Jan.1 with exact hour uncertain. No proof production cost improvement.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2027-01-02T13:56:04.544465+00:00",
+        "content_hash": "9e5110937e5b99f6a104873f41dfb26962b954d6f9bc44f3e156d92efb57372b"
+      }
+    },
+    {
+      "id": "esds-sharon-sydney-compute-commissioning-20270101",
+      "source_id": "esds-sydney-acceptance-20270101",
+      "source_name": "ESDS · signed exchange commissioning disclosure",
+      "source_role": "primary",
+      "url": "https://www.esds.co.in/media/investor/ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf",
+      "reviewed_at": "2027-01-02T13:56:04.544487+00:00",
+      "published_at": "2027-01-01",
+      "event_date": "2027-01-01",
+      "date_kind": "publication_date",
+      "date_precision": "day",
+      "relevance": "material",
+      "title": "ESDS confirms acceptance and go-live of its Sydney GPU cluster",
+      "rank": 85,
+      "entities": [
+        "ESDS",
+        "Sharon AI",
+        "NVIDIA"
+      ],
+      "lens": "capacity",
+      "ai_layers": [
+        "chips",
+        "infrastructure"
+      ],
+      "observation": "ESDS signed exchange disclosure says its subsidiary and Sharon AI signed the commissioning acceptance certificate for the Sydney cluster; service started Jan.1. 8,208 B300 GPUs include 8,064 production and 144 spare.",
+      "summary": "Nov.21 company clarification already described all installed GPUs in testing and Jan. billing target, around $21M monthly payable to Sharon AI after acceptance under the existing 60-month commitment. The entire capacity is reportedly matched with downstream take-or-pay.",
+      "implication": "Customer-side acceptance validates an actual delivery milestone and permits billing to commence under the stated terms; it strengthens the conversion test without proving cash collection, utilization or margins.",
+      "counterevidence": "Existing $140M upstream deposit was financed by matching downstream customer advances, adjusted against future service fees. Estimated $30M downstream monthly vs $21M upstream is not fresh actual cash or profit. Avoid adding both contract sides as incremental market demand.",
+      "confirms": "Watch first actual invoices and collections, service levels/utilization, fee-offset schedule, reported operating margin and customer credit.",
+      "refutes": "Delayed collections, service-level issues or weaker-than-expected margins could challenge the projected cash conversion.",
+      "uncertainty": "Customer names not disclosed; contracted vs utilized compute and net received cash not verified. Exact day Jan.1, NSE filename suggests before prior edition; no new SHAZ corporate filing since yesterday found.",
+      "report_period": "Jan.1 signed issuer and NSE filing (identical bytes); earlier first-covered evidence, not new Jan.2 release.",
+      "highlights": [
+        {
+          "title": "Accepted production cluster",
+          "observation": "8,064 production GPUs and 144 spares under signed acceptance.",
+          "implication": "Commissioning evidence, not utilization.",
+          "source_url": "https://www.esds.co.in/media/investor/ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf",
+          "source_date": "2027-01-01",
+          "claim_type": "Customer-side exchange disclosure."
+        },
+        {
+          "title": "Existing upstream and downstream commitments",
+          "observation": "~$21M monthly upstream after acceptance; ~$30M expected downstream; customer contracts reportedly matched take-or-pay.",
+          "implication": "Billing eligibility does not establish collections or net margin.",
+          "source_url": "https://nsearchives.nseindia.com/corporate/ESDS_21112026214932_ESDS_General_Update_BSE_NSE.pdf",
+          "source_date": "2026-11-21",
+          "claim_type": "Nov.21 issuer clarification."
+        },
+        {
+          "title": "Previously paid security deposit",
+          "observation": "Prior $140M matched advances amortized over contractual service months.",
+          "implication": "Do not double count initial deposits as new go-live cash.",
+          "source_url": "https://www.esds.co.in/assets/images/investor-relations/Q2-document/ESDS-Transcript-Q2FY27-Earnings-Call.pdf",
+          "source_date": "2026-11-02",
+          "claim_type": "Nov.2 issuer call transcript."
+        }
+      ],
+      "reading_review": {
+        "key_takeaway": "Customer-side acceptance validates an actual delivery milestone and permits billing to commence under the stated terms; it strengthens the conversion test without proving cash collection, utilization or margins.",
+        "worth_reading": "dig_deeper",
+        "rationale": "First covered Jan.1 customer-side acceptance, exchange file likely predates yesterday’s cutoff; retained Browse rather than a new overnight rank.",
+        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
+        "reviewed_at": "2027-01-02T13:56:04.544487+00:00",
+        "content_hash": "07355d86404f63e78909afe17ec7e5c0d5140284e2fe79ef845820ff05eac0b8"
+      }
+    },
     {
       "id": "korea-semiconductor-december-exports-20270101",
       "source_id": "motir-dec2026-trade-release-20270101",
@@ -636,354 +923,6 @@
         "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
         "reviewed_at": "2026-12-30T13:15:23.498438+00:00",
         "content_hash": "f0af96119745db11caa2e2d64aa9069214d2d1b4f8268a82fe532f4198cddb53"
-      }
-    },
-    {
-      "id": "terawulf-raylan-secured-notes-pricing-20261216",
-      "source_id": "terawulf-raylan-closing-sec-8k-20261228",
-      "source_name": "TeraWulf · Dec. 28 issuer-hosted SEC Form 8-K",
-      "source_role": "primary",
-      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
-      "reviewed_at": "2026-12-29T13:47:13.536149+00:00",
-      "published_at": "2026-12-28T21:49:19Z",
-      "event_date": "2026-12-28",
-      "date_kind": "publication_date",
-      "date_precision": "minute",
-      "relevance": "material",
-      "title": "TeraWulf closes its $5.25 billion Kentucky data-center notes",
-      "rank": 99,
-      "entities": [
-        "TeraWulf",
-        "Raylan Finance",
-        "Anthropic"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "Dec. 28 Form 8-K confirms completed issuance of $5.25B face amount of 10.25% senior secured project notes at 97.5% of face. Issue-price gross is $5.11875B before fees, not net freely deployable cash.",
-      "summary": "Existing TeraWulf capital funded the equity portion at closing, including earlier investment. First contractual coupon is June 15, 2027; building-attributable principal amortization waits until each building completes. Funds intended for construction of the Kentucky campus under 20-year leases.",
-      "implication": "An announced financing became an actual closed offering. The funding stage advances, but high carrying cost, delivery timing and customer acceptance still determine commercial cash flow.",
-      "counterevidence": "Prior 8-K assigns 8.5625 percentage points of coupon cost to TeraWulf and 1.6875 to Anthropic (not paid cash). Parent guarantees completion and certain credit-support-provider payments if available funds insufficient; not the project notes themselves. No inference that rents or new IT capacity started.",
-      "confirms": "Verify project spending, achieved construction and power/acceptance milestones, actual tenant payments, interest cost, liquidity and note debt service.",
-      "refutes": "Cost overruns, delay or funding shortfall may call on separate parent support and defer contracted rent, despite closed note issuance.",
-      "uncertainty": "No independently confirmed net proceeds, project rent receipt, operational IT delivery or payment under tenant interest-sharing and support arrangements. Face value and issue-price gross differ.",
-      "report_period": "Dec. 28 actual 8-K accepted Dec. 28 21:49:19Z. Prior Dec.16 pricing/interest sharing grouped under same stable ID.",
-      "highlights": [
-        {
-          "title": "Actual closing",
-          "observation": "Face amount $5.25B at 97.5 issue price. Gross price multiplication $5.11875B before any discount/expense beyond issue price.",
-          "implication": "Closing is a distinct funding milestone, not construction complete.",
-          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
-          "source_date": "2026-12-28",
-          "claim_type": "Issuer 8-K."
-        },
-        {
-          "title": "Debt service and contingent parent support",
-          "observation": "First coupon June 15, 2027; specified building amortization after completion. Parent completion and payment guarantees not note guarantee.",
-          "implication": "Timing and costs matter before rent collection; distinguish different guarantees.",
-          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
-          "source_date": "2026-12-28",
-          "claim_type": "Issuer 8-K terms."
-        },
-        {
-          "title": "Interest split previously agreed",
-          "observation": "Prior 8-K allocates 8.5625 and 1.6875 percentage points of coupon cost to TeraWulf and Anthropic.",
-          "implication": "No evidence that tenant paid cash or lease commenced.",
-          "source_url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm",
-          "source_date": "2026-12-16",
-          "claim_type": "Prior Dec.16 issuer 8-K."
-        },
-        {
-          "title": "Actual known-at time",
-          "observation": "SEC submissions metadata records Dec.28 21:49:19Z acceptance.",
-          "implication": "After prior edition, not duplicate announcement.",
-          "source_url": "https://data.sec.gov/submissions/CIK0001083301.json",
-          "source_date": "2026-12-28",
-          "claim_type": "SEC metadata."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "An announced financing became an actual closed offering. The funding stage advances, but high carrying cost, delivery timing and customer acceptance still determine commercial cash flow.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The actual closing is distinct from earlier pricing and gives a clear transition in financing stage without assuming delivered capacity, customer cash or parent guarantee of notes.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-29T13:47:13.536149+00:00",
-        "content_hash": "3927d974b4ccf0d88058b120cd0f50f39774fe9e2c5cbb924a61cfc4ed5a3446"
-      }
-    },
-    {
-      "id": "munters-cooling-colocation-record-orders-20261228",
-      "source_id": "munters-q4-record-cooling-orders-20261228",
-      "source_name": "Munters · Dec. 28 regulated order announcement",
-      "source_role": "primary",
-      "url": "https://www.munters.com/en-in/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
-      "reviewed_at": "2026-12-29T13:47:13.536293+00:00",
-      "published_at": "2026-12-28T16:20:00Z",
-      "event_date": "2026-12-28",
-      "date_kind": "publication_date",
-      "date_precision": "minute",
-      "relevance": "material",
-      "title": "Munters books SEK 4.7 billion of cooling-equipment orders for 2028–29",
-      "rank": 97,
-      "entities": [
-        "Munters",
-        "Data Center Technologies"
-      ],
-      "lens": "demand",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "Munters’ Dec.28 disclosure reports SEK4.7B of Q4 equipment order intake from one U.S. colocation customer. Production planned in Texas and Virginia; deliveries expected from Q1 2028 to Q2 2029 across multiple sites.",
-      "summary": "The scope includes chilled-water air handlers, coolant-distribution units and chillers. Size is about 80% of the DCT segment’s reported 2025 full-year SEK5.906B net sales, but this order spans future deliveries and is not current-year revenue.",
-      "implication": "The order signals concentration and scale in cooling demand and potential supplier backlog. Payment, manufacturing ramp and delivery schedules govern whether incremental orders become profitable cash.",
-      "counterevidence": "Q3 2026 DCT adjusted EBITA margin fell to 9.7% from 19.5% a year earlier; Jan–Sep 11.7% vs 21.1%. Issuer cited product mix, components and ramp inefficiency, and group operating cash was negative in Q3 partly from DCT inventories. Large orders are not proven profit or cash.",
-      "confirms": "Check deposits, cancellation and order conversion, supplier component availability, actual deliveries, DCT margins and operating cash over the contracted windows.",
-      "refutes": "Payment or timing delays, cost inflation or further margin compression could limit cash returns from the order intake.",
-      "uncertainty": "Customer identity, deposit receipt, price margins and final delivery quantities not disclosed. This is order value, not collected cash, recognized sales or guaranteed earnings.",
-      "report_period": "Dec. 28 original regulated release 17:20 CET; Q3 October 23 report used as historical execution context.",
-      "highlights": [
-        {
-          "title": "Large future delivery order",
-          "observation": "SEK4.7B Q4 bookings from one colocation customer; expected 2028–29 deliveries.",
-          "implication": "Recognize future order backlog, not annual sales.",
-          "source_url": "https://www.munters.com/en-in/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
-          "source_date": "2026-12-28",
-          "claim_type": "Issuer release."
-        },
-        {
-          "title": "Scale against prior-year sales",
-          "observation": "DCT 2025 net sales SEK5.906B; order size about 80% of that prior annual figure.",
-          "implication": "Do not treat multi-year order value as one-year revenue.",
-          "source_url": "https://www.munters.com/globalassets/story-page-import-images/munters-delarsrapport-jan-sep-2026.pdf?download=true&v=639283302450000000#page=8",
-          "source_date": "2026-10-23",
-          "claim_type": "Original Q3 report p.8."
-        },
-        {
-          "title": "Profitability lagged",
-          "observation": "Q3 adjusted EBITA margin 9.7% vs 19.5%; nine-month 11.7% vs 21.1%.",
-          "implication": "Actual margin compression is contrary evidence to equating orders with profit.",
-          "source_url": "https://www.munters.com/globalassets/story-page-import-images/munters-delarsrapport-jan-sep-2026.pdf?download=true&v=639283302450000000#page=8",
-          "source_date": "2026-10-23",
-          "claim_type": "Issuer segment report."
-        },
-        {
-          "title": "Cash and ramp still matter",
-          "observation": "Issuer Q3 explained negative group operating cash partly by DCT inventory, mitigated by advances.",
-          "implication": "Monitor actual advances and shipment-related collections.",
-          "source_url": "https://www.munters.com/nb-no/news-media/press-releases/2026/significant-order-growth-as-operational-improvements-progress/",
-          "source_date": "2026-10-23",
-          "claim_type": "Issuer Q3 release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "The order signals concentration and scale in cooling demand and potential supplier backlog. Payment, manufacturing ramp and delivery schedules govern whether incremental orders become profitable cash.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Order scale is meaningful, but delivery dates and observed margin decline provide direct counterevidence to immediate realized profitability.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-29T13:47:13.536293+00:00",
-        "content_hash": "c99bf2f2f2fb5dc7ca475143299241ec210463534e706e3e4218d0bd48307360"
-      }
-    },
-    {
-      "id": "tkh-prysmian-optical-activities-proposed-acquisition-20261228",
-      "source_id": "tkh-prysmian-optical-divestment-20261228",
-      "source_name": "TKH · proposed optical fiber division sale",
-      "source_role": "primary",
-      "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
-      "reviewed_at": "2026-12-29T13:47:13.536319+00:00",
-      "published_at": "2026-12-28T05:40:51Z",
-      "event_date": "2026-12-28",
-      "date_kind": "publication_date",
-      "date_precision": "minute",
-      "relevance": "material",
-      "title": "Prysmian agrees proposed €225 million optical-fiber asset acquisition from TKH",
-      "rank": 86,
-      "entities": [
-        "Prysmian",
-        "TKH Group",
-        "TKF Telecom"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "TKH and Prysmian report agreement to transfer TKF Telecom’s single-mode fiber manufacturing in China and cable operations in Poland at €225M enterprise value, with customary approvals and employee consultation.",
-      "summary": "Seller estimates 2026 turnover €126M and adjusted EBITDA €33M, corresponding to about 6.8× estimated adjusted EBITDA enterprise multiple. Buyer intends to use balance-sheet cash; seller expects just over €200M in proceeds, not received.",
-      "implication": "Proposed asset consolidation could increase Prysmian’s existing optical-fiber operating scale, but it does not build new qualified capacity or confirm new hyperscaler orders.",
-      "counterevidence": "Final price depends on closing, debt/cash and normalized working capital; expected H1 2027 closure is conditional. No verified completed purchase, new output, qualified customer wins or incremental cash.",
-      "confirms": "Watch regulatory/employee consultation, actual close and net proceeds, transferred asset utilization and customer contracts, margins and cash.",
-      "refutes": "Regulatory delay, repricing, lower utilization or failure to convert scale into paid sales could reduce actual impact.",
-      "uncertainty": "Seller figures are 2026 estimates and final price/proceeds are conditional. First covered now; dated seller release before previous edition, not a new overnight acquisition.",
-      "report_period": "Dec. 28 seller 05:40:51Z original time (first covered here), same-day buyer release.",
-      "highlights": [
-        {
-          "title": "Conditional acquisition terms",
-          "observation": "€225M EV for China single-mode fiber and Poland cable assets; €126M estimated sales and €33M adjusted EBITDA.",
-          "implication": "Scale transfer, not delivered new capacity.",
-          "source_url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
-          "source_date": "2026-12-28",
-          "claim_type": "Seller release."
-        },
-        {
-          "title": "Final price and closing conditions",
-          "observation": "All-cash intended from buyer’s balance sheet; final cash/debt and working-capital adjustments, expected first-half 2027 close.",
-          "implication": "No confirmed cash receipt or newly signed customer order.",
-          "source_url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf#page=1",
-          "source_date": "2026-12-28",
-          "claim_type": "Buyer price-sensitive release."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "Proposed asset consolidation could increase Prysmian’s existing optical-fiber operating scale, but it does not build new qualified capacity or confirm new hyperscaler orders.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Two issuer originals establish proposed asset transfer, not orders, operating expansion or cash settlement; original publication predates prior edition.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-29T13:47:13.536319+00:00",
-        "content_hash": "46fe5e74216dcd2e86a23c1cf5ca62d58190e6be24b959ca97d6278ae98eac3c"
-      }
-    },
-    {
-      "id": "centiel-europe-ai-ups-backlog-removal-20261228",
-      "source_id": "centiel-europe-ups-order-non-effective-20261228",
-      "source_name": "Centiel · Art. 53 ad hoc disclosure",
-      "source_role": "primary",
-      "url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
-      "reviewed_at": "2026-12-28T13:26:08.323309+00:00",
-      "published_at": "2026-12-28T06:00:00Z",
-      "event_date": "2026-12-28",
-      "date_kind": "publication_date",
-      "date_precision": "minute",
-      "relevance": "material",
-      "title": "Centiel removes CHF 35.5 million AI data-center order after missed advance",
-      "rank": 99,
-      "entities": [
-        "Centiel SA"
-      ],
-      "lens": "funding",
-      "ai_layers": [
-        "energy",
-        "infrastructure"
-      ],
-      "observation": "Centiel’s Dec. 28 regulatory announcement removes the CHF 35.5M European AI data-center UPS order announced Dec. 16 from backlog. The customer did not make the agreed advance, and Centiel presently regards the order as non-effective.",
-      "summary": "The order had been due for 2027 manufacture and delivery. The company reiterates its Aug. 20 guidance of over CHF 100M net revenue and an EBIT margin above 20%; it has not disclosed replacement cash or orders.",
-      "implication": "A purchase order is not equivalent to funded deployment or recognized supplier revenue. The unpaid advance materially changes the quality of this specific previously announced backlog contribution.",
-      "counterevidence": "Centiel has not cut 2027 company guidance, and separately reported US$60.1M U.S. distributor backlog in October. Its October 2026 forecast cut reflected U.S. delivery postponement and upfront ramp costs, not a new cancellation of those orders.",
-      "confirms": "Watch actual collections, effective/replacement backlog, 2027 deliveries and segment cash conversion against unchanged consolidated guidance.",
-      "refutes": "A subsequently paid advance and reinstatement, or timely delivery and cash from separate contracts, could mitigate this specific order loss.",
-      "uncertainty": "No disclosed customer identity, rationale for missing advance, broader project cancellation, replacement order, amount of advance or cash receipt. Do not extrapolate a single contract to the entire AI market.",
-      "report_period": "Dec. 28 issuer disclosure 07:00 CET; Dec. 16 superseded European order and Oct. separate US evidence contextual.",
-      "highlights": [
-        {
-          "title": "Actual backlog removal",
-          "observation": "Centiel considers the CHF 35.5M European order ineffective because agreed advance was not received.",
-          "implication": "A firm-looking backlog announcement requires payment and delivery validation.",
-          "source_url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
-          "source_date": "2026-12-28",
-          "claim_type": "Original Art. 53 disclosure."
-        },
-        {
-          "title": "Prior visibility claim now qualified",
-          "observation": "The Dec. 16 release described a new order strengthening 2027 revenue visibility.",
-          "implication": "The same order is now removed, not additional lost cash or a new unrelated deal.",
-          "source_url": "https://www.centiel.com/eqs-news/8568ef1e-60d9-4291-a8fd-86c5acd74cec/en/",
-          "source_date": "2026-12-16",
-          "claim_type": "Previous issuer release."
-        },
-        {
-          "title": "Separate accepted US orders",
-          "observation": "Separate US distributor backlog totals US$60.1M after Oct. 19 acceptance.",
-          "implication": "No evidence this separate backlog has been cancelled or delivered.",
-          "source_url": "https://www.eqs-news.com/news/corporate/centiel-confirms-usd-51-4-million-u-s-purchase-order-bringing-u-s-order-backlog-to-usd-60-1-million-for-planned-delivery-in-2027/c072be3c-e919-4944-bab2-4d0f6727cc62_en",
-          "source_date": "2026-10-19",
-          "claim_type": "Issuer distributed release."
-        },
-        {
-          "title": "Ramp timing matters",
-          "observation": "October issuer cut 2026 revenue outlook from about CHF 65M to CHF 55M as U.S. shipments moved to 2027.",
-          "implication": "Costs can precede revenue even where an order remains in force.",
-          "source_url": "https://www.eqs-news.com/news/ad-hoc/centiel-obtains-ul-certification-and-receives-usd-51-million-u-s-purchase-order-u-s-deliveries-expected-in-2027-and-2026-guidance-revised/421d3e5e-4cef-4a0f-993b-68e708869cef_en",
-          "source_date": "2026-10-12",
-          "claim_type": "Historical issuer guidance."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A purchase order is not equivalent to funded deployment or recognized supplier revenue. The unpaid advance materially changes the quality of this specific previously announced backlog contribution.",
-        "worth_reading": "dig_deeper",
-        "rationale": "Missed contracted prepayment directly demonstrates that a reported purchase order can fail to become effective; unchanged company guidance and separate US orders constrain inference.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-28T13:26:08.323309+00:00",
-        "content_hash": "5562d407f9599808d993df9897efdcde5c74ca2e8f6257fde039336c9e10708b"
-      }
-    },
-    {
-      "id": "suzhou-xingyao-silicon-photonics-line-completed-20261226",
-      "source_id": "suzhou-xingyao-silicon-photonics-line-detail-20261228",
-      "source_name": "Suzhou high-tech district · Xingyao line completion report",
-      "source_role": "primary",
-      "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml",
-      "reviewed_at": "2026-12-28T13:26:08.323500+00:00",
-      "published_at": "2026-12-28T05:18:00Z",
-      "event_date": "2026-12-26",
-      "date_kind": "publication_date",
-      "date_precision": "minute",
-      "relevance": "material",
-      "title": "Suzhou opens a dedicated silicon-photonics foundry line",
-      "rank": 95,
-      "entities": [
-        "Xingyao Photonics",
-        "Suzhou High-tech District",
-        "Changguang Huaxin"
-      ],
-      "lens": "capacity",
-      "ai_layers": [
-        "chips",
-        "infrastructure"
-      ],
-      "observation": "Suzhou’s Dec. 27–28 official reports describe Xingyao’s Dec. 26 line-completion ceremony and initial wafer unveiling. Phase one of the dedicated silicon-photonics foundry has planned capacity of 60,000 wafers per year at full operation.",
-      "summary": "The local authority reports that the manufacturer is accepting fabrication requests and signed with eight organizations. Management targets internationally competitive device performance in about six months, with further yield, process and packaging/test work.",
-      "implication": "A completed domestic fabrication line reduces one prospective supply-chain gap for optical component development. It provides a credible capacity option, but no independently established commercial yields, deliveries or ability to displace incumbent suppliers.",
-      "counterevidence": "Listed affiliate Changguang Huaxin’s Nov. 26 proposed RMB80M investment would increase its indirect stake to 33.1094%; filing says equity-method accounting, target was loss-making and capital-intensive, with utilization/depreciation risk. No investment closing was verified, nor actual output at nameplate capacity.",
-      "confirms": "Track paid tapeouts, process qualification, actual yields, utilization, customer deliveries and equity-method financial outcomes, separately from planned capacity and announced partnerships.",
-      "refutes": "Persistent qualification delays, low yields, low utilization or continued losses could limit the commercial impact despite completed equipment line.",
-      "uncertainty": "Local official accounts of a physical milestone, not audited output, revenue, margin or equivalent incumbent process quality. Eight signings lack disclosed order volumes. No verified incremental investment receipt.",
-      "report_period": "Dec. 26 ceremony, first official report Dec. 27, detailed release Dec. 28 13:18 China time. Nov. exchange disclosure historical context.",
-      "highlights": [
-        {
-          "title": "Physical milestone and design capacity",
-          "observation": "City report confirms first wafer unveiled and phase-one plan of 60,000 wafers per year.",
-          "implication": "Nameplate capacity is not production volumes or sales.",
-          "source_url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/673f0451512e49b986342d6c4478ebed.shtml",
-          "source_date": "2026-12-27",
-          "claim_type": "Official municipal account."
-        },
-        {
-          "title": "Commercial readiness still developing",
-          "observation": "District report says orders are being invited, with six-month performance ambition and further yield/package/test work.",
-          "implication": "Watch actual qualified output and paid deliveries.",
-          "source_url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml",
-          "source_date": "2026-12-28",
-          "claim_type": "Official detailed district report."
-        },
-        {
-          "title": "Financial exposure not all foundry revenue",
-          "observation": "Prior proposed investment would lift listed affiliate’s indirect holding to 33.1094%; equity method, no consolidation. Filing flagged losses and fixed-asset utilization.",
-          "implication": "Do not attribute all future foundry sales to the listed affiliate or assume a completed investment.",
-          "source_url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf#page=1",
-          "source_date": "2026-11-26",
-          "claim_type": "Nov. exchange filing."
-        }
-      ],
-      "reading_review": {
-        "key_takeaway": "A completed domestic fabrication line reduces one prospective supply-chain gap for optical component development. It provides a credible capacity option, but no independently established commercial yields, deliveries or ability to displace incumbent suppliers.",
-        "worth_reading": "dig_deeper",
-        "rationale": "The physical line and initial wafer milestone are verified through official local accounts, but target capacity, utilization, yield and affiliate economics remain distinct.",
-        "basis": "GPT triage of the existing reviewed research snapshot; original sources were not newly verified.",
-        "reviewed_at": "2026-12-28T13:26:08.323500+00:00",
-        "content_hash": "6acb7bb9d4e8f41ee90a2607d5225b1db40ea18aa722a491f258a158dad8120b"
       }
     }
   ],
@@ -2875,209 +2814,58 @@
       "quality_note": "House passed the bill at 4:33 p.m. Eastern, 331–0 (101 not voting). Not an enacted law or operational licensing action."
     },
     {
-      "id": "centiel-europe-ups-order-non-effective-20261228",
-      "name": "Centiel · Art. 53 ad hoc disclosure",
-      "url": "https://www.centiel.com/eqs-news/81dda7e6-7f5b-477b-94c7-51fc3132af49/en/",
-      "source_date": "2026-12-28",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Original company site Dec.28 07:00 CET, 06:00Z, issuer says order removed and presently non-effective due unpaid advance; guidance unchanged.",
-      "reviewed_at": "2026-12-28T13:22:45.230195+00:00"
-    },
-    {
-      "id": "centiel-original-europe-ai-ups-order-20261216",
-      "name": "Centiel · earlier European order disclosure",
-      "url": "https://www.centiel.com/eqs-news/8568ef1e-60d9-4291-a8fd-86c5acd74cec/en/",
-      "source_date": "2026-12-16",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Original Dec.16 order announcement, planned 2027 production/delivery, originally stated strengthened visibility.",
-      "reviewed_at": "2026-12-28T13:22:45.271443+00:00"
-    },
-    {
-      "id": "centiel-us-order-backlog-accepted-20261019",
-      "name": "Centiel · separate US distributor order acceptance",
-      "url": "https://www.eqs-news.com/news/corporate/centiel-confirms-usd-51-4-million-u-s-purchase-order-bringing-u-s-order-backlog-to-usd-60-1-million-for-planned-delivery-in-2027/c072be3c-e919-4944-bab2-4d0f6727cc62_en",
-      "source_date": "2026-10-19",
-      "kind": "issuer_release",
-      "topics": [
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Issuer-distributed statement Oct.19 on separate US order backlog and future planned delivery, not receipt or the removed European order.",
-      "reviewed_at": "2026-12-28T13:23:32.148607+00:00"
-    },
-    {
-      "id": "centiel-us-delivery-delay-20261012",
-      "name": "Centiel · October delivery guidance revision",
-      "url": "https://www.eqs-news.com/news/ad-hoc/centiel-obtains-ul-certification-and-receives-usd-51-million-u-s-purchase-order-u-s-deliveries-expected-in-2027-and-2026-guidance-revised/421d3e5e-4cef-4a0f-993b-68e708869cef_en",
-      "source_date": "2026-10-12",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Historical Oct.12 disclosure on U.S. delivery deferral and ramp cost ahead of revenue; not a fresh loss of U.S. order.",
-      "reviewed_at": "2026-12-28T13:23:31.361082+00:00"
-    },
-    {
-      "id": "suzhou-xingyao-silicon-photonics-line-detail-20261228",
-      "name": "Suzhou high-tech district · Xingyao line completion report",
-      "url": "https://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml",
-      "source_date": "2026-12-28",
-      "kind": "agency_release",
-      "topics": [
-        "chips",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Government-hosted report from the district authority, released 13:18 China time. Dec26 event, capacity plan/CEO targets not independently verified throughput.",
-      "reviewed_at": "2026-12-28T13:20:49.852007+00:00"
-    },
-    {
-      "id": "suzhou-xingyao-line-opening-ceremony-20261227",
-      "name": "Suzhou municipal government · opening ceremony",
-      "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/673f0451512e49b986342d6c4478ebed.shtml",
+      "id": "president-s6088-no-signature-statement-20261227",
+      "name": "U.S. President · original public post metadata",
+      "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
       "source_date": "2026-12-27",
-      "kind": "agency_release",
+      "kind": "government_statement",
       "topics": [
-        "chips",
-        "capacity"
+        "policy",
+        "chips"
       ],
       "role": "primary",
-      "quality_note": "Official city-hosted report Dec27 on Dec26 event, phase-one design capacity explicitly 60,000 wafers/year, first wafer unveiled.",
-      "reviewed_at": "2026-12-28T13:22:05.717949+00:00"
+      "quality_note": "Exact original public page publisher OG description contained complete statement; rendered page shell JS-only. Day corroborated by independently archived timestamp 21:26:13Z. Statement of intent, not law.",
+      "reviewed_at": "2026-12-28T13:20:46.306608+00:00"
     },
     {
-      "id": "changguang-huaxin-xingyao-capital-proposal-sse-20261126",
-      "name": "Changguang Huaxin (688048) · SSE related-party investment disclosure",
-      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf#page=1",
-      "source_date": "2026-11-26",
-      "kind": "sec_filing",
+      "id": "president-s6088-independent-post-archive-20261227",
+      "name": "Independent archive · December 27 presidential post",
+      "url": "https://www.trumpstruth.org/statuses/44092",
+      "source_date": "2026-12-27",
+      "kind": "archived_statement",
       "topics": [
-        "funding"
+        "policy"
       ],
-      "role": "primary",
-      "quality_note": "Original listed-company exchange disclosure, November 26 context. Proposed increase in equity-method affiliate; no verified approval/closing of this investment assumed.",
-      "reviewed_at": "2026-12-28T13:22:07.061442+00:00"
+      "role": "secondary",
+      "quality_note": "Independent reproduction, exact source URL and ISO timestamp; do not treat archive as primary or evidence of enactment.",
+      "reviewed_at": "2026-12-28T13:20:46.384185+00:00"
     },
     {
-      "id": "terawulf-raylan-closing-sec-8k-20261228",
-      "name": "TeraWulf · Dec. 28 issuer-hosted SEC Form 8-K",
-      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-081321/wulf-20261228.htm",
-      "source_date": "2026-12-28",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Exact issuer-hosted accession 0001628280-26-081321 read; official SEC submissions accepted at 21:49:19Z. Actual completed note offering, not newly commissioned IT or rent.",
-      "reviewed_at": "2026-12-29T13:43:58.073475+00:00"
-    },
-    {
-      "id": "terawulf-raylan-pricing-8k-interest-split-20261216",
-      "name": "TeraWulf · Dec. 16 SEC interest-sharing disclosure",
-      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm",
-      "source_date": "2026-12-16",
-      "kind": "sec_filing",
-      "topics": [
-        "funding"
-      ],
-      "role": "primary",
-      "quality_note": "Earlier issuer-hosted Form 8-K interest-sharing agreement with tenant, then only conditional closing; not new payment.",
-      "reviewed_at": "2026-12-29T13:43:58.070902+00:00"
-    },
-    {
-      "id": "terawulf-sec-acceptance-record-20261228",
-      "name": "SEC · TeraWulf filings acceptance metadata",
-      "url": "https://data.sec.gov/submissions/CIK0001083301.json",
+      "id": "china-mfa-s6088-no-signature-response-20261228",
+      "name": "China Ministry of Foreign Affairs · press conference",
+      "url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html",
       "source_date": "2026-12-28",
       "kind": "agency_release",
       "topics": [
-        "funding"
+        "policy",
+        "chips"
       ],
       "role": "primary",
-      "quality_note": "SEC public submissions exact accession 0001628280-26-081321; accepted 2026-12-28 21:49:19Z. Metadata only; issuer filing provides content.",
-      "reviewed_at": "2026-12-29T13:45:09.291657+00:00"
+      "quality_note": "Official December 28 answer on changed presidential intent; opposition and conditional countermeasures, not specific enacted retaliation.",
+      "reviewed_at": "2026-12-28T13:20:46.352615+00:00"
     },
     {
-      "id": "munters-q4-record-cooling-orders-20261228",
-      "name": "Munters · Dec. 28 regulated order announcement",
-      "url": "https://www.munters.com/en-in/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7",
-      "source_date": "2026-12-28",
-      "kind": "issuer_release",
+      "id": "us-constitution-article-i-presentment-rule",
+      "name": "U.S. House Manual · constitutional presentment process",
+      "url": "https://www.govinfo.gov/content/pkg/HMAN-119/html/HMAN-119-pg4.htm",
+      "source_date": "1787-09-17",
+      "kind": "agency_release",
       "topics": [
-        "demand",
-        "capacity"
+        "policy"
       ],
       "role": "primary",
-      "quality_note": "Official issuer disclosure Dec. 28 17:20 CET = 16:20Z, Q4 intake and future Q1 2028–Q2 2029 deliveries. Not net sales or collected cash.",
-      "reviewed_at": "2026-12-29T13:43:58.375101+00:00"
-    },
-    {
-      "id": "munters-q3-ramp-cash-20261023",
-      "name": "Munters · Q3 2026 issuer release",
-      "url": "https://www.munters.com/nb-no/news-media/press-releases/2026/significant-order-growth-as-operational-improvements-progress/",
-      "source_date": "2026-10-23",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "October 23 historical results: data center ramp, mix and component shortages weighed on profitability, inventory cash drag partly offset by advances.",
-      "reviewed_at": "2026-12-29T13:43:58.111267+00:00"
-    },
-    {
-      "id": "munters-q3-report-dct-segment-20261023",
-      "name": "Munters · Q3 interim report, DCT segment p.8",
-      "url": "https://www.munters.com/globalassets/story-page-import-images/munters-delarsrapport-jan-sep-2026.pdf?download=true&v=639283302450000000#page=8",
-      "source_date": "2026-10-23",
-      "kind": "company_ir",
-      "topics": [
-        "funding",
-        "demand"
-      ],
-      "role": "primary",
-      "quality_note": "Official Swedish interim report, PDF p8: segment 2025 net sales SEK5.906B, Q3 / nine-month adjusted EBITA margin deterioration.",
-      "reviewed_at": "2026-12-29T13:45:08.985430+00:00"
-    },
-    {
-      "id": "tkh-prysmian-optical-divestment-20261228",
-      "name": "TKH · proposed optical fiber division sale",
-      "url": "https://www.tkhgroup.com/news/tkh-to-divest-fibre-optic-activities",
-      "source_date": "2026-12-28",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Seller release JSON-LD published Dec. 28 05:40:51Z, before prior edition; first covered today. EV and earnings/proceeds are conditional/estimated.",
-      "reviewed_at": "2026-12-29T13:43:58.932737+00:00"
-    },
-    {
-      "id": "prysmian-acquires-tkh-fiber-proposal-20261228",
-      "name": "Prysmian · price-sensitive acquisition release",
-      "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf#page=1",
-      "source_date": "2026-12-28",
-      "kind": "issuer_release",
-      "topics": [
-        "funding",
-        "capacity"
-      ],
-      "role": "primary",
-      "quality_note": "Original buyer PDF, same proposed €225M EV transaction; balance sheet cash proposed and final debt-free/cash-free normalized working capital price TBD.",
-      "reviewed_at": "2026-12-29T13:45:08.979123+00:00"
+      "quality_note": "Article I section 7 text reproduced in official House Manual, legal process context only. Ten days excluding Sundays and adjournment contingency; no verified enactment date.",
+      "reviewed_at": "2026-12-28T13:20:46.235170+00:00"
     },
     {
       "id": "sk-hynix-dart-duv-20261230",
@@ -3405,6 +3193,173 @@
       "role": "primary",
       "quality_note": "Public SEC submissions exact accession 0001193125-26-516460 accepted Dec.31 22:20:02 UTC. Original issuer wire at earlier 15 UTC, not yet final audited results.",
       "reviewed_at": "2027-01-01T13:26:58.690182+00:00"
+    },
+    {
+      "id": "nm-executive-order-2027-001-20270101",
+      "name": "New Mexico · signed Executive Order 2027-001",
+      "url": "https://media.prod.newmexicocmssites.onconcourse.com/media/48b42d44-3494-476c-818a-27b3a1f829d0/7d51d3c5-d943-4d58-a6cf-4ba161bec50d.pdf",
+      "source_date": "2027-01-01",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "power",
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Signed actual Jan.1 order, all eight pages read. Threshold >20MW peak; scope limited by existing legal authority; §8 exemptions.",
+      "reviewed_at": "2027-01-02T13:54:14.443633+00:00"
+    },
+    {
+      "id": "nm-governor-moratorium-announcement-20270101",
+      "name": "New Mexico Governor · Jan.1 announcement",
+      "url": "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers",
+      "source_date": "2027-01-01",
+      "kind": "agency_release",
+      "topics": [
+        "capacity",
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Original governor release links signed order and identifies legislative session Jan.19.",
+      "reviewed_at": "2027-01-02T13:54:35.688673+00:00"
+    },
+    {
+      "id": "reuters-s6088-unsigned-enactment-reported-20270102",
+      "name": "Reuters · Jan.2 revised enactment report",
+      "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
+      "source_date": "2027-01-02",
+      "kind": "news_article",
+      "topics": [
+        "policy",
+        "demand"
+      ],
+      "role": "secondary",
+      "quality_note": "Public rendered Reuters reporting and syndication excerpts; no local article-body access. Status attributed, not government-confirmed; original article URL dates Jan.1, revised report describes Jan.2.",
+      "reviewed_at": "2027-01-02T13:56:01.546068+00:00"
+    },
+    {
+      "id": "govinfo-s6088-enrolled-20261222",
+      "name": "U.S. GPO · enrolled S.6088 text",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "source_date": "2026-12-22",
+      "kind": "agency_release",
+      "topics": [
+        "policy",
+        "demand"
+      ],
+      "role": "primary",
+      "quality_note": "Original enrolled statutory text read; §2 physical licenses from enactment, remote final rules within 60 days; §3 90-day review and 150-day equipment rules. Text does not prove completed enactment.",
+      "reviewed_at": "2027-01-02T13:52:49.597914+00:00"
+    },
+    {
+      "id": "govinfo-s6088-enrolled-status-20261222",
+      "name": "U.S. GPO · latest available enrolled bill record",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "source_date": "2026-12-22",
+      "kind": "agency_release",
+      "topics": [
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Jan.2 official search still returns enrolled bill, public-law number not verified.",
+      "reviewed_at": "2027-01-02T13:52:49.576308+00:00"
+    },
+    {
+      "id": "house-calendar-s6088-presentment-20261224",
+      "name": "U.S. House calendar · presentment record",
+      "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/html/CCAL-119hcal-2026-12-24-pt13.htm",
+      "source_date": "2026-12-24",
+      "kind": "agency_release",
+      "topics": [
+        "policy"
+      ],
+      "role": "primary",
+      "quality_note": "Official Dec.24 House calendar records actual Dec.21 presentment and 331–0 House passage.",
+      "reviewed_at": "2027-01-02T13:52:49.616799+00:00"
+    },
+    {
+      "id": "arcee-neo-models-release-20270101",
+      "name": "Arcee AI · Neo model announcement",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "source_date": "2027-01-01",
+      "kind": "company_ir",
+      "topics": [
+        "models",
+        "compute"
+      ],
+      "role": "primary",
+      "quality_note": "Actual original issuer publication date Jan.1, hour not established; vendor-reported training results on its code evaluation suite, not deployed application cost.",
+      "reviewed_at": "2027-01-02T13:52:49.782883+00:00"
+    },
+    {
+      "id": "arcee-neo-flash-model-card-20270101",
+      "name": "Arcee AI · public Neo-Flash-Base model card",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "source_date": "2027-01-01",
+      "kind": "company_ir",
+      "topics": [
+        "models",
+        "compute"
+      ],
+      "role": "primary",
+      "quality_note": "Actual publisher model artifacts/card reviewed, no downloads or execution of weights. Base model not post-trained.",
+      "reviewed_at": "2027-01-02T13:52:49.585045+00:00"
+    },
+    {
+      "id": "arcee-neo-flash-repository-metadata-20270101",
+      "name": "Hugging Face · model repository metadata",
+      "url": "https://huggingface.co/api/models/arcee-ai/Neo-Flash-Base",
+      "source_date": "2027-01-01",
+      "kind": "agency_release",
+      "topics": [
+        "models"
+      ],
+      "role": "primary",
+      "quality_note": "Public machine-readable exact artifact metadata: repository created early Jan.1, last modified later; dates are not necessarily first public release time.",
+      "reviewed_at": "2027-01-02T13:52:49.548382+00:00"
+    },
+    {
+      "id": "esds-sydney-acceptance-20270101",
+      "name": "ESDS · signed exchange commissioning disclosure",
+      "url": "https://www.esds.co.in/media/investor/ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf",
+      "source_date": "2027-01-01",
+      "kind": "company_ir",
+      "topics": [
+        "capacity",
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Actual Jan.1 company exchange filing read, corresponding NSE copy identical, earlier than prior edition likely; first coverage only.",
+      "reviewed_at": "2027-01-02T13:52:49.945469+00:00"
+    },
+    {
+      "id": "esds-sydney-economics-20261121",
+      "name": "ESDS · Nov.21 exchange clarification",
+      "url": "https://nsearchives.nseindia.com/corporate/ESDS_21112026214932_ESDS_General_Update_BSE_NSE.pdf",
+      "source_date": "2026-11-21",
+      "kind": "company_ir",
+      "topics": [
+        "capacity",
+        "funding",
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Original three-page filing read, existing contract and deposit economics, not new cash as of deployment.",
+      "reviewed_at": "2027-01-02T13:52:50.119280+00:00"
+    },
+    {
+      "id": "esds-q2-fy27-earnings-call-20261102",
+      "name": "ESDS · Nov.2 earnings call transcript",
+      "url": "https://www.esds.co.in/assets/images/investor-relations/Q2-document/ESDS-Transcript-Q2FY27-Earnings-Call.pdf",
+      "source_date": "2026-11-02",
+      "kind": "company_ir",
+      "topics": [
+        "funding",
+        "earnings"
+      ],
+      "role": "primary",
+      "quality_note": "Actual issuer transcript reviewed; prior security deposit repayment through fee offsets and matched downstream advance.",
+      "reviewed_at": "2027-01-02T13:52:50.060159+00:00"
     }
   ],
   "ledger": [
@@ -6644,22 +6599,29 @@
     }
   ],
   "decision_brief": {
-    "reviewed_at": "2027-01-01T13:28:41.045406+00:00",
+    "reviewed_at": "2027-01-02T13:56:04.544566+00:00",
     "status": "selected",
     "picks": [
       {
-        "article_id": "korea-semiconductor-december-exports-20270101",
-        "what_changed": "Korea’s December semiconductor exports rose to $74.45B (+258.5% year-on-year), including $68.35B in memory chips (+323.8%).",
-        "why_it_matters": "Actual export value supports memory demand and pricing, but elevated prices and year-end shipping affect dollars; this is not unit or HBM volume growth.",
-        "watch_next": "Post-year-end sequential exports, memory price and volume mix, company revenue and cash conversion.",
-        "evidence_hash": "4177f67565cdfadfd57fa49825c6069facb987f1658d9114a804fcaef9be66d3"
+        "article_id": "new-mexico-data-center-moratorium-signed-20270101",
+        "what_changed": "New Mexico signed an immediate pause on discretionary state approvals for new data centers above 20MW peak demand; granted permits and complete applications are exempt.",
+        "why_it_matters": "New projects face local permitting and funding risk; proposed incentive rules require developers to cover buildout costs. Existing projects are not automatically halted.",
+        "watch_next": "Jan.19 legislative session, permit-specific exemptions and actual approval or financing milestones.",
+        "evidence_hash": "942c009ba7d71217085c20fa4bb4ef6f9d69a6c56a320d0515ec1ba0ddd48bb9"
       },
       {
-        "article_id": "rezolve-ai-preliminary-revenue-reset-20261231",
-        "what_changed": "Rezolve AI now estimates about $300M in preliminary 2026 revenue, roughly 17% below October’s $360M guidance; exit ARR expected near $500M.",
-        "why_it_matters": "ARR forecasts and savings do not automatically become sales or operating cash. The prior self-funding and EBITDA objectives were already stated.",
-        "watch_next": "Audited results, recurring revenue mix and collections, operating cash and January’s 2027 outlook.",
-        "evidence_hash": "b7ce3095778a358b5f7b8623cf4547ffb61cb42d5e707c4b5f0c649a5280bb0b"
+        "article_id": "us-senate-ai-chip-export-licensing-passage-20261220",
+        "what_changed": "Reuters reports S.6088 became law Jan.2 without presidential signature. GPO still shows the enrolled bill; official enactment confirmation is pending.",
+        "why_it_matters": "The text calls for remote-access licensing rules within 60 days after enactment and equipment review within 90 days. This is not an immediate cloud-access ban.",
+        "watch_next": "Official public-law status, BIS aggregate threshold and final rules, allied equipment alignment and actual China response.",
+        "evidence_hash": "5501c94903ecea43f2bd14b31f19b9159c97ad874c847b634f3189758dbc8d4e"
+      },
+      {
+        "article_id": "arcee-neo-open-base-models-20270101",
+        "what_changed": "Arcee released Neo-Flash and Neo-Lite base models Jan.1; it reports +5.16 points on its coding suite versus Trinity Large with ~24% less estimated training compute.",
+        "why_it_matters": "Open-model efficiency could pressure AI pricing, but active parameters and training compute do not establish serving cost; post-trained models are still planned.",
+        "watch_next": "Independent task evaluations after post-training, actual inference throughput, cost per successful task and adoption.",
+        "evidence_hash": "9e5110937e5b99f6a104873f41dfb26962b954d6f9bc44f3e156d92efb57372b"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T13:25:54Z",
+  "updated_at": "2027-01-02T13:51:47Z",
   "source_status": [
     {
       "id": "f1-official",
@@ -14,8 +14,8 @@
       ],
       "note": "Official F1 feed. Some entries have no publication date; fetch time is not an event date.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 10
     },
     {
@@ -30,7 +30,7 @@
       ],
       "note": "League announcements, including business and WNBA coverage. This is not comprehensive game or breaking-news coverage. Latest fetch failed; previously stored items and last-success date are retained.",
       "status": "error",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
       "last_success_at": "2026-12-16T13:54:23Z",
       "item_count": 31
     },
@@ -47,8 +47,8 @@
       ],
       "note": "Publisher podcast metadata, not a transcript or independently verified analysis. Episodes without a webpage link open the podcast homepage.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 24
     },
     {
@@ -63,9 +63,9 @@
       ],
       "note": "Public blog linked by Unusual Whales. Finance and AI title keywords filter broad news; relevant posts may be missed. Headlines are publisher claims, not verified conclusions. This is not its X feed.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
-      "item_count": 8
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
+      "item_count": 4
     },
     {
       "id": "unusual-whales-podcast",
@@ -80,8 +80,8 @@
       ],
       "note": "Public podcast feed. Source dates may be old; no transcript is collected. Audio opens externally when its host is outside the verified embedded-player allowlist.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 24
     },
     {
@@ -96,8 +96,8 @@
       ],
       "note": "Newsletter news and commentary. Cards use its descriptive subtitle instead of a teaser headline when available. Publisher forecasts are attributed claims, not verified probabilities or live odds.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 20
     },
     {
@@ -113,8 +113,8 @@
       ],
       "note": "Tevis Shkodra's official site identifies this channel. Public Videos-page metadata, at most eight videos per refresh; RSS returned 404. No transcript is collected, and relative dates remain unknown unless separately verified.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 8
     },
     {
@@ -131,9 +131,9 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
-      "item_count": 4
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
+      "item_count": 5
     },
     {
       "id": "knicks-highlights",
@@ -149,8 +149,8 @@
       ],
       "note": "Official team Videos-page metadata. Up to eight highlight/game-recap titles per refresh; not every game or the full channel. Dates and video content require separate review; RSS returned 404.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 6
     },
     {
@@ -166,8 +166,8 @@
       ],
       "note": "Verified BenFelixCSI channel. Up to three public long-form videos per refresh; displayed durations below five minutes, Shorts, obvious promotions and member-only items are excluded. Source review scope is separate from channel metadata.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 3
     },
     {
@@ -183,8 +183,8 @@
       ],
       "note": "Verified AndrejKarpathy channel. Up to two public long-form AI videos per refresh; short/promotional and member-only items are excluded. Older educational videos keep their source dates and are not current market news.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 2
     },
     {
@@ -200,8 +200,8 @@
       ],
       "note": "Verified ThinkingBasketball channel. Up to three public videos per refresh, excluding member-only videos, short clips and obvious promotions. Analysis is the creator's interpretation; selected older films remain dated.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 3
     },
     {
@@ -218,8 +218,8 @@
       ],
       "note": "Verified official Formula 1 channel. Up to three public analysis, onboard or race/qualifying-highlight videos per refresh; under-five-minute clips, Shorts, obvious promotions and member-only items are excluded. This is a selected view, not every upload.",
       "status": "ok",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 2
     },
     {
@@ -235,8 +235,8 @@
       ],
       "note": "Paid weekly flagship. Only the public product/access page is checked; successful check dates do not mean an issue was collected. Issue listings redirect to subscription access. No newsletter issues, previews or full text are captured; no signup or payment is used. Selected public X posts are separate.",
       "status": "not_connected",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 0
     },
     {
@@ -252,8 +252,8 @@
       ],
       "note": "Free recurring Chart of the Week, but an account is required to reach its issue listing. Only the public product/access page is checked; successful check dates do not mean a chart was collected. No issues or chart analysis are captured, and no account is created. Historical samples are not current issues.",
       "status": "not_connected",
-      "last_attempt_at": "2027-01-01T13:25:54Z",
-      "last_success_at": "2027-01-01T13:25:54Z",
+      "last_attempt_at": "2027-01-02T13:51:47Z",
+      "last_success_at": "2027-01-02T13:51:47Z",
       "item_count": 0
     },
     {
@@ -355,6 +355,365 @@
     }
   ],
   "items": [
+    {
+      "id": "wall-cea9c9328b223a88a619fedf",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Nvidia's trailing earnings grew; historical valuation comparison remains unverified",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-same-price-two-years-ago-revenue-tripled-361-billion-2027-01-01/",
+      "published_at": "2027-01-02T05:47:22Z",
+      "first_seen_at": "2027-01-02T13:51:47Z",
+      "updated_at": "2027-01-02T13:56:45Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Issuer financial data support growth in trailing earnings and sales; historical stock-price and valuation multiples not independently verified.",
+      "analysis": {
+        "key_takeaway": "Nvidia's trailing earnings growth is supported by issuer data; the article's historical valuation comparison remains unverified.",
+        "text": "Four Nvidia earnings releases reconstruct trailing revenue of $361.808 billion and GAAP net income of $226.257 billion through October 2026, versus $113.269 billion and $63.074 billion through October 2024. However, first-nine-month operating cash flow relative to GAAP net income was about 66.9% in fiscal 2027 versus 86.3% in fiscal 2026. The article's December 31 closing-price and price/earnings comparison is historical and its price and share-count inputs were not independently verified.",
+        "basis": "Exact public article body and four historical issuer earnings releases, using selected GAAP income and operating cash flow tables. Earnings periods and cash-flow periods are kept separate.",
+        "rationale": "Substantial growth in reported earnings alone does not establish historical or current relative valuation; independently verify matching price, diluted share-count methodology and earnings definitions, and examine cash-flow conversion before drawing conclusions.",
+        "worth_reading": "dig_deeper",
+        "confidence": "medium",
+        "scope": "full_text",
+        "content_hash": "d43e7d862718d9b3f77967921901bef797b6b513fad3b986c5836748c44d796a",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-same-price-two-years-ago-revenue-tripled-361-billion-2027-01-01/",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024"
+        ],
+        "reviewed_at": "2027-01-02T13:55:39Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-same-price-two-years-ago-revenue-tripled-361-billion-2027-01-01/",
+            "published_at": "2027-01-02T05:47:22.000Z",
+            "retrieved_at": "2027-01-02T13:52:37Z",
+            "content_hash": "b498d1c566bf2b8c6fbbe5bed2c44763e9a29a2d74239a12df87f5133d654a3a",
+            "scope": "full_text"
+          },
+          {
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+            "published_at": "2026-11-17",
+            "retrieved_at": "2027-01-02T13:53:33Z",
+            "content_hash": "7e4fdaedb8c92bdc6ffbe3a1b70983af4ee7b1c67ead586386127750f8ba4c84",
+            "scope": "excerpt"
+          },
+          {
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+            "published_at": "2026-02-25",
+            "retrieved_at": "2027-01-02T13:53:33Z",
+            "content_hash": "05b62e4055932a84db324e4984e3ad00e43f2caed14bb0dae23bae210a4cc64d",
+            "scope": "excerpt"
+          },
+          {
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025",
+            "published_at": "2024-11-20",
+            "retrieved_at": "2027-01-02T13:53:33Z",
+            "content_hash": "8e3543a40c10c1d8671d9651203d422b7d20c6dfa71a6af5014febb028af26d2",
+            "scope": "excerpt"
+          },
+          {
+            "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024",
+            "published_at": "2024-02-21",
+            "retrieved_at": "2027-01-02T13:53:33Z",
+            "content_hash": "24eb79b377ee77cb216065a0075ecb971478118e29f2f0f4686d90231bf2d550",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "11e65065429fd0d2f218648e753ebddbb7d3d74b0cf5f735f9d7872bbb8c24ec",
+      "content_hash": "d43e7d862718d9b3f77967921901bef797b6b513fad3b986c5836748c44d796a"
+    },
+    {
+      "id": "wall-ca277da8af344083b1046163",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "China's draft AI law proposes new oversight obligations",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/china-draft-ai-law-kill-switch-emergency-shutdown-destroy-2027-01-01/",
+      "published_at": "2027-01-02T05:44:34Z",
+      "first_seen_at": "2027-01-02T13:51:47Z",
+      "updated_at": "2027-01-02T13:56:45Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "A December 28 official first-reading summary confirms a proposed 81-article framework. No enactment, implementation date or final requirements have been verified.",
+      "analysis": {
+        "key_takeaway": "China is proposing a broader AI governance framework; it is not enacted legislation.",
+        "text": "The publisher reports a proposed comprehensive AI law and a public-comment deadline of January 29. A December 28 government-hosted first-reading summary independently confirms a proposed six-chapter, 81-article framework covering AI development and governance, including safety obligations. Final provisions, implementation dates and actual enforcement remain uncertain.",
+        "basis": "A safe high-level excerpt of the exact publisher article and the December 28 Ministry of Justice legal information site summary were inspected; specific technical controls were excluded from the review.",
+        "rationale": "Track the legislative process and final compliance obligations rather than interpreting draft proposals as current enforceable requirements. The comment deadline is reported by the publisher, not independently established here.",
+        "worth_reading": "skim",
+        "confidence": "medium",
+        "scope": "excerpt",
+        "content_hash": "45ea52bd38c69a45484118e7cbf18097b4cb709932706a6768bf81fb5c70d1bb",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/china-draft-ai-law-kill-switch-emergency-shutdown-destroy-2027-01-01/",
+          "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202612/t20261228_543518.html"
+        ],
+        "reviewed_at": "2027-01-02T13:55:39Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/china-draft-ai-law-kill-switch-emergency-shutdown-destroy-2027-01-01/",
+            "published_at": "2027-01-02T05:44:34.000Z",
+            "retrieved_at": "2027-01-02T13:52:37Z",
+            "content_hash": "b4c2e7a8874ef532403765a9f8dfeae17e5731f6d03d2347d258636921ae1ed1",
+            "scope": "excerpt"
+          },
+          {
+            "url": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202612/t20261228_543518.html",
+            "published_at": "2026-12-28",
+            "retrieved_at": "2027-01-02T13:53:36Z",
+            "content_hash": "c657cbae51c466c88c51d7761b9c622790c097b71334e3c5e209b382f66c2226",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "11e65065429fd0d2f218648e753ebddbb7d3d74b0cf5f735f9d7872bbb8c24ec",
+      "content_hash": "45ea52bd38c69a45484118e7cbf18097b4cb709932706a6768bf81fb5c70d1bb"
+    },
+    {
+      "id": "wall-ba616b6df801651b7dd3d86f",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Follow-up report on Anthropic's vendor privacy disclosure",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-claude-chat-titles-sift-fraud-detection-2027-01-01/",
+      "published_at": "2027-01-02T05:43:00Z",
+      "first_seen_at": "2027-01-02T13:51:47Z",
+      "updated_at": "2027-01-02T13:56:45Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Separate coverage of the same company disclosure, not a new confirmed incident. No affected-account count or completed deletion was independently verified.",
+      "analysis": {
+        "key_takeaway": "Separate coverage concerns the same Anthropic vendor privacy disclosure, not a second confirmed event.",
+        "text": "A second distinct publisher page refers to the same company's reported unintended transfer of title metadata. The official Help Center notice describes remediation underway and says full conversations and API request and response content were not shared. The accessible material does not establish a separate incident, completed deletion, or individual account impact.",
+        "basis": "The exact second publisher URL returned HTTP 200; only its head and date were inspected. The separately retrieved official company notice corroborates the underlying disclosure, not the contents of the uninspected original article.",
+        "rationale": "Avoid double-counting related coverage. The original body remains unreviewed, so assess neither its detailed account nor individual customers on the basis of the headline.",
+        "worth_reading": "unavailable",
+        "confidence": "low",
+        "scope": "metadata",
+        "content_hash": "cefa9b9b091cf9439977c4f938a813e63d7fc640c02abedbc2a086564928b1bc",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-claude-chat-titles-sift-fraud-detection-2027-01-01/",
+          "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        ],
+        "reviewed_at": "2027-01-02T13:55:39Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-claude-chat-titles-sift-fraud-detection-2027-01-01/",
+            "published_at": "2027-01-02T05:43:00.000Z",
+            "retrieved_at": "2027-01-02T13:52:37Z",
+            "content_hash": "36ea83f3774b8935d98c341f897134145aa9f246d6bf21337900b585969fac97",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "published_at": null,
+            "retrieved_at": "2027-01-02T13:53:33Z",
+            "content_hash": "e48db03fbc45efcfaffb9de64f6d2d37cc194f0fc2014af150645700d0705830",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "11e65065429fd0d2f218648e753ebddbb7d3d74b0cf5f735f9d7872bbb8c24ec",
+      "content_hash": "cefa9b9b091cf9439977c4f938a813e63d7fc640c02abedbc2a086564928b1bc"
+    },
+    {
+      "id": "wall-4ab3b971ec621ee97105bb94",
+      "section": "sports",
+      "source_id": "sixers-highlights",
+      "title": "Game Highlights: Getting the New Year Kicked Off Right",
+      "url": "https://www.youtube.com/watch?v=0DGZEsAMvD4",
+      "published_at": "2027-01-02T04:08:46Z",
+      "first_seen_at": "2027-01-02T13:51:47Z",
+      "updated_at": "2027-01-02T13:56:45Z",
+      "format": "video",
+      "topics": [
+        "NBA",
+        "Sixers",
+        "Highlights"
+      ],
+      "summary": "Official longer Sixers YouTube edit describes the Milwaukee game; exact captions unavailable; separate NBA.com recap is a distinct edit.",
+      "analysis": {
+        "text": "Philadelphia 76ers lists this 8:18 YouTube upload on Jan. 2 UTC. The longer team YouTube upload describes the Milwaukee game. Use the separate 2:01 official NBA.com recap for the verified shorter edit.",
+        "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
+        "reviewed_at": "2027-01-02T13:53:28Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=0DGZEsAMvD4",
+          "https://www.nba.com/game/phi-vs-mil-0022600489",
+          "https://www.nba.com/sixers/videos/milwaukee-bucks-vs-philadelphia-76ers-game-highlights-01-01-2027"
+        ],
+        "key_takeaway": "The longer team YouTube upload describes the Milwaukee game. Use the separate 2:01 official NBA.com recap for the verified shorter edit.",
+        "worth_reading": "unavailable",
+        "rationale": "The official game record confirms the named fixture. Only the metadata for this longer upload was available; do not transfer captions or timing from the separate edit.",
+        "scope": "metadata",
+        "confidence": "low",
+        "content_hash": "d6448a71e64e25a715fb92f1ab8a6ea213890eebcfd092fcb01858a2b0e2cfb6",
+        "evidence": [
+          {
+            "url": "https://www.youtube.com/watch?v=0DGZEsAMvD4",
+            "published_at": "2027-01-02T04:08:46Z",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "f889a4259186ccbd684c44d45a15d10e06d18e8fca5444fc4ed3cb1c230757f3",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=0DGZEsAMvD4",
+            "published_at": "2027-01-02T04:08:46Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
+            "content_hash": null,
+            "scope": "unavailable"
+          },
+          {
+            "url": "https://www.nba.com/game/phi-vs-mil-0022600489",
+            "published_at": null,
+            "retrieved_at": "2027-01-02T13:53:28Z",
+            "content_hash": "01aee7391b61b57af9b276d1465a9aad0367db9883d9dbf50be4be2b1cedce8a",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://www.nba.com/sixers/videos/milwaukee-bucks-vs-philadelphia-76ers-game-highlights-01-01-2027",
+            "published_at": "2027-01-02T03:33:54Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
+            "content_hash": "576a173dbe89992d3aae9440853a807349de1c18c2f4ada02ec549dabf3bdc7c",
+            "scope": "metadata"
+          }
+        ]
+      },
+      "provenance_hash": "f889a4259186ccbd684c44d45a15d10e06d18e8fca5444fc4ed3cb1c230757f3",
+      "content_hash": "d6448a71e64e25a715fb92f1ab8a6ea213890eebcfd092fcb01858a2b0e2cfb6",
+      "duration": 498
+    },
+    {
+      "id": "wall-413662261aa01da4ba61c92c",
+      "source_id": "sixers-highlights",
+      "section": "sports",
+      "format": "video",
+      "url": "https://www.nba.com/sixers/videos/milwaukee-bucks-vs-philadelphia-76ers-game-highlights-01-01-2027",
+      "title": "Philadelphia Sixers official recap: Milwaukee Bucks vs. Philadelphia 76ers - Game Highlights 01/01/2027",
+      "published_at": "2027-01-02T03:33:54Z",
+      "first_seen_at": "2027-01-02T13:54:04Z",
+      "updated_at": "2027-01-02T13:54:04Z",
+      "topics": [
+        "NBA",
+        "Sixers",
+        "Highlights"
+      ],
+      "summary": "Official Philadelphia Sixers edit of the Jan. 1 Eastern game. Only exact linked captions and NBA play-by-play reviewed, not footage or audio.",
+      "analysis": {
+        "text": "Philadelphia beat Milwaukee 113–101. Its exact team recap captions include LeBron James’ opening basket, his setup to Joel Embiid and the later James-to-Jaylen Brown dunk. The league records Brown’s 30 and James’ 17-point, 11-rebound, 11-assist triple-double.",
+        "key_takeaway": "Philadelphia beat Milwaukee 113–101. Its exact team recap captions include LeBron James’ opening basket, his setup to Joel Embiid and the later James-to-Jaylen Brown dunk. The league records Brown’s 30 and James’ 17-point, 11-rebound, 11-assist triple-double.",
+        "basis": "Official Philadelphia Sixers team asset 1078876 for Jan. 1 ET, published Jan. 2 UTC. The caption and video share the exact upload asset and NBA game ID in their CDN URLs. This is the separate 2:01 NBA.com edit, not the 8:18 YouTube upload. Reviewed only the directly linked English NBA CDN captions; no footage or audio was accessed. Third-party transcript; not verified against video footage.",
+        "rationale": "Read all 25 English cues linked directly by this exact Philadelphia Sixers edit; independently checked the moments, score and player totals through NBA play-by-play. No footage or audio was accessed.",
+        "reviewed_at": "2027-01-02T13:56:46Z",
+        "source_urls": [
+          "https://www.nba.com/sixers/videos/milwaukee-bucks-vs-philadelphia-76ers-game-highlights-01-01-2027",
+          "https://cdn.nba.com/videos/teams/wsc-feed/media/team/sixers/2027/01/01/0022600489/43501DCF083E351AD9AA1811283111A8983B8033_eng.vtt",
+          "https://www.nba.com/game/phi-vs-mil-0022600489/play-by-play"
+        ],
+        "scope": "partial_transcript",
+        "confidence": "medium",
+        "worth_reading": "skim",
+        "content_hash": "b662fc3e3dca61d7933f75466503234e57fb8132ae359e4c4fcbd141d9dbf5c8",
+        "video_citations": [
+          {
+            "start_seconds": 15,
+            "end_seconds": 25,
+            "note": "The call credits James with Philadelphia’s first basket. NBA play-by-play records his first-quarter turnaround at 10:51."
+          },
+          {
+            "start_seconds": 55,
+            "end_seconds": 67,
+            "note": "The call describes a James-to-Embiid combination. The NBA log confirms the third-quarter Embiid dunk at 6:48 assisted by James; the log does not independently establish the pass technique."
+          },
+          {
+            "start_seconds": 99,
+            "end_seconds": 107,
+            "note": "The call follows a James rebound and outlet to Brown for a dunk. The NBA log confirms the fourth-quarter sequence at 3:14 and 3:11, giving Brown 30 points and James his 10th assist."
+          }
+        ],
+        "evidence": [
+          {
+            "url": "https://www.nba.com/sixers/videos/milwaukee-bucks-vs-philadelphia-76ers-game-highlights-01-01-2027",
+            "published_at": "2027-01-02T03:33:54Z",
+            "retrieved_at": "2027-01-02T13:54:04Z",
+            "scope": "metadata",
+            "content_hash": "85c6b7d627c9d4f149491db7649d449fb12d37adfe62bed668c55f72c04f6177"
+          },
+          {
+            "url": "https://cdn.nba.com/videos/teams/wsc-feed/media/team/sixers/2027/01/01/0022600489/43501DCF083E351AD9AA1811283111A8983B8033_eng.vtt",
+            "published_at": null,
+            "retrieved_at": "2027-01-02T13:54:04Z",
+            "scope": "partial_transcript",
+            "content_hash": "815509abbc152992a170363e482fe0820dc147963c14b0a9a3bc004e7c40833f",
+            "video_url": "https://www.nba.com/sixers/videos/milwaukee-bucks-vs-philadelphia-76ers-game-highlights-01-01-2027"
+          },
+          {
+            "url": "https://www.nba.com/game/phi-vs-mil-0022600489/play-by-play",
+            "published_at": null,
+            "retrieved_at": "2027-01-02T13:54:05Z",
+            "scope": "metadata",
+            "content_hash": "e6725ddc0684d601ad061d81429e186b37defcddc4e7e507fe0e721550f5b933"
+          }
+        ]
+      },
+      "duration": 121,
+      "provenance_hash": "85c6b7d627c9d4f149491db7649d449fb12d37adfe62bed668c55f72c04f6177",
+      "content_hash": "b662fc3e3dca61d7933f75466503234e57fb8132ae359e4c4fcbd141d9dbf5c8"
+    },
+    {
+      "id": "wall-8c1464034caf66536e4b5764",
+      "section": "markets",
+      "source_id": "unusual-whales-blog",
+      "title": "Anthropic discloses unintended vendor data sharing",
+      "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-claude-chat-titles-sift-fraud-vendor-2027-01-01/",
+      "published_at": "2027-01-02T03:19:59Z",
+      "first_seen_at": "2027-01-02T13:51:47Z",
+      "updated_at": "2027-01-02T13:56:45Z",
+      "format": "article",
+      "topics": [
+        "Markets"
+      ],
+      "summary": "Company confirms certain title metadata was shared; remediation and vendor deletion are underway. Completion and affected-account count remain unverified.",
+      "analysis": {
+        "key_takeaway": "Anthropic confirms an unintended vendor data-sharing issue; remediation remains unverified.",
+        "text": "The company's Help Center confirms that some title metadata was shared with a fraud-prevention vendor in error. It says full conversations and API request and response content were not shared. The company describes corrective work and vendor deletion as underway; completion and any affected-account count are not established.",
+        "basis": "Only the exact Unusual Whales page's publisher head and date were inspected. The original body was intentionally not inspected; a separately retrieved official public notice supports the high-level company account, not any individual user's exposure.",
+        "rationale": "A vendor-data governance issue deserves attention as a company disclosure, but the extent and resolution cannot be independently established. Do not infer account-specific impact.",
+        "worth_reading": "unavailable",
+        "confidence": "low",
+        "scope": "metadata",
+        "content_hash": "76759cf4d3f7e443275aa33bad53344eb502300b2f95fbc1754bdb6e056f7b53",
+        "source_urls": [
+          "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-claude-chat-titles-sift-fraud-vendor-2027-01-01/",
+          "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        ],
+        "reviewed_at": "2027-01-02T13:55:39Z",
+        "evidence": [
+          {
+            "url": "https://unusual-whales.ghost.io/unusual_blog/post/anthropic-claude-chat-titles-sift-fraud-vendor-2027-01-01/",
+            "published_at": "2027-01-02T03:19:59.000Z",
+            "retrieved_at": "2027-01-02T13:52:37Z",
+            "content_hash": "b583900e8535d71fde10da8fbcbc47f1b8fce8a64790f184edca08cd9597da5b",
+            "scope": "metadata"
+          },
+          {
+            "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+            "published_at": null,
+            "retrieved_at": "2027-01-02T13:53:33Z",
+            "content_hash": "e48db03fbc45efcfaffb9de64f6d2d37cc194f0fc2014af150645700d0705830",
+            "scope": "excerpt"
+          }
+        ]
+      },
+      "provenance_hash": "11e65065429fd0d2f218648e753ebddbb7d3d74b0cf5f735f9d7872bbb8c24ec",
+      "content_hash": "76759cf4d3f7e443275aa33bad53344eb502300b2f95fbc1754bdb6e056f7b53"
+    },
     {
       "id": "wall-f9596ae928ee1397be92da99",
       "source_id": "knicks-highlights",
@@ -776,7 +1135,7 @@
       "url": "https://www.youtube.com/watch?v=OM_5OAbPuVU",
       "published_at": "2026-12-31T09:44:35-08:00",
       "first_seen_at": "2027-01-01T13:25:54Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -788,7 +1147,7 @@
         "text": "Could not assess the creator’s year-end reflections or lessons.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title identifies a personal retrospective but does not establish decisions, outcomes or evidence.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -800,13 +1159,13 @@
           {
             "url": "https://www.youtube.com/watch?v=OM_5OAbPuVU",
             "published_at": "2026-12-31T09:44:35-08:00",
-            "retrieved_at": "2027-01-01T13:26:41Z",
+            "retrieved_at": "2027-01-02T13:52:26Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "32550a3478e8d6e177cd1a4dfc715ef2ca500883f916a7f224252611a2769287",
+      "provenance_hash": "f3f245e90e082bd402417b935d0d5b2257050aca9e94fa7246831382bc3c3bbf",
       "content_hash": "156494366183f24ac15f0d1234bc1c7e398aee91bd528e383a04129de29e7e58",
       "duration": 618
     },
@@ -818,18 +1177,18 @@
       "url": "https://news.polymarket.com/p/2027-previewed",
       "published_at": "2026-12-31T14:49:08Z",
       "first_seen_at": "2027-01-01T13:25:54Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "article",
       "topics": [
         "Prediction markets"
       ],
       "summary": "Exact publisher article body unavailable. No forecasts, odds or underlying analysis assessed.",
       "analysis": {
-        "key_takeaway": "The publisher article body was unavailable for review.",
-        "text": "The publisher article body was unavailable for review.",
-        "basis": "The exact publisher URL returned HTTP 403 and the public text reader did not load it.",
-        "rationale": "The source headline does not establish the article contents or its claims.",
-        "reviewed_at": "2027-01-01T13:27:10.808141+00:00",
+        "key_takeaway": "The article introduction identifies a year-ahead macro commentary; the body was unavailable.",
+        "text": "The article introduction identifies a year-ahead macro commentary; the body was unavailable.",
+        "basis": "The exact publisher URL returned HTTP 403. The public reader showed the introduction and a subscription prompt before the main content.",
+        "rationale": "A headline and introduction do not establish the article’s analysis or conclusions.",
+        "reviewed_at": "2027-01-02T13:52:51.959233+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -841,13 +1200,13 @@
           {
             "url": "https://news.polymarket.com/p/2027-previewed",
             "published_at": "2026-12-31T14:49:08Z",
-            "retrieved_at": "2027-01-01T13:27:02.787865+00:00",
+            "retrieved_at": "2027-01-02T13:52:42.994217+00:00",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "6aff87192992dd436c1a4e8e975019bb74ccab56ae22631f4ad85a84c8fdb8ec",
+      "provenance_hash": "983f8fbc781ac02d2fbb41cc3e0fce1852b88373f539fecd6c5723adf14ab381",
       "content_hash": "f3f9128127e6e222fa644ad3a1861cbb3b3c23c0162c64fdc8e9eaaac7d876f4"
     },
     {
@@ -1197,174 +1556,6 @@
       "content_hash": "8c48bc27e964a5a2caea6e850601c1baa6e75a7cb970792c9da6caf06777cfd2"
     },
     {
-      "id": "wall-11b6bf5e5fbeb4f720fada7e",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Unverified press report on semiconductor-industry governance",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-jensen-huang-alice-huang-megaspeed-china-pipeline-nyt-2026-12-30/",
-      "published_at": "2026-12-30T23:36:00Z",
-      "first_seen_at": "2026-12-31T13:26:14Z",
-      "updated_at": "2026-12-31T13:31:42Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "An attributed report was identified; underlying claims and any regulatory or commercial consequences remain unverified. Metadata-only review.",
-      "analysis": {
-        "key_takeaway": "A press report raises unverified allegations concerning semiconductor-industry governance; no underlying evidence was reviewed.",
-        "text": "Only the exact publisher headline and publication date were verified. Private allegations, the underlying investigation and any claimed regulatory or commercial conduct were not examined or corroborated.",
-        "basis": "Exact original HTTP 200, limited to and hashed through the HTML head. No article body, underlying documentation or independent official finding reviewed.",
-        "rationale": "Do not draw conclusions about wrongdoing, legal findings, company behavior or financial impact from unverified private allegations.",
-        "confidence": "low",
-        "worth_reading": "unavailable",
-        "scope": "metadata",
-        "content_hash": "cd22a38c4df1cd98d367615d3ece3e1f9c2b8012c4b2782495bede6136adfc80",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-jensen-huang-alice-huang-megaspeed-china-pipeline-nyt-2026-12-30/"
-        ],
-        "reviewed_at": "2026-12-31T13:29:22Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/nvidia-jensen-huang-alice-huang-megaspeed-china-pipeline-nyt-2026-12-30/",
-            "published_at": "2026-12-30T23:36:00Z",
-            "retrieved_at": "2026-12-31T13:26:54Z",
-            "content_hash": "b4aa569408a60e6309d9316824565fdf220b74ed5d2d23dd06641a55f1f4fab3",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "6f70d2710c6ea59fb347c83088ef0a381845bcd838dce1ff632e9579b60579b5",
-      "content_hash": "cd22a38c4df1cd98d367615d3ece3e1f9c2b8012c4b2782495bede6136adfc80"
-    },
-    {
-      "id": "wall-ec105ac4ab98d95e0f42cbf5",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Unverified report about private discussions",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-photo-alice-huang-jensen-huang-nyt-2026-12-30/",
-      "published_at": "2026-12-30T23:32:46Z",
-      "first_seen_at": "2026-12-31T13:26:14Z",
-      "updated_at": "2026-12-31T13:31:42Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "A press item was identified; no underlying claim or policy or financial consequence was verified. Metadata-only review.",
-      "analysis": {
-        "key_takeaway": "A second press item concerns reported private discussions, without verified policy or financial consequences.",
-        "text": "The exact publisher date and headline presence were confirmed. The underlying private claims and source narrative were deliberately not reviewed or repeated.",
-        "basis": "Original HTTP 200; inspection and hash limited to publisher HTML head. No independent record, underlying report or article body reviewed.",
-        "rationale": "There is no substantiated new corporate disclosure, regulatory action or economic fact from this limited evidence.",
-        "confidence": "low",
-        "worth_reading": "unavailable",
-        "scope": "metadata",
-        "content_hash": "27e4ecfde765d3d0d80ad2180c9db5f7cb8b4e80cf313a9e8435baac33592d8b",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/trump-photo-alice-huang-jensen-huang-nyt-2026-12-30/"
-        ],
-        "reviewed_at": "2026-12-31T13:29:22Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/trump-photo-alice-huang-jensen-huang-nyt-2026-12-30/",
-            "published_at": "2026-12-30T23:32:46Z",
-            "retrieved_at": "2026-12-31T13:26:55Z",
-            "content_hash": "7c8d691581cfbf17516a3464f4656ae1558dd4a397021f55f31a875133a78e10",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "6f70d2710c6ea59fb347c83088ef0a381845bcd838dce1ff632e9579b60579b5",
-      "content_hash": "27e4ecfde765d3d0d80ad2180c9db5f7cb8b4e80cf313a9e8435baac33592d8b"
-    },
-    {
-      "id": "wall-7a3f4df4cd93d2630690260e",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Report highlights enterprise business-continuity planning",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/ceos-print-paper-records-ai-cyberattacks-wsj-crowdstrike-2026-12-30/",
-      "published_at": "2026-12-30T23:27:54Z",
-      "first_seen_at": "2026-12-31T13:26:14Z",
-      "updated_at": "2026-12-31T13:31:42Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "The publisher reports continuity concerns. Company-specific practices, exposure and financial impact were not verified. Metadata-only review.",
-      "analysis": {
-        "key_takeaway": "A publisher headline relays reporting about business-continuity planning; no underlying organizational practices were established.",
-        "text": "Only the article's public headline and date were inspected. No underlying reporting, actual incidents, company-specific measures, security procedures or technical material were reviewed.",
-        "basis": "Exact article HTTP 200 with content hash limited to the HTML head. The underlying report and implementation details were not independently retrieved.",
-        "rationale": "General continuity concerns do not establish an incident, a measured change in security spending or demand for a particular vendor.",
-        "confidence": "low",
-        "worth_reading": "unavailable",
-        "scope": "metadata",
-        "content_hash": "f840b60f82e1cfb15a2f41896c9f5d039236c4dc7596716a0ad6246ffb6590d8",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/ceos-print-paper-records-ai-cyberattacks-wsj-crowdstrike-2026-12-30/"
-        ],
-        "reviewed_at": "2026-12-31T13:29:22Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/ceos-print-paper-records-ai-cyberattacks-wsj-crowdstrike-2026-12-30/",
-            "published_at": "2026-12-30T23:27:54Z",
-            "retrieved_at": "2026-12-31T13:26:54Z",
-            "content_hash": "229eba1840faceb2ded2c10788bd5f7c34c2aae93c0384dbf056eaaddfb31a6d",
-            "scope": "metadata"
-          }
-        ]
-      },
-      "provenance_hash": "6f70d2710c6ea59fb347c83088ef0a381845bcd838dce1ff632e9579b60579b5",
-      "content_hash": "f840b60f82e1cfb15a2f41896c9f5d039236c4dc7596716a0ad6246ffb6590d8"
-    },
-    {
-      "id": "wall-6b9e040689ffcd4f58979d0b",
-      "section": "markets",
-      "source_id": "unusual-whales-blog",
-      "title": "Portland Has Essentially Been in a Recession Since 2023, City Economist Says, and He Is Not Assuming a Recovery in the Next Five Years",
-      "url": "https://unusual-whales.ghost.io/unusual_blog/post/portland-recession-since-2023-city-economist-hulseman-2026-12-30/",
-      "published_at": "2026-12-30T23:25:50Z",
-      "first_seen_at": "2026-12-31T13:26:14Z",
-      "updated_at": "2026-12-31T13:26:14Z",
-      "format": "article",
-      "topics": [
-        "Markets"
-      ],
-      "summary": "",
-      "analysis": {
-        "key_takeaway": "Portland's official forecast identifies an estimated $110.8 million FY2027–28 General Fund gap, not an adopted budget or five-year recession finding.",
-        "text": "The city's Dec. 7 release confirms a $34.5 million ongoing shortfall plus a $76.3 million net one-time gap if existing services continue. It describes local employment, population and development indicators as flat or declining over three years. The city listed a Dec. 9 work session, while the article refers to Dec. 10; the original remarks were not independently verified.",
-        "basis": "Exact public article full text, plus the City of Portland's directly retrieved Dec. 7 forecast release. The city's presentation separately appeared in indexed results, but no raw slide-deck hash is claimed.",
-        "rationale": "This is an earlier regional forecast contingent on spending and revenue assumptions; it is not a national recession measure, an enacted budget or a guarantee of future local growth.",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "scope": "full_text",
-        "content_hash": "c28797065cd8dd0106094f50931275ad41db365119ae622c85acca1851da1dd7",
-        "source_urls": [
-          "https://unusual-whales.ghost.io/unusual_blog/post/portland-recession-since-2023-city-economist-hulseman-2026-12-30/",
-          "https://www.portland.gov/budget/news/2026/12/7/city-releases-citywide-forecast-marking-start-fiscal-year-2027-28-budget"
-        ],
-        "reviewed_at": "2026-12-31T13:29:22Z",
-        "evidence": [
-          {
-            "url": "https://unusual-whales.ghost.io/unusual_blog/post/portland-recession-since-2023-city-economist-hulseman-2026-12-30/",
-            "published_at": "2026-12-30T23:25:50Z",
-            "retrieved_at": "2026-12-31T13:26:54Z",
-            "content_hash": "05ba62210eb51bc7b32112485e4889d5d51099bf6d42abbc6d18c469feb775b2",
-            "scope": "full_text"
-          },
-          {
-            "url": "https://www.portland.gov/budget/news/2026/12/7/city-releases-citywide-forecast-marking-start-fiscal-year-2027-28-budget",
-            "published_at": "2026-12-07T23:30:00Z",
-            "retrieved_at": "2026-12-31T13:27:40Z",
-            "content_hash": "47fac831e99de955d81b98f1d4f58d3c6481c02e24dbd79f957a0f85d9823428",
-            "scope": "excerpt"
-          }
-        ]
-      },
-      "provenance_hash": "6f70d2710c6ea59fb347c83088ef0a381845bcd838dce1ff632e9579b60579b5",
-      "content_hash": "c28797065cd8dd0106094f50931275ad41db365119ae622c85acca1851da1dd7"
-    },
-    {
       "id": "wall-65bd2528206d84a865137e36",
       "section": "sports",
       "source_id": "formula1-video",
@@ -1372,7 +1563,7 @@
       "url": "https://www.youtube.com/watch?v=GezVhhDOAfI",
       "published_at": "2026-12-30T07:00:07-08:00",
       "first_seen_at": "2026-12-31T13:26:14Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "F1",
@@ -1385,7 +1576,7 @@
         "text": "Could not review the Formula 2 season highlights.",
         "basis": "The exact public watch page for this video and the official FORMULA 1 channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The official title identifies a season compilation but cannot establish which race incidents or results are shown, or the sequence of clips.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1397,13 +1588,13 @@
           {
             "url": "https://www.youtube.com/watch?v=GezVhhDOAfI",
             "published_at": "2026-12-30T07:00:07-08:00",
-            "retrieved_at": "2027-01-01T13:26:40Z",
+            "retrieved_at": "2027-01-02T13:52:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "ec52f6cde74624232049538b9a74a1ce3a56d3c56ea616b032d1b72e89b7f9ac",
+      "provenance_hash": "1cbfc13bc200b881da8efc3e48004da8c804a2b405411348030bb868017e553f",
       "duration": 15162,
       "content_hash": "cadd0cdd5339ea8bc6798781052782553029a67466cd879a4dbca29b9055adef"
     },
@@ -1415,7 +1606,7 @@
       "url": "https://www.youtube.com/watch?v=L40DPnsDlkc",
       "published_at": "2026-12-30T05:43:09Z",
       "first_seen_at": "2026-12-30T13:11:19Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -1426,7 +1617,7 @@
       "analysis": {
         "text": "Philadelphia 76ers lists this 9:58 YouTube upload on 2026-12-30 UTC. This longer team YouTube upload describes the Sacramento game. Use the separate 2:00 official NBA.com recap for the verified shorter edit.",
         "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:16Z",
+        "reviewed_at": "2027-01-02T13:53:29Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=L40DPnsDlkc",
           "https://www.nba.com/game/phi-vs-sac-0022600469",
@@ -1442,34 +1633,34 @@
           {
             "url": "https://www.youtube.com/watch?v=L40DPnsDlkc",
             "published_at": "2026-12-30T05:43:09Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "82da3e468bb0760fad20f0d809d28a95eff672704fe38d9524913ff614041af8",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "05190f37944226631dad33e029bbc4aee715773303f0d8ab5d07369652f230a2",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=L40DPnsDlkc",
             "published_at": "2026-12-30T05:43:09Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/phi-vs-sac-0022600469",
             "published_at": null,
-            "retrieved_at": "2027-01-01T13:27:16Z",
-            "content_hash": "e24973997b64a0b55695e3e7a8c49d3b52af6a8545e160e408f42304473ec0d2",
+            "retrieved_at": "2027-01-02T13:53:28Z",
+            "content_hash": "aa719da9aff96a77c06e4c122b63be303c7535b9aea2f5345dac334ef7d1be45",
             "scope": "metadata"
           },
           {
             "url": "https://www.nba.com/sixers/videos/sacramento-kings-vs-philadelphia-76ers-game-highlights-12-29-2026",
             "published_at": "2026-12-30T05:34:45Z",
-            "retrieved_at": "2027-01-01T13:27:16Z",
-            "content_hash": "404df689f0e52806491e458d72bd36c87b17eb2fe2499b390893e54bc0e64322",
+            "retrieved_at": "2027-01-02T13:53:29Z",
+            "content_hash": "47ccedca11a4e8a052540ac1ada87dbfb881dae249dda15b5a9c4b6f06be5ee2",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "82da3e468bb0760fad20f0d809d28a95eff672704fe38d9524913ff614041af8",
+      "provenance_hash": "05190f37944226631dad33e029bbc4aee715773303f0d8ab5d07369652f230a2",
       "content_hash": "e4e661d85c4626639596c73b40c9904ecca2490be51bc4162dbcc27e45414137",
       "duration": 598
     },
@@ -1558,7 +1749,7 @@
       "url": "https://www.youtube.com/watch?v=p23mEZELI-8",
       "published_at": "2026-12-29T16:43:13-08:00",
       "first_seen_at": "2026-12-30T13:11:19Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -1570,7 +1761,7 @@
         "text": "Could not assess the claimed competitive relationship or the creator’s evidence.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title raises a question; it does not establish which customer relationships or market developments were discussed, or what occurred.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1582,13 +1773,13 @@
           {
             "url": "https://www.youtube.com/watch?v=p23mEZELI-8",
             "published_at": "2026-12-29T16:43:13-08:00",
-            "retrieved_at": "2027-01-01T13:26:41Z",
+            "retrieved_at": "2027-01-02T13:52:26Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "16235c89720c99ea58b3a172f5ee8f8a935f0d54d29ac057a3cb8ff36464c77e",
+      "provenance_hash": "fe2b9d1d8ace22c973d547138cd4abd0fb358f38dc23135ec68961d0d15b4651",
       "content_hash": "4da1321d35f510e337bb7aaf1c3f44bc3e7cde7e2f68060ee1af3b0a7462876d",
       "duration": 837
     },
@@ -1600,7 +1791,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-12-30",
       "first_seen_at": "2026-12-31T13:26:14Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -1612,7 +1803,7 @@
         "text": "The December 30 episode listing was verified; the audio and referenced letter were not reviewed.",
         "basis": "Publisher RSS and exact Apple episode listing verify the identity and date. Conflicting publisher time variants leave the exact hour uncertain. The RSS does not link a transcript.",
         "rationale": "There is no content-based listening judgment and no verification of the underlying letter or any holdings.",
-        "reviewed_at": "2027-01-01T13:27:02.452755+00:00",
+        "reviewed_at": "2027-01-02T13:52:42.670363+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1625,21 +1816,21 @@
           {
             "url": "https://thewallstreetskinny.com/podcast/",
             "published_at": null,
-            "retrieved_at": "2027-01-01T13:27:00.522213+00:00",
+            "retrieved_at": "2027-01-02T13:52:41.844542+00:00",
             "scope": "unavailable",
             "content_hash": null
           },
           {
             "url": "https://podcasts.apple.com/us/podcast/the-next-nvidia-our-deep-dive-into-the-167-page-leaked/id1680425507?i=1000810146337",
             "published_at": "2026-12-30",
-            "retrieved_at": "2027-01-01T13:27:02.451873+00:00",
+            "retrieved_at": "2027-01-02T13:52:42.669887+00:00",
             "scope": "unavailable",
             "content_hash": null
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-12-30",
-            "retrieved_at": "2027-01-01T13:27:01.058397+00:00",
+            "retrieved_at": "2027-01-02T13:52:42.077973+00:00",
             "scope": "metadata",
             "content_hash": "e77e2830a51515e74e20f93769738c551818473188720849d41ed9e4a8b5c62d"
           }
@@ -1657,7 +1848,7 @@
       "url": "https://www.youtube.com/watch?v=K2-TAWxnIRw",
       "published_at": "2026-12-29T20:00:08Z",
       "first_seen_at": "2026-12-30T13:11:19Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -1668,7 +1859,7 @@
       "analysis": {
         "text": "New York Knicks lists this 5:07 YouTube upload on 2026-12-29 UTC. The Knicks identify this as a 2026 year-end highlights compilation for Karl-Anthony Towns; the specific moments are unverified.",
         "basis": "Exact official Knicks watch-page metadata and description only, not one fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:15Z",
+        "reviewed_at": "2027-01-02T13:53:28Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=K2-TAWxnIRw"
         ],
@@ -1682,20 +1873,20 @@
           {
             "url": "https://www.youtube.com/watch?v=K2-TAWxnIRw",
             "published_at": "2026-12-29T20:00:08Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "07b795c903844f10fc1597c9f0caf8ba5278f030574c6bd63424d5fff55ebb30",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "38485bf2bdd2ec206e503d9eff482cd618ebd8a69c0483cabf8257223829470c",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=K2-TAWxnIRw",
             "published_at": "2026-12-29T20:00:08Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           }
         ]
       },
-      "provenance_hash": "07b795c903844f10fc1597c9f0caf8ba5278f030574c6bd63424d5fff55ebb30",
+      "provenance_hash": "38485bf2bdd2ec206e503d9eff482cd618ebd8a69c0483cabf8257223829470c",
       "content_hash": "c538a33b7f96840dc33b3c8164eb6e6e9339cab6e7533d4b7d24d37926d75dbc",
       "duration": 307
     },
@@ -1707,7 +1898,7 @@
       "url": "https://www.youtube.com/watch?v=E57FTEauy0A",
       "published_at": "2026-12-29T18:00:37Z",
       "first_seen_at": "2026-12-30T13:11:19Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -1718,7 +1909,7 @@
       "analysis": {
         "text": "New York Knicks lists this 4:51 YouTube upload on 2026-12-29 UTC. The Knicks identify this as a 2026 year-end highlights compilation for Jalen Brunson; the specific moments are unverified.",
         "basis": "Exact official Knicks watch-page metadata and description only, not one fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:15Z",
+        "reviewed_at": "2027-01-02T13:53:28Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=E57FTEauy0A"
         ],
@@ -1732,20 +1923,20 @@
           {
             "url": "https://www.youtube.com/watch?v=E57FTEauy0A",
             "published_at": "2026-12-29T18:00:37Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "a759deb83f144f68558c9e28673bb8337c150e37592d85209194242190552246",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "df82ac8ecca36cd02cc61926c02ea9cc0d1a23dfaed22b23c5ee5c771311f262",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=E57FTEauy0A",
             "published_at": "2026-12-29T18:00:37Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           }
         ]
       },
-      "provenance_hash": "a759deb83f144f68558c9e28673bb8337c150e37592d85209194242190552246",
+      "provenance_hash": "df82ac8ecca36cd02cc61926c02ea9cc0d1a23dfaed22b23c5ee5c771311f262",
       "content_hash": "8a95f22f22fff3a1af0e9addf4fee3f29d1115e6cd4ef0c6efabee42aac6a05e",
       "duration": 291
     },
@@ -1757,7 +1948,7 @@
       "url": "https://www.youtube.com/watch?v=QxAFcSITZK8",
       "published_at": "2026-12-29T15:00:05Z",
       "first_seen_at": "2026-12-30T13:11:19Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -1768,7 +1959,7 @@
       "analysis": {
         "text": "New York Knicks lists this 4:39 YouTube upload on 2026-12-29 UTC. The Knicks identify this as a 2026 year-end highlights compilation for OG Anunoby; the specific moments are unverified.",
         "basis": "Exact official Knicks watch-page metadata and description only, not one fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:15Z",
+        "reviewed_at": "2027-01-02T13:53:28Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=QxAFcSITZK8"
         ],
@@ -1782,20 +1973,20 @@
           {
             "url": "https://www.youtube.com/watch?v=QxAFcSITZK8",
             "published_at": "2026-12-29T15:00:05Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "b84a3a55081ba82b3d1651a55d550e07a9538a5c6560c310f7a36cb772e4f713",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "0b576a5fa0ce8852044a6b88a4878a46d0a0c284441f13bf8f8570397768af06",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=QxAFcSITZK8",
             "published_at": "2026-12-29T15:00:05Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           }
         ]
       },
-      "provenance_hash": "b84a3a55081ba82b3d1651a55d550e07a9538a5c6560c310f7a36cb772e4f713",
+      "provenance_hash": "0b576a5fa0ce8852044a6b88a4878a46d0a0c284441f13bf8f8570397768af06",
       "content_hash": "2ad323ee7b05bbf011047c809e37f3934084cca8ac364c7362f9586360446648",
       "duration": 279
     },
@@ -1807,7 +1998,7 @@
       "url": "https://www.youtube.com/watch?v=Mbd5tHSbhNk",
       "published_at": "2026-12-28T17:44:55-08:00",
       "first_seen_at": "2026-12-29T13:43:56Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -1819,7 +2010,7 @@
         "text": "Could not identify or assess the creator’s stock selections or reasoning.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title alone does not establish the names, holdings, reasoning or evidence underlying those selections.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1831,13 +2022,13 @@
           {
             "url": "https://www.youtube.com/watch?v=Mbd5tHSbhNk",
             "published_at": "2026-12-28T17:44:55-08:00",
-            "retrieved_at": "2027-01-01T13:26:41Z",
+            "retrieved_at": "2027-01-02T13:52:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "8ba6e113fea7272becc61d3607a94ecffc5f768723fc10f635c475fd98eb2b58",
+      "provenance_hash": "150c8dbe413f758ff977acae737d52ba41da9a70d2d6993271abdf4e7ef3dbed",
       "content_hash": "c54df57975ebfc4634f3b774969d2dd3ec287e3eee3c5066ef3b5dbe11e76e0d",
       "duration": 638
     },
@@ -1849,7 +2040,7 @@
       "url": "https://www.youtube.com/watch?v=SuHVkwavOIA",
       "published_at": "2026-12-29T00:00:25Z",
       "first_seen_at": "2026-12-29T13:43:56Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -1860,7 +2051,7 @@
       "analysis": {
         "text": "New York Knicks lists this 4:34 YouTube upload on 2026-12-29 UTC. The Knicks identify this as a 2026 year-end highlights compilation for Josh Hart; the specific moments are unverified.",
         "basis": "Exact official Knicks watch-page metadata and description only, not one fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:15Z",
+        "reviewed_at": "2027-01-02T13:53:28Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=SuHVkwavOIA"
         ],
@@ -1874,20 +2065,20 @@
           {
             "url": "https://www.youtube.com/watch?v=SuHVkwavOIA",
             "published_at": "2026-12-29T00:00:25Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "20ba921fec1965df5757e96b6012c6f53c570bc7faba96addbe9d2240019f5da",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "b27766d2b744becf30770034bc0681da8521f602ded7480b80536d1942bfdc04",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=SuHVkwavOIA",
             "published_at": "2026-12-29T00:00:25Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           }
         ]
       },
-      "provenance_hash": "20ba921fec1965df5757e96b6012c6f53c570bc7faba96addbe9d2240019f5da",
+      "provenance_hash": "b27766d2b744becf30770034bc0681da8521f602ded7480b80536d1942bfdc04",
       "content_hash": "84379a95b57d7c254820acb11ffd524227f0ff04c68131890b6de5477d410022",
       "duration": 274
     },
@@ -1899,7 +2090,7 @@
       "url": "https://www.youtube.com/watch?v=vRvi5t3JxNw",
       "published_at": "2026-12-28T23:14:42Z",
       "first_seen_at": "2026-12-29T13:43:56Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -1910,7 +2101,7 @@
       "analysis": {
         "text": "New York Knicks lists this 4:34 YouTube upload on 2026-12-28 UTC. The Knicks identify this as a 2026 year-end highlights compilation for Mikal Bridges; the specific moments are unverified.",
         "basis": "Exact official Knicks watch-page metadata and description only, not one fixture recap. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:15Z",
+        "reviewed_at": "2027-01-02T13:53:28Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=vRvi5t3JxNw"
         ],
@@ -1924,20 +2115,20 @@
           {
             "url": "https://www.youtube.com/watch?v=vRvi5t3JxNw",
             "published_at": "2026-12-28T23:14:42Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "8a921ad722286a0d1cf395b2ddebfa44eabc8289b7c37d6f1370896a7775df6e",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "e9c5acf11434db0841836285731469149ef1e689ff86b9bd7ce9953714642132",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=vRvi5t3JxNw",
             "published_at": "2026-12-28T23:14:42Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           }
         ]
       },
-      "provenance_hash": "8a921ad722286a0d1cf395b2ddebfa44eabc8289b7c37d6f1370896a7775df6e",
+      "provenance_hash": "e9c5acf11434db0841836285731469149ef1e689ff86b9bd7ce9953714642132",
       "content_hash": "b1aacd8bb47a940104cfa34e5dbfac4cb42aa3f47929e7fdaf0fd8edd6e9f911",
       "duration": 274
     },
@@ -1949,7 +2140,7 @@
       "url": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
       "published_at": "2026-12-28T08:00:16-08:00",
       "first_seen_at": "2026-12-29T13:43:56Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "F1",
@@ -1962,7 +2153,7 @@
         "text": "Could not review the actual collection of onboard clips.",
         "basis": "The exact public watch page for this video and the official FORMULA 1 channel matched. The exact watch page advertised no English caption track. No caption URL was guessed. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The official title identifies a season compilation but does not establish specific selected moments or their sequence.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -1974,13 +2165,13 @@
           {
             "url": "https://www.youtube.com/watch?v=AEdL5zvVRm8",
             "published_at": "2026-12-28T08:00:16-08:00",
-            "retrieved_at": "2027-01-01T13:26:39Z",
+            "retrieved_at": "2027-01-02T13:52:24Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "87da76e9244f17378ef8d2732c678e8d1b441630df3c1993b970eb6bf34f6e8c",
+      "provenance_hash": "b0254cd86ccf4fa5170b02c9a0214a79f1429afe8cb8509708fb02d384b3a08a",
       "duration": 5139,
       "content_hash": "68b7f82558ffcb24f56d01019e80c9e6cbb5d6975e285778bb08e94fcdd19295"
     },
@@ -1992,7 +2183,7 @@
       "url": "https://www.youtube.com/watch?v=l3zhlatW6I4",
       "published_at": "2026-12-28T04:47:52Z",
       "first_seen_at": "2026-12-28T13:19:12Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -2003,7 +2194,7 @@
       "analysis": {
         "text": "Philadelphia 76ers lists this 8:55 YouTube upload on 2026-12-28 UTC. The Sixers’ longer road-sweep upload describes the Clippers game. Use the separate 2:01 official NBA.com recap for the verified shorter edit.",
         "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:16Z",
+        "reviewed_at": "2027-01-02T13:53:29Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=l3zhlatW6I4",
           "https://www.nba.com/game/phi-vs-lac-0022600456",
@@ -2019,34 +2210,34 @@
           {
             "url": "https://www.youtube.com/watch?v=l3zhlatW6I4",
             "published_at": "2026-12-28T04:47:52Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "106a3fffe4c87234112f10218ef2e83f51b66f126079438c513b6e4d2b5cd57e",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "8ad3a65fa6923fd8e1a129299d563231cf46bfdcc6b31aaf4aa4f03a2d159c76",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=l3zhlatW6I4",
             "published_at": "2026-12-28T04:47:52Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/phi-vs-lac-0022600456",
             "published_at": null,
-            "retrieved_at": "2027-01-01T13:27:16Z",
-            "content_hash": "e6ba1394b95646a338ba67c603ea8d3e759eeb2568333ff101221e0cf95d35d2",
+            "retrieved_at": "2027-01-02T13:53:28Z",
+            "content_hash": "225629b19a26e2b7d6e7f9a1e6ecd95281bb62a89586ced5115c46dc5e23d953",
             "scope": "metadata"
           },
           {
             "url": "https://www.nba.com/sixers/videos/la-clippers-vs-philadelphia-76ers-game-highlights-12-27-2026",
             "published_at": "2026-12-28T04:35:27Z",
-            "retrieved_at": "2027-01-01T13:27:16Z",
-            "content_hash": "8d8331959ecc53f5950d11dc85b808bf936a6e463fd5f9cf114c572dbcad2c29",
+            "retrieved_at": "2027-01-02T13:53:29Z",
+            "content_hash": "b0322635c4adcaf4901fcb55ec26016fe4aef3efb1edc191456a2f686680c152",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "106a3fffe4c87234112f10218ef2e83f51b66f126079438c513b6e4d2b5cd57e",
+      "provenance_hash": "8ad3a65fa6923fd8e1a129299d563231cf46bfdcc6b31aaf4aa4f03a2d159c76",
       "content_hash": "0f4c68346dc92d926912b69d2afa02090c2e43b01873c43dfa428d219dae991b",
       "duration": 535
     },
@@ -2212,7 +2403,7 @@
       "url": "https://www.youtube.com/watch?v=_NyzYSMn0YY",
       "published_at": "2026-12-26T06:00:05-08:00",
       "first_seen_at": "2026-12-27T13:41:56Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -2224,7 +2415,7 @@
         "text": "Could not assess the SoFi financial observation or the stated date.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title alone does not establish the financial metric or why the named calendar date matters.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -2236,13 +2427,13 @@
           {
             "url": "https://www.youtube.com/watch?v=_NyzYSMn0YY",
             "published_at": "2026-12-26T06:00:05-08:00",
-            "retrieved_at": "2027-01-01T13:26:40Z",
+            "retrieved_at": "2027-01-02T13:52:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "326dcd40cdc138ee4890e4be0001e707b263d87799c21029d6905c6ac5ed433b",
+      "provenance_hash": "ba34ad2bfd1104bc7281cc5bd96f5189e62af3ada52027b55a9875d377cba6e7",
       "content_hash": "2e89910857216c36007e32cd4ee71a67299a7e13de29caa2f01c43a11594ed58",
       "duration": 931
     },
@@ -2254,7 +2445,7 @@
       "url": "https://www.youtube.com/watch?v=2Th7Um8dbEg",
       "published_at": "2026-12-26T01:21:19Z",
       "first_seen_at": "2026-12-26T13:15:32Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -2265,7 +2456,7 @@
       "analysis": {
         "text": "Official 8:43 YouTube upload published Dec. 26 UTC; the Christmas-in-LA title conflicts with its earlier Dallas game description; exact captions empty.",
         "basis": "Exact publisher watch-page metadata and independent verification of game facts from NBA.com. English captions were listed; the exact linked endpoint returned HTTP 200 with zero bytes. No footage or audio was accessed.",
-        "reviewed_at": "2027-01-01T13:27:17Z",
+        "reviewed_at": "2027-01-02T13:53:29Z",
         "source_urls": [
           "https://www.youtube.com/watch?v=2Th7Um8dbEg",
           "https://www.nba.com/game/phi-vs-lal-0022600012",
@@ -2281,34 +2472,34 @@
           {
             "url": "https://www.youtube.com/watch?v=2Th7Um8dbEg",
             "published_at": "2026-12-26T01:21:19Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
-            "content_hash": "e86242bf45e1e281602d68dcc03e1f1bced0f2567d391012aa59955034c4d221",
+            "retrieved_at": "2027-01-02T13:53:27Z",
+            "content_hash": "35906cbb8449717e234f9fd6a384e43e68d73330a2574462651bcebe085d14f5",
             "scope": "metadata"
           },
           {
             "url": "https://www.youtube.com/watch?v=2Th7Um8dbEg",
             "published_at": "2026-12-26T01:21:19Z",
-            "retrieved_at": "2027-01-01T13:27:15Z",
+            "retrieved_at": "2027-01-02T13:53:28Z",
             "content_hash": null,
             "scope": "unavailable"
           },
           {
             "url": "https://www.nba.com/game/phi-vs-lal-0022600012",
             "published_at": null,
-            "retrieved_at": "2027-01-01T13:27:16Z",
-            "content_hash": "b826accb6e21c2c3a2994f1d106386559aeabff23a74f3f7f03fbbbacbbf1e2a",
+            "retrieved_at": "2027-01-02T13:53:29Z",
+            "content_hash": "f775081edac0cd3ffe86ced5712c4cd430356e20a3be8cfdad33a6d20a18e996",
             "scope": "metadata"
           },
           {
             "url": "https://www.nba.com/sixers/videos/los-angeles-lakers-vs-philadelphia-76ers-game-highlights-12-25-2026",
             "published_at": "2026-12-26T00:52:55Z",
-            "retrieved_at": "2027-01-01T13:27:17Z",
-            "content_hash": "e4f9fa7f7b4b95663f3d8693bdc7c7bb096a9d668955a774f89005f0f20e2b4c",
+            "retrieved_at": "2027-01-02T13:53:29Z",
+            "content_hash": "98ac3fb9a2db0edcd2d3136978e0166a82275902adb10a18cf9909391ea8ccc4",
             "scope": "metadata"
           }
         ]
       },
-      "provenance_hash": "e86242bf45e1e281602d68dcc03e1f1bced0f2567d391012aa59955034c4d221",
+      "provenance_hash": "35906cbb8449717e234f9fd6a384e43e68d73330a2574462651bcebe085d14f5",
       "content_hash": "e313a35c3eaf1a17eb3cbf79ede5f429aa97b6bc74f6c371a61655835560090c",
       "duration": 523
     },
@@ -2397,7 +2588,7 @@
       "url": "https://www.youtube.com/watch?v=5o_v7ONRNd4",
       "published_at": "2026-12-25T14:29:11-08:00",
       "first_seen_at": "2026-12-26T13:15:32Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -2409,7 +2600,7 @@
         "text": "Could not assess the earnings and price-move claim.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title alone does not establish the issuer, earnings comparison or verified change in price.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -2421,13 +2612,13 @@
           {
             "url": "https://www.youtube.com/watch?v=5o_v7ONRNd4",
             "published_at": "2026-12-25T14:29:11-08:00",
-            "retrieved_at": "2027-01-01T13:26:40Z",
+            "retrieved_at": "2027-01-02T13:52:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "9e507b830aae204e823a6d2f09abe59a62b62b40a1b89b199b0d55f0035ae831",
+      "provenance_hash": "b4ebf893ebe9a999248b8d47e7d3b4a3ac4e8943cbc26297290a36b150a32f25",
       "content_hash": "e35537f15c1d4374ef0f9db2c8413a85e6ddc0adc545d190e8734c6594c34bc0",
       "duration": 867
     },
@@ -2516,7 +2707,7 @@
       "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
       "published_at": "2026-12-24T17:11:01-08:00",
       "first_seen_at": "2026-12-26T13:15:32Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "NBA",
@@ -2528,7 +2719,7 @@
         "text": "Could not assess the creator’s proposed basketball spacing change.",
         "basis": "The exact public watch page for this video and the official Thinking Basketball channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title does not identify the team, examined plays or the analyst’s evidence.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -2540,13 +2731,13 @@
           {
             "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
             "published_at": "2026-12-24T17:11:01-08:00",
-            "retrieved_at": "2027-01-01T13:26:39Z",
+            "retrieved_at": "2027-01-02T13:52:24Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "4ddd2cf27e46fe24a1eaa567f6ff628005349c83f59d2be3facf1f89cad9c045",
+      "provenance_hash": "8e3aaa71d7878af7f5fb33f950b3c058d44c8b83a8794c37be5acfe51967c05c",
       "duration": 752,
       "content_hash": "321e3e9e22b7b21a55afbbf00a2586249460016ca4c8a4e150bcf2765a0b873c"
     },
@@ -2558,7 +2749,7 @@
       "url": "https://www.youtube.com/watch?v=7S-Hlb3SDqo",
       "published_at": "2026-12-24T09:14:16-08:00",
       "first_seen_at": "2026-12-25T13:48:59Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -2570,7 +2761,7 @@
         "text": "Could not verify the shareholder question or an issuer response.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title alone identifies neither a specific question nor a verified response.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -2582,13 +2773,13 @@
           {
             "url": "https://www.youtube.com/watch?v=7S-Hlb3SDqo",
             "published_at": "2026-12-24T09:14:16-08:00",
-            "retrieved_at": "2027-01-01T13:26:40Z",
+            "retrieved_at": "2027-01-02T13:52:25Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "2da28f1459705caf724d7ffe89eeca5b54200ba3b3414314747e052ec786401c",
+      "provenance_hash": "0c43ce04e4cf0655759540c5bca6ab2a22982332de25f3034fc8a5e4df824269",
       "content_hash": "01d036d9fa14a6783be6a61e7431e23370694f142f5ed95baf761a01e106ed31",
       "duration": 1126
     },
@@ -2754,7 +2945,7 @@
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-12-24",
       "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -2766,7 +2957,7 @@
         "text": "The December 24 episode listing was verified under its latest title; audio was not reviewed.",
         "basis": "Publisher RSS and exact Apple episode page identify the previously listed episode under an updated title. Publisher release-time metadata has varied; the RSS does not link a transcript.",
         "rationale": "Listing metadata does not establish the content of the discussion or any investment result.",
-        "reviewed_at": "2027-01-01T13:27:01.808647+00:00",
+        "reviewed_at": "2027-01-02T13:52:42.418665+00:00",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -2779,21 +2970,21 @@
           {
             "url": "https://thewallstreetskinny.com/podcast/",
             "published_at": null,
-            "retrieved_at": "2027-01-01T13:27:00.522213+00:00",
+            "retrieved_at": "2027-01-02T13:52:41.844542+00:00",
             "scope": "unavailable",
             "content_hash": null
           },
           {
             "url": "https://podcasts.apple.com/us/podcast/inside-the-ai-chip-hedge-fund-trade-that-made-and/id1680425507?i=1000809220881",
             "published_at": "2026-12-24",
-            "retrieved_at": "2027-01-01T13:27:01.807851+00:00",
+            "retrieved_at": "2027-01-02T13:52:42.418015+00:00",
             "scope": "unavailable",
             "content_hash": null
           },
           {
             "url": "https://feeds.megaphone.fm/TTNSE2412391117",
             "published_at": "2026-12-24",
-            "retrieved_at": "2027-01-01T13:27:01.058397+00:00",
+            "retrieved_at": "2027-01-02T13:52:42.077973+00:00",
             "scope": "metadata",
             "content_hash": "e77e2830a51515e74e20f93769738c551818473188720849d41ed9e4a8b5c62d"
           }
@@ -2811,7 +3002,7 @@
       "url": "https://www.youtube.com/watch?v=kVV6xIYUd_c",
       "published_at": "2026-12-23T08:27:28-08:00",
       "first_seen_at": "2026-12-24T13:25:48Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -2823,7 +3014,7 @@
         "text": "Could not verify the proposed Nebius queue or its status.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title raises a question but cannot establish a particular queue, the status or evidence.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -2835,13 +3026,13 @@
           {
             "url": "https://www.youtube.com/watch?v=kVV6xIYUd_c",
             "published_at": "2026-12-23T08:27:28-08:00",
-            "retrieved_at": "2027-01-01T13:26:39Z",
+            "retrieved_at": "2027-01-02T13:52:24Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "752de35db342b231d7f88ba50c4f431718138af3c2ebd0744685c086d47ec8bc",
+      "provenance_hash": "0258fb13392f9b68bbd27f999a96d9f5c5cd35af64d87ba80ac0b912ab26c5ff",
       "content_hash": "662a9878af8a4110410e65865fa0ff814665d1afb7531bd29ae7ea109cbef135",
       "duration": 798
     },
@@ -3007,7 +3198,7 @@
       "url": "https://www.youtube.com/watch?v=H5nCcgPlWRk",
       "published_at": "2026-12-21T09:05:53-08:00",
       "first_seen_at": "2026-12-22T13:41:23Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "video",
       "topics": [
         "Markets",
@@ -3019,7 +3210,7 @@
         "text": "Could not verify the claimed BitMine repurchase change or its explanation.",
         "basis": "The exact public watch page for this video and the official Tevis channel matched. Its advertised English automatic caption response was HTTP 200 with zero bytes. This direct review could not verify transcript text. No footage or timed speech was reviewed.",
         "rationale": "The title alone does not establish whether the share program changed or why.",
-        "reviewed_at": "2027-01-01T13:26:58Z",
+        "reviewed_at": "2027-01-02T13:52:44Z",
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
@@ -3031,13 +3222,13 @@
           {
             "url": "https://www.youtube.com/watch?v=H5nCcgPlWRk",
             "published_at": "2026-12-21T09:05:53-08:00",
-            "retrieved_at": "2027-01-01T13:26:39Z",
+            "retrieved_at": "2027-01-02T13:52:24Z",
             "scope": "unavailable",
             "content_hash": null
           }
         ]
       },
-      "provenance_hash": "204d3c0cee1b79919f5fb01aa8763dab603c4e71ffbb9a168dec3499a94dd103",
+      "provenance_hash": "db3f43b02c0d95550a51f958464912e433ece6714f7b1db21f10c85245f2c266",
       "content_hash": "bd98559024e86dd2bbeef24f22a0102aa7917e0f058c121f88c699eb944cf1f6",
       "duration": 749
     },
@@ -3124,75 +3315,6 @@
       "provenance_hash": "173cc73944df1dac6e79ec8c59bb78c0cb216fdc001cb51d785cfbfc79a882db",
       "content_hash": "49639ca742e85b6a8f742a6fdb951367bc14f45bbccae59858302a2143effc28",
       "duration": 727
-    },
-    {
-      "id": "wall-728b6adb05bfbebbc103ff0b",
-      "source_id": "knicks-highlights",
-      "section": "sports",
-      "format": "video",
-      "url": "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-washington-wizards-12-18-2026",
-      "title": "Full Game Highlights: New York Knicks vs Washington Wizards – 12/18/2026",
-      "published_at": "2026-12-19T02:38:25Z",
-      "first_seen_at": "2026-12-19T13:36:47Z",
-      "updated_at": "2026-12-19T13:36:47Z",
-      "topics": [
-        "NBA",
-        "Knicks",
-        "Highlights"
-      ],
-      "summary": "Official Knicks team edit for the Dec. 18 Eastern game against Washington. Selected captions were consulted; footage and the final possessions were not verified in this clip.",
-      "analysis": {
-        "text": "The Knicks’ five-minute cut includes Tyler Kolek’s pair of fourth-quarter threes and ends with a Jalen Brunson layup call. Washington won 108–105; the decisive possessions are not in the accessed captions.",
-        "key_takeaway": "The Knicks’ five-minute cut includes Tyler Kolek’s pair of fourth-quarter threes and ends with a Jalen Brunson layup call. Washington won 108–105; the decisive possessions are not in the accessed captions.",
-        "basis": "New York Knicks publisher metadata for asset 1090993, a 5:13 clip uploaded Dec. 19 UTC for a Dec. 18 ET game. NBA game data separately confirm Washington won 108–105. Only the video’s own linked NBA CDN English captions were reviewed and checked against play-by-play; no footage or audio was accessed. Read only selected publisher-linked English captions. Third-party transcript; not verified against video footage. No footage or final-possession claim.",
-        "rationale": "Read all 67 English cues linked directly by this exact Knicks NBA.com video. NBA play-by-play corroborates these calls and supplies the final score separately. No footage or audio was accessed.",
-        "reviewed_at": "2026-12-19T13:36:47.937563+00:00",
-        "source_urls": [
-          "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-washington-wizards-12-18-2026",
-          "https://cdn.nba.com/videos/teams/wordpress/media/sites/knicks/ce189fa2-104d-475b-86fd-0f87f0f4be51_eng.vtt"
-        ],
-        "scope": "partial_transcript",
-        "confidence": "medium",
-        "worth_reading": "skim",
-        "content_hash": "58a6ae1a72ef1a4eaca1b596a93ed1b7103e18691156c155a92e9cc004fea264",
-        "video_citations": [
-          {
-            "start_seconds": 2,
-            "end_seconds": 8,
-            "note": "The call has Mikal Bridges setting up Karl-Anthony Towns for New York’s first basket."
-          },
-          {
-            "start_seconds": 277,
-            "end_seconds": 294,
-            "note": "The calls pick up Tyler Kolek’s two fourth-quarter threes, first from Bridges and then from José Alvarado."
-          },
-          {
-            "start_seconds": 307,
-            "end_seconds": 313,
-            "note": "The final caption call is Brunson’s layup to cut it to six with 2:24 on the game clock, not the last possession."
-          }
-        ],
-        "evidence": [
-          {
-            "url": "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-washington-wizards-12-18-2026",
-            "published_at": "2026-12-19T02:38:25Z",
-            "retrieved_at": "2026-12-19T13:36:10Z",
-            "scope": "metadata",
-            "content_hash": "41cff9a59aef28d81181ca3b1eb324e4d74c6a292fbed01325808c296a698ce0"
-          },
-          {
-            "url": "https://cdn.nba.com/videos/teams/wordpress/media/sites/knicks/ce189fa2-104d-475b-86fd-0f87f0f4be51_eng.vtt",
-            "published_at": null,
-            "retrieved_at": "2026-12-19T13:36:10Z",
-            "scope": "partial_transcript",
-            "content_hash": "be76e971f20197a27c4c0ea1bf961e28b08fbfb63ae0c3588b88ae8a49d6d3b6",
-            "video_url": "https://www.nba.com/knicks/videos/full-game-highlights-new-york-knicks-vs-washington-wizards-12-18-2026"
-          }
-        ]
-      },
-      "duration": 313,
-      "provenance_hash": "41cff9a59aef28d81181ca3b1eb324e4d74c6a292fbed01325808c296a698ce0",
-      "content_hash": "58a6ae1a72ef1a4eaca1b596a93ed1b7103e18691156c155a92e9cc004fea264"
     },
     {
       "id": "wall-f1c27f0adfd1b78eda65b459",
@@ -3282,11 +3404,11 @@
       "id": "wall-25eb1f576c6a0cef185857f1",
       "section": "markets",
       "source_id": "wall-street-skinny",
-      "title": "Could AI Break Crypto? Your Guide to Encryption, Quantum Computing & How AI Could Destroy It All",
+      "title": "Podcast discussion of AI and encryption",
       "url": "https://thewallstreetskinny.com/podcast/",
       "published_at": "2026-12-17T19:54:00Z",
       "first_seen_at": "2026-12-18T13:59:33Z",
-      "updated_at": "2027-01-01T13:30:21Z",
+      "updated_at": "2027-01-02T13:56:45Z",
       "format": "podcast",
       "topics": [
         "Markets",
@@ -3302,7 +3424,7 @@
         "scope": "unavailable",
         "confidence": "low",
         "worth_reading": "unavailable",
-        "content_hash": "71c950f8979de0a794081aabcb14fcfe02770b26730e1f322f1d2fa8bc0730e2",
+        "content_hash": "6334ab49f99aae6f62c19761e4e2eb0a99bee150813192b955d81bc844548c59",
         "source_urls": [
           "https://thewallstreetskinny.com/podcast/",
           "https://podcasts.apple.com/us/podcast/could-ai-break-crypto-your-guide-to-encryption-quantum/id1680425507?i=1000808095248"
@@ -3333,7 +3455,7 @@
       },
       "provenance_hash": "e77e2830a51515e74e20f93769738c551818473188720849d41ed9e4a8b5c62d",
       "duration": 2408,
-      "content_hash": "71c950f8979de0a794081aabcb14fcfe02770b26730e1f322f1d2fa8bc0730e2"
+      "content_hash": "6334ab49f99aae6f62c19761e4e2eb0a99bee150813192b955d81bc844548c59"
     },
     {
       "id": "wall-ca00e90fca5d65ed644f82b9",
